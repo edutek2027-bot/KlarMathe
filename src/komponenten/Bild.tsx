@@ -1,5 +1,5 @@
 import type { Bild as BildDaten } from "../inhalt/schema";
-import { Bruchmodell } from "./Bruchmodell";
+import { Bruchmodell, modellBeschreibung } from "./Bruchmodell";
 import { Zahlenstrahl } from "./Zahlenstrahl";
 
 /** Shows one picture from the content files. */
@@ -19,4 +19,13 @@ export function Bilder({ bilder }: { bilder?: BildDaten[] }) {
       ))}
     </div>
   );
+}
+
+/** short description of a picture for screen readers (e.g. for answer options that are only a picture) */
+export function bildBeschreibung(bild: BildDaten): string {
+  if (bild.art === "zahlenstrahl") {
+    const punkte = bild.punkte.map((p) => p.beschriftung ?? p.wert).join(", ");
+    return `Zahlenstrahl von ${bild.von} bis ${bild.bis} mit ${bild.einteilung} gleichen Abschnitten${punkte ? `, Punkte: ${punkte}` : ""}`;
+  }
+  return modellBeschreibung(bild.art, Number(bild.teile), Number(bild.gefaerbt));
 }

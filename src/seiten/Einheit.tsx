@@ -8,6 +8,7 @@ import { neuerSeed } from "../aufgaben/zufall";
 import { Bilder } from "../komponenten/Bild";
 import { Text } from "../komponenten/Text";
 import { AufgabenFolge } from "../komponenten/AufgabenFolge";
+import { useFokusBeiWechsel } from "../komponenten/fokus";
 import { inhalte } from "../inhalt/laden";
 import type { Einstellungen, Lernpaket } from "../inhalt/schema";
 import {
@@ -87,6 +88,8 @@ function EinheitAblauf({ paket }: { paket: Lernpaket }) {
   const [f, setF] = useState<Fortschritt>(() => ladeFortschritt(paket) ?? neuerFortschritt(paket));
   const listen = useMemo(() => erzeugeListen(paket, f.seeds), [paket, f.seeds]);
 
+  // new screen: keyboard focus goes to its heading
+  useFokusBeiWechsel(f.phase, () => document.getElementById("phase-titel"));
   // save after every change
   useEffect(() => {
     speichereFortschritt(f);
@@ -276,6 +279,7 @@ function ErklaerungPhase({ paket, onWeiter }: { paket: Lernpaket; onWeiter: () =
   const abschnitte = paket.erklaerung.abschnitte;
   const [i, setI] = useState(0);
   const a = abschnitte[i];
+  useFokusBeiWechsel(i, () => document.querySelector<HTMLElement>(".erklaerung h3"));
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [i]);
@@ -315,6 +319,7 @@ function BeispielePhase({ paket, onWeiter }: { paket: Lernpaket; onWeiter: () =>
   const [schritte, setSchritte] = useState(0);
   const b = beispiele[i];
   const alleSchritte = schritte >= b.schritte.length;
+  useFokusBeiWechsel(i, () => document.querySelector<HTMLElement>(".erklaerung h3"));
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [i]);

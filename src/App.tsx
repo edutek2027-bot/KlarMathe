@@ -8,10 +8,9 @@ import { alsDatum, faelligAm, istFaellig } from "./lernen/wiederholung";
 import { datumLang } from "./lernen/anzeige";
 import { Einheit } from "./seiten/Einheit";
 import { Lernfortschritt } from "./seiten/Lernfortschritt";
+import { Vorschau } from "./seiten/Vorschau";
 import { Wiederholung } from "./seiten/Wiederholung";
 import { formatiereDezimal } from "./mathe/format";
-import { Aufgabentypen } from "./seiten/Aufgabentypen";
-import { Probierseite } from "./seiten/Probierseite";
 
 function useHash(): string {
   const [hash, setHash] = useState(window.location.hash);
@@ -37,10 +36,8 @@ export function App() {
         <a href="#/fortschritt" className="kopf-link">Mein Fortschritt</a>
       </header>
 
-      {hash === "#/probieren" ? (
-        <Probierseite />
-      ) : hash === "#/aufgabentypen" ? (
-        <Aufgabentypen />
+      {hash === "#/vorschau" ? (
+        <Vorschau />
       ) : hash === "#/fortschritt" ? (
         <Lernfortschritt />
       ) : hash.startsWith("#/wiederholen/") ? (
@@ -53,8 +50,6 @@ export function App() {
 
       <footer className="fuss">
         Deine Daten bleiben auf diesem Gerät. Es wird nichts ins Internet geschickt.
-        <br />
-        <a href="#/probieren">Testseite: Generator und Antwortprüfung</a>
       </footer>
     </div>
   );

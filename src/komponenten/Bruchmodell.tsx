@@ -21,6 +21,12 @@ interface Props {
 }
 
 /** rows × columns for the rectangle model, as square as possible (8 -> 2 × 4) */
+/** text for screen readers, e.g. "Kreis mit 4 gleich großen Teilen, 1 davon gefärbt (1 Viertel)" */
+export function modellBeschreibung(art: Modellart, teile: number, gefaerbt: number): string {
+  const name = art === "kreis" ? "Kreis" : art === "streifen" ? "Bruchstreifen" : "Rechteck";
+  return `${name} mit ${teile} gleich großen Teilen, ${gefaerbt} davon gefärbt (${bruchVorlesen(gefaerbt, teile)})`;
+}
+
 export function raster(teile: number): [number, number] {
   let zeilen = Math.floor(Math.sqrt(teile));
   while (teile % zeilen !== 0) zeilen--;
@@ -83,7 +89,7 @@ export function Bruchmodell({ art, teile, gefaerbt = 0, markiert, onUmschalten, 
     });
   }
 
-  const beschreibung = `${art === "kreis" ? "Kreis" : art === "streifen" ? "Bruchstreifen" : "Rechteck"} mit ${teile} gleich großen Teilen, ${anzahl} davon gefärbt (${bruchVorlesen(anzahl, teile)})`;
+  const beschreibung = modellBeschreibung(art, teile, anzahl);
 
   return (
     <figure className={`modell modell-${art} modell-${groesse}`}>

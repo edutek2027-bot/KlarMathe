@@ -4,10 +4,10 @@ Avusturya'daki Mittelschule öğrencileri için, özel ders (Nachhilfe) alıyorm
 başına matematik çalışılabilecek bir web uygulaması. Uygulamanın tamamı Almanca
 (Avusturya Almancası) hazırlanır.
 
-> **Durum:** Pilot, 8. adım tamam. İlk ünite olan "Bruchzahlen darstellen und vergleichen"
-> (1. Klasse) baştan sona çalışılabiliyor; aralıklı tekrar ("Heute wiederholen") ve öğrenci/veli
-> için ilerleme sayfası ("Mein Fortschritt") var. İçeriğin **bir öğretmen tarafından kontrol
-> edilmesi gerekiyor** (`Status: zu prüfen (Lehrkraft)`). Son adım (9): son kontroller ve temizlik.
+> **Durum:** Pilot tamam (9 adım). İlk ünite "Bruchzahlen darstellen und vergleichen"
+> (1. Klasse) baştan sona çalışılabiliyor: açıklama, alıştırma, Hausübung, test, sonuç,
+> aralıklı tekrar ve öğrenci/veli ilerleme sayfası. **Yayından önce yapılması gerekenler**
+> aşağıda, "Açık işler" bölümünde.
 >
 > **Canlı sürüm:** https://edutek2027-bot.github.io/KlarMathe/
 > (her değişiklikten birkaç dakika sonra otomatik güncellenir)
@@ -89,11 +89,12 @@ npm test
 
 Sonuçta `Tests ... passed` yazmalı. Kırmızı `failed` yazısı bir sorun olduğunu gösterir.
 
-**Tarayıcıda denemek:** Sayfanın en altındaki "Testseite" bağlantısına tıklayın (veya
-adresin sonuna `#/probieren` ekleyin). Orada (1) her seferinde yeni sayılarla soru üreten
-**Aufgaben-Generator** ve (2) **Antwortprüfung** var. Aynı sayfadaki
-"Bilder und alle Aufgabentypen" bağlantısı (`#/aufgabentypen`) bütün görselleri ve 6 soru
-tipini gösterir. Bu sayfalar geçicidir.
+**Öğretmen önizlemesi:** Adresin sonuna `#/vorschau` ekleyin
+(örn. https://edutek2027-bot.github.io/KlarMathe/#/vorschau). Bu sayfa öğrencilere
+gösterilmez. Bir ünitenin bütün bölümleri tek sayfada görünür: Lehrplan-Bezug, Vorwissen,
+Erklärung, Musterbeispiele, üç Üben seviyesi, Hausübung, Wiederholung, Lernzielkontrolle ve
+Fehlerkatalog. Her soru denenebilir. "Lösungsweg und Tipps" açılabilir. Şablondan gelen sorular
+"Neue Zahlen" ile yeni sayılar alır. İçerik kontrolü için en kolay yol budur.
 
 ### Cevap kontrolü neyi kabul ediyor?
 
@@ -141,7 +142,7 @@ npm run preview
 | `src/komponenten/` | Görseller (kesir, daire/şerit/dikdörtgen modeli, sayı doğrusu) ve metin gösterimi |
 | `src/komponenten/aufgaben/` | Soru tiplerinin ekranları ve soru kartı (ipuçları, geri bildirim) |
 | `src/lernen/` | Öğrencinin ilerlemesi (kaydetme), not, Leistungsniveau, Lernstand ve tekrar planı |
-| `src/seiten/` | Sayfalar: `Einheit.tsx` (ünite), `Wiederholung.tsx` (tekrar), `Lernfortschritt.tsx` (ilerleme) |
+| `src/seiten/` | Sayfalar: `Einheit.tsx` (ünite), `Wiederholung.tsx` (tekrar), `Lernfortschritt.tsx` (ilerleme), `Vorschau.tsx` (öğretmen önizlemesi) |
 | `public/` | Simge gibi sabit dosyalar |
 
 ## 7. İçerik dosyaları ve yeni ünite eklemek
@@ -361,3 +362,33 @@ Pilotta sunucu ve giriş sistemi yok. Öğrencinin ilerlemesi yalnızca kendi ta
 (localStorage, anahtar `klarmathe.v1.einheit.<ünite-id>`) saklanır, internete hiçbir veri
 gönderilmez. İsim veya başka kişisel bilgi sorulmaz. İlerlemeyi silmek için "Mein Fortschritt"
 sayfasındaki "Alle Lerndaten löschen" düğmesi veya tarayıcıda bu sitenin verilerini silmek yeterlidir.
+
+## 10. Erişilebilirlik ve son kontroller (9. adım)
+
+Otomatik olarak kontrol edilenler (320 piksel telefon genişliğinde ve bilgisayar ekranında, bütün sayfalarda):
+- Her düğme, bağlantı ve seçeneğin ekran okuyucu için bir adı var (sadece resimden oluşan cevaplar dahil).
+- Yatay kaydırma yok, her sayfada tek bir ana başlık var, konsolda hata yok.
+- Bütün metin renklerinin kontrastı WCAG AA'ya uygun (en az 4,5:1).
+- Uygulama sadece klavyeyle kullanılabiliyor (Tab, Boşluk, Enter, ok tuşları). "Weiter"den sonra
+  odak yeni soruya geçer, böylece klavye ve ekran okuyucu kullananlar sayfanın başından başlamak zorunda kalmaz.
+- Dokunma hedefleri en az 44–48 piksel. "Hareketi azalt" ayarı açıksa animasyonlar durur.
+- Geçici test sayfaları (`#/probieren`, `#/aufgabentypen`) kaldırıldı, yerine öğretmen önizlemesi geldi.
+
+## 11. Açık işler (yayından önce)
+
+1. **Öğretmen kontrolü:** Ünite içeriğini bir matematik öğretmeni kontrol etmeli (`#/vorschau`).
+   Sonra ünite dosyasında `"status": "geprüft"` yazılmalı.
+2. **Lehrplan metinleri:** `inhalte/lehrplan/mittelschule.json` dosyasındaki 14 yetkinliğin
+   "PRÜFEN: Text aus RIS übernehmen" metinleri RIS'teki resmi metinle değiştirilmeli.
+3. **Kurallar:** Not anahtarı ve Lernstand/tekrar eşikleri bir öneridir
+   (`inhalte/einstellungen.json`, bölüm 8). Okulla birlikte onaylanmalı.
+4. **Gerçek cihazlarda deneme:** Birkaç öğrenciyle telefon/tablette kısa bir deneme yapılmalı,
+   özellikle iPad'de sürükle-bırak ve sayı doğrusu.
+5. **Ekran okuyucu:** Otomatik kontroller yapıldı, ama gerçek bir ekran okuyucuyla
+   (VoiceOver/NVDA) bir kez denenmesi önerilir.
+
+### Sonraki olası adımlar
+- Yeni üniteler: yalnızca yeni bir JSON dosyası gerekir (bölüm 7.2).
+- Yapay zekâ (LLM) desteği: cevap kontrolü `Bewerter` arayüzü üzerinden yapılıyor. Örneğin
+  "Begründen" soruları için ileride bir yapay zekâ kontrolü eklenebilir. Bunun için
+  veri koruma (DSGVO) açısından ayrıca karar verilmesi gerekir.

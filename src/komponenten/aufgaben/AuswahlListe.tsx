@@ -1,5 +1,5 @@
 import type { Bild as BildDaten } from "../../inhalt/schema";
-import { Bild } from "../Bild";
+import { Bild, bildBeschreibung } from "../Bild";
 import { Text } from "../Text";
 
 interface Option {
@@ -22,7 +22,7 @@ export function AuswahlListe({ optionen, gewaehlt, mehrfach, gesperrt, onAenderu
   return (
     <div className="auswahl" role={mehrfach ? "group" : "radiogroup"} aria-label="Antwortmöglichkeiten">
       {mehrfach && <p className="hinweis">Es können mehrere Antworten richtig sein.</p>}
-      {optionen.map((o) => {
+      {optionen.map((o, i) => {
         const an = gewaehlt.includes(o.id);
         return (
           <button
@@ -30,6 +30,7 @@ export function AuswahlListe({ optionen, gewaehlt, mehrfach, gesperrt, onAenderu
             type="button"
             role={mehrfach ? "checkbox" : "radio"}
             aria-checked={an}
+            aria-label={o.bild && !o.text ? `Bild ${i + 1}: ${bildBeschreibung(o.bild)}` : undefined}
             className={`auswahl-option${an ? " auswahl-gewaehlt" : ""}`}
             disabled={gesperrt}
             onClick={() => umschalten(o.id)}

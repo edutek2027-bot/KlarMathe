@@ -43,9 +43,9 @@ h2 { font-size: 1.2rem; margin: 0 0 0.8rem; }
   background: linear-gradient(135deg, #eef5f1, #fdf1e6);
   border: 1px solid var(--farbe-rand);
 }
-.bruch-kreis { width: 7.5rem; height: 7.5rem; flex: none; }
+.bruch-kreis { width: min(7.5rem, 30vw); height: min(7.5rem, 30vw); flex: none; }
 .bruch-rechts { display: flex; flex-direction: column; align-items: center; gap: 0.8rem; }
-.bruch-streifen { width: 10rem; height: auto; }
+.bruch-streifen { width: min(10rem, 38vw); height: auto; }
 .teil {
   fill: #fff; stroke: var(--farbe-primaer); stroke-width: 2.5;
   transition: fill 0.45s ease;
@@ -126,7 +126,6 @@ a { color: var(--farbe-primaer); font-weight: 600; }
 .meldung-fast { background: #fff4e0; border-color: #e09a1f; }
 .meldung-falsch { background: #fdeaea; border-color: #c0392b; }
 .meldung-ungueltig { background: #eef1f4; border-color: #6b7a88; }
-.demo-frage { font-size: 2rem; font-weight: 700; text-align: center; margin: 0.4rem 0; color: var(--farbe-primaer); }
 .zeichen-knoepfe { display: flex; justify-content: center; gap: 0.8rem; }
 .zeichen-knoepfe .knopf { font-size: 1.6rem; min-width: 64px; }
 .knopf-zweit { background: #fff; color: var(--farbe-primaer); border: 2px solid var(--farbe-primaer); }
@@ -333,7 +332,7 @@ a.knopf { display: inline-flex; align-items: center; justify-content: center; te
 .test-liste li { padding: 0.5rem 0.2rem; border-bottom: 1px solid var(--farbe-rand); }
 .test-zeile { display: flex; gap: 0.6rem; align-items: flex-start; }
 .test-marke { flex: none; width: 1.6rem; height: 1.6rem; border-radius: 50%; display: grid; place-items: center; font-weight: 700; color: #fff; }
-.test-richtig .test-marke { background: #2e8b57; }
+.test-richtig .test-marke { background: #24794b; }
 .test-falsch .test-marke { background: #c0392b; }
 .test-frage { font-size: 0.95rem; }
 .schritt-info { display: none; margin: -0.6rem 0 1rem; font-size: 0.9rem; color: var(--farbe-gedaempft); }
@@ -368,3 +367,23 @@ a.knopf { display: inline-flex; align-items: center; justify-content: center; te
   body, .inhalt { background: #fff; }
   .karte { box-shadow: none; break-inside: avoid; }
 }
+
+/* ---------- Vorschau für Lehrkräfte (Schritt 9) ---------- */
+.vorschau-abschnitt { margin: 1.4rem 0; }
+.vorschau-abschnitt > summary { cursor: pointer; list-style: revert; }
+.vorschau-abschnitt > summary h2 { display: inline; }
+.vorschau-aufgabe { margin: 1rem 0 1.6rem; }
+.vorschau-aufgabe .karte { margin: 0.4rem 0; }
+.vorschau-info { display: flex; flex-wrap: wrap; align-items: center; gap: 0.2rem 0.8rem; font-size: 0.85rem; color: var(--farbe-gedaempft); }
+.vorschau-loesung { font-size: 0.95rem; background: #f6f3ea; border-radius: 10px; padding: 0.5rem 0.8rem; }
+.vorschau-loesung summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-weight: 600; }
+.status-marke { display: inline-block; padding: 0.1rem 0.6rem; border-radius: 999px; background: var(--farbe-akzent-hell); color: #8a4510; font-weight: 700; font-size: 0.9rem; }
+.status-geprueft { background: #dff0e6; color: #1f5a40; }
+.fehler-liste li { margin-bottom: 0.6rem; }
+.vorschau select { font: inherit; padding: 0.4rem; min-height: 44px; }
+.tabelle-rahmen { overflow-x: auto; }
+@media (max-width: 24rem) {
+  .bruch-animation { gap: 0.8rem; padding: 0.8rem; }
+  .tabelle { font-size: 0.85rem; }
+}
+[tabindex="-1"]:focus { outline: none; }

@@ -108,7 +108,7 @@ function EinheitFortschritt({ paket, f }: { paket: Lernpaket; f: Fortschritt }) 
       </p>
 
       <h3>Üben</h3>
-      <table className="tabelle">
+      <div className="tabelle-rahmen"><table className="tabelle">
         <thead><tr><th scope="col">Stufe</th><th scope="col">Gelöst</th></tr></thead>
         <tbody>
           {uebung.map(({ titel, liste }) => (
@@ -118,14 +118,14 @@ function EinheitFortschritt({ paket, f }: { paket: Lernpaket; f: Fortschritt }) 
             </tr>
           ))}
         </tbody>
-      </table>
+      </table></div>
       <p className="hinweis">„Gelöst“ heißt: richtig, ohne den Lösungsweg anzusehen (Tipps sind erlaubt).</p>
 
       <h3>Lernzielkontrolle</h3>
       {f.tests.length === 0 ? (
         <p>Noch kein Test gemacht.</p>
       ) : (
-        <table className="tabelle">
+        <div className="tabelle-rahmen"><table className="tabelle">
           <thead><tr><th scope="col">Datum</th><th scope="col">Ergebnis</th><th scope="col">Note*</th><th scope="col">Niveau</th></tr></thead>
           <tbody>
             {f.tests.map((t, i) => (
@@ -137,7 +137,7 @@ function EinheitFortschritt({ paket, f }: { paket: Lernpaket; f: Fortschritt }) 
               </tr>
             ))}
           </tbody>
-        </table>
+        </table></div>
       )}
       {f.tests.length > 0 && <p className="hinweis">* Note nur als Richtwert</p>}
 

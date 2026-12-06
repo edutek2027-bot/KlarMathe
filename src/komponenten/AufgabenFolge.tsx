@@ -1,9 +1,10 @@
-import { useState, type ReactNode } from "react";
+import { useRef, useState, type ReactNode } from "react";
 import type { KonkreteAufgabe } from "../aufgaben/erzeugen";
 import type { FehlerEintrag } from "../inhalt/schema";
 import type { Protokoll } from "../lernen/fortschritt";
 import { AufgabeKarte, type Aufgabenergebnis } from "./aufgaben/AufgabeKarte";
 import { Text } from "./Text";
+import { useFokusBeiWechsel } from "./fokus";
 
 // A list of tasks, one after the other, with a progress bar.
 // Used for Vorwissen, Üben, Hausübung, Lernzielkontrolle and Wiederholung.
@@ -33,11 +34,14 @@ export function AufgabenFolge({ titel, einleitung, erledigt, aufgaben, katalog, 
   // the task on screen; it moves on only when the student presses "Weiter"
   const [aktuell, setAktuell] = useState(erledigt);
   const aufgabe = aufgaben[aktuell];
+  const bereich = useRef<HTMLDivElement>(null);
+  useFokusBeiWechsel(aktuell, () => bereich.current);
 
   return (
     <section aria-labelledby="phase-titel">
       <h2 id="phase-titel" className="phase-titel">{titel}</h2>
       {aktuell === 0 && <p className="einleitung"><Text>{einleitung}</Text></p>}
+      <div ref={bereich} className="fokus-bereich">
       {aufgabe ? (
         <>
           <Fortschrittsbalken aktuell={aktuell + 1} gesamt={aufgaben.length} />
@@ -49,6 +53,7 @@ export function AufgabenFolge({ titel, einleitung, erledigt, aufgaben, katalog, 
       ) : (
         ende
       )}
+      </div>
     </section>
   );
 }
