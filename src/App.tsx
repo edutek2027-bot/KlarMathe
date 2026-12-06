@@ -3,7 +3,12 @@ import { BruchAnimation } from "./komponenten/BruchAnimation";
 import { Logo } from "./komponenten/Logo";
 import { inhalte } from "./inhalt/laden";
 import { ladeFortschritt } from "./lernen/fortschritt";
-import { Einheit, LERNSTAND_NAMEN } from "./seiten/Einheit";
+import { LERNSTAND_NAMEN } from "./lernen/anzeige";
+import { alsDatum, faelligAm, istFaellig } from "./lernen/wiederholung";
+import { datumLang } from "./lernen/anzeige";
+import { Einheit } from "./seiten/Einheit";
+import { Lernfortschritt } from "./seiten/Lernfortschritt";
+import { Wiederholung } from "./seiten/Wiederholung";
 import { formatiereDezimal } from "./mathe/format";
 import { Aufgabentypen } from "./seiten/Aufgabentypen";
 import { Probierseite } from "./seiten/Probierseite";
@@ -28,13 +33,18 @@ export function App() {
     <div className="seite">
       <header className="kopf">
         <Logo />
-        <span className="name">KlarMathe</span>
+        <a href="#/" className="name">KlarMathe</a>
+        <a href="#/fortschritt" className="kopf-link">Mein Fortschritt</a>
       </header>
 
       {hash === "#/probieren" ? (
         <Probierseite />
       ) : hash === "#/aufgabentypen" ? (
         <Aufgabentypen />
+      ) : hash === "#/fortschritt" ? (
+        <Lernfortschritt />
+      ) : hash.startsWith("#/wiederholen/") ? (
+        <Wiederholung paketId={decodeURIComponent(hash.slice("#/wiederholen/".length))} />
       ) : hash.startsWith("#/einheit/") ? (
         <Einheit paketId={decodeURIComponent(hash.slice("#/einheit/".length))} />
       ) : (
@@ -67,6 +77,8 @@ function Startseite() {
       </section>
 
       {inhalte.fehler.length > 0 && <InhaltsfehlerAnzeige />}
+
+      <HeuteWiederholen />
 
       <section className="karte einblenden verzoegert-1" aria-labelledby="einheiten-titel">
         <h2 id="einheiten-titel">Deine Lerneinheiten</h2>
@@ -110,6 +122,43 @@ function Startseite() {
         <strong>{formatiereDezimal(0.5)}</strong>.
       </p>
     </main>
+  );
+}
+
+// "Heute wiederholen": units whose repetition is due today (or overdue).
+// Hidden until the first test of any unit is done.
+function HeuteWiederholen() {
+  const geplant = inhalte.lernpakete.flatMap((p) => {
+    const f = ladeFortschritt(p);
+    const tag = f && faelligAm(f, p.wiederholung.abstaendeTage);
+    return f && tag ? [{ p, tag, faellig: istFaellig(f, p.wiederholung.abstaendeTage) }] : [];
+  });
+  if (geplant.length === 0) return null;
+  const heute = geplant.filter((g) => g.faellig);
+  const naechste = geplant.filter((g) => !g.faellig).sort((a, b) => a.tag.localeCompare(b.tag))[0];
+  return (
+    <section className="karte heute einblenden" aria-labelledby="heute-titel">
+      <h2 id="heute-titel">Heute wiederholen</h2>
+      {heute.length === 0 ? (
+        <p>
+          Heute ist nichts zu wiederholen. 🎉
+          {naechste && <> Nächste Wiederholung: <strong>{datumLang(alsDatum(naechste.tag))}</strong> ({naechste.p.titel}).</>}
+        </p>
+      ) : (
+        <>
+          <p className="einleitung">Ein paar Minuten reichen. So vergisst du nichts.</p>
+          {heute.map(({ p }) => (
+            <div className="einheit" key={p.id}>
+              <div>
+                <div className="einheit-klasse">{p.lehrplanBezug.klasse}. Klasse</div>
+                <div className="einheit-titel">{p.titel}</div>
+              </div>
+              <a className="knopf" href={`#/wiederholen/${encodeURIComponent(p.id)}`}>Wiederholen</a>
+            </div>
+          ))}
+        </>
+      )}
+    </section>
   );
 }
 

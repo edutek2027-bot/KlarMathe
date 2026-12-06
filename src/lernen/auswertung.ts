@@ -87,12 +87,3 @@ export function berechneLernstand(f: Fortschritt, e: Einstellungen, uebenFertig:
 export function sicherNachWiederholung(f: Fortschritt, e: Einstellungen): boolean {
   return f.lernstand !== "sicher" && e.lernstand.sicherBrauchtWiederholung && (besterTest(f)?.anteil ?? 0) >= e.lernstand.sicherAb;
 }
-
-/** date of the first repetition after the last test */
-export function naechsteWiederholung(f: Fortschritt, abstaendeTage: readonly number[]): Date | undefined {
-  const letzter = f.tests.at(-1);
-  if (!letzter || abstaendeTage.length === 0) return undefined;
-  const d = new Date(letzter.datum);
-  d.setDate(d.getDate() + abstaendeTage[0]);
-  return d;
-}

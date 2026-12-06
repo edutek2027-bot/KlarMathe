@@ -25,6 +25,8 @@ export interface Aufgabenergebnis {
   versuche: number;
   hilfenGenutzt: number;
   loesungswegGesehen: boolean;
+  /** ids of typical mistakes (Fehlerkatalog) recognised in the attempts */
+  fehler: string[];
 }
 
 interface Props {
@@ -93,6 +95,7 @@ export function AufgabeKarte({ aufgabe, fehlerkatalog = [], onErgebnis, onWeiter
   const [hilfen, setHilfen] = useState(0);
   const [loesungsweg, setLoesungsweg] = useState(false);
   const [fertig, setFertig] = useState(false);
+  const [fehler, setFehler] = useState<string[]>([]);
 
   // stable callback: the number input reports every change from an effect
   const zahlGeaendert = useCallback((text: string) => {
@@ -107,9 +110,9 @@ export function AufgabeKarte({ aufgabe, fehlerkatalog = [], onErgebnis, onWeiter
     (antwort.typ === "zahlenstrahl" && antwort.position === null) ||
     (antwort.typ === "markieren" && antwort.markiert === 0);
 
-  function abschliessen(richtig: boolean, v: number, lw = loesungsweg) {
+  function abschliessen(richtig: boolean, v: number, lw = loesungsweg, f = fehler) {
     setFertig(true);
-    onErgebnis?.({ richtig, versuche: v, hilfenGenutzt: hilfen, loesungswegGesehen: lw });
+    onErgebnis?.({ richtig, versuche: v, hilfenGenutzt: hilfen, loesungswegGesehen: lw, fehler: f });
   }
 
   function pruefen() {
@@ -121,13 +124,15 @@ export function AufgabeKarte({ aufgabe, fehlerkatalog = [], onErgebnis, onWeiter
     }
     const v = versuche + 1;
     setVersuche(v);
+    const f = b.fehlerId && !fehler.includes(b.fehlerId) ? [...fehler, b.fehlerId] : fehler;
+    setFehler(f);
     if (testmodus) {
       // in the test the result is shown only at the end
-      abschliessen(b.status === "richtig", v);
+      abschliessen(b.status === "richtig", v, loesungsweg, f);
       return;
     }
     setBewertung(b);
-    if (b.status === "richtig") abschliessen(true, v);
+    if (b.status === "richtig") abschliessen(true, v, loesungsweg, f);
   }
 
   function aufgeben() {

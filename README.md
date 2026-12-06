@@ -4,10 +4,10 @@ Avusturya'daki Mittelschule öğrencileri için, özel ders (Nachhilfe) alıyorm
 başına matematik çalışılabilecek bir web uygulaması. Uygulamanın tamamı Almanca
 (Avusturya Almancası) hazırlanır.
 
-> **Durum:** Pilot, 7. adım tamam. İlk ünite olan "Bruchzahlen darstellen und vergleichen"
-> (1. Klasse) baştan sona çalışılabiliyor: Vorwissen → Erklärung → Musterbeispiele → Üben →
-> Hausübung → Lernzielkontrolle → Ergebnis. İçeriğin **bir öğretmen tarafından kontrol edilmesi
-> gerekiyor** (`Status: zu prüfen (Lehrkraft)`). "Heute wiederholen" listesi ve veli ekranı 8. adımda gelecek.
+> **Durum:** Pilot, 8. adım tamam. İlk ünite olan "Bruchzahlen darstellen und vergleichen"
+> (1. Klasse) baştan sona çalışılabiliyor; aralıklı tekrar ("Heute wiederholen") ve öğrenci/veli
+> için ilerleme sayfası ("Mein Fortschritt") var. İçeriğin **bir öğretmen tarafından kontrol
+> edilmesi gerekiyor** (`Status: zu prüfen (Lehrkraft)`). Son adım (9): son kontroller ve temizlik.
 >
 > **Canlı sürüm:** https://edutek2027-bot.github.io/KlarMathe/
 > (her değişiklikten birkaç dakika sonra otomatik güncellenir)
@@ -140,8 +140,8 @@ npm run preview
 | `src/aufgaben/` | Şablonlardan soru üretimi, yer tutucular, tekrarlanabilir rastgele sayılar |
 | `src/komponenten/` | Görseller (kesir, daire/şerit/dikdörtgen modeli, sayı doğrusu) ve metin gösterimi |
 | `src/komponenten/aufgaben/` | Soru tiplerinin ekranları ve soru kartı (ipuçları, geri bildirim) |
-| `src/lernen/` | Öğrencinin ilerlemesi (kaydetme), not, Leistungsniveau ve Lernstand hesabı |
-| `src/seiten/` | Sayfalar (`Einheit.tsx` = öğrencinin üniteyi çalıştığı ekranlar) |
+| `src/lernen/` | Öğrencinin ilerlemesi (kaydetme), not, Leistungsniveau, Lernstand ve tekrar planı |
+| `src/seiten/` | Sayfalar: `Einheit.tsx` (ünite), `Wiederholung.tsx` (tekrar), `Lernfortschritt.tsx` (ilerleme) |
 | `public/` | Simge gibi sabit dosyalar |
 
 ## 7. İçerik dosyaları ve yeni ünite eklemek
@@ -336,13 +336,28 @@ daha önce gelinen adımlara geri dönülebilir (örneğin Erklärung'a tekrar b
   sorularının en az %60'ı doğruysa "Standard AHS". Test geçilmediyse ama Grundlagen soruları
   geçildiyse "Grundlagen", yoksa "Noch nicht erreicht".
 - **Lernstand:** "begonnen" (başladı) → "gefestigt" (Üben'de çözme oranı ≥ %70 veya testte ≥ %70)
-  → "sicher" (testte ≥ %85 **ve** sonraki bir tekrarda başarılı; tekrar 8. adımda gelecek).
+  → "sicher" (testte ≥ %85 **ve** sonraki bir tekrarda başarılı).
   Lernstand hiçbir zaman geri düşmez.
 - Sayfa kapatılsa bile ilerleme kaybolmaz; aynı soruya geri dönülür.
+
+### Tekrar (Wiederholung, aralıklı tekrar)
+- İlk testten sonra planlanır. Ünite dosyasındaki `wiederholung.abstaendeTage` (şu an 1, 3, 7, 14 gün)
+  kullanılır. Her tekrarda `wiederholung.aufgaben` listesinden **yeni sayılarla** kısa bir set gelir.
+- Ana sayfadaki **"Heute wiederholen"** kutusu o gün (veya geçmiş günlerde) zamanı gelen üniteleri gösterir.
+- Bir soru "gewusst" (bilindi) sayılır: doğru, ipucusuz, Lösungsweg'e bakmadan, en fazla 2 denemede.
+- Soruların en az %70'i (`gefestigtAb`) bilindiyse tekrar **başarılı**: bir sonraki aralık uzar
+  (1 → 3 → 7 → 14 → 14 … gün). Başarısızsa yeniden 1 günden başlar.
+- İlk başarılı tekrar, "sicher" için gereken şartı yerine getirir.
+
+### Mein Fortschritt (öğrenci ve veli sayfası)
+Üstteki **"Mein Fortschritt"** bağlantısı: her ünite için Lernstand, şu an hangi adımda olduğu,
+Üben ve Hausübung sonuçları, tüm testler (tarih, yüzde, not Richtwert, Leistungsniveau),
+tekrarlar ve bir sonraki tekrar tarihi, sık yapılan tipik hatalar (Fehlerkatalog'dan).
+"Drucken" ile yazdırılabilir; "Alle Lerndaten löschen" bu cihazdaki tüm verileri siler.
 
 ## 9. Gizlilik (DSGVO)
 
 Pilotta sunucu ve giriş sistemi yok. Öğrencinin ilerlemesi yalnızca kendi tarayıcısında
 (localStorage, anahtar `klarmathe.v1.einheit.<ünite-id>`) saklanır, internete hiçbir veri
-gönderilmez. İsim veya başka kişisel bilgi sorulmaz. İlerlemeyi silmek için tarayıcıda bu sitenin
-verilerini silmek yeterlidir.
+gönderilmez. İsim veya başka kişisel bilgi sorulmaz. İlerlemeyi silmek için "Mein Fortschritt"
+sayfasındaki "Alle Lerndaten löschen" düğmesi veya tarayıcıda bu sitenin verilerini silmek yeterlidir.

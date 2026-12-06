@@ -16,7 +16,6 @@ import { erzeugeListen } from "../src/lernen/listen";
 import {
   berechneLernstand,
   leistungsniveau,
-  naechsteWiederholung,
   note,
   sicherNachWiederholung,
   sofortGeloest,
@@ -38,7 +37,7 @@ class Speicher implements Ablage {
 let n = 0;
 const seeds = () => 1000 + n++;
 const p = (richtig: boolean, niveau?: Protokoll["niveau"], extra: Partial<Protokoll> = {}): Protokoll => ({
-  id: `a${n++}`, niveau, richtig, versuche: 1, hilfen: 0, loesungsweg: false, ...extra,
+  id: `a${n++}`, niveau, richtig, versuche: 1, hilfen: 0, loesungsweg: false, fehler: [], ...extra,
 });
 
 describe("Note (Richtwert)", () => {
@@ -103,13 +102,6 @@ describe("Lernstand", () => {
   it("geht nie zurück", () => {
     const f = { ...neuerFortschritt(paket, new Date(), seeds), lernstand: "gefestigt" as const };
     expect(berechneLernstand(f, einst, false)).toBe("gefestigt");
-  });
-
-  it("nächste Wiederholung nach dem ersten Abstand", () => {
-    const f = neuerFortschritt(paket, new Date(), seeds);
-    expect(naechsteWiederholung(f, [1, 3])).toBeUndefined();
-    f.tests.push({ ...werteTestAus([p(true)], 1, einst, new Date(2026, 0, 30, 10)), });
-    expect(naechsteWiederholung(f, [1, 3])!.getDate()).toBe(31);
   });
 });
 

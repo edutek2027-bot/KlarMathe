@@ -344,3 +344,27 @@ a.knopf { display: inline-flex; align-items: center; justify-content: center; te
   }
   .schritt-info { display: block; }
 }
+
+/* ---------- Wiederholung und Lernfortschritt (Schritt 8) ---------- */
+.kopf .name { color: #fff; text-decoration: none; }
+.kopf-link {
+  margin-left: auto; color: #fff; font-weight: 600; font-size: 0.95rem;
+  padding: 0.5rem 0.2rem; min-height: 44px; display: inline-flex; align-items: center;
+}
+.heute { border-left: 6px solid var(--farbe-akzent); }
+.heute .einheit + .einheit { margin-top: 0.8rem; }
+.legende { list-style: none; padding: 0; margin: 0 0 0.6rem; display: flex; flex-direction: column; gap: 0.4rem; }
+.tabelle { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.tabelle th, .tabelle td { text-align: left; padding: 0.4rem 0.3rem; border-bottom: 1px solid var(--farbe-rand); }
+.tabelle thead th { font-size: 0.8rem; color: var(--farbe-gedaempft); font-weight: 600; }
+.tabelle tbody th { font-weight: 500; }
+.fortschritt-einheit h3 { margin: 1.2rem 0 0.4rem; font-size: 1.05rem; }
+.wiederholung-liste { padding-left: 0; list-style: none; }
+.knopf-gefahr { color: #a4302a; border-color: #a4302a; }
+.knopf-gefahr:hover:not(:disabled) { background: #fdeaea; }
+
+@media print {
+  .kopf, .fuss, .nicht-drucken { display: none !important; }
+  body, .inhalt { background: #fff; }
+  .karte { box-shadow: none; break-inside: avoid; }
+}

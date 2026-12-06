@@ -7,7 +7,7 @@ import type { KonkreteAufgabe } from "../aufgaben/erzeugen";
 import { neuerSeed } from "../aufgaben/zufall";
 import { Bilder } from "../komponenten/Bild";
 import { Text } from "../komponenten/Text";
-import { AufgabeKarte, type Aufgabenergebnis } from "../komponenten/aufgaben/AufgabeKarte";
+import { AufgabenFolge } from "../komponenten/AufgabenFolge";
 import { inhalte } from "../inhalt/laden";
 import type { Einstellungen, Lernpaket } from "../inhalt/schema";
 import {
@@ -15,13 +15,13 @@ import {
   berechneLernstand,
   geloest,
   NIVEAU_NAMEN,
-  naechsteWiederholung,
   NOTEN_NAMEN,
   sicherNachWiederholung,
   sofortGeloest,
   werteTestAus,
 } from "../lernen/auswertung";
 import {
+  behalteVerlauf,
   ladeFortschritt,
   naechstePhase,
   neuerFortschritt,
@@ -34,20 +34,12 @@ import {
   type Phase,
   type Protokoll,
 } from "../lernen/fortschritt";
+import { STANDARD_EINSTELLUNGEN } from "../lernen/einstellungen";
+import { datumLang, LERNSTAND_NAMEN, prozent } from "../lernen/anzeige";
+import { alsDatum, faelligAm, planeNachTest } from "../lernen/wiederholung";
 import { erzeugeListen, type Aufgabenlisten } from "../lernen/listen";
 
-// Fallback, if einstellungen.json is missing or broken (shown as error on the start page)
-const STANDARD_EINSTELLUNGEN: Einstellungen = {
-  notenschluessel: { "1": 0.89, "2": 0.76, "3": 0.63, "4": 0.5 },
-  lernstand: { gefestigtAb: 0.7, sicherAb: 0.85, sicherBrauchtWiederholung: true },
-  standardAhsAb: 0.6,
-};
 
-export const LERNSTAND_NAMEN: Record<Lernstand, string> = {
-  begonnen: "begonnen",
-  gefestigt: "gefestigt",
-  sicher: "sicher",
-};
 
 /** the steps shown in the progress bar (the three Üben levels are one step) */
 const SCHRITTE: { titel: string; phasen: Phase[] }[] = [
@@ -74,12 +66,6 @@ function kurzfrage(a: KonkreteAufgabe): string {
   return a.frage;
 }
 
-const datum = (d: Date) => d.toLocaleDateString("de-AT", { weekday: "long", day: "numeric", month: "long" });
-const prozent = (a: number) => `${Math.round(a * 100)} %`;
-
-function zuProtokoll(a: KonkreteAufgabe, e: Aufgabenergebnis): Protokoll {
-  return { id: a.id, niveau: a.niveau, richtig: e.richtig, versuche: e.versuche, hilfen: e.hilfenGenutzt, loesungsweg: e.loesungswegGesehen };
-}
 
 export function Einheit({ paketId }: { paketId: string }) {
   const paket = inhalte.lernpakete.find((p) => p.id === paketId);
@@ -125,7 +111,7 @@ function EinheitAblauf({ paket }: { paket: Lernpaket }) {
   function testAbschliessen() {
     aendern((alt) => {
       const ergebnis = werteTestAus(alt.ergebnisse.test, alt.seeds.test, einst);
-      return zuPhase({ ...alt, tests: [...alt.tests, ergebnis] }, "ergebnis");
+      return zuPhase(planeNachTest({ ...alt, tests: [...alt.tests, ergebnis] }, paket.wiederholung.abstaendeTage), "ergebnis");
     });
   }
 
@@ -139,7 +125,7 @@ function EinheitAblauf({ paket }: { paket: Lernpaket }) {
   switch (f.phase) {
     case "vorwissen":
       inhalt = (
-        <AufgabenPhase titel="Vorwissen-Check" einleitung={paket.vorwissenCheck.einleitung} liste="vorwissen" f={f}
+        <AufgabenFolge titel="Vorwissen-Check" einleitung={paket.vorwissenCheck.einleitung} erledigt={f.ergebnisse.vorwissen.length}
           aufgaben={listen.vorwissen} katalog={paket.fehlerkatalog} onProtokoll={protokolliere("vorwissen")}
           ende={<VorwissenEnde paket={paket} protokolle={f.ergebnisse.vorwissen} onWeiter={weiter} />} />
       );
@@ -155,7 +141,7 @@ function EinheitAblauf({ paket }: { paket: Lernpaket }) {
     case "standardAHS": {
       const stufe = f.phase;
       inhalt = (
-        <AufgabenPhase key={stufe + f.seeds[stufe]} titel={STUFEN[stufe].titel} einleitung={STUFEN[stufe].text} liste={stufe} f={f}
+        <AufgabenFolge key={stufe + f.seeds[stufe]} titel={STUFEN[stufe].titel} einleitung={STUFEN[stufe].text} erledigt={f.ergebnisse[stufe].length}
           aufgaben={listen[stufe]} katalog={paket.fehlerkatalog} onProtokoll={protokolliere(stufe)}
           zusatz={stufe === "standardAHS" && f.ergebnisse.standardAHS.length === 0 && (
             <button type="button" className="knopf knopf-zweit" onClick={weiter}>Überspringen und zur Hausübung</button>
@@ -167,7 +153,7 @@ function EinheitAblauf({ paket }: { paket: Lernpaket }) {
     }
     case "hausuebung":
       inhalt = (
-        <AufgabenPhase key={"hue" + f.seeds.hausuebung} titel="Hausübung" einleitung={paket.hausuebung.einleitung} liste="hausuebung" f={f}
+        <AufgabenFolge key={"hue" + f.seeds.hausuebung} titel="Hausübung" einleitung={paket.hausuebung.einleitung} erledigt={f.ergebnisse.hausuebung.length}
           aufgaben={listen.hausuebung} katalog={paket.fehlerkatalog} onProtokoll={protokolliere("hausuebung")}
           ende={<UebenEnde protokolle={f.ergebnisse.hausuebung} onNochmal={() => neueRunde("hausuebung")} onWeiter={weiter}
             weiterText="Weiter zum Test" />} />
@@ -198,7 +184,7 @@ function EinheitAblauf({ paket }: { paket: Lernpaket }) {
 
 /** start over, but keep the test history and the reached status */
 function neuerFortschrittMitVerlauf(paket: Lernpaket, alt: Fortschritt): Fortschritt {
-  return { ...neuerFortschritt(paket), tests: alt.tests, lernstand: alt.lernstand, wiederholungBestanden: alt.wiederholungBestanden, begonnen: alt.begonnen };
+  return { ...neuerFortschritt(paket), ...behalteVerlauf(alt) };
 }
 
 // ---------------------------------------------------------------------------
@@ -234,54 +220,6 @@ function Schrittleiste({ f, onGehe }: { f: Fortschritt; onGehe: (p: Phase) => vo
 // ---------------------------------------------------------------------------
 // Aufgaben nacheinander (Vorwissen, Üben, Hausübung, Test)
 // ---------------------------------------------------------------------------
-
-interface AufgabenPhaseProps {
-  titel: string;
-  einleitung: string;
-  liste: Liste;
-  f: Fortschritt;
-  aufgaben: KonkreteAufgabe[];
-  katalog: Lernpaket["fehlerkatalog"];
-  onProtokoll: (p: Protokoll) => void;
-  /** shown when all tasks are done */
-  ende: ReactNode;
-  zusatz?: ReactNode;
-  testmodus?: boolean;
-}
-
-function AufgabenPhase({ titel, einleitung, liste, f, aufgaben, katalog, onProtokoll, ende, zusatz, testmodus }: AufgabenPhaseProps) {
-  const erledigt = f.ergebnisse[liste].length;
-  // the task on screen; it moves on only when the student presses "Weiter"
-  const [aktuell, setAktuell] = useState(erledigt);
-  const aufgabe = aufgaben[aktuell];
-
-  return (
-    <section aria-labelledby="phase-titel">
-      <h2 id="phase-titel" className="phase-titel">{titel}</h2>
-      {aktuell === 0 && <p className="einleitung"><Text>{einleitung}</Text></p>}
-      {aufgabe ? (
-        <>
-          <Fortschrittsbalken aktuell={aktuell + 1} gesamt={aufgaben.length} />
-          <AufgabeKarte key={`${liste}-${aktuell}-${aufgabe.id}`} aufgabe={aufgabe} fehlerkatalog={katalog} testmodus={testmodus}
-            onErgebnis={(e) => onProtokoll(zuProtokoll(aufgabe, e))}
-            onWeiter={() => setAktuell(Math.max(aktuell + 1, erledigt))} />
-          {zusatz && <div className="aufgabe-knoepfe">{zusatz}</div>}
-        </>
-      ) : (
-        ende
-      )}
-    </section>
-  );
-}
-
-function Fortschrittsbalken({ aktuell, gesamt }: { aktuell: number; gesamt: number }) {
-  return (
-    <div className="balken-zeile">
-      <span>Aufgabe {aktuell} von {gesamt}</span>
-      <progress className="balken" max={gesamt} value={aktuell - 1} aria-label={`Aufgabe ${aktuell} von ${gesamt}`} />
-    </div>
-  );
-}
 
 function VorwissenEnde({ paket, protokolle, onWeiter }: { paket: Lernpaket; protokolle: Protokoll[]; onWeiter: () => void }) {
   const a = anteil(protokolle, sofortGeloest);
@@ -445,7 +383,7 @@ function TestPhase({ paket, f, listen, onProtokoll, onFertig }: {
     );
   }
   return (
-    <AufgabenPhase titel="Lernzielkontrolle" einleitung="Lies jede Aufgabe genau. Viel Erfolg!" liste="test" f={f}
+    <AufgabenFolge titel="Lernzielkontrolle" einleitung="Lies jede Aufgabe genau. Viel Erfolg!" erledigt={f.ergebnisse.test.length}
       aufgaben={listen.test} katalog={paket.fehlerkatalog} onProtokoll={onProtokoll} testmodus
       ende={
         <div className="karte">
@@ -485,7 +423,8 @@ function ErgebnisPhase({ paket, f, einst, onTestWiederholen, onGehe, onNeu }: {
   const aufgaben = useMemo(() => (t ? erzeugeListen(paket, { ...f.seeds, test: t.seed }).test : []), [paket, f.seeds, t]);
   const [offen, setOffen] = useState<number | null>(null);
   if (!t) return null;
-  const wiederholung = naechsteWiederholung(f, paket.wiederholung.abstaendeTage);
+  const tag = faelligAm(f, paket.wiederholung.abstaendeTage);
+  const wiederholung = tag ? alsDatum(tag) : undefined;
   const proNiveau = (["grundlagen", "standard", "standardAHS"] as const)
     .map((n) => ({ n, liste: t.protokolle.filter((p) => p.niveau === n) }))
     .filter((x) => x.liste.length > 0);
@@ -518,7 +457,7 @@ function ErgebnisPhase({ paket, f, einst, onTestWiederholen, onGehe, onNeu }: {
           <p className="meldung meldung-richtig">Fast geschafft: Wenn du auch die nächste Wiederholung schaffst, ist das Thema <strong>sicher</strong>.</p>
         )}
         {wiederholung && (
-          <p><strong>Nächste Wiederholung:</strong> {datum(wiederholung)}. Kurze Wiederholungen helfen, dass du nichts vergisst.</p>
+          <p><strong>Nächste Wiederholung:</strong> {datumLang(wiederholung)}. Kurze Wiederholungen helfen, dass du nichts vergisst.</p>
         )}
       </div>
 

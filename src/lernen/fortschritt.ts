@@ -29,6 +29,8 @@ export type Lernstand = (typeof LERNSTAENDE)[number];
 export const LEISTUNGSNIVEAUS = ["nochNichtErreicht", "grundlagen", "standard", "standardAHS"] as const;
 export type Leistungsniveau = (typeof LEISTUNGSNIVEAUS)[number];
 
+const seed = z.number().int().min(0).max(2 ** 32 - 1);
+
 const protokoll = z.object({
   /** id of the concrete task (generated tasks: template id + seed) */
   id: z.string(),
@@ -37,6 +39,8 @@ const protokoll = z.object({
   versuche: z.number().int().min(0),
   hilfen: z.number().int().min(0),
   loesungsweg: z.boolean(),
+  /** typical mistakes (ids from the Fehlerkatalog) recognised in this task */
+  fehler: z.array(z.string()).default([]),
 });
 export type Protokoll = z.infer<typeof protokoll>;
 
@@ -52,7 +56,18 @@ const testergebnis = z.object({
 });
 export type Testergebnis = z.infer<typeof testergebnis>;
 
-const seed = z.number().int().min(0).max(2 ** 32 - 1);
+const wiederholungsergebnis = z.object({
+  datum: z.string(),
+  /** tasks known: correct without hint and without worked solution */
+  gewusst: z.number().int().min(0),
+  gesamt: z.number().int().min(1),
+  bestanden: z.boolean(),
+});
+export type Wiederholungsergebnis = z.infer<typeof wiederholungsergebnis>;
+
+/** a repetition that has been started but not finished */
+const wiederholungLauf = z.object({ seed, protokolle: z.array(protokoll) });
+
 const listenObjekt = <T extends z.ZodType>(wert: T) =>
   z.object(Object.fromEntries(LISTEN.map((l) => [l, wert])) as Record<Liste, T>);
 
@@ -71,8 +86,16 @@ export const fortschrittSchema = z.object({
   tests: z.array(testergebnis),
   /** best status reached so far – it never goes down */
   lernstand: z.enum(LERNSTAENDE),
-  /** for step 8: a later repetition was solved */
+  /** a later repetition was solved (needed for "sicher") */
   wiederholungBestanden: z.boolean(),
+
+  // Wiederholung (spaced repetition). Defaults keep older saved data readable.
+  /** next due day "YYYY-MM-DD"; missing = not planned yet */
+  naechsteWiederholung: z.string().optional(),
+  /** index into "abstaendeTage" of the unit: how far the repetition has come */
+  wiederholungStufe: z.number().int().min(0).default(0),
+  wiederholungen: z.array(wiederholungsergebnis).default([]),
+  wiederholungLauf: wiederholungLauf.optional(),
 });
 export type Fortschritt = z.infer<typeof fortschrittSchema>;
 
@@ -91,6 +114,8 @@ export function neuerFortschritt(paket: Lernpaket, jetzt = new Date(), seedQuell
     tests: [],
     lernstand: "begonnen",
     wiederholungBestanden: false,
+    wiederholungStufe: 0,
+    wiederholungen: [],
   };
 }
 
@@ -141,12 +166,18 @@ export function ladeFortschritt(paket: Lernpaket, ablage = standardAblage()): Fo
     if (!e.success || e.data.paketId !== paket.id) return undefined;
     if (e.data.paketVersion !== paket.version) {
       const neu = neuerFortschritt(paket);
-      return { ...neu, begonnen: e.data.begonnen, tests: e.data.tests, lernstand: e.data.lernstand, wiederholungBestanden: e.data.wiederholungBestanden };
+      return { ...neu, ...behalteVerlauf(e.data) };
     }
     return e.data;
   } catch {
     return undefined;
   }
+}
+
+/** what stays when a unit starts again from the beginning */
+export function behalteVerlauf(f: Fortschritt) {
+  const { begonnen, tests, lernstand, wiederholungBestanden, naechsteWiederholung, wiederholungStufe, wiederholungen } = f;
+  return { begonnen, tests, lernstand, wiederholungBestanden, naechsteWiederholung, wiederholungStufe, wiederholungen };
 }
 
 export function speichereFortschritt(f: Fortschritt, ablage = standardAblage()): boolean {
@@ -157,6 +188,16 @@ export function speichereFortschritt(f: Fortschritt, ablage = standardAblage()):
   } catch {
     return false; // storage full or blocked – the app still works, it just forgets
   }
+}
+
+/** all saved units (for the progress page) */
+export function ladeAlle(pakete: readonly Lernpaket[], ablage = standardAblage()): Map<string, Fortschritt> {
+  const m = new Map<string, Fortschritt>();
+  for (const p of pakete) {
+    const f = ladeFortschritt(p, ablage);
+    if (f) m.set(p.id, f);
+  }
+  return m;
 }
 
 export function loescheFortschritt(paketId: string, ablage = standardAblage()): void {
