@@ -650,7 +650,7 @@
           "Zähle dann die gefärbten Teile. Diese Zahl ist der Zähler.",
           "Schreib den Bruch so: Zähler oben, Nenner unten."
         ],
-        "loesungsweg": "Das Rechteck hat {a.n} gleich große Teile, {a.z} davon sind gefärbt. Also ist [[{a}]] gefärbt."
+        "loesungsweg": "Das Rechteck hat {a.n} gleich große Teile. Anzahl der gefärbten Teile: {a.z}. Also ist [[{a}]] gefärbt."
       }
     },
     {
@@ -688,7 +688,7 @@
           "Wie viele gleich große Teile hat der Kreis? Das ist der Nenner.",
           "Zähle jetzt die weißen Teile. Das ist der Zähler."
         ],
-        "loesungsweg": "Der Kreis hat {a.n} Teile, {a.z} davon sind gefärbt. Weiß sind {a.n-a.z} Teile, also [[{1-a}]]."
+        "loesungsweg": "Der Kreis hat {a.n} Teile. Anzahl der gefärbten Teile: {a.z}. Anzahl der weißen Teile: {a.n-a.z}. Also ist [[{1-a}]] weiß."
       }
     },
     {
@@ -936,7 +936,7 @@
           "Überlege: Wenn ein Ganzes in **mehr** Teile geteilt wird, ist jedes Teil **kleiner**.",
           "Zeichne zwei gleich lange Bruchstreifen und vergleiche die gefärbten Längen."
         ],
-        "loesungsweg": "Beide Brüche haben {a.z} Teile. Bei [[1/{a.n}]] und [[1/{b.n}]] ist das Teil mit dem kleineren Nenner größer. Vergleiche also die Größe der Teile."
+        "loesungsweg": "Beide Brüche haben denselben Zähler {a.z}. Bei [[1/{a.n}]] und [[1/{b.n}]] ist das Teil mit dem kleineren Nenner größer. Vergleiche also die Größe der Teile."
       }
     },
     {

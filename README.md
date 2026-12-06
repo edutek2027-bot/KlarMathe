@@ -4,9 +4,10 @@ Avusturya'daki Mittelschule öğrencileri için, özel ders (Nachhilfe) alıyorm
 başına matematik çalışılabilecek bir web uygulaması. Uygulamanın tamamı Almanca
 (Avusturya Almancası) hazırlanır.
 
-> **Durum:** Pilot, 6. adım tamam. İlk ünite olan "Bruchzahlen darstellen und vergleichen"
-> (1. Klasse) içerik olarak hazır, ama **bir öğretmenin kontrol etmesi gerekiyor**
-> (`Status: zu prüfen (Lehrkraft)`). Öğrencinin üniteyi baştan sona çalışacağı ekranlar 7. adımda gelecek.
+> **Durum:** Pilot, 7. adım tamam. İlk ünite olan "Bruchzahlen darstellen und vergleichen"
+> (1. Klasse) baştan sona çalışılabiliyor: Vorwissen → Erklärung → Musterbeispiele → Üben →
+> Hausübung → Lernzielkontrolle → Ergebnis. İçeriğin **bir öğretmen tarafından kontrol edilmesi
+> gerekiyor** (`Status: zu prüfen (Lehrkraft)`). "Heute wiederholen" listesi ve veli ekranı 8. adımda gelecek.
 >
 > **Canlı sürüm:** https://edutek2027-bot.github.io/KlarMathe/
 > (her değişiklikten birkaç dakika sonra otomatik güncellenir)
@@ -139,7 +140,8 @@ npm run preview
 | `src/aufgaben/` | Şablonlardan soru üretimi, yer tutucular, tekrarlanabilir rastgele sayılar |
 | `src/komponenten/` | Görseller (kesir, daire/şerit/dikdörtgen modeli, sayı doğrusu) ve metin gösterimi |
 | `src/komponenten/aufgaben/` | Soru tiplerinin ekranları ve soru kartı (ipuçları, geri bildirim) |
-| `src/seiten/` | Sayfalar |
+| `src/lernen/` | Öğrencinin ilerlemesi (kaydetme), not, Leistungsniveau ve Lernstand hesabı |
+| `src/seiten/` | Sayfalar (`Einheit.tsx` = öğrencinin üniteyi çalıştığı ekranlar) |
 | `public/` | Simge gibi sabit dosyalar |
 
 ## 7. İçerik dosyaları ve yeni ünite eklemek
@@ -313,7 +315,34 @@ dilediğiniz gibi değiştirebilirsiniz.
 - **Yayın koruması:** Hatalı bir dosya varken internetteki sürüm güncellenmez. Eski
   (çalışan) sürüm yayında kalır.
 
-## 8. Gizlilik (DSGVO)
+## 8. Öğrenci akışı ve değerlendirme
+
+Ana sayfada üniteye "Starten" ile girilir. Üstteki adım çubuğu (1–7) nerede olunduğunu gösterir;
+daha önce gelinen adımlara geri dönülebilir (örneğin Erklärung'a tekrar bakmak için).
+
+| Adım | Ne olur? |
+|---|---|
+| Vorwissen | 3–5 soru. İlk denemede ve ipucusuz çözülenler sayılır. Sınır altındaysa tekrar önerisi çıkar, yine de devam edilebilir. |
+| Erklärung | Bölüm bölüm açıklama, görseller ve "Im Alltag" örnekleri |
+| Beispiele | Musterbeispiele adım adım açılır (her adım gerekçesiyle) |
+| Üben | Grundlagen → Standard → Standard AHS (sonuncusu atlanabilir). İpuçları var, cevap doğrudan verilmez. "Noch eine Runde" yeni sayılarla tekrar ettirir. |
+| Hausübung | Textaufgaben dahil, ipuçlarıyla |
+| Test | Lernzielkontrolle: ipucu yok, her soruda tek deneme, doğru/yanlış sonda gösterilir |
+| Ergebnis | Puan, not (yalnızca **Richtwert**), Leistungsniveau, Lernstand, her sorunun Lösungsweg'i, bir sonraki tekrar tarihi |
+
+**Kurallar** (eşikler `inhalte/einstellungen.json` içinde, değiştirilebilir):
+- **Not:** test yüzdesi ve not anahtarı (1: %89, 2: %76, 3: %63, 4: %50, altı 5).
+- **Leistungsniveau:** test geçildiyse (not 4 veya daha iyi) "Standard"; ayrıca Standard-AHS
+  sorularının en az %60'ı doğruysa "Standard AHS". Test geçilmediyse ama Grundlagen soruları
+  geçildiyse "Grundlagen", yoksa "Noch nicht erreicht".
+- **Lernstand:** "begonnen" (başladı) → "gefestigt" (Üben'de çözme oranı ≥ %70 veya testte ≥ %70)
+  → "sicher" (testte ≥ %85 **ve** sonraki bir tekrarda başarılı; tekrar 8. adımda gelecek).
+  Lernstand hiçbir zaman geri düşmez.
+- Sayfa kapatılsa bile ilerleme kaybolmaz; aynı soruya geri dönülür.
+
+## 9. Gizlilik (DSGVO)
 
 Pilotta sunucu ve giriş sistemi yok. Öğrencinin ilerlemesi yalnızca kendi tarayıcısında
-(localStorage) saklanır, internete hiçbir veri gönderilmez.
+(localStorage, anahtar `klarmathe.v1.einheit.<ünite-id>`) saklanır, internete hiçbir veri
+gönderilmez. İsim veya başka kişisel bilgi sorulmaz. İlerlemeyi silmek için tarayıcıda bu sitenin
+verilerini silmek yeterlidir.

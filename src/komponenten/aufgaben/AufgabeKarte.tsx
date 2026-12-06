@@ -33,7 +33,7 @@ interface Props {
   /** called once when the task is solved (or given up) */
   onErgebnis?: (e: Aufgabenergebnis) => void;
   onWeiter?: () => void;
-  /** test mode: no hints, no feedback details, one attempt */
+  /** test mode: no hints, no right/wrong feedback, one attempt */
   testmodus?: boolean;
 }
 
@@ -122,7 +122,7 @@ export function AufgabeKarte({ aufgabe, fehlerkatalog = [], onErgebnis, onWeiter
     const v = versuche + 1;
     setVersuche(v);
     if (testmodus) {
-      setBewertung({ status: b.status === "richtig" ? "richtig" : "falsch", meldung: "Deine Antwort ist gespeichert." });
+      // in the test the result is shown only at the end
       abschliessen(b.status === "richtig", v);
       return;
     }
@@ -189,7 +189,12 @@ export function AufgabeKarte({ aufgabe, fehlerkatalog = [], onErgebnis, onWeiter
       </div>
 
       <div aria-live="polite">
-        {bewertung && (
+        {testmodus && fertig && (
+          <div className="meldung meldung-neutral" role="status">
+            Deine Antwort ist gespeichert.
+          </div>
+        )}
+        {bewertung && !(testmodus && fertig) && (
           <div className={`meldung meldung-${bewertung.status}`} role="status">
             <strong>{STATUS_TITEL[bewertung.status]}</strong> <Text>{bewertung.meldung}</Text>
             {bewertung.hinweis && <div className="meldung-hinweis">{bewertung.hinweis}</div>}
@@ -217,7 +222,7 @@ export function AufgabeKarte({ aufgabe, fehlerkatalog = [], onErgebnis, onWeiter
       <div className="aufgabe-knoepfe">
         {!fertig && (
           <button type="button" className="knopf" onClick={pruefen} disabled={leer}>
-            Prüfen
+            {testmodus ? "Antwort abgeben" : "Prüfen"}
           </button>
         )}
         {!testmodus && !fertig && !alleHilfenGesehen && (

@@ -2,6 +2,8 @@ import { useEffect, useState } from "react";
 import { BruchAnimation } from "./komponenten/BruchAnimation";
 import { Logo } from "./komponenten/Logo";
 import { inhalte } from "./inhalt/laden";
+import { ladeFortschritt } from "./lernen/fortschritt";
+import { Einheit, LERNSTAND_NAMEN } from "./seiten/Einheit";
 import { formatiereDezimal } from "./mathe/format";
 import { Aufgabentypen } from "./seiten/Aufgabentypen";
 import { Probierseite } from "./seiten/Probierseite";
@@ -19,7 +21,9 @@ function useHash(): string {
 export function App() {
   const hash = useHash();
   // scroll to top when the page changes
-  useEffect(() => window.scrollTo(0, 0), [hash]);
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [hash]);
   return (
     <div className="seite">
       <header className="kopf">
@@ -27,7 +31,15 @@ export function App() {
         <span className="name">KlarMathe</span>
       </header>
 
-      {hash === "#/probieren" ? <Probierseite /> : hash === "#/aufgabentypen" ? <Aufgabentypen /> : <Startseite />}
+      {hash === "#/probieren" ? (
+        <Probierseite />
+      ) : hash === "#/aufgabentypen" ? (
+        <Aufgabentypen />
+      ) : hash.startsWith("#/einheit/") ? (
+        <Einheit paketId={decodeURIComponent(hash.slice("#/einheit/".length))} />
+      ) : (
+        <Startseite />
+      )}
 
       <footer className="fuss">
         Deine Daten bleiben auf diesem Gerät. Es wird nichts ins Internet geschickt.
@@ -38,7 +50,7 @@ export function App() {
   );
 }
 
-// Start page: placeholder. Unit selection follows later.
+// Start page: welcome and the list of units.
 function Startseite() {
   return (
     <main className="inhalt">
@@ -69,19 +81,27 @@ function Startseite() {
             </button>
           </div>
         ) : (
-          inhalte.lernpakete.map((lp) => (
-            <div className="einheit" key={lp.id}>
-              <div>
-                <div className="einheit-klasse">
-                  {lp.lehrplanBezug.klasse}. Klasse · {lp.lehrplanBezug.kompetenzbereich}
+          inhalte.lernpakete.map((lp) => {
+            const f = ladeFortschritt(lp);
+            return (
+              <div className="einheit" key={lp.id}>
+                <div>
+                  <div className="einheit-klasse">
+                    {lp.lehrplanBezug.klasse}. Klasse · {lp.lehrplanBezug.kompetenzbereich}
+                  </div>
+                  <div className="einheit-titel">{lp.titel}</div>
+                  {f && (
+                    <div className="einheit-stand">
+                      Lernstand: <span className={`lernstand lernstand-${f.lernstand}`}>{LERNSTAND_NAMEN[f.lernstand]}</span>
+                    </div>
+                  )}
                 </div>
-                <div className="einheit-titel">{lp.titel}</div>
+                <a className="knopf" href={`#/einheit/${encodeURIComponent(lp.id)}`}>
+                  {f ? "Weitermachen" : "Starten"}
+                </a>
               </div>
-              <button type="button" className="knopf" disabled>
-                Bald verfügbar
-              </button>
-            </div>
-          ))
+            );
+          })
         )}
       </section>
 

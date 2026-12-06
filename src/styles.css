@@ -262,3 +262,85 @@ a { color: var(--farbe-primaer); font-weight: 600; }
 .loesungsweg { background: #eef5f1; border-radius: 10px; padding: 0.7rem 0.9rem; }
 .loesungsweg h3 { margin: 0 0 0.3rem; font-size: 1rem; }
 .loesungsweg p { margin: 0; }
+
+/* ---------- Lerneinheit (Schritt 7) ---------- */
+a.knopf { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+.einheit-stand { font-size: 0.9rem; margin-top: 0.2rem; }
+.lernstand {
+  display: inline-block; padding: 0.05rem 0.6rem; border-radius: 999px;
+  font-weight: 700; font-size: 0.9rem;
+}
+.lernstand-begonnen { background: #eef1f4; color: #3d4a56; }
+.lernstand-gefestigt { background: var(--farbe-akzent-hell); color: #8a4510; }
+.lernstand-sicher { background: #dff0e6; color: #1f5a40; }
+
+.einheit-kopf { margin-bottom: 0.6rem; }
+.zurueck-link { display: inline-block; color: var(--farbe-primaer); font-weight: 600; padding: 0.4rem 0; min-height: 44px; }
+.einheit-h1 { margin: 0.1rem 0 0; font-size: 1.4rem; }
+
+.schrittleiste {
+  list-style: none; margin: 0 0 1rem; padding: 0.2rem 0 0.4rem;
+  display: flex; gap: 0.3rem; overflow-x: auto; scrollbar-width: thin;
+}
+.schritt { flex: 1 1 0; min-width: 0; }
+.schritt button {
+  width: 100%; min-height: 48px; display: flex; flex-direction: column; align-items: center; gap: 0.15rem;
+  background: none; border: none; padding: 0.2rem 0.3rem; font: inherit; font-size: 0.75rem;
+  color: var(--farbe-gedaempft); cursor: pointer; border-radius: 8px;
+}
+.schritt button:disabled { cursor: default; }
+.schritt button:hover:not(:disabled) { background: #eef5f1; }
+.schritt-nr {
+  width: 1.8rem; height: 1.8rem; border-radius: 50%; display: grid; place-items: center;
+  border: 2px solid var(--farbe-rand); background: #fff; font-weight: 700; font-size: 0.85rem;
+}
+.schritt-erledigt .schritt-nr { background: var(--farbe-primaer); border-color: var(--farbe-primaer); color: #fff; }
+.schritt-erledigt button { color: var(--farbe-primaer); }
+.schritt-aktuell .schritt-nr { border-color: var(--farbe-akzent); background: var(--farbe-akzent-hell); color: var(--farbe-text); }
+.schritt-aktuell button { color: var(--farbe-text); font-weight: 700; }
+
+.phase-titel { margin: 0.6rem 0 0.4rem; font-size: 1.25rem; }
+.balken-zeile { display: flex; align-items: center; gap: 0.8rem; margin: 0.8rem 0 -0.6rem; font-size: 0.9rem; color: var(--farbe-gedaempft); }
+.balken { flex: 1; height: 0.6rem; accent-color: var(--farbe-primaer); }
+
+.erklaerung h3 { margin: 0 0 0.6rem; }
+.erklaerung .text { display: block; }
+.erklaerung .bilder { margin: 0.8rem 0; }
+.alltag {
+  margin-top: 0.8rem; padding: 0.7rem 0.9rem; border-radius: 10px;
+  background: var(--farbe-akzent-hell); border-left: 6px solid var(--farbe-akzent);
+}
+.schritte { padding-left: 1.4rem; display: flex; flex-direction: column; gap: 0.7rem; }
+.begruendung { font-size: 0.95rem; color: var(--farbe-gedaempft); font-style: italic; }
+
+.meldung-neutral { background: #eef5f1; border-color: var(--farbe-primaer); }
+
+.ergebnis-werte { display: grid; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); gap: 0.6rem; margin: 0.8rem 0; }
+.wert-kachel {
+  display: flex; flex-direction: column; align-items: center; gap: 0.2rem; text-align: center;
+  padding: 0.7rem; border-radius: 10px; background: #f6f3ea;
+}
+.wert-titel { font-size: 0.8rem; color: var(--farbe-gedaempft); text-transform: uppercase; letter-spacing: 0.04em; }
+.wert-gross { font-size: 2.2rem; font-weight: 800; line-height: 1; color: var(--farbe-primaer); }
+.wert-mittel { font-size: 1.2rem; font-weight: 700; color: var(--farbe-primaer); }
+.niveau-liste { list-style: none; padding: 0; margin: 0; }
+.niveau-liste li { display: flex; justify-content: space-between; padding: 0.4rem 0; border-bottom: 1px solid var(--farbe-rand); }
+.test-liste { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.5rem; }
+.test-liste li { padding: 0.5rem 0.2rem; border-bottom: 1px solid var(--farbe-rand); }
+.test-zeile { display: flex; gap: 0.6rem; align-items: flex-start; }
+.test-marke { flex: none; width: 1.6rem; height: 1.6rem; border-radius: 50%; display: grid; place-items: center; font-weight: 700; color: #fff; }
+.test-richtig .test-marke { background: #2e8b57; }
+.test-falsch .test-marke { background: #c0392b; }
+.test-frage { font-size: 0.95rem; }
+.schritt-info { display: none; margin: -0.6rem 0 1rem; font-size: 0.9rem; color: var(--farbe-gedaempft); }
+@media (max-width: 36rem) {
+  .schrittleiste { gap: 0; }
+  .schritt-titel {
+    position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+  }
+  .schritt-info { display: block; }
+}
