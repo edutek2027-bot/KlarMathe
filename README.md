@@ -4,8 +4,8 @@ Avusturya'daki Mittelschule öğrencileri için, özel ders (Nachhilfe) alıyorm
 başına matematik çalışılabilecek bir web uygulaması. Uygulamanın tamamı Almanca
 (Avusturya Almancası) hazırlanır.
 
-> **Durum:** Pilot tamam (9 adım). On iki ünite baştan sona çalışılabiliyor (1. Klasse):
-> "Natürliche Zahlen darstellen und ordnen", "Mit natürlichen Zahlen rechnen", "Teiler und Vielfache", "Geometrische Grundbegriffe", "Winkel", "Rechteck und Quadrat", "Bruchzahlen darstellen und vergleichen", "Dezimalzahlen darstellen und vergleichen",
+> **Durum:** Pilot tamam (9 adım). On üç ünite baştan sona çalışılabiliyor (1. Klasse):
+> "Natürliche Zahlen darstellen und ordnen", "Mit natürlichen Zahlen rechnen", "Teiler und Vielfache", "Geometrische Grundbegriffe", "Winkel", "Rechteck und Quadrat", "Quader und Würfel", "Bruchzahlen darstellen und vergleichen", "Dezimalzahlen darstellen und vergleichen",
 > "Mit Dezimalzahlen rechnen", "Größen und Maßeinheiten" "Variablen als Platzhalter verwenden" ve
 > "Zuordnungen in Tabellen darstellen". Her ünitede açıklama, alıştırma, Hausübung, test,
 > sonuç, aralıklı tekrar ve öğrenci/veli ilerleme sayfası var. Uygulama, öğrencinin kendi başına
@@ -244,6 +244,22 @@ Dosya: `inhalte/lernpakete/1-klasse/variablen-als-platzhalter.json` (yetkinlik `
   çevre yerine a + b ya da a · b hesaplamak, geriye hesapta sırayı karıştırmak
 - **Hausübung:** 3 Textaufgabe (koleksiyon kartları, sinema biletleri, bisiklet kiralama)
 - **Wiederholung:** 5 soru; **Lernzielkontrolle:** 12 soru, üç seviyeden
+
+### 7.0m On üçüncü ünite: Quader und Würfel
+Dosya: `inhalte/lernpakete/1-klasse/quader-und-wuerfel.json` (yetkinlik `MS1-FK-04`)
+
+İçindekiler:
+- **Vorwissen-Check:** 5 soru (dikdörtgen/kare alanı, alan birimi çevirme). Başarısızlıkta `MS1-FK-03` önerilir.
+- **Erklärung:** 7 bölüm, çizimli: dikdörtgenler prizması (8 köşe, 12 kenar, 6 yüz), küp,
+  eğik çizim (Schrägriss: arka kenarlar 45° ve yarı boy, görünmeyen kenarlar kesik çizgi),
+  açınımlar (Netz), kenar toplamı ve yüzey alanı, hacim (birim küplerle), hacim birimleri
+  (**çarpan 1000**, 1 l = 1 dm³, 1 ml = 1 cm³)
+- **Musterbeispiele:** 3 (hacim ve yüzey, birim çevirme, akvaryum kaç litre)
+- **Üben:** 3 seviye, 9 şablon + "Bu bir küp açınımı mı?" soruları (çizimli)
+- **Fehlerkatalog:** 20 tipik hata, ör. hacimde toplamak, yüzey ile hacmi karıştırmak,
+  küpte 3·a hesaplamak, 1000 yerine 100 veya 10 ile çevirmek, litre yerine cm³ vermek
+- **Hausübung:** 3 Textaufgabe (kum havuzu, süt kutusu, küplerden küp)
+- **Wiederholung:** 5 soru; **Lernzielkontrolle:** 11 soru, üç seviyeden
 
 ### 7.0l On ikinci ünite: Rechteck und Quadrat (Umfang und Flächeninhalt)
 Dosya: `inhalte/lernpakete/1-klasse/rechteck-und-quadrat.json` (yetkinlik `MS1-FK-03`)

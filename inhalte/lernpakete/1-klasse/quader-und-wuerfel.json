@@ -1,0 +1,2532 @@
+{
+  "$schema": "../../../schema/lernpaket.schema.json",
+  "status": "fertig",
+  "id": "quader-und-wuerfel",
+  "titel": "Quader und Würfel",
+  "version": 1,
+  "kurzbeschreibung": "Du lernst Quader und Würfel kennen: Ecken, Kanten, Flächen, Netze und Schrägriss. Du berechnest Kantenlänge, Oberfläche und Volumen und rechnest Raummaße um.",
+  "lehrplanBezug": {
+    "klasse": 1,
+    "kompetenzbereich": "Figuren und Körper",
+    "kompetenzen": [
+      "MS1-FK-04"
+    ],
+    "handlungsbereiche": [
+      "Darstellen und Interpretieren",
+      "Operieren",
+      "Vermuten und Begründen",
+      "Modellieren und Problemlösen"
+    ]
+  },
+  "vorwissenCheck": {
+    "einleitung": "Bevor wir starten: Diese Aufgaben zu Rechteck und Quadrat brauchst du gleich wieder.",
+    "aufgaben": [
+      {
+        "id": "vw-flaeche",
+        "typ": "zahl",
+        "frage": "Wie groß ist der Flächeninhalt eines Rechtecks mit **6 cm** und **4 cm**?",
+        "antwort": "24",
+        "einheit": "cm²",
+        "kompetenz": "MS1-FK-03",
+        "hilfen": [
+          "A = a · b.",
+          "6 · 4."
+        ],
+        "loesungsweg": "A = 6 · 4 = 24 cm²."
+      },
+      {
+        "id": "vw-quadrat",
+        "typ": "zahl",
+        "frage": "Wie groß ist der Flächeninhalt eines Quadrats mit **5 cm** Seitenlänge?",
+        "antwort": "25",
+        "einheit": "cm²",
+        "kompetenz": "MS1-FK-03",
+        "hilfen": [
+          "A = a · a.",
+          "5 · 5."
+        ],
+        "loesungsweg": "A = 5 · 5 = 25 cm²."
+      },
+      {
+        "id": "vw-umrechnen",
+        "typ": "zahl",
+        "frage": "Rechne um: **3 dm² = ☐ cm²**",
+        "antwort": "300",
+        "kompetenz": "MS1-FK-03",
+        "hilfen": [
+          "Umrechnungszahl bei Flächen: 100.",
+          "3 · 100."
+        ],
+        "loesungsweg": "3 dm² = 300 cm²."
+      },
+      {
+        "id": "vw-mal",
+        "typ": "zahl",
+        "frage": "Rechne: **4 · 5 · 3**",
+        "antwort": "60",
+        "kompetenz": "MS1-ZM-02",
+        "hilfen": [
+          "Rechne von links nach rechts.",
+          "4 · 5 = 20, dann · 3."
+        ],
+        "loesungsweg": "4 · 5 · 3 = 20 · 3 = 60."
+      },
+      {
+        "id": "vw-rechteck",
+        "typ": "auswahl",
+        "frage": "Welche Aussage über ein **Rechteck** stimmt?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Es hat vier rechte Winkel."
+          },
+          {
+            "id": "b",
+            "text": "Alle Seiten sind immer gleich lang."
+          },
+          {
+            "id": "c",
+            "text": "Es hat drei Ecken."
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS1-FK-03",
+        "hilfen": [
+          "Denk an ein Blatt Papier.",
+          "Wie sehen die Ecken aus?"
+        ],
+        "loesungsweg": "Ein Rechteck hat vier rechte Winkel."
+      }
+    ],
+    "bestehensgrenze": 0.6,
+    "beiNichtBestehen": {
+      "text": "Einige Grundlagen sitzen noch nicht ganz. Wiederhole zuerst **Rechteck und Quadrat**. Du kannst aber auch gleich weitermachen – nimm dir dann bei den Tipps ruhig mehr Zeit.",
+      "empfehlung": [
+        "MS1-FK-03",
+        "MS1-ZM-02"
+      ]
+    }
+  },
+  "erklaerung": {
+    "einleitung": "Schachteln, Ziegelsteine, Spielwürfel, Schuhkartons – Quader und Würfel sind überall. Hier lernst du, wie man sie beschreibt, zeichnet und berechnet.",
+    "abschnitte": [
+      {
+        "titel": "Der Quader",
+        "text": "Ein **Quader** wird von **6 Rechtecken** begrenzt. Gegenüberliegende Flächen sind gleich groß.\nEr hat **8 Ecken**, **12 Kanten** und **6 Flächen**.\nDie Kanten haben drei Längen: **Länge a**, **Breite b** und **Höhe c**. Jede Länge kommt **4-mal** vor.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 11,
+            "hoehe": 7,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    8,
+                    1
+                  ],
+                  [
+                    8,
+                    5
+                  ],
+                  [
+                    1,
+                    5
+                  ]
+                ]
+              },
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    5
+                  ],
+                  [
+                    8,
+                    5
+                  ],
+                  [
+                    10,
+                    7
+                  ],
+                  [
+                    3,
+                    7
+                  ]
+                ]
+              },
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    8,
+                    1
+                  ],
+                  [
+                    10,
+                    3
+                  ],
+                  [
+                    10,
+                    7
+                  ],
+                  [
+                    8,
+                    5
+                  ]
+                ]
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  1,
+                  1
+                ],
+                "bis": [
+                  3,
+                  3
+                ],
+                "endpunkte": false,
+                "gestrichelt": true
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  3,
+                  3
+                ],
+                "bis": [
+                  10,
+                  3
+                ],
+                "endpunkte": false,
+                "gestrichelt": true
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  3,
+                  3
+                ],
+                "bis": [
+                  3,
+                  7
+                ],
+                "endpunkte": false,
+                "gestrichelt": true
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  8,
+                  1
+                ],
+                "bis": [
+                  1,
+                  1
+                ],
+                "name": "a",
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  1,
+                  1
+                ],
+                "bis": [
+                  1,
+                  5
+                ],
+                "name": "c",
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  10,
+                  3
+                ],
+                "bis": [
+                  8,
+                  1
+                ],
+                "name": "b",
+                "endpunkte": false
+              }
+            ],
+            "beschreibung": "Ein Quader im Schrägriss mit Länge a, Breite b und Höhe c. Die drei verdeckten Kanten hinten links unten sind strichliert."
+          }
+        ]
+      },
+      {
+        "titel": "Der Würfel",
+        "text": "Ein **Würfel** ist ein besonderer Quader: Alle **12 Kanten** sind gleich lang, alle **6 Flächen** sind gleich große **Quadrate**.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 8,
+            "hoehe": 7,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    5,
+                    1
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    1,
+                    5
+                  ]
+                ]
+              },
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    7,
+                    7
+                  ],
+                  [
+                    3,
+                    7
+                  ]
+                ]
+              },
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    5,
+                    1
+                  ],
+                  [
+                    7,
+                    3
+                  ],
+                  [
+                    7,
+                    7
+                  ],
+                  [
+                    5,
+                    5
+                  ]
+                ]
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  1,
+                  1
+                ],
+                "bis": [
+                  3,
+                  3
+                ],
+                "endpunkte": false,
+                "gestrichelt": true
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  3,
+                  3
+                ],
+                "bis": [
+                  7,
+                  3
+                ],
+                "endpunkte": false,
+                "gestrichelt": true
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  3,
+                  3
+                ],
+                "bis": [
+                  3,
+                  7
+                ],
+                "endpunkte": false,
+                "gestrichelt": true
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  5,
+                  1
+                ],
+                "bis": [
+                  1,
+                  1
+                ],
+                "name": "a",
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  1,
+                  1
+                ],
+                "bis": [
+                  1,
+                  5
+                ],
+                "name": "a",
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  7,
+                  3
+                ],
+                "bis": [
+                  5,
+                  1
+                ],
+                "name": "a",
+                "endpunkte": false
+              }
+            ],
+            "beschreibung": "Ein Würfel im Schrägriss: Alle Kanten sind gleich lang (a). Verdeckte Kanten sind strichliert."
+          }
+        ]
+      },
+      {
+        "titel": "Der Schrägriss",
+        "text": "So zeichnet man einen Quader auf Papier, damit er räumlich aussieht:\n1. Zeichne die **Vorderfläche** in wahrer Größe (Rechteck a × c).\n2. Zeichne die nach hinten laufenden Kanten **schräg** (45°) und **halb so lang** wie in Wirklichkeit.\n3. Verbinde die Endpunkte zur Rückseite.\n4. **Verdeckte** Kanten zeichnet man **strichliert**."
+      },
+      {
+        "titel": "Netze",
+        "text": "Schneidet man einen Würfel entlang einiger Kanten auf und klappt ihn flach auf, entsteht ein **Netz** aus 6 Quadraten.\nNicht jede Anordnung von 6 Quadraten ist ein Würfelnetz! Teste in Gedanken: Lässt es sich so falten, dass **keine Fläche doppelt** liegt und keine fehlt?\nDie Kreuzform ist ein Würfelnetz; ein Rechteck aus 2 × 3 Quadraten nicht.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 6,
+            "hoehe": 5,
+            "hintergrund": "raster",
+            "elemente": [
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    2,
+                    3
+                  ],
+                  [
+                    3,
+                    3
+                  ],
+                  [
+                    3,
+                    4
+                  ],
+                  [
+                    2,
+                    4
+                  ]
+                ]
+              },
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    2
+                  ],
+                  [
+                    2,
+                    2
+                  ],
+                  [
+                    2,
+                    3
+                  ],
+                  [
+                    1,
+                    3
+                  ]
+                ]
+              },
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    2,
+                    2
+                  ],
+                  [
+                    3,
+                    2
+                  ],
+                  [
+                    3,
+                    3
+                  ],
+                  [
+                    2,
+                    3
+                  ]
+                ]
+              },
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    3,
+                    2
+                  ],
+                  [
+                    4,
+                    2
+                  ],
+                  [
+                    4,
+                    3
+                  ],
+                  [
+                    3,
+                    3
+                  ]
+                ]
+              },
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    4,
+                    2
+                  ],
+                  [
+                    5,
+                    2
+                  ],
+                  [
+                    5,
+                    3
+                  ],
+                  [
+                    4,
+                    3
+                  ]
+                ]
+              },
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    2,
+                    1
+                  ],
+                  [
+                    3,
+                    1
+                  ],
+                  [
+                    3,
+                    2
+                  ],
+                  [
+                    2,
+                    2
+                  ]
+                ]
+              }
+            ],
+            "beschreibung": "Ein Würfelnetz aus 6 Quadraten in Kreuzform: vier Quadrate in einer Reihe, darüber und darunter je ein Quadrat am zweiten Feld."
+          }
+        ]
+      },
+      {
+        "titel": "Kantenlänge und Oberfläche",
+        "text": "**Summe aller Kanten:** Quader 4 · a + 4 · b + 4 · c, Würfel 12 · a.\n**Oberfläche O** = alle 6 Flächen zusammen (wie viel Papier braucht man zum Bekleben?):\nQuader: O = 2 · a · b + 2 · a · c + 2 · b · c\nWürfel: O = 6 · a · a\nDie Oberfläche ist eine **Fläche**: Einheit cm², m²."
+      },
+      {
+        "titel": "Das Volumen",
+        "text": "Das **Volumen V** (Rauminhalt) sagt, wie viel in einen Körper hineinpasst.\nMan misst es mit **Einheitswürfeln**: 1 cm³ ist ein Würfel mit 1 cm Kantenlänge.\nIn einen Quader mit 4 cm, 3 cm, 2 cm passen: 4 · 3 = 12 Würfel pro Schicht, 2 Schichten → 24 cm³.\nQuader: **V = a · b · c**\nWürfel: **V = a · a · a**"
+      },
+      {
+        "titel": "Raummaße umrechnen",
+        "text": "Bei Raummaßen ist die **Umrechnungszahl 1 000**!\nWarum? 1 dm = 10 cm, also passen in einen dm-Würfel 10 · 10 · 10 = 1 000 cm-Würfel.\nmm³ ←1 000→ cm³ ←1 000→ dm³ ←1 000→ m³\n**1 Liter = 1 dm³**, 1 ml = 1 cm³\nVergleich: Längen 10 – Flächen 100 – Räume 1 000."
+      }
+    ]
+  },
+  "musterbeispiele": [
+    {
+      "titel": "Volumen und Oberfläche",
+      "aufgabe": "Eine Schachtel ist 5 cm lang, 4 cm breit und 3 cm hoch. Berechne Volumen und Oberfläche.",
+      "schritte": [
+        {
+          "schritt": "V = 5 · 4 · 3 = 60 cm³",
+          "begruendung": "Länge · Breite · Höhe."
+        },
+        {
+          "schritt": "Unten/oben: 5 · 4 = 20 cm², vorne/hinten: 5 · 3 = 15 cm², links/rechts: 4 · 3 = 12 cm²",
+          "begruendung": "Je zwei gleich große Flächen."
+        },
+        {
+          "schritt": "O = 2 · (20 + 15 + 12) = 2 · 47 = 94 cm²",
+          "begruendung": "Jede Fläche zweimal."
+        }
+      ],
+      "ergebnis": "V = 60 cm³, O = 94 cm²."
+    },
+    {
+      "titel": "Raummaße",
+      "aufgabe": "Wie viele cm³ sind 4 dm³? Wie viele Liter sind 5 000 cm³?",
+      "schritte": [
+        {
+          "schritt": "4 dm³ = 4 · 1 000 cm³ = 4 000 cm³",
+          "begruendung": "Umrechnungszahl 1 000."
+        },
+        {
+          "schritt": "5 000 cm³ = 5 dm³",
+          "begruendung": "In die größere Einheit: durch 1 000."
+        },
+        {
+          "schritt": "5 dm³ = 5 Liter",
+          "begruendung": "1 l = 1 dm³."
+        }
+      ],
+      "ergebnis": "4 dm³ = 4 000 cm³; 5 000 cm³ = 5 l."
+    },
+    {
+      "titel": "Wie viel Wasser passt hinein?",
+      "aufgabe": "Ein Aquarium ist 50 cm lang, 30 cm breit und 40 cm hoch. Wie viele Liter fasst es?",
+      "schritte": [
+        {
+          "schritt": "50 cm = 5 dm, 30 cm = 3 dm, 40 cm = 4 dm",
+          "begruendung": "In dm umrechnen, weil 1 dm³ = 1 l."
+        },
+        {
+          "schritt": "V = 5 · 3 · 4 = 60 dm³",
+          "begruendung": "Volumen des Quaders."
+        }
+      ],
+      "ergebnis": "Das Aquarium fasst 60 Liter."
+    }
+  ],
+  "ueben": {
+    "grundlagen": [
+      {
+        "id": "g-kanten",
+        "typ": "zahl",
+        "frage": "Wie viele **Kanten** hat ein Quader?",
+        "antwort": "12",
+        "kompetenz": "MS1-FK-04",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Zähle vorne, hinten und die Kanten dazwischen.",
+          "4 vorne + 4 hinten + 4 dazwischen."
+        ],
+        "loesungsweg": "Ein Quader hat 12 Kanten."
+      },
+      {
+        "id": "g-ecken",
+        "typ": "zahl",
+        "frage": "Wie viele **Ecken** hat ein Würfel?",
+        "antwort": "8",
+        "kompetenz": "MS1-FK-04",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Vorne 4, hinten 4.",
+          "4 + 4."
+        ],
+        "loesungsweg": "Ein Würfel hat 8 Ecken."
+      },
+      {
+        "id": "g-flaechen",
+        "typ": "zahl",
+        "frage": "Aus wie vielen **Flächen** besteht ein Quader?",
+        "antwort": "6",
+        "kompetenz": "MS1-FK-04",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Denk an eine Schachtel: oben, unten, …",
+          "oben, unten, vorne, hinten, links, rechts."
+        ],
+        "loesungsweg": "Ein Quader hat 6 Flächen."
+      },
+      {
+        "vorlage": "volumen-wuerfelchen",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "kanten-summe",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "wuerfel-volumen",
+        "anzahl": 2
+      },
+      {
+        "id": "g-netz-ja",
+        "typ": "auswahl",
+        "frage": "Ist das ein **Würfelnetz**?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Ja"
+          },
+          {
+            "id": "b",
+            "text": "Nein"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 6,
+            "hoehe": 5,
+            "hintergrund": "raster",
+            "elemente": [
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    2,
+                    3
+                  ],
+                  [
+                    3,
+                    3
+                  ],
+                  [
+                    3,
+                    4
+                  ],
+                  [
+                    2,
+                    4
+                  ]
+                ]
+              },
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    2
+                  ],
+                  [
+                    2,
+                    2
+                  ],
+                  [
+                    2,
+                    3
+                  ],
+                  [
+                    1,
+                    3
+                  ]
+                ]
+              },
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    2,
+                    2
+                  ],
+                  [
+                    3,
+                    2
+                  ],
+                  [
+                    3,
+                    3
+                  ],
+                  [
+                    2,
+                    3
+                  ]
+                ]
+              },
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    3,
+                    2
+                  ],
+                  [
+                    4,
+                    2
+                  ],
+                  [
+                    4,
+                    3
+                  ],
+                  [
+                    3,
+                    3
+                  ]
+                ]
+              },
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    4,
+                    2
+                  ],
+                  [
+                    5,
+                    2
+                  ],
+                  [
+                    5,
+                    3
+                  ],
+                  [
+                    4,
+                    3
+                  ]
+                ]
+              },
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    2,
+                    1
+                  ],
+                  [
+                    3,
+                    1
+                  ],
+                  [
+                    3,
+                    2
+                  ],
+                  [
+                    2,
+                    2
+                  ]
+                ]
+              }
+            ],
+            "beschreibung": "Ein Würfelnetz aus 6 Quadraten in Kreuzform: vier Quadrate in einer Reihe, darüber und darunter je ein Quadrat am zweiten Feld."
+          }
+        ],
+        "kompetenz": "MS1-FK-04",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Falte in Gedanken: Das mittlere Quadrat der langen Reihe ist der Boden.",
+          "Klappe die Quadrate rundherum hoch – liegt eine Fläche doppelt?"
+        ],
+        "loesungsweg": "Ja: Die vier Quadrate in der Reihe bilden die Seitenwände, die zwei anderen Deckel und Boden."
+      }
+    ],
+    "standard": [
+      {
+        "vorlage": "volumen-quader",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "oberflaeche-quader",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "wuerfel-oberflaeche",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "raummasse",
+        "anzahl": 3
+      },
+      {
+        "id": "s-netz-nein",
+        "typ": "auswahl",
+        "frage": "Ist das ein **Würfelnetz**?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Ja"
+          },
+          {
+            "id": "b",
+            "text": "Nein"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 6,
+            "hoehe": 5,
+            "hintergrund": "raster",
+            "elemente": [
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    2,
+                    1
+                  ],
+                  [
+                    2,
+                    2
+                  ],
+                  [
+                    1,
+                    2
+                  ]
+                ]
+              },
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    2,
+                    1
+                  ],
+                  [
+                    3,
+                    1
+                  ],
+                  [
+                    3,
+                    2
+                  ],
+                  [
+                    2,
+                    2
+                  ]
+                ]
+              },
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    3,
+                    1
+                  ],
+                  [
+                    4,
+                    1
+                  ],
+                  [
+                    4,
+                    2
+                  ],
+                  [
+                    3,
+                    2
+                  ]
+                ]
+              },
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    2
+                  ],
+                  [
+                    2,
+                    2
+                  ],
+                  [
+                    2,
+                    3
+                  ],
+                  [
+                    1,
+                    3
+                  ]
+                ]
+              },
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    2,
+                    2
+                  ],
+                  [
+                    3,
+                    2
+                  ],
+                  [
+                    3,
+                    3
+                  ],
+                  [
+                    2,
+                    3
+                  ]
+                ]
+              },
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    3,
+                    2
+                  ],
+                  [
+                    4,
+                    2
+                  ],
+                  [
+                    4,
+                    3
+                  ],
+                  [
+                    3,
+                    3
+                  ]
+                ]
+              }
+            ],
+            "beschreibung": "Sechs Quadrate in zwei Reihen zu je drei Feldern, also ein Rechteck aus 2 mal 3 Quadraten."
+          }
+        ],
+        "kompetenz": "MS1-FK-04",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Falte die obere Reihe nach hinten.",
+          "Zwei Flächen landen übereinander – und eine Seite bleibt offen."
+        ],
+        "loesungsweg": "Nein: Beim Falten liegen Flächen doppelt und zwei Seiten bleiben offen."
+      },
+      {
+        "id": "s-was",
+        "typ": "auswahl",
+        "frage": "Du willst wissen, wie viel **Geschenkpapier** du für eine Schachtel brauchst. Was berechnest du?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "das Volumen"
+          },
+          {
+            "id": "b",
+            "text": "die Oberfläche"
+          },
+          {
+            "id": "c",
+            "text": "die Kantenlänge"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS1-FK-04",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Das Papier liegt außen auf allen Flächen.",
+          "Alle Flächen zusammen = Oberfläche."
+        ],
+        "loesungsweg": "Das Papier bedeckt alle Flächen: die Oberfläche."
+      }
+    ],
+    "standardAHS": [
+      {
+        "vorlage": "aquarium",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "hoehe-aus-volumen",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "wuerfel-aus-kanten",
+        "anzahl": 1
+      },
+      {
+        "id": "a-netz-treppe",
+        "typ": "auswahl",
+        "frage": "Ist das ein **Würfelnetz**?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Ja"
+          },
+          {
+            "id": "b",
+            "text": "Nein"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 6,
+            "hoehe": 5,
+            "hintergrund": "raster",
+            "elemente": [
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    2,
+                    1
+                  ],
+                  [
+                    2,
+                    2
+                  ],
+                  [
+                    1,
+                    2
+                  ]
+                ]
+              },
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    2,
+                    1
+                  ],
+                  [
+                    3,
+                    1
+                  ],
+                  [
+                    3,
+                    2
+                  ],
+                  [
+                    2,
+                    2
+                  ]
+                ]
+              },
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    2,
+                    2
+                  ],
+                  [
+                    3,
+                    2
+                  ],
+                  [
+                    3,
+                    3
+                  ],
+                  [
+                    2,
+                    3
+                  ]
+                ]
+              },
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    3,
+                    2
+                  ],
+                  [
+                    4,
+                    2
+                  ],
+                  [
+                    4,
+                    3
+                  ],
+                  [
+                    3,
+                    3
+                  ]
+                ]
+              },
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    3,
+                    3
+                  ],
+                  [
+                    4,
+                    3
+                  ],
+                  [
+                    4,
+                    4
+                  ],
+                  [
+                    3,
+                    4
+                  ]
+                ]
+              },
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    4,
+                    3
+                  ],
+                  [
+                    5,
+                    3
+                  ],
+                  [
+                    5,
+                    4
+                  ],
+                  [
+                    4,
+                    4
+                  ]
+                ]
+              }
+            ],
+            "beschreibung": "Sechs Quadrate treppenförmig angeordnet: je zwei nebeneinander, versetzt um ein Feld nach oben."
+          }
+        ],
+        "kompetenz": "MS1-FK-04",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Nimm ein mittleres Quadrat als Boden und klappe die anderen hoch.",
+          "Auch Treppenformen können Würfelnetze sein."
+        ],
+        "loesungsweg": "Ja: Die Treppe lässt sich zu einem Würfel falten – jede Fläche kommt genau einmal vor."
+      },
+      {
+        "id": "a-doppelt",
+        "typ": "auswahl",
+        "frage": "Ein Würfel hat die Kantenlänge 2 cm. Man **verdoppelt** die Kantenlänge auf 4 cm. Wie verändert sich das Volumen?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Es wird doppelt so groß."
+          },
+          {
+            "id": "b",
+            "text": "Es wird viermal so groß."
+          },
+          {
+            "id": "c",
+            "text": "Es wird achtmal so groß."
+          }
+        ],
+        "richtig": [
+          "c"
+        ],
+        "kompetenz": "MS1-FK-04",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Rechne beide Volumen aus.",
+          "2 · 2 · 2 = 8 und 4 · 4 · 4 = 64."
+        ],
+        "loesungsweg": "8 cm³ → 64 cm³: das Volumen wird 8-mal so groß (2 · 2 · 2)."
+      }
+    ]
+  },
+  "vorlagen": [
+    {
+      "id": "kanten-summe",
+      "beschreibung": "Gesamtlänge aller Kanten eines Quaders (Kantenmodell).",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 4,
+          "max": 12
+        },
+        "b": {
+          "art": "ganz",
+          "min": 2,
+          "max": 8
+        },
+        "c": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        }
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "a",
+            "b",
+            "c"
+          ]
+        }
+      ],
+      "aufgabe": {
+        "id": "kanten-summe-aufgabe",
+        "typ": "zahl",
+        "frage": "Lisa baut ein **Kantenmodell** eines Quaders aus Draht: a = {a} cm, b = {b} cm, c = {c} cm. Wie viel cm Draht braucht sie?",
+        "antwort": "{4*a+4*b+4*c}",
+        "einheit": "cm",
+        "textaufgabe": true,
+        "kompetenz": "MS1-FK-04",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "nur-drei-kanten",
+          "nur-acht-kanten"
+        ],
+        "hilfen": [
+          "Ein Quader hat **12 Kanten**: je **4** gleich lange Kanten a, b und c.",
+          "4 · a + 4 · b + 4 · c"
+        ],
+        "loesungsweg": "4 · {a} + 4 · {b} + 4 · {c} = {4*a} + {4*b} + {4*c} = {4*a+4*b+4*c} cm."
+      }
+    },
+    {
+      "id": "volumen-wuerfelchen",
+      "beschreibung": "Volumen durch Zählen von Einheitswürfeln (Schichten).",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 6
+        },
+        "b": {
+          "art": "ganz",
+          "min": 2,
+          "max": 5
+        },
+        "c": {
+          "art": "ganz",
+          "min": 2,
+          "max": 4
+        }
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        }
+      ],
+      "aufgabe": {
+        "id": "volumen-wuerfelchen-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein Quader ist aus Würfeln mit **1 cm³** gebaut. Unten liegen **{a} Reihen** zu je **{b} Würfeln**. Es gibt **{c} Schichten** übereinander. Wie groß ist das Volumen?",
+        "antwort": "{a*b*c}",
+        "einheit": "cm³",
+        "kompetenz": "MS1-FK-04",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "addiert",
+          "nur-eine-schicht"
+        ],
+        "hilfen": [
+          "Wie viele Würfel liegen in der untersten Schicht?",
+          "{a} · {b} Würfel pro Schicht, und das {c}-mal."
+        ],
+        "loesungsweg": "Eine Schicht: {a} · {b} = {a*b} Würfel. {c} Schichten: {a*b} · {c} = {a*b*c} Würfel, also {a*b*c} cm³."
+      }
+    },
+    {
+      "id": "volumen-quader",
+      "beschreibung": "Volumen eines Quaders aus den Kantenlängen.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 4,
+          "max": 8
+        },
+        "t": {
+          "art": "ganz",
+          "min": 1,
+          "max": 3
+        },
+        "c": {
+          "art": "ganz",
+          "min": 2,
+          "max": 6
+        },
+        "o": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "n": "Eine Schachtel"
+            },
+            {
+              "n": "Ein Ziegelstein"
+            },
+            {
+              "n": "Ein Karton"
+            },
+            {
+              "n": "Eine Kiste"
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "volumen-quader-aufgabe",
+        "typ": "zahl",
+        "frage": "{o.n} hat die Form eines Quaders mit a = {a} cm, b = {2*t} cm und c = {c} cm. Berechne das **Volumen**.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 14,
+            "hoehe": 10,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    "{1+a}",
+                    1
+                  ],
+                  [
+                    "{1+a}",
+                    "{1+c}"
+                  ],
+                  [
+                    1,
+                    "{1+c}"
+                  ]
+                ]
+              },
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    "{1+c}"
+                  ],
+                  [
+                    "{1+a}",
+                    "{1+c}"
+                  ],
+                  [
+                    "{1+a+t}",
+                    "{1+c+t}"
+                  ],
+                  [
+                    "{1+t}",
+                    "{1+c+t}"
+                  ]
+                ]
+              },
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    "{1+a}",
+                    1
+                  ],
+                  [
+                    "{1+a+t}",
+                    "{1+t}"
+                  ],
+                  [
+                    "{1+a+t}",
+                    "{1+c+t}"
+                  ],
+                  [
+                    "{1+a}",
+                    "{1+c}"
+                  ]
+                ]
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  1,
+                  1
+                ],
+                "bis": [
+                  "{1+t}",
+                  "{1+t}"
+                ],
+                "endpunkte": false,
+                "gestrichelt": true
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  "{1+t}",
+                  "{1+t}"
+                ],
+                "bis": [
+                  "{1+a+t}",
+                  "{1+t}"
+                ],
+                "endpunkte": false,
+                "gestrichelt": true
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  "{1+t}",
+                  "{1+t}"
+                ],
+                "bis": [
+                  "{1+t}",
+                  "{1+c+t}"
+                ],
+                "endpunkte": false,
+                "gestrichelt": true
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  "{1+a}",
+                  1
+                ],
+                "bis": [
+                  1,
+                  1
+                ],
+                "name": "{a} cm",
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  1,
+                  1
+                ],
+                "bis": [
+                  1,
+                  "{1+c}"
+                ],
+                "name": "{c} cm",
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  "{1+a+t}",
+                  "{1+t}"
+                ],
+                "bis": [
+                  "{1+a}",
+                  1
+                ],
+                "name": "{2*t} cm",
+                "endpunkte": false
+              }
+            ],
+            "beschreibung": "Ein Quader im Schrägriss: Länge {a} cm, Breite {2*t} cm, Höhe {c} cm. Verdeckte Kanten sind strichliert."
+          }
+        ],
+        "antwort": "{a*2*t*c}",
+        "einheit": "cm³",
+        "kompetenz": "MS1-FK-04",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "addiert-quader",
+          "oberflaeche-statt-volumen"
+        ],
+        "hilfen": [
+          "Das Volumen sagt, wie viele Zentimeter-Würfel hineinpassen.",
+          "V = a · b · c"
+        ],
+        "loesungsweg": "V = {a} cm · {2*t} cm · {c} cm = {a*2*t*c} cm³."
+      }
+    },
+    {
+      "id": "oberflaeche-quader",
+      "beschreibung": "Oberfläche eines Quaders.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 4,
+          "max": 8
+        },
+        "t": {
+          "art": "ganz",
+          "min": 1,
+          "max": 3
+        },
+        "c": {
+          "art": "ganz",
+          "min": 2,
+          "max": 6
+        }
+      },
+      "aufgabe": {
+        "id": "oberflaeche-quader-aufgabe",
+        "typ": "zahl",
+        "frage": "Berechne die **Oberfläche** des Quaders mit a = {a} cm, b = {2*t} cm und c = {c} cm.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 14,
+            "hoehe": 10,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    "{1+a}",
+                    1
+                  ],
+                  [
+                    "{1+a}",
+                    "{1+c}"
+                  ],
+                  [
+                    1,
+                    "{1+c}"
+                  ]
+                ]
+              },
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    "{1+c}"
+                  ],
+                  [
+                    "{1+a}",
+                    "{1+c}"
+                  ],
+                  [
+                    "{1+a+t}",
+                    "{1+c+t}"
+                  ],
+                  [
+                    "{1+t}",
+                    "{1+c+t}"
+                  ]
+                ]
+              },
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    "{1+a}",
+                    1
+                  ],
+                  [
+                    "{1+a+t}",
+                    "{1+t}"
+                  ],
+                  [
+                    "{1+a+t}",
+                    "{1+c+t}"
+                  ],
+                  [
+                    "{1+a}",
+                    "{1+c}"
+                  ]
+                ]
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  1,
+                  1
+                ],
+                "bis": [
+                  "{1+t}",
+                  "{1+t}"
+                ],
+                "endpunkte": false,
+                "gestrichelt": true
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  "{1+t}",
+                  "{1+t}"
+                ],
+                "bis": [
+                  "{1+a+t}",
+                  "{1+t}"
+                ],
+                "endpunkte": false,
+                "gestrichelt": true
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  "{1+t}",
+                  "{1+t}"
+                ],
+                "bis": [
+                  "{1+t}",
+                  "{1+c+t}"
+                ],
+                "endpunkte": false,
+                "gestrichelt": true
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  "{1+a}",
+                  1
+                ],
+                "bis": [
+                  1,
+                  1
+                ],
+                "name": "{a} cm",
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  1,
+                  1
+                ],
+                "bis": [
+                  1,
+                  "{1+c}"
+                ],
+                "name": "{c} cm",
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  "{1+a+t}",
+                  "{1+t}"
+                ],
+                "bis": [
+                  "{1+a}",
+                  1
+                ],
+                "name": "{2*t} cm",
+                "endpunkte": false
+              }
+            ],
+            "beschreibung": "Ein Quader im Schrägriss: Länge {a} cm, Breite {2*t} cm, Höhe {c} cm. Verdeckte Kanten sind strichliert."
+          }
+        ],
+        "antwort": "{2*(a*2*t+a*c+2*t*c)}",
+        "einheit": "cm²",
+        "kompetenz": "MS1-FK-04",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "nur-drei-flaechen",
+          "volumen-statt-oberflaeche"
+        ],
+        "hilfen": [
+          "Ein Quader hat **6 Flächen**, je **2** davon sind gleich groß.",
+          "O = 2 · a · b + 2 · a · c + 2 · b · c"
+        ],
+        "loesungsweg": "Unten/oben: {a} · {2*t} = {a*2*t} cm², vorne/hinten: {a} · {c} = {a*c} cm², links/rechts: {2*t} · {c} = {2*t*c} cm². O = 2 · ({a*2*t} + {a*c} + {2*t*c}) = {2*(a*2*t+a*c+2*t*c)} cm²."
+      }
+    },
+    {
+      "id": "wuerfel-volumen",
+      "beschreibung": "Volumen eines Würfels.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 10
+        },
+        "e": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "l": "cm",
+              "v": "cm³"
+            },
+            {
+              "l": "dm",
+              "v": "dm³"
+            },
+            {
+              "l": "m",
+              "v": "m³"
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "wuerfel-volumen-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein Würfel hat die Kantenlänge **{a} {e.l}**. Wie groß ist sein **Volumen** (in {e.v})?",
+        "antwort": "{a*a*a}",
+        "kompetenz": "MS1-FK-04",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "wuerfel-3a",
+          "wuerfel-flaeche",
+          "wuerfel-oberflaeche"
+        ],
+        "hilfen": [
+          "Beim Würfel sind alle Kanten gleich lang.",
+          "V = a · a · a"
+        ],
+        "loesungsweg": "V = {a} · {a} · {a} = {a*a*a} {e.v}."
+      }
+    },
+    {
+      "id": "wuerfel-oberflaeche",
+      "beschreibung": "Oberfläche eines Würfels.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 12
+        },
+        "e": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "l": "cm",
+              "f": "cm²"
+            },
+            {
+              "l": "dm",
+              "f": "dm²"
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "wuerfel-oberflaeche-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein Würfel hat die Kantenlänge **{a} {e.l}**. Wie groß ist seine **Oberfläche** (in {e.f})?",
+        "antwort": "{6*a*a}",
+        "kompetenz": "MS1-FK-04",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "vier-flaechen",
+          "eine-flaeche"
+        ],
+        "hilfen": [
+          "Ein Würfel hat **6 gleich große** quadratische Flächen.",
+          "O = 6 · a · a"
+        ],
+        "loesungsweg": "Eine Fläche: {a} · {a} = {a*a} {e.f}. O = 6 · {a*a} = {6*a*a} {e.f}."
+      }
+    },
+    {
+      "id": "raummasse",
+      "beschreibung": "Raummaße umrechnen (Umrechnungszahl 1000).",
+      "parameter": {
+        "x": {
+          "art": "ganz",
+          "min": 2,
+          "max": 60
+        },
+        "e": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "g": "m³",
+              "k": "dm³"
+            },
+            {
+              "g": "dm³",
+              "k": "cm³"
+            },
+            {
+              "g": "cm³",
+              "k": "mm³"
+            },
+            {
+              "g": "l",
+              "k": "ml"
+            },
+            {
+              "g": "dm³",
+              "k": "ml"
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "raummasse-aufgabe",
+        "typ": "zahl",
+        "frage": "Rechne um: **{x} {e.g} = ☐ {e.k}**",
+        "antwort": "{tsd: 1000*x}",
+        "kompetenz": "MS1-FK-04",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "faktor-100",
+          "faktor-10"
+        ],
+        "hilfen": [
+          "Bei Raummaßen ist die Umrechnungszahl **1000**.",
+          "1 {e.g} = 1 000 {e.k}. Also {x} · 1 000."
+        ],
+        "loesungsweg": "{x} {e.g} = {x} · 1 000 {e.k} = {tsd: 1000*x} {e.k}."
+      }
+    },
+    {
+      "id": "aquarium",
+      "beschreibung": "Fassungsvermögen eines Aquariums in Liter. (Standard AHS)",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 4,
+          "max": 9
+        },
+        "b": {
+          "art": "ganz",
+          "min": 2,
+          "max": 5
+        },
+        "c": {
+          "art": "ganz",
+          "min": 3,
+          "max": 6
+        }
+      },
+      "aufgabe": {
+        "id": "aquarium-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein Aquarium ist innen **{10*a} cm** lang, **{10*b} cm** breit und **{10*c} cm** hoch. Wie viele **Liter** Wasser passen hinein?",
+        "antwort": "{a*b*c}",
+        "einheit": "l",
+        "textaufgabe": true,
+        "kompetenz": "MS1-FK-04",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "in-cm3",
+          "durch-100"
+        ],
+        "hilfen": [
+          "1 Liter = 1 dm³ = ein Würfel mit 10 cm Kante.",
+          "Rechne die Maße in dm um: {10*a} cm = {a} dm usw."
+        ],
+        "loesungsweg": "In dm: {a} dm · {b} dm · {c} dm = {a*b*c} dm³ = {a*b*c} Liter."
+      }
+    },
+    {
+      "id": "hoehe-aus-volumen",
+      "beschreibung": "Fehlende Kante aus dem Volumen. (Standard AHS)",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 3,
+          "max": 9
+        },
+        "b": {
+          "art": "ganz",
+          "min": 2,
+          "max": 6
+        },
+        "c": {
+          "art": "ganz",
+          "min": 2,
+          "max": 8
+        }
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        }
+      ],
+      "aufgabe": {
+        "id": "hoehe-aus-volumen-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein Quader hat das Volumen **{a*b*c} cm³**. Die Grundfläche ist **{a} cm** lang und **{b} cm** breit. Wie hoch ist der Quader?",
+        "antwort": "{c}",
+        "einheit": "cm",
+        "kompetenz": "MS1-FK-04",
+        "handlungsbereich": "Vermuten und Begründen",
+        "fehler": [
+          "nur-durch-a",
+          "nur-durch-b"
+        ],
+        "hilfen": [
+          "Rechne zuerst die Grundfläche aus: a · b.",
+          "V = Grundfläche · Höhe, also Höhe = V : Grundfläche."
+        ],
+        "loesungsweg": "G = {a} · {b} = {a*b} cm². c = {a*b*c} : {a*b} = {c} cm."
+      }
+    },
+    {
+      "id": "wuerfel-aus-kanten",
+      "beschreibung": "Würfel: aus der Kantensumme das Volumen bestimmen. (Standard AHS)",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        },
+        "o": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "n": "Ein Kantenmodell eines Würfels"
+            },
+            {
+              "n": "Ein Würfel aus Strohhalmen"
+            },
+            {
+              "n": "Ein Drahtwürfel"
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "wuerfel-aus-kanten-aufgabe",
+        "typ": "zahl",
+        "frage": "{o.n} besteht aus insgesamt **{12*a} cm** Kanten. Wie groß ist das Volumen des Würfels?",
+        "antwort": "{a*a*a}",
+        "einheit": "cm³",
+        "kompetenz": "MS1-FK-04",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "kante-mal-drei"
+        ],
+        "hilfen": [
+          "Ein Würfel hat **12** gleich lange Kanten. Wie lang ist eine?",
+          "a = {12*a} : 12. Dann V = a · a · a."
+        ],
+        "loesungsweg": "a = {12*a} : 12 = {a} cm. V = {a} · {a} · {a} = {a*a*a} cm³."
+      }
+    }
+  ],
+  "fehlerkatalog": [
+    {
+      "id": "nur-drei-kanten",
+      "beschreibung": "Nur a + b + c addiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a+b+c}"
+      },
+      "rueckmeldung": "Du hast nur **drei** Kanten gezählt. Ein Quader hat **12** Kanten – jede Länge kommt **4-mal** vor."
+    },
+    {
+      "id": "nur-acht-kanten",
+      "beschreibung": "Nur 2 · (a + b + c).",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{2*a+2*b+2*c}"
+      },
+      "rueckmeldung": "Fast: Jede Kantenlänge kommt aber **viermal** vor (4 Kanten a, 4 Kanten b, 4 Kanten c)."
+    },
+    {
+      "id": "addiert",
+      "beschreibung": "Kantenlängen addiert statt multipliziert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a+b+c}"
+      },
+      "rueckmeldung": "Beim Volumen wird **multipliziert**, nicht addiert: V = a · b · c."
+    },
+    {
+      "id": "addiert-quader",
+      "beschreibung": "Kantenlängen addiert statt multipliziert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a+2*t+c}"
+      },
+      "rueckmeldung": "Beim Volumen wird **multipliziert**, nicht addiert: V = a · b · c."
+    },
+    {
+      "id": "nur-eine-schicht",
+      "beschreibung": "Nur die unterste Schicht gezählt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a*b}"
+      },
+      "rueckmeldung": "Das ist nur **eine** Schicht. Es gibt aber {c} Schichten übereinander."
+    },
+    {
+      "id": "oberflaeche-statt-volumen",
+      "beschreibung": "Oberfläche statt Volumen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{2*(a*2*t+a*c+2*t*c)}"
+      },
+      "rueckmeldung": "Das ist die **Oberfläche** (die Verpackung außen). Das **Volumen** ist der Inhalt: V = a · b · c."
+    },
+    {
+      "id": "nur-drei-flaechen",
+      "beschreibung": "Jede Fläche nur einmal gezählt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a*2*t+a*c+2*t*c}"
+      },
+      "rueckmeldung": "Du hast nur **drei** Flächen gezählt. Jede Fläche hat ein gleich großes Gegenüber – also mal 2."
+    },
+    {
+      "id": "volumen-statt-oberflaeche",
+      "beschreibung": "Volumen statt Oberfläche.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a*2*t*c}"
+      },
+      "rueckmeldung": "Das ist das **Volumen** (der Inhalt). Gefragt ist die **Oberfläche**: Wie viel Papier braucht man, um den Quader außen zu bekleben?"
+    },
+    {
+      "id": "wuerfel-3a",
+      "beschreibung": "3 · a statt a · a · a.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{3*a}"
+      },
+      "rueckmeldung": "Du hast 3 · {a} gerechnet. Das Volumen ist aber {a} · {a} · {a}."
+    },
+    {
+      "id": "wuerfel-flaeche",
+      "beschreibung": "Nur a · a (eine Fläche).",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a*a}"
+      },
+      "rueckmeldung": "Das ist nur eine **Fläche** (a · a). Für das Volumen brauchst du noch die Höhe: a · a · a."
+    },
+    {
+      "id": "wuerfel-oberflaeche",
+      "beschreibung": "Oberfläche statt Volumen beim Würfel.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{6*a*a}"
+      },
+      "rueckmeldung": "Das ist die **Oberfläche**. Das Volumen ist a · a · a."
+    },
+    {
+      "id": "vier-flaechen",
+      "beschreibung": "Nur 4 Flächen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{4*a*a}"
+      },
+      "rueckmeldung": "Ein Würfel hat **6** Flächen: vorne, hinten, links, rechts, oben **und unten**."
+    },
+    {
+      "id": "eine-flaeche",
+      "beschreibung": "Nur eine Fläche berechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a*a}"
+      },
+      "rueckmeldung": "Das ist **eine** Fläche. Der Würfel hat 6 davon."
+    },
+    {
+      "id": "faktor-100",
+      "beschreibung": "Mit 100 statt 1000 umgerechnet (wie bei Flächen).",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{100*x}"
+      },
+      "rueckmeldung": "Du hast mit **100** umgerechnet – das gilt für Flächenmaße. Bei Raummaßen ist die Umrechnungszahl **1 000**: 10 · 10 · 10."
+    },
+    {
+      "id": "faktor-10",
+      "beschreibung": "Mit 10 statt 1000 umgerechnet (wie bei Längen).",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{10*x}"
+      },
+      "rueckmeldung": "Du hast mit **10** umgerechnet – das gilt für Längen. Bei Raummaßen ist die Umrechnungszahl **1 000**."
+    },
+    {
+      "id": "in-cm3",
+      "beschreibung": "Ergebnis in cm³ statt Liter.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{1000*a*b*c}"
+      },
+      "rueckmeldung": "Das sind **cm³**. Gefragt sind **Liter**: 1 l = 1 000 cm³. Teile durch 1 000 – oder rechne gleich in dm."
+    },
+    {
+      "id": "durch-100",
+      "beschreibung": "Durch 100 statt 1000 geteilt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{10*a*b*c}"
+      },
+      "rueckmeldung": "1 l = 1 dm³ = **1 000** cm³ (nicht 100). Prüfe deine Umrechnung."
+    },
+    {
+      "id": "nur-durch-a",
+      "beschreibung": "Nur durch a geteilt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{b*c}"
+      },
+      "rueckmeldung": "Du hast nur durch {a} geteilt. Teile durch die ganze **Grundfläche** {a} · {b}."
+    },
+    {
+      "id": "nur-durch-b",
+      "beschreibung": "Nur durch b geteilt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a*c}"
+      },
+      "rueckmeldung": "Du hast nur durch {b} geteilt. Teile durch die ganze **Grundfläche** {a} · {b}."
+    },
+    {
+      "id": "kante-mal-drei",
+      "beschreibung": "Nur die Kantenlänge bestimmt oder a · 3.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a}"
+      },
+      "rueckmeldung": "Das ist die **Kantenlänge**. Gefragt ist das Volumen: a · a · a."
+    }
+  ],
+  "hausuebung": {
+    "einleitung": "Deine Hausübung: Überlege jedes Mal – geht es um die Kanten, die Oberfläche (außen) oder das Volumen (innen)?",
+    "aufgaben": [
+      {
+        "vorlage": "volumen-quader",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "wuerfel-oberflaeche",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "raummasse",
+        "anzahl": 1
+      },
+      {
+        "id": "h-sandkiste",
+        "typ": "zahl",
+        "frage": "Eine Sandkiste ist **2 m** lang, **1 m** breit und soll **3 dm** hoch mit Sand gefüllt werden. Wie viele **dm³** Sand braucht man?",
+        "antwort": "600",
+        "einheit": "dm³",
+        "textaufgabe": true,
+        "kompetenz": "MS1-FK-04",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Rechne alle Maße in dm um: 2 m = 20 dm, 1 m = 10 dm.",
+          "20 · 10 · 3."
+        ],
+        "loesungsweg": "V = 20 dm · 10 dm · 3 dm = 600 dm³."
+      },
+      {
+        "id": "h-milch",
+        "typ": "zahl",
+        "frage": "Ein Milchpackerl hat die Maße **7 cm × 7 cm × 20 cm**. Wie viele **ml** passen höchstens hinein?",
+        "antwort": "980",
+        "einheit": "ml",
+        "textaufgabe": true,
+        "kompetenz": "MS1-FK-04",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "V = a · b · c in cm³.",
+          "1 cm³ = 1 ml."
+        ],
+        "loesungsweg": "V = 7 · 7 · 20 = 980 cm³ = 980 ml."
+      },
+      {
+        "id": "h-wuerfel",
+        "typ": "zahl",
+        "frage": "Aus wie vielen Würfeln mit **1 cm** Kante kann man einen Würfel mit **3 cm** Kante bauen?",
+        "antwort": "27",
+        "textaufgabe": true,
+        "kompetenz": "MS1-FK-04",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Eine Schicht: 3 · 3 Würfel.",
+          "Wie viele Schichten?"
+        ],
+        "loesungsweg": "3 · 3 · 3 = 27 Würfel."
+      }
+    ]
+  },
+  "wiederholung": {
+    "abstaendeTage": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "aufgaben": [
+      {
+        "vorlage": "volumen-quader",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "oberflaeche-quader",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "wuerfel-volumen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "raummasse",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "kanten-summe",
+        "anzahl": 1
+      }
+    ]
+  },
+  "lernzielkontrolle": {
+    "einleitung": "Jetzt kannst du zeigen, was du gelernt hast – wie bei einer kleinen Schularbeit. Es gibt keine Tipps und du hast pro Aufgabe einen Versuch. Am Ende siehst du, was du schon sicher kannst und was du noch üben solltest.",
+    "aufgaben": [
+      {
+        "id": "t-kanten",
+        "typ": "zahl",
+        "frage": "Wie viele **Kanten** hat ein Würfel?",
+        "antwort": "12",
+        "niveau": "grundlagen",
+        "kompetenz": "MS1-FK-04",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Wie beim Quader.",
+          "4 + 4 + 4."
+        ],
+        "loesungsweg": "Ein Würfel hat 12 Kanten."
+      },
+      {
+        "vorlage": "volumen-wuerfelchen",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "wuerfel-volumen",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "volumen-quader",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "oberflaeche-quader",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "wuerfel-oberflaeche",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "raummasse",
+        "niveau": "standard"
+      },
+      {
+        "id": "t-netz",
+        "typ": "auswahl",
+        "frage": "Ist das ein **Würfelnetz**?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Ja"
+          },
+          {
+            "id": "b",
+            "text": "Nein"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 6,
+            "hoehe": 5,
+            "hintergrund": "raster",
+            "elemente": [
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    3
+                  ],
+                  [
+                    2,
+                    3
+                  ],
+                  [
+                    2,
+                    4
+                  ],
+                  [
+                    1,
+                    4
+                  ]
+                ]
+              },
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    2
+                  ],
+                  [
+                    2,
+                    2
+                  ],
+                  [
+                    2,
+                    3
+                  ],
+                  [
+                    1,
+                    3
+                  ]
+                ]
+              },
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    2,
+                    2
+                  ],
+                  [
+                    3,
+                    2
+                  ],
+                  [
+                    3,
+                    3
+                  ],
+                  [
+                    2,
+                    3
+                  ]
+                ]
+              },
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    3,
+                    2
+                  ],
+                  [
+                    4,
+                    2
+                  ],
+                  [
+                    4,
+                    3
+                  ],
+                  [
+                    3,
+                    3
+                  ]
+                ]
+              },
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    4,
+                    2
+                  ],
+                  [
+                    5,
+                    2
+                  ],
+                  [
+                    5,
+                    3
+                  ],
+                  [
+                    4,
+                    3
+                  ]
+                ]
+              },
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    4,
+                    1
+                  ],
+                  [
+                    5,
+                    1
+                  ],
+                  [
+                    5,
+                    2
+                  ],
+                  [
+                    4,
+                    2
+                  ]
+                ]
+              }
+            ],
+            "beschreibung": "Sechs Quadrate: vier in einer Reihe, links oben eines und rechts unten eines angesetzt."
+          }
+        ],
+        "niveau": "standard",
+        "kompetenz": "MS1-FK-04",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Klappe in Gedanken.",
+          "Vier in einer Reihe, je eines oben und unten."
+        ],
+        "loesungsweg": "Ja, das ist ein Würfelnetz."
+      },
+      {
+        "vorlage": "aquarium",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "hoehe-aus-volumen",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "wuerfel-aus-kanten",
+        "niveau": "standardAHS"
+      }
+    ]
+  }
+}
