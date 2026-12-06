@@ -296,6 +296,37 @@ export function pruefeLernpaket(daten: unknown, lehrplan?: Lehrplan): Pruefergeb
     });
   };
 
+  /** geometry: everything inside the drawing area, no zero-length segments or lines */
+  const pruefeGeometrie = (b: Extract<Bild, { art: "geometrie" }>, pfad: string) => {
+    const zahl = (v: number | string) => (typeof v === "number" ? v : null);
+    const drin = (p: readonly [number | string, number | string], feld: string) => {
+      const [x, y] = [zahl(p[0]), zahl(p[1])];
+      if ((x !== null && x > b.breite) || (y !== null && y > b.hoehe)) {
+        fehler(`${pfad}.${feld}`, `Der Punkt (${p[0]}|${p[1]}) liegt außerhalb der Zeichenfläche (${b.breite} × ${b.hoehe} Kästchen).`);
+      }
+    };
+    const gleich = (p: readonly [number | string, number | string], q: readonly [number | string, number | string]) =>
+      zahl(p[0]) !== null && p[0] === q[0] && p[1] === q[1];
+    b.elemente.forEach((e, i) => {
+      const ort = `elemente[${i}]`;
+      if (e.typ === "punkt") drin(e.bei, `${ort}.bei`);
+      if (e.typ === "strecke") {
+        drin(e.von, `${ort}.von`); drin(e.bis, `${ort}.bis`);
+        if (gleich(e.von, e.bis)) fehler(`${pfad}.${ort}`, "Anfang und Ende der Strecke sind gleich.");
+      }
+      if (e.typ === "strahl") {
+        drin(e.von, `${ort}.von`); drin(e.durch, `${ort}.durch`);
+        if (gleich(e.von, e.durch)) fehler(`${pfad}.${ort}`, "Ein Strahl braucht zwei verschiedene Punkte.");
+      }
+      if (e.typ === "gerade") {
+        drin(e.durch[0], `${ort}.durch[0]`); drin(e.durch[1], `${ort}.durch[1]`);
+        if (gleich(e.durch[0], e.durch[1])) fehler(`${pfad}.${ort}`, "Eine Gerade braucht zwei verschiedene Punkte.");
+      }
+      if (e.typ === "rechterWinkel" || e.typ === "winkel") { drin(e.bei, `${ort}.bei`); drin(e.a, `${ort}.a`); drin(e.b, `${ort}.b`); }
+      if (e.typ === "vieleck") e.punkte.forEach((q, j) => drin(q, `${ort}.punkte[${j}]`));
+    });
+  };
+
   /** written calculation: numbers readable, shown result correct */
   const pruefeRechnung = (b: Extract<Bild, { art: "rechnung" }>, pfad: string) => {
     if ([...b.zahlen, b.ergebnis ?? ""].some((z) => z.includes("{"))) return; // template, checked after generation
@@ -389,7 +420,10 @@ export function pruefeLernpaket(daten: unknown, lehrplan?: Lehrplan): Pruefergeb
     ];
     if (modus === "normal") {
       for (const [feld, b] of alleBilder) {
-        const werte = b.art === "zahlenstrahl" ? [b.einteilung] : b.art === "rechnung" || b.art === "tabelle" ? [] : [b.teile, b.gefaerbt];
+        const werte =
+          b.art === "zahlenstrahl" ? [b.einteilung]
+          : b.art === "geometrie" ? b.elemente.flatMap((e) => Object.values(e).filter(Array.isArray).flat(3))
+          : b.art === "rechnung" || b.art === "tabelle" ? [] : [b.teile, b.gefaerbt];
         if (werte.some((w) => typeof w === "string")) fehler(`${ort}.${feld}`, "Platzhalter wie „{a.n}“ sind nur in Vorlagen erlaubt. Hier gehört eine Zahl hin.");
       }
     }
@@ -400,6 +434,10 @@ export function pruefeLernpaket(daten: unknown, lehrplan?: Lehrplan): Pruefergeb
       }
       if (b.art === "tabelle") {
         pruefeTabelle(b, `${ort}.${feld}`);
+        continue;
+      }
+      if (b.art === "geometrie") {
+        pruefeGeometrie(b, `${ort}.${feld}`);
         continue;
       }
       if (b.art === "zahlenstrahl") continue;
@@ -544,12 +582,14 @@ export function pruefeLernpaket(daten: unknown, lehrplan?: Lehrplan): Pruefergeb
     ab.bilder?.forEach((b, j) => {
       if (b.art === "rechnung") pruefeRechnung(b, `erklaerung.abschnitte[${i}].bilder[${j}]`);
       if (b.art === "tabelle") pruefeTabelle(b, `erklaerung.abschnitte[${i}].bilder[${j}]`);
+      if (b.art === "geometrie") pruefeGeometrie(b, `erklaerung.abschnitte[${i}].bilder[${j}]`);
     }),
   );
   lp.musterbeispiele.forEach((m, i) =>
     m.bilder?.forEach((b, j) => {
       if (b.art === "rechnung") pruefeRechnung(b, `musterbeispiele[${i}].bilder[${j}]`);
       if (b.art === "tabelle") pruefeTabelle(b, `musterbeispiele[${i}].bilder[${j}]`);
+      if (b.art === "geometrie") pruefeGeometrie(b, `musterbeispiele[${i}].bilder[${j}]`);
     }),
   );
 

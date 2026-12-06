@@ -4,8 +4,8 @@ Avusturya'daki Mittelschule öğrencileri için, özel ders (Nachhilfe) alıyorm
 başına matematik çalışılabilecek bir web uygulaması. Uygulamanın tamamı Almanca
 (Avusturya Almancası) hazırlanır.
 
-> **Durum:** Pilot tamam (9 adım). Dokuz ünite baştan sona çalışılabiliyor (1. Klasse):
-> "Natürliche Zahlen darstellen und ordnen", "Mit natürlichen Zahlen rechnen", "Teiler und Vielfache", "Bruchzahlen darstellen und vergleichen", "Dezimalzahlen darstellen und vergleichen",
+> **Durum:** Pilot tamam (9 adım). On ünite baştan sona çalışılabiliyor (1. Klasse):
+> "Natürliche Zahlen darstellen und ordnen", "Mit natürlichen Zahlen rechnen", "Teiler und Vielfache", "Geometrische Grundbegriffe", "Bruchzahlen darstellen und vergleichen", "Dezimalzahlen darstellen und vergleichen",
 > "Mit Dezimalzahlen rechnen", "Größen und Maßeinheiten" "Variablen als Platzhalter verwenden" ve
 > "Zuordnungen in Tabellen darstellen". Her ünitede açıklama, alıştırma, Hausübung, test,
 > sonuç, aralıklı tekrar ve öğrenci/veli ilerleme sayfası var. Uygulama, öğrencinin kendi başına
@@ -245,6 +245,21 @@ Dosya: `inhalte/lernpakete/1-klasse/variablen-als-platzhalter.json` (yetkinlik `
 - **Hausübung:** 3 Textaufgabe (koleksiyon kartları, sinema biletleri, bisiklet kiralama)
 - **Wiederholung:** 5 soru; **Lernzielkontrolle:** 12 soru, üç seviyeden
 
+### 7.0j Onuncu ünite: Geometrische Grundbegriffe
+Dosya: `inhalte/lernpakete/1-klasse/geometrische-grundbegriffe.json` (yetkinlik `MS1-FK-01`)
+
+İçindekiler:
+- **Vorwissen-Check:** 5 soru (cm–mm, adım sayma, yatay, yarım). Başarısızlıkta `MS1-ZM-07` önerilir.
+- **Erklärung:** 7 bölüm, çizimli: nokta, doğru parçası (Strecke), ışın (Strahl), doğru (Gerade);
+  ölçme (bir kare 5 mm); paralel (∥); dik (normal, ⊥); noktanın doğruya uzaklığı; koordinat sistemi
+- **Musterbeispiele:** 3 (nokta yerleştirme, uzaklık, 4 nokta arasındaki doğru parçaları)
+- **Üben:** 3 seviye, 8 şablon (koordinat okuma, doğru parçası uzunluğu, uzaklık, dikdörtgenin
+  4. köşesi ve orta nokta sadece Standard AHS'de)
+- **Fehlerkatalog:** 7 tipik hata, ör. x ve y'yi karıştırmak, kareler yerine çizgileri saymak,
+  kare sayısını cm sanmak
+- **Hausübung:** 3 Textaufgabe (şehir planı, çit direkleri, hazine haritası)
+- **Wiederholung:** 5 soru; **Lernzielkontrolle:** 12 soru, üç seviyeden
+
 ### 7.0i Dokuzuncu ünite: Teiler und Vielfache
 Dosya: `inhalte/lernpakete/1-klasse/teiler-und-vielfache.json` (yetkinlik `MS1-ZM-03`)
 
@@ -367,6 +382,14 @@ Yazılı hesap görseli ("Komma unter Komma"):
 `{"art": "rechnung", "zahlen": ["3,5", "1,25"], "rechenzeichen": "+", "ergebnis": "4,75"}`
 (`rechenzeichen`: `+` veya `−`; `ergebnis` yazılmazsa çizginin altı boş kalır; eksik basamaklar
 soluk sıfırlarla gösterilir). `npm run pruefen` gösterilen sonucun doğru olduğunu kontrol eder.
+
+Geometri görseli (kareli kâğıt veya koordinat sistemi):
+`{"art": "geometrie", "breite": 8, "hoehe": 6, "hintergrund": "koordinaten", "elemente": [{"typ": "punkt", "bei": [3, 2], "name": "P"}], "beschreibung": "Koordinatensystem mit Punkt P bei (3|2)."}`
+- `hintergrund`: `raster` (kareli), `koordinaten` (eksenli ve sayılı) veya `leer` (boş)
+- `elemente`: `punkt` (`bei`), `strecke` (`von`, `bis`, isteğe bağlı `gestrichelt`), `strahl` (`von`, `durch`),
+  `gerade` (`durch`: iki nokta), `rechterWinkel` (`bei`, `a`, `b`), `winkel` (yay, `bei`, `a`, `b`),
+  `vieleck` (`punkte`). Koordinatlar kare cinsindendir; şablonlarda `"{a}"` gibi yer tutucular olabilir.
+- `beschreibung` **zorunludur**: ekran okuyucular için resimde ne olduğunu anlatır.
 
 Değer tablosu görseli:
 `{"art": "tabelle", "zeilen": [{"titel": "Anzahl Hefte", "werte": ["1", "2", "3"]}, {"titel": "Preis in €", "werte": ["2", "4", "☐"]}]}`

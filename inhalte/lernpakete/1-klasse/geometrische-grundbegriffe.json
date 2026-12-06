@@ -1,0 +1,2065 @@
+{
+  "$schema": "../../../schema/lernpaket.schema.json",
+  "status": "fertig",
+  "id": "geometrische-grundbegriffe",
+  "titel": "Geometrische Grundbegriffe",
+  "version": 1,
+  "kurzbeschreibung": "Du lernst Punkt, Strecke, Strahl und Gerade kennen, erkennst parallele und normale Geraden, bestimmst Abstände und arbeitest im Koordinatensystem.",
+  "lehrplanBezug": {
+    "klasse": 1,
+    "kompetenzbereich": "Figuren und Körper",
+    "kompetenzen": [
+      "MS1-FK-01"
+    ],
+    "handlungsbereiche": [
+      "Darstellen und Interpretieren",
+      "Operieren",
+      "Vermuten und Begründen",
+      "Modellieren und Problemlösen"
+    ]
+  },
+  "vorwissenCheck": {
+    "einleitung": "Bevor wir starten: Löse diese kurzen Aufgaben zu Längen und zum genauen Hinschauen.",
+    "aufgaben": [
+      {
+        "id": "vw-cm-mm",
+        "typ": "zahl",
+        "frage": "Wie viele **mm** sind **3 cm**?",
+        "antwort": "30",
+        "einheit": "mm",
+        "kompetenz": "MS1-ZM-07",
+        "hilfen": [
+          "1 cm = 10 mm.",
+          "3 · 10."
+        ],
+        "loesungsweg": "3 cm = 30 mm."
+      },
+      {
+        "id": "vw-mm-cm",
+        "typ": "zahl",
+        "frage": "Wie viele **cm** sind **45 mm**? Schreib als Dezimalzahl.",
+        "antwort": "4,5",
+        "einheit": "cm",
+        "format": "dezimal",
+        "kompetenz": "MS1-ZM-07",
+        "hilfen": [
+          "10 mm = 1 cm.",
+          "45 : 10."
+        ],
+        "loesungsweg": "45 mm = 4,5 cm."
+      },
+      {
+        "id": "vw-zaehlen",
+        "typ": "zahl",
+        "frage": "Zwischen 2 und 9 auf dem Zahlenstrahl: Wie viele **Einerschritte** sind das?",
+        "antwort": "7",
+        "kompetenz": "MS1-ZM-01",
+        "hilfen": [
+          "Rechne 9 − 2.",
+          "Die Schritte sind die Abstände, nicht die Zahlen."
+        ],
+        "loesungsweg": "9 − 2 = 7 Schritte."
+      },
+      {
+        "id": "vw-waagrecht",
+        "typ": "auswahl",
+        "frage": "Welches Wort beschreibt die Richtung des Horizonts am Meer?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "waagrecht"
+          },
+          {
+            "id": "b",
+            "text": "senkrecht"
+          },
+          {
+            "id": "c",
+            "text": "schräg"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS1-FK-01",
+        "hilfen": [
+          "Denk an eine Wasserwaage.",
+          "Der Horizont liegt flach."
+        ],
+        "loesungsweg": "Der Horizont ist waagrecht."
+      },
+      {
+        "id": "vw-halb",
+        "typ": "zahl",
+        "frage": "Die Hälfte von **7 cm** sind wie viele cm?",
+        "antwort": "3,5",
+        "einheit": "cm",
+        "format": "dezimal",
+        "kompetenz": "MS1-ZM-06",
+        "hilfen": [
+          "7 : 2.",
+          "Halbe Zentimeter schreibt man mit ,5."
+        ],
+        "loesungsweg": "7 : 2 = 3,5."
+      }
+    ],
+    "bestehensgrenze": 0.6,
+    "beiNichtBestehen": {
+      "text": "Einige Grundlagen sitzen noch nicht ganz. Wiederhole zuerst **Größen und Maßeinheiten** (besonders cm und mm). Du kannst aber auch gleich weitermachen – nimm dir dann bei den Tipps ruhig mehr Zeit.",
+      "empfehlung": [
+        "MS1-ZM-07"
+      ]
+    }
+  },
+  "erklaerung": {
+    "einleitung": "Die Geometrie hat eine eigene Sprache. Damit alle genau wissen, was gemeint ist, lernst du hier die wichtigsten **Grundbegriffe**. Du brauchst dafür ein **Geodreieck** und einen spitzen Bleistift.",
+    "abschnitte": [
+      {
+        "titel": "Punkt, Strecke, Strahl und Gerade",
+        "text": "Einen **Punkt** markiert man mit einem kleinen Kreuz × und benennt ihn mit einem **Großbuchstaben**: A, B, P …\nEine **Strecke** ist die kürzeste Verbindung zweier Punkte. Sie hat einen Anfang und ein Ende und daher eine **Länge**. Man schreibt AB.\nEin **Strahl** hat einen Anfangspunkt, aber **kein Ende**.\nEine **Gerade** hat **weder Anfang noch Ende**. Geraden benennt man mit **Kleinbuchstaben**: g, h, k …",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 10,
+            "hoehe": 6,
+            "hintergrund": "raster",
+            "elemente": [
+              {
+                "typ": "strecke",
+                "von": [
+                  1,
+                  5
+                ],
+                "bis": [
+                  6,
+                  5
+                ]
+              },
+              {
+                "typ": "punkt",
+                "bei": [
+                  1,
+                  5
+                ],
+                "name": "A"
+              },
+              {
+                "typ": "punkt",
+                "bei": [
+                  6,
+                  5
+                ],
+                "name": "B"
+              },
+              {
+                "typ": "strahl",
+                "von": [
+                  1,
+                  3
+                ],
+                "durch": [
+                  4,
+                  3
+                ]
+              },
+              {
+                "typ": "punkt",
+                "bei": [
+                  1,
+                  3
+                ],
+                "name": "C"
+              },
+              {
+                "typ": "punkt",
+                "bei": [
+                  4,
+                  3
+                ],
+                "name": "D"
+              },
+              {
+                "typ": "gerade",
+                "durch": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "name": "g"
+              }
+            ],
+            "beschreibung": "Oben eine Strecke von A nach B mit zwei Endpunkten, darunter ein Strahl, der bei C beginnt, durch D geht und bis zum Rand weiterläuft, ganz unten eine Gerade g ohne Anfang und Ende."
+          }
+        ]
+      },
+      {
+        "titel": "Strecken messen und zeichnen",
+        "text": "Strecken misst du mit dem **Geodreieck**: Die **0** kommt genau auf den Anfangspunkt.\nIm Heft ist ein Kästchen **5 mm** breit, zwei Kästchen sind **1 cm**.\nLängen gibst du in cm oder mm an: AB = 4,5 cm = 45 mm.\n**Achtung:** Beim Zählen auf Kästchenpapier zählst du die **Kästchen**, nicht die Linien."
+      },
+      {
+        "titel": "Parallele Geraden",
+        "text": "Zwei Geraden sind **parallel**, wenn sie überall **gleich weit** voneinander entfernt sind. Sie schneiden sich nie.\nMan schreibt: g ∥ h (sprich: „g parallel zu h“).\nDie Gerade k ist nicht parallel zu g – sie schneidet g in einem **Schnittpunkt**.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 10,
+            "hoehe": 6,
+            "hintergrund": "raster",
+            "elemente": [
+              {
+                "typ": "gerade",
+                "durch": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    4,
+                    3
+                  ]
+                ],
+                "name": "g"
+              },
+              {
+                "typ": "gerade",
+                "durch": [
+                  [
+                    0,
+                    3
+                  ],
+                  [
+                    4,
+                    5
+                  ]
+                ],
+                "name": "h"
+              },
+              {
+                "typ": "gerade",
+                "durch": [
+                  [
+                    2,
+                    0
+                  ],
+                  [
+                    5,
+                    6
+                  ]
+                ],
+                "name": "k"
+              }
+            ],
+            "beschreibung": "Zwei schräge Geraden g und h, die überall gleich weit voneinander entfernt sind (parallel), und eine dritte Gerade k, die beide schneidet."
+          }
+        ]
+      },
+      {
+        "titel": "Normale Geraden",
+        "text": "Zwei Geraden stehen **normal** (aufeinander), wenn sie einen **rechten Winkel** bilden. Man sagt auch „senkrecht“.\nMan schreibt: g ⊥ h (sprich: „g normal auf h“).\nDen rechten Winkel kennzeichnet man mit einem kleinen Bogen und einem Punkt (oder einem kleinen Quadrat).\nMit dem Geodreieck zeichnest du Normale mit der **Mittellinie**.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 8,
+            "hoehe": 6,
+            "hintergrund": "raster",
+            "elemente": [
+              {
+                "typ": "gerade",
+                "durch": [
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    2
+                  ]
+                ],
+                "name": "g"
+              },
+              {
+                "typ": "gerade",
+                "durch": [
+                  [
+                    4,
+                    0
+                  ],
+                  [
+                    4,
+                    1
+                  ]
+                ],
+                "name": "h"
+              },
+              {
+                "typ": "rechterWinkel",
+                "bei": [
+                  4,
+                  2
+                ],
+                "a": [
+                  5,
+                  2
+                ],
+                "b": [
+                  4,
+                  3
+                ]
+              }
+            ],
+            "beschreibung": "Eine waagrechte Gerade g und eine senkrechte Gerade h. Sie schneiden sich im rechten Winkel, das ist mit einem kleinen Quadrat markiert."
+          }
+        ]
+      },
+      {
+        "titel": "Abstand eines Punktes von einer Geraden",
+        "text": "Der **Abstand** ist immer die **kürzeste** Entfernung.\nVom Punkt P zur Geraden g ist das die Strecke, die **normal** auf g steht.\nJede schräge Verbindung ist länger.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 10,
+            "hoehe": 6,
+            "hintergrund": "raster",
+            "elemente": [
+              {
+                "typ": "gerade",
+                "durch": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "name": "g"
+              },
+              {
+                "typ": "punkt",
+                "bei": [
+                  6,
+                  5
+                ],
+                "name": "P"
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  6,
+                  5
+                ],
+                "bis": [
+                  6,
+                  1
+                ],
+                "name": "4 Kästchen"
+              },
+              {
+                "typ": "rechterWinkel",
+                "bei": [
+                  6,
+                  1
+                ],
+                "a": [
+                  7,
+                  1
+                ],
+                "b": [
+                  6,
+                  2
+                ]
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  6,
+                  5
+                ],
+                "bis": [
+                  2,
+                  1
+                ]
+              }
+            ],
+            "beschreibung": "Gerade g und Punkt P 4 Kästchen darüber. Die kürzeste Verbindung geht normal (senkrecht) nach unten und ist 4 Kästchen lang; eine schräge Verbindung ist länger."
+          }
+        ]
+      },
+      {
+        "titel": "Das Koordinatensystem",
+        "text": "Mit einem **Koordinatensystem** kann man die Lage von Punkten genau angeben.\nDie waagrechte Achse heißt **x-Achse**, die senkrechte **y-Achse**. Sie treffen sich im **Ursprung** O(0|0).\nP(4|3) bedeutet: **zuerst** 4 nach **rechts**, **dann** 3 nach **oben**.\n**Achtung:** Die Reihenfolge ist wichtig! (4|3) und (3|4) sind verschiedene Punkte.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 7,
+            "hoehe": 5,
+            "hintergrund": "koordinaten",
+            "elemente": [
+              {
+                "typ": "punkt",
+                "bei": [
+                  4,
+                  3
+                ],
+                "name": "P"
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  4,
+                  0
+                ],
+                "bis": [
+                  4,
+                  3
+                ],
+                "gestrichelt": true
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  0,
+                  3
+                ],
+                "bis": [
+                  4,
+                  3
+                ],
+                "gestrichelt": true
+              }
+            ],
+            "beschreibung": "Koordinatensystem mit Punkt P bei (4|3): von P führt eine Hilfslinie nach unten zur 4 auf der x-Achse und eine nach links zur 3 auf der y-Achse."
+          }
+        ],
+        "alltag": "Beim Spiel „Schiffe versenken“ oder auf einem Stadtplan (Feld C4) verwendest du auch Koordinaten."
+      },
+      {
+        "titel": "Merkhilfe",
+        "text": "Strecke: Anfang und Ende → hat eine Länge\nStrahl: nur Anfang\nGerade: weder Anfang noch Ende\nparallel ∥: schneiden sich nie\nnormal ⊥: rechter Winkel\nKoordinaten: **x vor y** – „erst gehen, dann steigen“."
+      }
+    ]
+  },
+  "musterbeispiele": [
+    {
+      "titel": "Einen Punkt ins Koordinatensystem eintragen",
+      "aufgabe": "Trage den Punkt P(5|2) ein.",
+      "bilder": [
+        {
+          "art": "geometrie",
+          "breite": 7,
+          "hoehe": 5,
+          "hintergrund": "koordinaten",
+          "elemente": [
+            {
+              "typ": "punkt",
+              "bei": [
+                5,
+                2
+              ],
+              "name": "P"
+            }
+          ],
+          "beschreibung": "Koordinatensystem mit dem Punkt P bei (5|2)."
+        }
+      ],
+      "schritte": [
+        {
+          "schritt": "Vom Ursprung 5 Kästchen nach rechts",
+          "begruendung": "Die erste Zahl ist die x-Koordinate."
+        },
+        {
+          "schritt": "Dann 2 Kästchen nach oben",
+          "begruendung": "Die zweite Zahl ist die y-Koordinate."
+        },
+        {
+          "schritt": "Kreuz zeichnen und mit P beschriften",
+          "begruendung": "Punkte bekommen Großbuchstaben."
+        }
+      ],
+      "ergebnis": "P liegt 5 nach rechts und 2 nach oben."
+    },
+    {
+      "titel": "Abstand bestimmen",
+      "aufgabe": "Wie weit ist P von der Geraden g entfernt?",
+      "bilder": [
+        {
+          "art": "geometrie",
+          "breite": 10,
+          "hoehe": 6,
+          "hintergrund": "raster",
+          "elemente": [
+            {
+              "typ": "gerade",
+              "durch": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "name": "g"
+            },
+            {
+              "typ": "punkt",
+              "bei": [
+                6,
+                5
+              ],
+              "name": "P"
+            },
+            {
+              "typ": "strecke",
+              "von": [
+                6,
+                5
+              ],
+              "bis": [
+                6,
+                1
+              ],
+              "name": "4 Kästchen"
+            },
+            {
+              "typ": "rechterWinkel",
+              "bei": [
+                6,
+                1
+              ],
+              "a": [
+                7,
+                1
+              ],
+              "b": [
+                6,
+                2
+              ]
+            },
+            {
+              "typ": "strecke",
+              "von": [
+                6,
+                5
+              ],
+              "bis": [
+                2,
+                1
+              ]
+            }
+          ],
+          "beschreibung": "Gerade g und Punkt P 4 Kästchen darüber. Die kürzeste Verbindung geht normal (senkrecht) nach unten und ist 4 Kästchen lang; eine schräge Verbindung ist länger."
+        }
+      ],
+      "schritte": [
+        {
+          "schritt": "Vom Punkt P die Normale auf g zeichnen",
+          "begruendung": "Der Abstand ist die kürzeste Verbindung, und die steht normal auf g."
+        },
+        {
+          "schritt": "Kästchen zählen: 4",
+          "begruendung": "Nicht die Linien zählen, sondern die Abstände dazwischen."
+        },
+        {
+          "schritt": "4 Kästchen = 4 · 5 mm = 20 mm = 2 cm",
+          "begruendung": "Ein Kästchen ist 5 mm breit."
+        }
+      ],
+      "ergebnis": "Der Abstand von P zu g ist 2 cm."
+    },
+    {
+      "titel": "Strecken zwischen Punkten",
+      "aufgabe": "Wie viele Strecken kann man zwischen 4 Punkten A, B, C, D zeichnen (keine 3 auf einer Geraden)?",
+      "schritte": [
+        {
+          "schritt": "Von A aus: AB, AC, AD",
+          "begruendung": "3 Strecken."
+        },
+        {
+          "schritt": "Von B aus: BC, BD",
+          "begruendung": "BA gibt es schon (= AB)."
+        },
+        {
+          "schritt": "Von C aus: CD",
+          "begruendung": "Alle anderen gibt es schon."
+        }
+      ],
+      "ergebnis": "3 + 2 + 1 = 6 Strecken."
+    }
+  ],
+  "ueben": {
+    "grundlagen": [
+      {
+        "id": "g-strahl",
+        "typ": "auswahl",
+        "frage": "Welches Bild zeigt einen **Strahl**?",
+        "optionen": [
+          {
+            "id": "a",
+            "bild": {
+              "art": "geometrie",
+              "breite": 6,
+              "hoehe": 2,
+              "hintergrund": "raster",
+              "elemente": [
+                {
+                  "typ": "strecke",
+                  "von": [
+                    1,
+                    1
+                  ],
+                  "bis": [
+                    5,
+                    1
+                  ]
+                }
+              ],
+              "beschreibung": "Eine Linie mit zwei Endpunkten."
+            }
+          },
+          {
+            "id": "b",
+            "bild": {
+              "art": "geometrie",
+              "breite": 6,
+              "hoehe": 2,
+              "hintergrund": "raster",
+              "elemente": [
+                {
+                  "typ": "strahl",
+                  "von": [
+                    1,
+                    1
+                  ],
+                  "durch": [
+                    3,
+                    1
+                  ]
+                }
+              ],
+              "beschreibung": "Eine Linie mit einem Anfangspunkt links, die nach rechts bis zum Rand geht."
+            }
+          },
+          {
+            "id": "c",
+            "bild": {
+              "art": "geometrie",
+              "breite": 6,
+              "hoehe": 2,
+              "hintergrund": "raster",
+              "elemente": [
+                {
+                  "typ": "gerade",
+                  "durch": [
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      3,
+                      1
+                    ]
+                  ]
+                }
+              ],
+              "beschreibung": "Eine Linie, die vom linken bis zum rechten Rand geht, ohne Endpunkte."
+            }
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS1-FK-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Ein Strahl hat einen **Anfangspunkt**, aber kein Ende.",
+          "Eine Strecke hat zwei Endpunkte, eine Gerade gar keinen."
+        ],
+        "loesungsweg": "Der Strahl beginnt in einem Punkt und geht auf einer Seite unendlich weiter."
+      },
+      {
+        "vorlage": "koord-x",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "koord-y",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "strecke-kaestchen",
+        "anzahl": 2
+      },
+      {
+        "id": "g-gerade-laenge",
+        "typ": "auswahl",
+        "frage": "Welche Aussage stimmt?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Eine Gerade ist 10 cm lang."
+          },
+          {
+            "id": "b",
+            "text": "Eine Strecke hat zwei Endpunkte."
+          },
+          {
+            "id": "c",
+            "text": "Ein Strahl hat zwei Endpunkte."
+          },
+          {
+            "id": "d",
+            "text": "Eine Strecke hat kein Ende."
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS1-FK-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Was haben Strecke, Strahl und Gerade für Enden?",
+          "Nur was zwei Enden hat, hat auch eine Länge."
+        ],
+        "loesungsweg": "Eine Strecke hat zwei Endpunkte und darum eine Länge. Gerade und Strahl sind unendlich lang."
+      },
+      {
+        "id": "g-parallel",
+        "typ": "auswahl",
+        "frage": "Welche Geraden sind **parallel**?",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 10,
+            "hoehe": 6,
+            "hintergrund": "raster",
+            "elemente": [
+              {
+                "typ": "gerade",
+                "durch": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    5,
+                    2
+                  ]
+                ],
+                "name": "a"
+              },
+              {
+                "typ": "gerade",
+                "durch": [
+                  [
+                    3,
+                    6
+                  ],
+                  [
+                    6,
+                    0
+                  ]
+                ],
+                "name": "b"
+              },
+              {
+                "typ": "gerade",
+                "durch": [
+                  [
+                    0,
+                    3
+                  ],
+                  [
+                    5,
+                    4
+                  ]
+                ],
+                "name": "c"
+              }
+            ],
+            "beschreibung": "Drei Geraden: a und c verlaufen beide flach ansteigend in gleicher Richtung, b verläuft steil von links oben nach rechts unten und schneidet a und c."
+          }
+        ],
+        "optionen": [
+          {
+            "id": "a",
+            "text": "a und b"
+          },
+          {
+            "id": "b",
+            "text": "a und c"
+          },
+          {
+            "id": "c",
+            "text": "b und c"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS1-FK-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Parallele Geraden haben überall den gleichen Abstand.",
+          "Sie schneiden sich nie – auch nicht, wenn man sie verlängert."
+        ],
+        "loesungsweg": "a und c haben dieselbe Richtung und schneiden sich nie: a ∥ c. b schneidet beide."
+      }
+    ],
+    "standard": [
+      {
+        "vorlage": "koord-punkt",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "strecke-cm",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "abstand",
+        "anzahl": 2
+      },
+      {
+        "id": "s-normal",
+        "typ": "auswahl",
+        "frage": "In welchem Bild stehen die beiden Geraden **normal** aufeinander?",
+        "optionen": [
+          {
+            "id": "a",
+            "bild": {
+              "art": "geometrie",
+              "breite": 4,
+              "hoehe": 4,
+              "hintergrund": "raster",
+              "elemente": [
+                {
+                  "typ": "gerade",
+                  "durch": [
+                    [
+                      0,
+                      2
+                    ],
+                    [
+                      1,
+                      2
+                    ]
+                  ]
+                },
+                {
+                  "typ": "gerade",
+                  "durch": [
+                    [
+                      2,
+                      0
+                    ],
+                    [
+                      2,
+                      1
+                    ]
+                  ]
+                }
+              ],
+              "beschreibung": "Eine waagrechte und eine senkrechte Gerade, die sich kreuzen."
+            }
+          },
+          {
+            "id": "b",
+            "bild": {
+              "art": "geometrie",
+              "breite": 4,
+              "hoehe": 4,
+              "hintergrund": "raster",
+              "elemente": [
+                {
+                  "typ": "gerade",
+                  "durch": [
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      4,
+                      3
+                    ]
+                  ]
+                },
+                {
+                  "typ": "gerade",
+                  "durch": [
+                    [
+                      0,
+                      3
+                    ],
+                    [
+                      4,
+                      1
+                    ]
+                  ]
+                }
+              ],
+              "beschreibung": "Zwei flach geneigte Geraden, die sich in einem spitzen Winkel kreuzen."
+            }
+          },
+          {
+            "id": "c",
+            "bild": {
+              "art": "geometrie",
+              "breite": 4,
+              "hoehe": 4,
+              "hintergrund": "raster",
+              "elemente": [
+                {
+                  "typ": "gerade",
+                  "durch": [
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      4,
+                      2
+                    ]
+                  ]
+                },
+                {
+                  "typ": "gerade",
+                  "durch": [
+                    [
+                      0,
+                      2
+                    ],
+                    [
+                      4,
+                      3
+                    ]
+                  ]
+                }
+              ],
+              "beschreibung": "Zwei flach ansteigende Geraden, die sich nicht schneiden."
+            }
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS1-FK-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Normal heißt: Sie bilden einen **rechten Winkel**.",
+          "Denk an die Ecke eines Blattes Papier."
+        ],
+        "loesungsweg": "Nur im Bild mit der waagrechten und der senkrechten Geraden entsteht ein rechter Winkel."
+      },
+      {
+        "id": "s-durch-zwei",
+        "typ": "auswahl",
+        "frage": "Wie viele **Geraden** gehen durch zwei verschiedene Punkte A und B?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "keine"
+          },
+          {
+            "id": "b",
+            "text": "genau eine"
+          },
+          {
+            "id": "c",
+            "text": "genau zwei"
+          },
+          {
+            "id": "d",
+            "text": "unendlich viele"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS1-FK-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Leg dein Lineal an beide Punkte.",
+          "Kannst du eine zweite, andere Gerade durch beide Punkte zeichnen?"
+        ],
+        "loesungsweg": "Durch zwei Punkte geht **genau eine** Gerade."
+      },
+      {
+        "id": "s-strecke-mm",
+        "typ": "zahl",
+        "frage": "Eine Strecke ist **6,5 cm** lang. Wie viele **mm** sind das?",
+        "antwort": "65",
+        "einheit": "mm",
+        "kompetenz": "MS1-FK-01",
+        "handlungsbereich": "Operieren",
+        "hilfen": [
+          "1 cm = 10 mm.",
+          "6,5 · 10."
+        ],
+        "loesungsweg": "6,5 cm = 65 mm."
+      }
+    ],
+    "standardAHS": [
+      {
+        "vorlage": "rechteck-ergaenzen",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "mittelpunkt",
+        "anzahl": 2
+      },
+      {
+        "id": "a-strecken-5",
+        "typ": "zahl",
+        "frage": "Wie viele **Strecken** kann man zwischen **5 Punkten** zeichnen, wenn je zwei Punkte verbunden werden (keine 3 Punkte auf einer Geraden)?",
+        "antwort": "10",
+        "kompetenz": "MS1-FK-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Von jedem Punkt gehen Strecken zu den 4 anderen.",
+          "Zähle wie im Musterbeispiel: 4 + 3 + 2 + 1."
+        ],
+        "loesungsweg": "4 + 3 + 2 + 1 = 10 Strecken."
+      },
+      {
+        "id": "a-schnittpunkte",
+        "typ": "zahl",
+        "frage": "Drei Geraden werden so gezeichnet, dass es **möglichst viele** Schnittpunkte gibt. Wie viele sind es?",
+        "antwort": "3",
+        "kompetenz": "MS1-FK-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Zwei Geraden schneiden sich höchstens in einem Punkt.",
+          "Wie viele Paare kann man aus 3 Geraden bilden?"
+        ],
+        "loesungsweg": "Die Paare g–h, g–k und h–k schneiden sich je einmal: 3 Schnittpunkte."
+      },
+      {
+        "id": "a-parallel-normal",
+        "typ": "auswahl",
+        "frage": "Es gilt a ⊥ b und b ⊥ c. Was gilt für a und c?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "a ∥ c"
+          },
+          {
+            "id": "b",
+            "text": "a ⊥ c"
+          },
+          {
+            "id": "c",
+            "text": "a und c schneiden sich schräg."
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS1-FK-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Zeichne eine waagrechte Gerade b. Wie verlaufen a und c?",
+          "Beide stehen normal auf b – also beide senkrecht."
+        ],
+        "loesungsweg": "a und c stehen beide normal auf b, also haben sie dieselbe Richtung: a ∥ c."
+      }
+    ]
+  },
+  "vorlagen": [
+    {
+      "id": "koord-x",
+      "beschreibung": "x-Koordinate eines Punktes ablesen.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 1,
+          "max": 8
+        },
+        "b": {
+          "art": "ganz",
+          "min": 1,
+          "max": 6
+        }
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        }
+      ],
+      "aufgabe": {
+        "id": "koord-x-aufgabe",
+        "typ": "zahl",
+        "frage": "Welche **x-Koordinate** hat der Punkt P?",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 8,
+            "hoehe": 6,
+            "hintergrund": "koordinaten",
+            "elemente": [
+              {
+                "typ": "punkt",
+                "bei": [
+                  "{a}",
+                  "{b}"
+                ],
+                "name": "P"
+              }
+            ],
+            "beschreibung": "Koordinatensystem von 0 bis 8 nach rechts und 0 bis 6 nach oben mit dem Punkt P bei ({a}|{b})."
+          }
+        ],
+        "antwort": "{a}",
+        "kompetenz": "MS1-FK-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "fehler": [
+          "vertauscht-x"
+        ],
+        "hilfen": [
+          "Die x-Koordinate liest du auf der **waagrechten** Achse ab.",
+          "Geh von P senkrecht nach unten bis zur x-Achse."
+        ],
+        "loesungsweg": "P hat die Koordinaten ({a}|{b}). Die x-Koordinate ist {a}."
+      }
+    },
+    {
+      "id": "koord-y",
+      "beschreibung": "y-Koordinate eines Punktes ablesen.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 1,
+          "max": 8
+        },
+        "b": {
+          "art": "ganz",
+          "min": 1,
+          "max": 6
+        }
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        }
+      ],
+      "aufgabe": {
+        "id": "koord-y-aufgabe",
+        "typ": "zahl",
+        "frage": "Welche **y-Koordinate** hat der Punkt Q?",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 8,
+            "hoehe": 6,
+            "hintergrund": "koordinaten",
+            "elemente": [
+              {
+                "typ": "punkt",
+                "bei": [
+                  "{a}",
+                  "{b}"
+                ],
+                "name": "Q"
+              }
+            ],
+            "beschreibung": "Koordinatensystem von 0 bis 8 nach rechts und 0 bis 6 nach oben mit dem Punkt Q bei ({a}|{b})."
+          }
+        ],
+        "antwort": "{b}",
+        "kompetenz": "MS1-FK-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "fehler": [
+          "vertauscht-y"
+        ],
+        "hilfen": [
+          "Die y-Koordinate liest du auf der **senkrechten** Achse ab.",
+          "Geh von Q waagrecht nach links bis zur y-Achse."
+        ],
+        "loesungsweg": "Q hat die Koordinaten ({a}|{b}). Die y-Koordinate ist {b}."
+      }
+    },
+    {
+      "id": "koord-punkt",
+      "beschreibung": "Den Punkt zu gegebenen Koordinaten finden (Falle: vertauschte Koordinaten).",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 1,
+          "max": 6
+        },
+        "b": {
+          "art": "ganz",
+          "min": 1,
+          "max": 6
+        },
+        "c": {
+          "art": "ganz",
+          "min": 1,
+          "max": 6
+        },
+        "e": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "r": "A",
+              "f": "B",
+              "g": "C"
+            },
+            {
+              "r": "A",
+              "f": "C",
+              "g": "B"
+            },
+            {
+              "r": "B",
+              "f": "A",
+              "g": "C"
+            },
+            {
+              "r": "B",
+              "f": "C",
+              "g": "A"
+            },
+            {
+              "r": "C",
+              "f": "A",
+              "g": "B"
+            },
+            {
+              "r": "C",
+              "f": "B",
+              "g": "A"
+            }
+          ]
+        }
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        },
+        {
+          "art": "verschieden",
+          "parameter": [
+            "b",
+            "c"
+          ]
+        },
+        {
+          "art": "verschieden",
+          "parameter": [
+            "a",
+            "c"
+          ]
+        }
+      ],
+      "aufgabe": {
+        "id": "koord-punkt-aufgabe",
+        "typ": "auswahl",
+        "frage": "Welcher Punkt hat die Koordinaten **({a}|{b})**?",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 7,
+            "hoehe": 7,
+            "hintergrund": "koordinaten",
+            "elemente": [
+              {
+                "typ": "punkt",
+                "bei": [
+                  "{a}",
+                  "{b}"
+                ],
+                "name": "{e.r}"
+              },
+              {
+                "typ": "punkt",
+                "bei": [
+                  "{b}",
+                  "{a}"
+                ],
+                "name": "{e.f}"
+              },
+              {
+                "typ": "punkt",
+                "bei": [
+                  "{a}",
+                  "{c}"
+                ],
+                "name": "{e.g}"
+              }
+            ],
+            "beschreibung": "Koordinatensystem von 0 bis 7 mit drei Punkten: {e.r} bei ({a}|{b}), {e.f} bei ({b}|{a}) und {e.g} bei ({a}|{c})."
+          }
+        ],
+        "optionen": [
+          {
+            "id": "a",
+            "text": "{e.r}"
+          },
+          {
+            "id": "b",
+            "text": "{e.f}"
+          },
+          {
+            "id": "c",
+            "text": "{e.g}"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS1-FK-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Die **erste** Zahl ist die x-Koordinate: so weit nach **rechts**.",
+          "Die **zweite** Zahl ist die y-Koordinate: so weit nach **oben**."
+        ],
+        "loesungsweg": "({a}|{b}): {a} nach rechts, {b} nach oben – das ist Punkt {e.r}. Punkt {e.f} liegt bei ({b}|{a}) – dort sind die Zahlen vertauscht."
+      }
+    },
+    {
+      "id": "strecke-kaestchen",
+      "beschreibung": "Länge einer waagrechten Strecke in Kästchen ablesen.",
+      "parameter": {
+        "x": {
+          "art": "ganz",
+          "min": 0,
+          "max": 3
+        },
+        "l": {
+          "art": "ganz",
+          "min": 3,
+          "max": 7
+        },
+        "y": {
+          "art": "ganz",
+          "min": 1,
+          "max": 3
+        }
+      },
+      "aufgabe": {
+        "id": "strecke-kaestchen-aufgabe",
+        "typ": "zahl",
+        "frage": "Wie viele **Kästchen** lang ist die Strecke AB?",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 10,
+            "hoehe": 4,
+            "hintergrund": "raster",
+            "elemente": [
+              {
+                "typ": "strecke",
+                "von": [
+                  "{x}",
+                  "{y}"
+                ],
+                "bis": [
+                  "{x+l}",
+                  "{y}"
+                ]
+              },
+              {
+                "typ": "punkt",
+                "bei": [
+                  "{x}",
+                  "{y}"
+                ],
+                "name": "A"
+              },
+              {
+                "typ": "punkt",
+                "bei": [
+                  "{x+l}",
+                  "{y}"
+                ],
+                "name": "B"
+              }
+            ],
+            "beschreibung": "Kästchenpapier mit einer waagrechten Strecke von A nach B."
+          }
+        ],
+        "antwort": "{l}",
+        "kompetenz": "MS1-FK-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "linien-gezaehlt"
+        ],
+        "hilfen": [
+          "Zähle die **Kästchen** zwischen A und B, nicht die Linien.",
+          "Beginne bei A mit 0 und zähle bei jeder Linie weiter."
+        ],
+        "loesungsweg": "Von A bis B sind es {l} Kästchen."
+      }
+    },
+    {
+      "id": "strecke-cm",
+      "beschreibung": "Länge einer Strecke in cm, wenn ein Kästchen 5 mm ist.",
+      "parameter": {
+        "x": {
+          "art": "ganz",
+          "min": 0,
+          "max": 2
+        },
+        "l": {
+          "art": "ganz",
+          "min": 3,
+          "max": 8
+        },
+        "y": {
+          "art": "ganz",
+          "min": 0,
+          "max": 4
+        }
+      },
+      "aufgabe": {
+        "id": "strecke-cm-aufgabe",
+        "typ": "zahl",
+        "frage": "Im Heft ist ein Kästchen **5 mm** breit. Wie lang ist die Strecke CD in **cm**?",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 10,
+            "hoehe": 4,
+            "hintergrund": "raster",
+            "elemente": [
+              {
+                "typ": "strecke",
+                "von": [
+                  "{x}",
+                  "{y}"
+                ],
+                "bis": [
+                  "{x+l}",
+                  "{y}"
+                ]
+              },
+              {
+                "typ": "punkt",
+                "bei": [
+                  "{x}",
+                  "{y}"
+                ],
+                "name": "C"
+              },
+              {
+                "typ": "punkt",
+                "bei": [
+                  "{x+l}",
+                  "{y}"
+                ],
+                "name": "D"
+              }
+            ],
+            "beschreibung": "Kästchenpapier mit einer waagrechten Strecke von C nach D, {l} Kästchen lang."
+          }
+        ],
+        "antwort": "{dez: l/2}",
+        "einheit": "cm",
+        "format": "dezimal",
+        "kompetenz": "MS1-FK-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "kaestchen-statt-cm",
+          "mm-statt-cm"
+        ],
+        "hilfen": [
+          "Zähle zuerst die Kästchen.",
+          "2 Kästchen sind 10 mm = 1 cm. Teile die Anzahl der Kästchen durch 2."
+        ],
+        "loesungsweg": "Die Strecke ist {l} Kästchen lang. {l} · 5 mm = {5*l} mm = {dez: l/2} cm."
+      }
+    },
+    {
+      "id": "abstand",
+      "beschreibung": "Abstand eines Punktes von einer Geraden (in Kästchen).",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 8
+        },
+        "c": {
+          "art": "ganz",
+          "min": 1,
+          "max": 2
+        },
+        "d": {
+          "art": "ganz",
+          "min": 2,
+          "max": 5
+        }
+      },
+      "aufgabe": {
+        "id": "abstand-aufgabe",
+        "typ": "zahl",
+        "frage": "Wie groß ist der **Abstand** des Punktes P von der Geraden g? Gib ihn in **Kästchen** an.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 10,
+            "hoehe": 7,
+            "hintergrund": "raster",
+            "elemente": [
+              {
+                "typ": "gerade",
+                "durch": [
+                  [
+                    0,
+                    "{c}"
+                  ],
+                  [
+                    1,
+                    "{c}"
+                  ]
+                ],
+                "name": "g"
+              },
+              {
+                "typ": "punkt",
+                "bei": [
+                  "{a}",
+                  "{c+d}"
+                ],
+                "name": "P"
+              }
+            ],
+            "beschreibung": "Kästchenpapier mit einer waagrechten Geraden g und einem Punkt P oberhalb von g."
+          }
+        ],
+        "antwort": "{d}",
+        "kompetenz": "MS1-FK-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "linien-abstand"
+        ],
+        "hilfen": [
+          "Der Abstand ist die **kürzeste** Verbindung von P zur Geraden.",
+          "Die kürzeste Verbindung steht **normal** (senkrecht) auf g – hier also gerade nach unten."
+        ],
+        "loesungsweg": "Von P geht man normal auf g {d} Kästchen nach unten. Der Abstand ist {d} Kästchen."
+      }
+    },
+    {
+      "id": "rechteck-ergaenzen",
+      "beschreibung": "Vierten Eckpunkt eines Rechtecks im Koordinatensystem finden. (Standard AHS)",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 1,
+          "max": 3
+        },
+        "c": {
+          "art": "ganz",
+          "min": 5,
+          "max": 8
+        },
+        "b": {
+          "art": "ganz",
+          "min": 1,
+          "max": 2
+        },
+        "d": {
+          "art": "ganz",
+          "min": 4,
+          "max": 6
+        }
+      },
+      "aufgabe": {
+        "id": "rechteck-ergaenzen-aufgabe",
+        "typ": "auswahl",
+        "frage": "A({a}|{b}), B({c}|{b}) und C({c}|{d}) sind Eckpunkte eines **Rechtecks** ABCD. Welche Koordinaten hat D?",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 8,
+            "hoehe": 6,
+            "hintergrund": "koordinaten",
+            "elemente": [
+              {
+                "typ": "strecke",
+                "von": [
+                  "{a}",
+                  "{b}"
+                ],
+                "bis": [
+                  "{c}",
+                  "{b}"
+                ]
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  "{c}",
+                  "{b}"
+                ],
+                "bis": [
+                  "{c}",
+                  "{d}"
+                ]
+              },
+              {
+                "typ": "punkt",
+                "bei": [
+                  "{a}",
+                  "{b}"
+                ],
+                "name": "A"
+              },
+              {
+                "typ": "punkt",
+                "bei": [
+                  "{c}",
+                  "{b}"
+                ],
+                "name": "B"
+              },
+              {
+                "typ": "punkt",
+                "bei": [
+                  "{c}",
+                  "{d}"
+                ],
+                "name": "C"
+              }
+            ],
+            "beschreibung": "Koordinatensystem mit den Punkten A({a}|{b}), B({c}|{b}) und C({c}|{d}), verbunden durch die Strecken AB und BC."
+          }
+        ],
+        "optionen": [
+          {
+            "id": "a",
+            "text": "D({a}|{d})"
+          },
+          {
+            "id": "b",
+            "text": "D({d}|{a})"
+          },
+          {
+            "id": "c",
+            "text": "D({c}|{a})"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS1-FK-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "D liegt genau **über A** (gleiche x-Koordinate).",
+          "D liegt auf **gleicher Höhe wie C** (gleiche y-Koordinate)."
+        ],
+        "loesungsweg": "D hat die x-Koordinate von A ({a}) und die y-Koordinate von C ({d}): D({a}|{d})."
+      }
+    },
+    {
+      "id": "mittelpunkt",
+      "beschreibung": "x-Koordinate des Mittelpunkts einer waagrechten Strecke. (Standard AHS)",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 1,
+          "max": 4
+        },
+        "k": {
+          "art": "ganz",
+          "min": 1,
+          "max": 3
+        },
+        "y": {
+          "art": "ganz",
+          "min": 1,
+          "max": 5
+        }
+      },
+      "aufgabe": {
+        "id": "mittelpunkt-aufgabe",
+        "typ": "zahl",
+        "frage": "Die Strecke AB geht von A({a}|{y}) bis B({a+2*k}|{y}). Welche **x-Koordinate** hat ihr **Mittelpunkt** M?",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 10,
+            "hoehe": 6,
+            "hintergrund": "koordinaten",
+            "elemente": [
+              {
+                "typ": "strecke",
+                "von": [
+                  "{a}",
+                  "{y}"
+                ],
+                "bis": [
+                  "{a+2*k}",
+                  "{y}"
+                ]
+              },
+              {
+                "typ": "punkt",
+                "bei": [
+                  "{a}",
+                  "{y}"
+                ],
+                "name": "A"
+              },
+              {
+                "typ": "punkt",
+                "bei": [
+                  "{a+2*k}",
+                  "{y}"
+                ],
+                "name": "B"
+              }
+            ],
+            "beschreibung": "Koordinatensystem mit der waagrechten Strecke von A({a}|{y}) bis B({a+2*k}|{y})."
+          }
+        ],
+        "antwort": "{a+k}",
+        "kompetenz": "MS1-FK-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "nur-haelfte"
+        ],
+        "hilfen": [
+          "Wie lang ist die Strecke? {a+2*k} − {a}.",
+          "Der Mittelpunkt liegt die **halbe** Länge rechts von A."
+        ],
+        "loesungsweg": "AB ist {2*k} lang, die Hälfte ist {k}. M liegt bei x = {a} + {k} = {a+k}."
+      }
+    }
+  ],
+  "fehlerkatalog": [
+    {
+      "id": "vertauscht-x",
+      "beschreibung": "x- und y-Koordinate vertauscht.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{b}"
+      },
+      "rueckmeldung": "Das ist die **y**-Koordinate (nach oben). Die x-Koordinate liest du auf der **waagrechten** Achse ab."
+    },
+    {
+      "id": "vertauscht-y",
+      "beschreibung": "x- und y-Koordinate vertauscht.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a}"
+      },
+      "rueckmeldung": "Das ist die **x**-Koordinate (nach rechts). Die y-Koordinate liest du auf der **senkrechten** Achse ab."
+    },
+    {
+      "id": "linien-gezaehlt",
+      "beschreibung": "Linien statt Kästchen gezählt (eins zu viel).",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{l+1}"
+      },
+      "rueckmeldung": "Du hast die **Linien** gezählt, auch die bei A. Zähle die **Kästchen** (die Abstände) zwischen A und B."
+    },
+    {
+      "id": "kaestchen-statt-cm",
+      "beschreibung": "Anzahl der Kästchen statt der Länge in cm angegeben.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{l}"
+      },
+      "rueckmeldung": "Das ist die Anzahl der **Kästchen**. Ein Kästchen ist aber nur **5 mm** = ein halber Zentimeter."
+    },
+    {
+      "id": "mm-statt-cm",
+      "beschreibung": "Länge in mm statt in cm angegeben.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{5*l}"
+      },
+      "rueckmeldung": "Das ist die Länge in **mm**. Gefragt ist **cm**: 10 mm = 1 cm."
+    },
+    {
+      "id": "linien-abstand",
+      "beschreibung": "Beim Abstand die Linien gezählt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{d+1}"
+      },
+      "rueckmeldung": "Du hast eine Linie zu viel gezählt. Zähle die **Kästchen** von g bis P."
+    },
+    {
+      "id": "nur-haelfte",
+      "beschreibung": "Nur die halbe Länge angegeben, nicht die Koordinate.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{k}"
+      },
+      "rueckmeldung": "{k} ist die halbe Länge der Strecke. Gefragt ist die **x-Koordinate** von M: Geh von A aus {k} nach rechts."
+    }
+  ],
+  "hausuebung": {
+    "einleitung": "Deine Hausübung: Nimm dein Geodreieck dazu und zeichne bei Bedarf eine Skizze ins Heft.",
+    "aufgaben": [
+      {
+        "vorlage": "koord-punkt",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "strecke-cm",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "abstand",
+        "anzahl": 1
+      },
+      {
+        "id": "h-schulweg",
+        "typ": "zahl",
+        "frage": "Auf einem Stadtplan ist der Weg von Lisas Haus zur Schule **7 cm** lang. 1 cm auf dem Plan sind in Wirklichkeit **100 m**. Wie lang ist der Weg in Wirklichkeit (in m)?",
+        "antwort": "700",
+        "einheit": "m",
+        "textaufgabe": true,
+        "kompetenz": "MS1-FK-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Jeder Zentimeter auf dem Plan sind 100 m.",
+          "7 · 100 m."
+        ],
+        "loesungsweg": "7 · 100 m = 700 m."
+      },
+      {
+        "id": "h-zaun",
+        "typ": "zahl",
+        "frage": "Ein Zaun ist **12 m** lang. Alle **3 m** steht ein Pfosten, auch am Anfang und am Ende. Wie viele Pfosten sind es?",
+        "antwort": "5",
+        "textaufgabe": true,
+        "kompetenz": "MS1-FK-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Zeichne eine Skizze: eine Strecke und die Pfosten als Punkte.",
+          "12 : 3 = 4 Abstände. Wie viele Punkte begrenzen 4 Abstände?"
+        ],
+        "loesungsweg": "12 : 3 = 4 Abstände, dazu braucht man 4 + 1 = 5 Pfosten."
+      },
+      {
+        "id": "h-schatz",
+        "typ": "auswahl",
+        "frage": "Auf der Schatzkarte liegt der Schatz bei **(6|2)**. Welches Kreuz markiert den Schatz?",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 7,
+            "hoehe": 7,
+            "hintergrund": "koordinaten",
+            "elemente": [
+              {
+                "typ": "punkt",
+                "bei": [
+                  6,
+                  2
+                ],
+                "name": "S"
+              },
+              {
+                "typ": "punkt",
+                "bei": [
+                  2,
+                  6
+                ],
+                "name": "T"
+              },
+              {
+                "typ": "punkt",
+                "bei": [
+                  5,
+                  3
+                ],
+                "name": "U"
+              }
+            ],
+            "beschreibung": "Schatzkarte als Koordinatensystem mit den Kreuzen S bei (6|2), T bei (2|6) und U bei (5|3)."
+          }
+        ],
+        "optionen": [
+          {
+            "id": "a",
+            "text": "S"
+          },
+          {
+            "id": "b",
+            "text": "T"
+          },
+          {
+            "id": "c",
+            "text": "U"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "textaufgabe": true,
+        "kompetenz": "MS1-FK-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Erst 6 nach rechts, dann 2 nach oben.",
+          "Achte auf die Reihenfolge der Zahlen!"
+        ],
+        "loesungsweg": "(6|2): 6 nach rechts, 2 nach oben – das ist das Kreuz S. Bei T sind die Zahlen vertauscht (2|6)."
+      }
+    ]
+  },
+  "wiederholung": {
+    "abstaendeTage": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "aufgaben": [
+      {
+        "vorlage": "koord-x",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "koord-punkt",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "strecke-kaestchen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "strecke-cm",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "abstand",
+        "anzahl": 1
+      }
+    ]
+  },
+  "lernzielkontrolle": {
+    "einleitung": "Jetzt kannst du zeigen, was du gelernt hast – wie bei einer kleinen Schularbeit. Es gibt keine Tipps und du hast pro Aufgabe einen Versuch. Am Ende siehst du, was du schon sicher kannst und was du noch üben solltest.",
+    "aufgaben": [
+      {
+        "vorlage": "koord-x",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "koord-y",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "strecke-kaestchen",
+        "niveau": "grundlagen"
+      },
+      {
+        "id": "t-gerade",
+        "typ": "auswahl",
+        "frage": "Was hat **weder Anfang noch Ende**?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Strecke"
+          },
+          {
+            "id": "b",
+            "text": "Strahl"
+          },
+          {
+            "id": "c",
+            "text": "Gerade"
+          }
+        ],
+        "richtig": [
+          "c"
+        ],
+        "niveau": "grundlagen",
+        "kompetenz": "MS1-FK-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Denk an die Merkhilfe.",
+          "Strecke: zwei Enden, Strahl: ein Anfang."
+        ],
+        "loesungsweg": "Eine Gerade hat weder Anfang noch Ende."
+      },
+      {
+        "vorlage": "koord-punkt",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "strecke-cm",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "abstand",
+        "niveau": "standard"
+      },
+      {
+        "id": "t-zeichen",
+        "typ": "auswahl",
+        "frage": "Was bedeutet **g ⊥ h**?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "g ist parallel zu h."
+          },
+          {
+            "id": "b",
+            "text": "g steht normal auf h."
+          },
+          {
+            "id": "c",
+            "text": "g ist länger als h."
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "niveau": "standard",
+        "kompetenz": "MS1-FK-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "∥ heißt parallel.",
+          "⊥ sieht aus wie ein rechter Winkel."
+        ],
+        "loesungsweg": "⊥ bedeutet „normal auf“: g und h bilden einen rechten Winkel."
+      },
+      {
+        "vorlage": "rechteck-ergaenzen",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "mittelpunkt",
+        "niveau": "standardAHS"
+      },
+      {
+        "id": "t-strecken-6",
+        "typ": "zahl",
+        "frage": "Wie viele Strecken kann man zwischen **6 Punkten** zeichnen (je zwei verbunden, keine 3 auf einer Geraden)?",
+        "antwort": "15",
+        "niveau": "standardAHS",
+        "kompetenz": "MS1-FK-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "5 + 4 + 3 + 2 + 1.",
+          "Jeder Punkt wird mit allen anderen verbunden, jede Strecke nur einmal zählen."
+        ],
+        "loesungsweg": "5 + 4 + 3 + 2 + 1 = 15."
+      }
+    ]
+  }
+}

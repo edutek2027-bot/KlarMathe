@@ -504,3 +504,24 @@ a.knopf { display: inline-flex; align-items: center; justify-content: center; te
 .auswahl-option .wertetabelle-rahmen { flex: 1 1 auto; }
 .wertetabelle-luecke { background: var(--farbe-akzent-hell); color: #8a4510; font-weight: 700; }
 .wertetabelle-rahmen figcaption { font-size: 0.9rem; margin-top: 0.3rem; }
+
+/* ---------- Geometrie ---------- */
+.geometrie { margin: 0; max-width: 100%; }
+.geometrie svg { display: block; width: 100%; height: auto; margin: 0 auto; }
+.geo-raster line { stroke: #cfdcd5; stroke-width: 1; }
+.geo-achsen line { stroke: var(--farbe-text, #1f2a26); stroke-width: 2; }
+.geo-achsen path { fill: var(--farbe-text, #1f2a26); }
+.geo-achsen text { font-size: 15px; fill: var(--farbe-text, #1f2a26); }
+.geo-achsname { font-style: italic; font-weight: 700; }
+.geo-linie { stroke: var(--farbe-primaer); stroke-width: 3; stroke-linecap: round; }
+.geo-hilfslinie { stroke: #c2561a; stroke-width: 2; stroke-dasharray: 6 5; }
+.geo-linie-ende { fill: var(--farbe-primaer); }
+.geo-punkt { stroke: #c2561a; stroke-width: 3; stroke-linecap: round; }
+.geo-name { font-size: 19px; font-weight: 700; fill: #1f2a26; paint-order: stroke; stroke: #fff; stroke-width: 4px; }
+.geo-kursiv { font-style: italic; }
+.geo-mass { font-size: 16px; font-weight: 600; fill: #1f2a26; paint-order: stroke; stroke: #fff; stroke-width: 4px; }
+.geo-flaeche { fill: rgba(240, 138, 60, 0.18); stroke: var(--farbe-primaer); stroke-width: 3; stroke-linejoin: round; }
+.geo-winkel polyline { stroke: #c2561a; stroke-width: 2; }
+.geo-winkel circle { fill: #c2561a; }
+.geo-winkelbogen { fill: rgba(240, 138, 60, 0.3); stroke: #c2561a; stroke-width: 2; }
+.geometrie figcaption { font-size: 0.9rem; margin-top: 0.3rem; text-align: center; }

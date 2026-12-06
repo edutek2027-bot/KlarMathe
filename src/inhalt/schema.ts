@@ -94,7 +94,44 @@ const tabelleBild = z.strictObject({
   beschriftung: z.string().optional(),
 });
 
-export const bild = z.discriminatedUnion("art", [bruchmodell, zahlenstrahlBild, rechnungBild, tabelleBild]);
+/** a coordinate on the grid: a number (0 … 20) or, in templates, a placeholder like "{a}" */
+const koordinate = z.union([
+  z.number().min(0).max(20),
+  z.string().regex(/^\{[^{}]+\}$/, "Hier gehört eine Zahl hin (in Vorlagen auch ein Platzhalter wie „{a}“)."),
+]);
+const gitterpunkt = z.tuple([koordinate, koordinate]);
+const elementName = z.string().trim().min(1).max(12).optional();
+
+/** geometry on squared paper or in a coordinate system: points, segments, rays, lines, right-angle marks */
+const geometrieBild = z.strictObject({
+  art: z.literal("geometrie"),
+  /** size in squares (Kästchen) */
+  breite: z.number().int().min(2).max(16),
+  hoehe: z.number().int().min(2).max(12),
+  hintergrund: z.enum(["raster", "koordinaten", "leer"]).default("raster"),
+  elemente: z
+    .array(
+      z.discriminatedUnion("typ", [
+        z.strictObject({ typ: z.literal("punkt"), bei: gitterpunkt, name: elementName }),
+        z.strictObject({ typ: z.literal("strecke"), von: gitterpunkt, bis: gitterpunkt, name: elementName, endpunkte: z.boolean().default(true), gestrichelt: z.boolean().default(false) }),
+        z.strictObject({ typ: z.literal("strahl"), von: gitterpunkt, durch: gitterpunkt, name: elementName }),
+        z.strictObject({ typ: z.literal("gerade"), durch: z.tuple([gitterpunkt, gitterpunkt]), name: elementName }),
+        /** right-angle mark at "bei" between the directions to "a" and "b" */
+        z.strictObject({ typ: z.literal("rechterWinkel"), bei: gitterpunkt, a: gitterpunkt, b: gitterpunkt }),
+        /** angle at "bei", measured counter-clockwise from the ray towards "a" to the ray towards "b"; drawn as an arc */
+        z.strictObject({ typ: z.literal("winkel"), bei: gitterpunkt, a: gitterpunkt, b: gitterpunkt, name: elementName, schenkel: z.boolean().default(true) }),
+        /** a filled polygon, e.g. a rectangle */
+        z.strictObject({ typ: z.literal("vieleck"), punkte: z.array(gitterpunkt).min(3).max(8), name: elementName }),
+      ]),
+    )
+    .min(1)
+    .max(24),
+  /** what the picture shows, for screen readers (required: the picture carries the task) */
+  beschreibung: text,
+  beschriftung: z.string().optional(),
+});
+
+export const bild = z.discriminatedUnion("art", [bruchmodell, zahlenstrahlBild, rechnungBild, tabelleBild, geometrieBild]);
 
 // ---------------------------------------------------------------------------
 // Aufgaben (konkrete Aufgaben mit festen Zahlen)

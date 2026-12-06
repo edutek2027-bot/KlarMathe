@@ -136,6 +136,16 @@ function alsGanzzahl(w: unknown, feld: string, vorlageId: string, minimum = 1): 
   return n;
 }
 
+/** a grid coordinate from a template ("{a+1}" -> number, also fractions like "7/2") */
+function alsKoordinate(w: unknown, feld: string, vorlageId: string): number {
+  const e = typeof w === "number" ? null : leseEingabe(String(w));
+  const n = typeof w === "number" ? w : e?.ok ? e.wert.alsZahl() : NaN;
+  if (!Number.isFinite(n) || n < 0 || n > 20) {
+    throw new VorlagenFehler(`Vorlage „${vorlageId}“: Koordinate „${feld}“ ergibt „${String(w)}“ – erwartet ist eine Zahl von 0 bis 20.`);
+  }
+  return n;
+}
+
 /** Fills in the template and returns a concrete task. Same seed = same task. */
 export function erzeugeAusVorlage(vorlage: Vorlage, seed: number): KonkreteAufgabe {
   const zufall = new Zufall(seed);
@@ -156,7 +166,17 @@ export function erzeugeAusVorlage(vorlage: Vorlage, seed: number): KonkreteAufga
   const bilder = [...(aufgabe.bilder ?? []), ...(aufgabe.typ === "auswahl" ? aufgabe.optionen.flatMap((o) => (o.bild ? [o.bild] : [])) : [])];
   for (const b of bilder) {
     if (b.art === "zahlenstrahl") b.einteilung = alsGanzzahl(b.einteilung, "einteilung", vorlage.id);
-    else if (b.art !== "rechnung" && b.art !== "tabelle") {
+    else if (b.art === "geometrie") {
+      const k = (v: number | string, feld: string) => alsKoordinate(v, feld, vorlage.id);
+      for (const e of b.elemente) {
+        if (e.typ === "punkt") e.bei = [k(e.bei[0], "bei"), k(e.bei[1], "bei")];
+        if (e.typ === "strecke") { e.von = [k(e.von[0], "von"), k(e.von[1], "von")]; e.bis = [k(e.bis[0], "bis"), k(e.bis[1], "bis")]; }
+        if (e.typ === "strahl") { e.von = [k(e.von[0], "von"), k(e.von[1], "von")]; e.durch = [k(e.durch[0], "durch"), k(e.durch[1], "durch")]; }
+        if (e.typ === "gerade") e.durch = [[k(e.durch[0][0], "durch"), k(e.durch[0][1], "durch")], [k(e.durch[1][0], "durch"), k(e.durch[1][1], "durch")]];
+        if (e.typ === "vieleck") e.punkte = e.punkte.map((q) => [k(q[0], "punkte"), k(q[1], "punkte")] as [number, number]);
+        if (e.typ === "rechterWinkel" || e.typ === "winkel") { e.bei = [k(e.bei[0], "bei"), k(e.bei[1], "bei")]; e.a = [k(e.a[0], "a"), k(e.a[1], "a")]; e.b = [k(e.b[0], "b"), k(e.b[1], "b")]; }
+      }
+    } else if (b.art !== "rechnung" && b.art !== "tabelle") {
       b.teile = alsGanzzahl(b.teile, "teile", vorlage.id);
       b.gefaerbt = alsGanzzahl(b.gefaerbt, "gefaerbt", vorlage.id, 0);
     }

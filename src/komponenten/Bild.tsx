@@ -1,5 +1,6 @@
 import type { Bild as BildDaten } from "../inhalt/schema";
 import { Bruchmodell, modellBeschreibung } from "./Bruchmodell";
+import { Geometrie } from "./Geometrie";
 import { Rechnung, rechnungBeschreibung } from "./Rechnung";
 import { Wertetabelle, tabelleBeschreibung } from "./Wertetabelle";
 import { Zahlenstrahl } from "./Zahlenstrahl";
@@ -8,6 +9,7 @@ import { Zahlenstrahl } from "./Zahlenstrahl";
 export function Bild({ bild, groesse }: { bild: BildDaten; groesse?: "normal" | "klein" }) {
   if (bild.art === "rechnung") return <Rechnung {...bild} />;
   if (bild.art === "tabelle") return <Wertetabelle {...bild} />;
+  if (bild.art === "geometrie") return <Geometrie {...bild} />;
   if (bild.art === "zahlenstrahl") {
     return <Zahlenstrahl von={bild.von} bis={bild.bis} einteilung={Number(bild.einteilung)} punkte={bild.punkte} />;
   }
@@ -29,6 +31,7 @@ export function Bilder({ bilder }: { bilder?: BildDaten[] }) {
 export function bildBeschreibung(bild: BildDaten): string {
   if (bild.art === "rechnung") return rechnungBeschreibung(bild);
   if (bild.art === "tabelle") return tabelleBeschreibung(bild);
+  if (bild.art === "geometrie") return bild.beschreibung;
   if (bild.art === "zahlenstrahl") {
     const punkte = bild.punkte.map((p) => p.beschriftung ?? p.wert).join(", ");
     return `Zahlenstrahl von ${bild.von} bis ${bild.bis} mit ${bild.einteilung} gleichen Abschnitten${punkte ? `, Punkte: ${punkte}` : ""}`;
