@@ -36,6 +36,20 @@ export function zahlenstrahlToleranz(a: Extract<KonkreteAufgabe, { typ: "zahlens
   return breite / Number(a.einteilung) / 4;
 }
 
+/** a decimal as written, e.g. "0,35" -> { ganze: 0, nach: "35" }; null for other numbers */
+function dezimalGeschrieben(text: string): { ganze: number; nach: string } | null {
+  const m = text.trim().replace(".", ",").match(/^(\d*),(\d+)$/);
+  return m ? { ganze: Number(m[1] || "0"), nach: m[2] } : null;
+}
+
+/** both sides are decimals with the same whole part, but different numbers of decimal places */
+function dezimalPaar(a: KonkreteAufgabe) {
+  if (a.typ !== "vergleich") return null;
+  const [l, r] = [dezimalGeschrieben(a.links), dezimalGeschrieben(a.rechts)];
+  if (!l || !r || l.ganze !== r.ganze || l.nach.length === r.nach.length) return null;
+  return { l, r };
+}
+
 type Erkenner = (aufgabe: KonkreteAufgabe, antwort: Antwort, eintrag: FehlerEintrag) => boolean;
 
 const ERKENNER: Record<FehlerEintrag["erkennung"]["art"], Erkenner> = {
@@ -103,6 +117,36 @@ const ERKENNER: Record<FehlerEintrag["erkennung"]["art"], Erkenner> = {
     const werte = antwort.reihenfolge.map((i) => geschrieben(a.zahlen[i]).wert);
     const faktor = a.richtung === "aufsteigend" ? -1 : 1; // opposite direction
     return werte.every((w, i) => i === 0 || w.vergleiche(werte[i - 1]) * faktor >= 0);
+  },
+
+  vergleichNachLaenge(a, antwort) {
+    const p = dezimalPaar(a);
+    if (!p || antwort.typ !== "vergleich" || !antwort.zeichen) return false;
+    // digits after the comma compared like whole numbers: 25 > 3, 50 > 5
+    return antwort.zeichen === zeichenFuer(Number(p.l.nach), Number(p.r.nach));
+  },
+
+  vergleichKuerzerGroesser(a, antwort) {
+    const p = dezimalPaar(a);
+    if (!p || antwort.typ !== "vergleich" || !antwort.zeichen) return false;
+    return antwort.zeichen === (p.l.nach.length < p.r.nach.length ? ">" : "<");
+  },
+
+  reihenfolgeNachNachkomma(a, antwort) {
+    if (a.typ !== "ordnen" || antwort.typ !== "ordnen") return false;
+    const d = antwort.reihenfolge.map((i) => dezimalGeschrieben(a.zahlen[i]));
+    if (d.some((x) => !x) || new Set(d.map((x) => x!.nach.length)).size < 2) return false;
+    const schluessel = d.map((x) => x!.ganze * 1e6 + Number(x!.nach));
+    const faktor = a.richtung === "aufsteigend" ? 1 : -1;
+    return schluessel.every((k, i) => i === 0 || (k - schluessel[i - 1]) * faktor >= 0);
+  },
+
+  stellenwertVerschoben(a, antwort) {
+    if (a.typ !== "zahl" || antwort.typ !== "zahl") return false;
+    const e = leseEingabe(antwort.text);
+    const richtig = geschrieben(a.antwort).wert;
+    if (!e.ok || richtig.zaehler === 0) return false;
+    return [10, 100, 1000].some((f) => e.wert.gleich(richtig.mal(Bruch.ganz(f))) || e.wert.gleich(richtig.durch(Bruch.ganz(f))));
   },
 
   antwortGleich(a, antwort, eintrag) {

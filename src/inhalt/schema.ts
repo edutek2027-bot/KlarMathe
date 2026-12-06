@@ -58,10 +58,10 @@ const zahlText = z.string().trim().min(1, "Hier fehlt eine Zahl, z. B. „3/4“
 
 const bruchmodell = z.strictObject({
   art: z.enum(["kreis", "streifen", "rechteck"]),
-  /** in how many equal parts the model is divided */
-  teile: ganzOderPlatzhalter(1, 24),
+  /** in how many equal parts the model is divided (circles up to 24, rectangles up to 100 = Hundertstel) */
+  teile: ganzOderPlatzhalter(1, 100),
   /** how many parts are coloured */
-  gefaerbt: ganzOderPlatzhalter(0, 24).default(0),
+  gefaerbt: ganzOderPlatzhalter(0, 100).default(0),
   beschriftung: z.string().optional(),
 });
 
@@ -193,7 +193,17 @@ const ganzParameter = z.strictObject({
   max: z.number().int(),
 });
 
-const parameter = z.discriminatedUnion("art", [bruchParameter, ganzParameter]);
+/** decimal number with exactly "stellen" decimal places, e.g. 0,35 (the last digit is never 0) */
+const dezimalParameter = z.strictObject({
+  art: z.literal("dezimal"),
+  stellen: z.number().int().min(1, "Mindestens 1 Nachkommastelle.").max(3, "Höchstens 3 Nachkommastellen."),
+  /** range of the whole-number part (before the comma); default 0 … 0 */
+  ganze: bereich.optional(),
+  /** digits after the comma, read as a whole number, e.g. 10 … 99 for 0,10 … 0,99; default all */
+  nachkomma: bereich.optional(),
+});
+
+const parameter = z.discriminatedUnion("art", [bruchParameter, ganzParameter, dezimalParameter]);
 
 const bedingung = z.strictObject({
   art: z.enum([
@@ -203,6 +213,9 @@ const bedingung = z.strictObject({
     "verschiedenerNenner",
     "gleicherZaehler",
     "verschiedenerZaehler",
+    "aufsteigend", // a < b < c … in the order given
+    "absteigend", // a > b > c … in the order given
+    "gleicheGanze", // same whole-number part (e.g. 0,3 and 0,25)
   ]),
   parameter: z.array(z.string()).min(2),
 });
@@ -230,6 +243,10 @@ export const FEHLER_ERKENNUNG = [
   "reihenfolgeNachNenner", // ordered by denominator only
   "reihenfolgeUmgekehrt", // right order, but the wrong direction
   "antwortGleich", // answer equals a given value (field "wert", may use placeholders of the template)
+  "vergleichNachLaenge", // decimals: "the longer number is bigger" (0,25 > 0,3; 0,50 > 0,5)
+  "vergleichKuerzerGroesser", // decimals: "the shorter number is bigger" (0,3 > 0,35)
+  "reihenfolgeNachNachkomma", // decimals ordered by the digits after the comma as whole numbers
+  "stellenwertVerschoben", // answer is 10, 100 or 1000 times too big or too small
 ] as const;
 
 export const fehlerEintrag = z.strictObject({

@@ -5,7 +5,12 @@
 //   {a.gekuerzt}   reduced, e.g. "3/4"
 //   {a.dezimal}    as decimal with comma, e.g. "0,75"
 //   {a.gemischt}   as mixed number, e.g. "1 1/2"
+//   {a.runden1}    rounded to 1 decimal place (runden0 … runden3), e.g. "0,4"
+//   {a.abschneiden1} cut off after 1 place (abschneiden0 … abschneiden3) – for typical mistakes
 //   {k}            a whole-number parameter
+//   {dez: a*10}    a calculation, written as decimal number ("3,5" instead of "7/2")
+// Decimal parameters ("dezimal"): {a} is the decimal with all its places, e.g. "0,35";
+//   {a.z}/{a.n} give the Zehnerbruch, e.g. 35 and 100.
 //   {a.n*k}        small calculations with + - * / and brackets, e.g. {a+b}, {(a.z+1)*2}
 //                  (the result is written reduced, e.g. {a*2} -> "3/2")
 
@@ -13,13 +18,17 @@ import { Bruch } from "../mathe/bruch";
 import { bruchAlsDezimal, formatiereGemischt } from "../mathe/format";
 
 /** generated values: fractions keep the numbers as generated (not reduced) */
-export type Parameterwert = { art: "bruch"; z: number; n: number } | { art: "ganz"; wert: number };
+export type Parameterwert =
+  | { art: "bruch"; z: number; n: number }
+  | { art: "ganz"; wert: number }
+  /** decimal z/n with n = 10^stellen, e.g. 0,35 = 35/100 */
+  | { art: "dezimal"; z: number; n: number; stellen: number };
 export type Kontext = Record<string, Parameterwert>;
 
 export class PlatzhalterFehler extends Error {}
 
 function wertAlsBruch(p: Parameterwert): Bruch {
-  return p.art === "bruch" ? Bruch.von(p.z, p.n) : Bruch.ganz(p.wert);
+  return p.art === "ganz" ? Bruch.ganz(p.wert) : Bruch.von(p.z, p.n);
 }
 
 function holeParameter(name: string, kontext: Kontext): Parameterwert {
@@ -62,7 +71,7 @@ function rechne(ausdruck: string, kontext: Kontext): Bruch {
       const [name, teil] = t.wert.split(".");
       const p = holeParameter(name, kontext);
       if (!teil) return wertAlsBruch(p);
-      if (p.art !== "bruch") throw new PlatzhalterFehler(`„${name}“ ist eine ganze Zahl und hat kein „.${teil}“.`);
+      if (p.art === "ganz") throw new PlatzhalterFehler(`„${name}“ ist eine ganze Zahl und hat kein „.${teil}“.`);
       return Bruch.ganz(teil === "z" ? p.z : p.n);
     }
     if (t.wert === "-") return Bruch.ganz(0).minus(faktor());
@@ -97,8 +106,38 @@ function rechne(ausdruck: string, kontext: Kontext): Bruch {
 
 // --- public API --------------------------------------------------------------
 
+/** non-negative value z/n with exactly "stellen" decimal places, e.g. (35, 100, 2) -> "0,35", (1, 1, 1) -> "1,0" */
+export function mitStellen(z: number, n: number, stellen: number): string {
+  const faktor = 10 ** stellen;
+  // z/n * 10^stellen must be a whole number here (rounded/cut values, decimals)
+  const ganzzahl = Math.round((z * faktor) / n);
+  const text = String(ganzzahl).padStart(stellen + 1, "0");
+  return stellen === 0 ? text : `${text.slice(0, -stellen)},${text.slice(-stellen)}`;
+}
+
+/** rounds (half up, as in school) or cuts off after "stellen" places */
+function aufStellen(b: Bruch, stellen: number, art: "runden" | "abschneiden"): string {
+  if (b.zaehler < 0) throw new PlatzhalterFehler("Runden ist nur für positive Zahlen vorgesehen.");
+  const faktor = 10 ** stellen;
+  const ganz = art === "runden"
+    ? Math.floor((2 * b.zaehler * faktor + b.nenner) / (2 * b.nenner))
+    : Math.floor((b.zaehler * faktor) / b.nenner);
+  return mitStellen(ganz, faktor, stellen);
+}
+
 /** Value of one placeholder (without braces) as text. */
 export function platzhalterText(inhalt: string, kontext: Kontext): string {
+  const dez = inhalt.trim().match(/^dez:\s*(.+)$/);
+  if (dez) {
+    const d = bruchAlsDezimal(rechne(dez[1], kontext));
+    if (d === null) throw new PlatzhalterFehler(`„{${inhalt}}“ hat keine endliche Dezimaldarstellung.`);
+    return d;
+  }
+  const rund = inhalt.trim().match(/^([a-z])\.(runden|abschneiden)([0-3])$/);
+  if (rund) {
+    const p = holeParameter(rund[1], kontext);
+    return aufStellen(wertAlsBruch(p), Number(rund[3]), rund[2] as "runden" | "abschneiden");
+  }
   const einfach = inhalt.trim().match(/^([a-z])(?:\.(z|n|gekuerzt|dezimal|gemischt))?$/);
   if (einfach) {
     const p = holeParameter(einfach[1], kontext);
@@ -107,6 +146,7 @@ export function platzhalterText(inhalt: string, kontext: Kontext): string {
       if (teil) throw new PlatzhalterFehler(`„${einfach[1]}“ ist eine ganze Zahl und hat kein „.${teil}“.`);
       return String(p.wert);
     }
+    if (p.art === "dezimal" && (teil === undefined || teil === "dezimal")) return mitStellen(p.z, p.n, p.stellen);
     switch (teil) {
       case undefined:
         return p.n === 1 ? String(p.z) : `${p.z}/${p.n}`;

@@ -1,5 +1,6 @@
 import type { KeyboardEvent } from "react";
 import { bruchVorlesen } from "./BruchAnzeige";
+import { Text } from "./Text";
 
 // Fraction models: circle (Kreis), strip (Bruchstreifen), rectangle (Rechteck).
 // Static: shows `gefaerbt` coloured parts. Interactive: every part can be
@@ -100,7 +101,7 @@ export function Bruchmodell({ art, teile, gefaerbt = 0, markiert, onUmschalten, 
       >
         {inhalt}
       </svg>
-      {beschriftung && <figcaption>{beschriftung}</figcaption>}
+      {beschriftung && <figcaption><Text>{beschriftung}</Text></figcaption>}
     </figure>
   );
 }

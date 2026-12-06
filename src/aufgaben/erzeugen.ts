@@ -20,6 +20,18 @@ export type KonkreteAufgabe = Aufgabe & {
 const MAX_VERSUCHE = 2000;
 
 type BruchParameter = Extract<Vorlage["parameter"][string], { art: "bruch" }>;
+type DezimalParameter = Extract<Vorlage["parameter"][string], { art: "dezimal" }>;
+
+function erzeugeDezimal(p: DezimalParameter, zufall: Zufall): Parameterwert | null {
+  const n = 10 ** p.stellen;
+  const g = zufall.ganz(p.ganze?.min ?? 0, p.ganze?.max ?? 0);
+  const min = Math.max(1, p.nachkomma?.min ?? 1);
+  const max = Math.min(n - 1, p.nachkomma?.max ?? n - 1);
+  if (min > max) return null;
+  const r = zufall.ganz(min, max);
+  if (r % 10 === 0) return null; // the last digit must not be 0 (0,30 would have only 1 real place)
+  return { art: "dezimal", z: g * n + r, n, stellen: p.stellen };
+}
 
 function erzeugeBruch(p: BruchParameter, zufall: Zufall): Parameterwert | null {
   const n = Array.isArray(p.nenner) ? zufall.waehle(p.nenner) : zufall.ganz(p.nenner.min, p.nenner.max);
@@ -41,7 +53,7 @@ function paare<T>(liste: T[]): [T, T][] {
 }
 
 function wert(p: Parameterwert): [number, number] {
-  return p.art === "bruch" ? [p.z, p.n] : [p.wert, 1];
+  return p.art === "ganz" ? [p.wert, 1] : [p.z, p.n];
 }
 
 function bedingungErfuellt(b: Vorlage["bedingungen"][number], kontext: Kontext, vorlageId: string): boolean {
@@ -70,6 +82,19 @@ function bedingungErfuellt(b: Vorlage["bedingungen"][number], kontext: Kontext, 
       return paare(brueche()).every(([x, y]) => x.z === y.z);
     case "verschiedenerZaehler":
       return paare(brueche()).every(([x, y]) => x.z !== y.z);
+    case "aufsteigend":
+    case "absteigend": {
+      const f = b.art === "aufsteigend" ? 1 : -1;
+      return werte.every((p, i) => {
+        if (i === 0) return true;
+        const [[z1, n1], [z2, n2]] = [wert(werte[i - 1]), wert(p)];
+        return (z2 * n1 - z1 * n2) * f > 0;
+      });
+    }
+    case "gleicheGanze": {
+      const ganze = werte.map((p) => Math.floor(wert(p)[0] / wert(p)[1]));
+      return ganze.every((g) => g === ganze[0]);
+    }
   }
 }
 
@@ -79,7 +104,12 @@ export function erzeugeParameter(vorlage: Vorlage, zufall: Zufall): Kontext {
     const kontext: Kontext = {};
     let ok = true;
     for (const [name, p] of Object.entries(vorlage.parameter)) {
-      const w = p.art === "ganz" ? ({ art: "ganz", wert: zufall.ganz(p.min, p.max) } as const) : erzeugeBruch(p, zufall);
+      const w =
+        p.art === "ganz"
+          ? ({ art: "ganz", wert: zufall.ganz(p.min, p.max) } as const)
+          : p.art === "dezimal"
+            ? erzeugeDezimal(p, zufall)
+            : erzeugeBruch(p, zufall);
       if (!w) {
         ok = false;
         break;

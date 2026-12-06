@@ -374,7 +374,7 @@ a.knopf { display: inline-flex; align-items: center; justify-content: center; te
 .vorschau-abschnitt > summary h2 { display: inline; }
 .vorschau-aufgabe { margin: 1rem 0 1.6rem; }
 .vorschau-aufgabe .karte { margin: 0.4rem 0; }
-.vorschau-info { display: flex; flex-wrap: wrap; align-items: center; gap: 0.2rem 0.8rem; font-size: 0.85rem; color: var(--farbe-gedaempft); }
+.vorschau-info { font-size: 0.85rem; color: var(--farbe-gedaempft); }
 .vorschau-loesung { font-size: 0.95rem; background: #f6f3ea; border-radius: 10px; padding: 0.5rem 0.8rem; }
 .vorschau-loesung summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-weight: 600; }
 .status-marke { display: inline-block; padding: 0.1rem 0.6rem; border-radius: 999px; background: var(--farbe-akzent-hell); color: #8a4510; font-weight: 700; font-size: 0.9rem; }

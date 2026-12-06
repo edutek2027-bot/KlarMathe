@@ -1,6 +1,7 @@
 import { useRef, type KeyboardEvent, type PointerEvent } from "react";
 import { leseEingabe } from "../mathe/eingabe";
 import { BruchAnzeige } from "./BruchAnzeige";
+import { Text } from "./Text";
 
 // Number line (Zahlenstrahl) with equal scale steps. Static: shows points.
 // Interactive: tap/click to set a point; it snaps to the nearest scale mark.
@@ -100,7 +101,7 @@ export function Zahlenstrahl({ von, bis, einteilung, punkte = [], auswahl = null
         <div className="zs-punkte" aria-hidden="true">
           {punkte.map((p, i) => (
             <span key={i} className="zs-punkt" style={{ left: `${prozent(wert(p.wert))}%` }}>
-              {p.beschriftung ?? <BruchAnzeige text={p.wert} />}
+              {p.beschriftung ? <Text>{p.beschriftung}</Text> : <BruchAnzeige text={p.wert} />}
               <span className="zs-punkt-marke" />
             </span>
           ))}

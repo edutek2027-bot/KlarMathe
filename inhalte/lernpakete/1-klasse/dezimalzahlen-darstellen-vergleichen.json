@@ -1,0 +1,1537 @@
+{
+  "$schema": "../../../schema/lernpaket.schema.json",
+  "status": "zu prüfen (Lehrkraft)",
+  "id": "dezimalzahlen-darstellen-vergleichen",
+  "titel": "Dezimalzahlen darstellen und vergleichen",
+  "version": 1,
+  "kurzbeschreibung": "Du lernst, was Zehntel, Hundertstel und Tausendstel sind, wie man Dezimalzahlen liest, schreibt und auf dem Zahlenstrahl findet, wie man sie vergleicht, ordnet und rundet.",
+  "lehrplanBezug": {
+    "klasse": 1,
+    "kompetenzbereich": "Zahlen und Maße",
+    "kompetenzen": [
+      "MS1-ZM-05"
+    ],
+    "handlungsbereiche": [
+      "Darstellen und Interpretieren",
+      "Operieren",
+      "Vermuten und Begründen",
+      "Modellieren und Problemlösen"
+    ]
+  },
+  "vorwissenCheck": {
+    "einleitung": "Bevor wir starten: Löse diese kurzen Aufgaben. So sehen wir, ob du alles mitbringst, was du für Dezimalzahlen brauchst.",
+    "aufgaben": [
+      {
+        "id": "vw-zehntel-faerben",
+        "typ": "markieren",
+        "frage": "Färbe [[3/10]] des Streifens.",
+        "ziel": "3/10",
+        "modell": "streifen",
+        "teile": 10,
+        "kompetenz": "MS1-ZM-04",
+        "hilfen": [
+          "Der Nenner 10 bedeutet: Das Ganze ist in 10 gleich große Teile geteilt.",
+          "Der Zähler sagt, wie viele Teile du färbst."
+        ],
+        "loesungsweg": "[[3/10]]: 3 von 10 Teilen färben."
+      },
+      {
+        "id": "vw-zehntel-ablesen",
+        "typ": "zahl",
+        "frage": "Welcher **Bruchteil** des Rechtecks ist gefärbt?",
+        "bilder": [
+          {
+            "art": "rechteck",
+            "teile": 10,
+            "gefaerbt": 7
+          }
+        ],
+        "antwort": "7/10",
+        "format": "bruch",
+        "kompetenz": "MS1-ZM-04",
+        "hilfen": [
+          "Zähle alle gleich großen Teile. Das ist der Nenner.",
+          "Zähle die gefärbten Teile. Das ist der Zähler."
+        ],
+        "loesungsweg": "7 von 10 Teilen sind gefärbt: [[7/10]]."
+      },
+      {
+        "id": "vw-stellenwert",
+        "typ": "zahl",
+        "frage": "Welche Ziffer steht in der Zahl **4 725** an der **Hunderterstelle**?",
+        "antwort": "7",
+        "kompetenz": "MS1-ZM-01",
+        "hilfen": [
+          "Von rechts nach links: Einer, Zehner, Hunderter, Tausender.",
+          "Die Hunderter sind die dritte Stelle von rechts."
+        ],
+        "loesungsweg": "4 725 = 4 Tausender, 7 Hunderter, 2 Zehner, 5 Einer. An der Hunderterstelle steht 7."
+      },
+      {
+        "id": "vw-vergleich",
+        "typ": "vergleich",
+        "frage": "Setze das richtige Zeichen ein: <, = oder >.",
+        "links": "3/10",
+        "rechts": "7/10",
+        "kompetenz": "MS1-ZM-04",
+        "hilfen": [
+          "Beide Brüche haben den Nenner 10. Die Teile sind gleich groß.",
+          "Dann gewinnt der Bruch mit mehr Teilen."
+        ],
+        "loesungsweg": "Gleicher Nenner: 3 Zehntel sind weniger als 7 Zehntel, also [[3/10]] < [[7/10]]."
+      },
+      {
+        "id": "vw-mal-zehn",
+        "typ": "zahl",
+        "frage": "Rechne: 47 · 10 =",
+        "antwort": "470",
+        "kompetenz": "MS1-ZM-02",
+        "hilfen": [
+          "Beim Multiplizieren mit 10 wird jede Ziffer um eine Stelle größer.",
+          "Aus Einern werden Zehner, aus Zehnern werden Hunderter."
+        ],
+        "loesungsweg": "47 · 10 = 470. Man hängt eine Null an."
+      }
+    ],
+    "bestehensgrenze": 0.6,
+    "beiNichtBestehen": {
+      "text": "Einige Grundlagen sitzen noch nicht ganz. Wiederhole zuerst die **Brüche** (besonders Zehntel) und die **Stellenwerte** bei natürlichen Zahlen. Du kannst aber auch gleich weitermachen – nimm dir dann bei den Tipps ruhig mehr Zeit.",
+      "empfehlung": [
+        "MS1-ZM-04",
+        "MS1-ZM-01"
+      ]
+    }
+  },
+  "erklaerung": {
+    "einleitung": "Dezimalzahlen sind Zahlen mit einem **Komma**, zum Beispiel 0,5 oder 2,75. Sie begegnen dir überall: bei Preisen, Längen und Zeiten. Hinter dem Komma stehen Zehntel, Hundertstel und Tausendstel.",
+    "abschnitte": [
+      {
+        "titel": "Zehntel",
+        "text": "Teilt man ein Ganzes in **10 gleich große Teile**, ist jeder Teil ein **Zehntel**: [[1/10]] = 0,1.\nDie Zehntel stehen an der **ersten Stelle nach dem Komma**.\nIm Bild sind 3 von 10 Teilen gefärbt: [[3/10]] = 0,3 (sprich: „null Komma drei“).",
+        "bilder": [
+          {
+            "art": "streifen",
+            "teile": 10,
+            "gefaerbt": 3,
+            "beschriftung": "[[3/10]] = 0,3"
+          }
+        ],
+        "alltag": "Ein Euro hat 100 Cent. 10 Cent sind ein Zehntel Euro: 0,10 € = 0,1 €."
+      },
+      {
+        "titel": "Hundertstel",
+        "text": "Teilt man ein Ganzes in **100 gleich große Teile**, ist jeder Teil ein **Hundertstel**: [[1/100]] = 0,01.\nDie Hundertstel stehen an der **zweiten Stelle nach dem Komma**.\nIm Bild sind 35 von 100 Kästchen gefärbt: [[35/100]] = 0,35. Das sind 3 ganze Reihen (3 Zehntel) und 5 einzelne Kästchen (5 Hundertstel).",
+        "bilder": [
+          {
+            "art": "rechteck",
+            "teile": 100,
+            "gefaerbt": 35,
+            "beschriftung": "[[35/100]] = 0,35"
+          }
+        ],
+        "alltag": "1 Cent ist ein Hundertstel Euro: 1 Cent = 0,01 €. Eine Breze um 85 Cent kostet 0,85 €."
+      },
+      {
+        "titel": "Tausendstel",
+        "text": "Teilt man ein Ganzes in **1000 gleich große Teile**, ist jeder Teil ein **Tausendstel**: [[1/1000]] = 0,001.\nDie Tausendstel stehen an der **dritten Stelle nach dem Komma**.",
+        "alltag": "Ein Meter hat 1000 Millimeter. 1 mm ist ein Tausendstel Meter: 1 mm = 0,001 m."
+      },
+      {
+        "titel": "Die Stellenwerttafel",
+        "text": "In der Stellenwerttafel siehst du, welche Ziffer was bedeutet. Nach den Einern (E) kommt das Komma, dann Zehntel (z), Hundertstel (h) und Tausendstel (t).\n**3,205** bedeutet:\nE = 3 · z = 2 · h = 0 · t = 5\nalso 3 Einer, 2 Zehntel, 0 Hundertstel und 5 Tausendstel.\nJede Stelle ist **10-mal so viel** wert wie die Stelle rechts daneben."
+      },
+      {
+        "titel": "Zehnerbrüche und Dezimalzahlen",
+        "text": "Brüche mit dem Nenner 10, 100 oder 1000 heißen **Zehnerbrüche**. Man kann sie direkt als Dezimalzahl schreiben:\n[[7/10]] = 0,7 · [[23/100]] = 0,23 · [[451/1000]] = 0,451\n**Achtung:** [[7/100]] sind 7 Hundertstel und 0 Zehntel. Deshalb schreibt man 0,07 – die **Null ist ein Platzhalter** für die Zehntel.\nGelesen wird Ziffer für Ziffer: 0,07 heißt „null Komma null sieben“."
+      },
+      {
+        "titel": "Nullen am Ende",
+        "text": "5 Zehntel sind genauso viel wie 50 Hundertstel. Darum gilt:\n0,5 = 0,50 = 0,500\nNullen **am Ende nach dem Komma** ändern den Wert nicht. Du darfst sie anhängen oder weglassen.\n**Aber:** Eine Null **zwischen** Komma und Ziffer ist wichtig: 0,5 ist nicht dasselbe wie 0,05.",
+        "bilder": [
+          {
+            "art": "streifen",
+            "teile": 10,
+            "gefaerbt": 5,
+            "beschriftung": "0,5"
+          },
+          {
+            "art": "rechteck",
+            "teile": 100,
+            "gefaerbt": 50,
+            "beschriftung": "0,50"
+          }
+        ],
+        "alltag": "Auf Preisschildern steht oft 1,50 €. Das ist dasselbe wie 1,5 €."
+      },
+      {
+        "titel": "Dezimalzahlen auf dem Zahlenstrahl",
+        "text": "Teilt man die Strecke von 0 bis 1 in 10 gleiche Abschnitte, ist jeder Abschnitt 0,1 lang.\nVergrößert man das Stück von 0,3 bis 0,4 und teilt es wieder in 10 Abschnitte, ist jeder Abschnitt 0,01 lang. So findest du 0,35 genau in der Mitte.",
+        "bilder": [
+          {
+            "art": "zahlenstrahl",
+            "von": "0",
+            "bis": "1",
+            "einteilung": 10,
+            "punkte": [
+              {
+                "wert": "0,3",
+                "beschriftung": "0,3"
+              },
+              {
+                "wert": "0,7",
+                "beschriftung": "0,7"
+              }
+            ]
+          },
+          {
+            "art": "zahlenstrahl",
+            "von": "0,3",
+            "bis": "0,4",
+            "einteilung": 10,
+            "punkte": [
+              {
+                "wert": "0,35",
+                "beschriftung": "0,35"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titel": "Dezimalzahlen vergleichen",
+        "text": "Vergleiche **Stelle für Stelle von links**: zuerst die Einer, dann die Zehntel, dann die Hundertstel. Die erste Stelle, an der sich die Zahlen unterscheiden, entscheidet.\nBeispiel: 0,4 und 0,35. Die Einer sind gleich (0). Bei den Zehnteln steht 4 und 3. Also ist **0,4 > 0,35**.\n**Achtung:** Mehr Ziffern heißt **nicht** größer! Hänge Nullen an, dann siehst du es leichter: 0,40 > 0,35."
+      },
+      {
+        "titel": "Runden",
+        "text": "Beim Runden schaust du auf die Ziffer **rechts neben** der Stelle, auf die du rundest:\n0, 1, 2, 3, 4 → **abrunden** (die Stelle bleibt gleich)\n5, 6, 7, 8, 9 → **aufrunden** (die Stelle wird um 1 größer)\nAuf Zehntel gerundet: 2,43 ≈ 2,4 und 2,46 ≈ 2,5.\nAuf Ganze gerundet: 7,5 ≈ 8 und 7,49 ≈ 7.\nDas Zeichen ≈ bedeutet „ungefähr gleich“.",
+        "alltag": "Bei Laufzeiten im Sport wird oft auf Zehntelsekunden gerundet: 9,46 s ≈ 9,5 s."
+      }
+    ]
+  },
+  "musterbeispiele": [
+    {
+      "titel": "Eine Dezimalzahl am Hunderterquadrat ablesen",
+      "aufgabe": "Welche Dezimalzahl gibt den gefärbten Teil an?",
+      "bilder": [
+        {
+          "art": "rechteck",
+          "teile": 100,
+          "gefaerbt": 37
+        }
+      ],
+      "schritte": [
+        {
+          "schritt": "Volle Reihen zählen: 3 Reihen sind ganz gefärbt.",
+          "begruendung": "Eine Reihe sind 10 von 100 Kästchen, also ein Zehntel."
+        },
+        {
+          "schritt": "Einzelne Kästchen zählen: 7 Kästchen sind zusätzlich gefärbt.",
+          "begruendung": "Ein Kästchen ist ein Hundertstel."
+        },
+        {
+          "schritt": "3 Zehntel und 7 Hundertstel = [[37/100]]",
+          "begruendung": "Insgesamt sind 37 von 100 Kästchen gefärbt."
+        },
+        {
+          "schritt": "Als Dezimalzahl: 0,37",
+          "begruendung": "Zehntel an der ersten, Hundertstel an der zweiten Stelle nach dem Komma."
+        }
+      ],
+      "ergebnis": "0,37 des Quadrats sind gefärbt."
+    },
+    {
+      "titel": "Zwei Dezimalzahlen vergleichen",
+      "aufgabe": "Welche Zahl ist größer: 0,4 oder 0,35?",
+      "schritte": [
+        {
+          "schritt": "Null anhängen: 0,4 = 0,40",
+          "begruendung": "Nullen am Ende ändern den Wert nicht. Jetzt haben beide Zahlen zwei Stellen nach dem Komma."
+        },
+        {
+          "schritt": "Einer vergleichen: 0 und 0 sind gleich.",
+          "begruendung": "Man vergleicht Stelle für Stelle von links."
+        },
+        {
+          "schritt": "Zehntel vergleichen: 4 > 3",
+          "begruendung": "Die erste Stelle, an der sich die Zahlen unterscheiden, entscheidet."
+        }
+      ],
+      "ergebnis": "0,4 > 0,35 – obwohl 0,35 mehr Ziffern hat."
+    },
+    {
+      "titel": "Runden",
+      "aufgabe": "Runde 3,47 auf Zehntel und auf Ganze.",
+      "schritte": [
+        {
+          "schritt": "Auf Zehntel: Die Ziffer rechts daneben ist die Hundertstelstelle, also 7.",
+          "begruendung": "Beim Runden schaut man auf die nächste Stelle."
+        },
+        {
+          "schritt": "7 ist 5 oder größer → aufrunden: 3,47 ≈ 3,5",
+          "begruendung": "Die Zehntelstelle wird um 1 größer, die Hundertstel fallen weg."
+        },
+        {
+          "schritt": "Auf Ganze: Die Ziffer rechts neben den Einern ist die Zehntelstelle, also 4.",
+          "begruendung": "Jetzt ist die Zehntelstelle entscheidend."
+        },
+        {
+          "schritt": "4 ist kleiner als 5 → abrunden: 3,47 ≈ 3",
+          "begruendung": "Die Einer bleiben gleich, alles nach dem Komma fällt weg."
+        }
+      ],
+      "ergebnis": "3,47 ≈ 3,5 (auf Zehntel) und 3,47 ≈ 3 (auf Ganze)."
+    }
+  ],
+  "ueben": {
+    "grundlagen": [
+      {
+        "id": "g-zehntelstelle",
+        "typ": "auswahl",
+        "frage": "Wie heißt die **erste** Stelle nach dem Komma?",
+        "optionen": [
+          {
+            "id": "zehntel",
+            "text": "Zehntel"
+          },
+          {
+            "id": "zehner",
+            "text": "Zehner"
+          },
+          {
+            "id": "hundertstel",
+            "text": "Hundertstel"
+          }
+        ],
+        "richtig": [
+          "zehntel"
+        ],
+        "kompetenz": "MS1-ZM-05",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Denk an [[1/10]] = 0,1.",
+          "Nach dem Komma werden die Teile immer kleiner: zuerst die größten Teile."
+        ],
+        "loesungsweg": "Die erste Stelle nach dem Komma sind die Zehntel, dann folgen Hundertstel und Tausendstel."
+      },
+      {
+        "vorlage": "zehntel-ablesen",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "markieren-zehntel",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "hundertstel-ablesen",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "zahlenstrahl-zehntel",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "zehnerbruch-zu-dezimal",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "vergleich-gleich-lang",
+        "anzahl": 2
+      }
+    ],
+    "standard": [
+      {
+        "vorlage": "dezimal-zu-zehnerbruch",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "stellenwert-ziffer",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "zahlenstrahl-hundertstel",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "vergleich-laenger-kleiner",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "vergleich-kuerzer-kleiner",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "vergleich-endnull",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "ordnen-dezimal",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "runden-zehntel",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "runden-ganze",
+        "anzahl": 1
+      }
+    ],
+    "standardAHS": [
+      {
+        "vorlage": "ordnen-tausendstel",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "runden-hundertstel",
+        "anzahl": 2
+      },
+      {
+        "id": "a-zwischen",
+        "typ": "auswahl",
+        "frage": "Welche Zahlen liegen **zwischen** 0,3 und 0,4? Es können mehrere richtig sein.",
+        "mehrfach": true,
+        "optionen": [
+          {
+            "id": "a",
+            "text": "0,35"
+          },
+          {
+            "id": "b",
+            "text": "0,301"
+          },
+          {
+            "id": "c",
+            "text": "0,04"
+          },
+          {
+            "id": "d",
+            "text": "0,41"
+          }
+        ],
+        "richtig": [
+          "a",
+          "b"
+        ],
+        "kompetenz": "MS1-ZM-05",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Schreib 0,3 und 0,4 mit zwei Stellen: 0,30 und 0,40.",
+          "Welche Zahlen sind größer als 0,30 und kleiner als 0,40?"
+        ],
+        "loesungsweg": "0,30 < 0,35 < 0,40 und 0,300 < 0,301 < 0,400. 0,04 ist kleiner als 0,3 und 0,41 ist größer als 0,4."
+      },
+      {
+        "id": "a-hundertstel-mehr",
+        "typ": "zahl",
+        "frage": "Welche Zahl ist um **ein Hundertstel** größer als **2,39**?",
+        "antwort": "2,4",
+        "format": "dezimal",
+        "kompetenz": "MS1-ZM-05",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "stellenwert"
+        ],
+        "hilfen": [
+          "Ein Hundertstel ist 0,01.",
+          "Zähle an der Hundertstelstelle eins weiter. Was passiert nach der 9?"
+        ],
+        "loesungsweg": "2,39 + 0,01 = 2,40 = 2,4. Nach 9 Hundertsteln kommt ein ganzes Zehntel."
+      },
+      {
+        "id": "a-groesste",
+        "typ": "auswahl",
+        "frage": "Welche Zahl ist die **größte**?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "0,909"
+          },
+          {
+            "id": "b",
+            "text": "0,99"
+          },
+          {
+            "id": "c",
+            "text": "0,099"
+          },
+          {
+            "id": "d",
+            "text": "0,9"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS1-ZM-05",
+        "handlungsbereich": "Operieren",
+        "hilfen": [
+          "Gib allen Zahlen gleich viele Stellen nach dem Komma.",
+          "Vergleiche dann Stelle für Stelle von links."
+        ],
+        "loesungsweg": "Mit drei Stellen: 0,909 – 0,990 – 0,099 – 0,900. Die größte ist 0,99."
+      },
+      {
+        "id": "a-runden-begruenden",
+        "typ": "auswahl",
+        "frage": "Lukas sagt: „5,96 auf Zehntel gerundet ist 5,10.“ Was stimmt?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Lukas hat recht."
+          },
+          {
+            "id": "b",
+            "text": "Richtig ist 6,0."
+          },
+          {
+            "id": "c",
+            "text": "Richtig ist 5,9."
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS1-ZM-05",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Die Hundertstelstelle ist 6, also wird aufgerundet.",
+          "Was kommt nach 9 Zehnteln, wenn man eins dazuzählt?"
+        ],
+        "loesungsweg": "5,96: Die Hundertstel (6) zeigen: aufrunden. 9 Zehntel + 1 Zehntel = 10 Zehntel = 1 Ganzes. Also 5,96 ≈ 6,0."
+      }
+    ]
+  },
+  "vorlagen": [
+    {
+      "id": "zehntel-ablesen",
+      "beschreibung": "Zehntel an einem Streifen mit 10 Teilen ablesen.",
+      "parameter": {
+        "g": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        }
+      },
+      "aufgabe": {
+        "id": "zehntel-ablesen-aufgabe",
+        "typ": "zahl",
+        "frage": "Der Streifen ist in 10 gleich große Teile geteilt. Welche **Dezimalzahl** gibt den gefärbten Teil an?",
+        "bilder": [
+          {
+            "art": "streifen",
+            "teile": 10,
+            "gefaerbt": "{g}"
+          }
+        ],
+        "antwort": "0,{g}",
+        "format": "dezimal",
+        "kompetenz": "MS1-ZM-05",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "fehler": [
+          "stellenwert",
+          "bruchstrich-komma"
+        ],
+        "hilfen": [
+          "Ein Teil ist ein Zehntel: [[1/10]] = 0,1.",
+          "Zähle die gefärbten Teile. So viele Zehntel sind gefärbt."
+        ],
+        "loesungsweg": "{g} von 10 Teilen sind gefärbt: [[{g}/10]] = 0,{g}."
+      }
+    },
+    {
+      "id": "hundertstel-ablesen",
+      "beschreibung": "Hundertstel am Hunderterquadrat ablesen.",
+      "parameter": {
+        "a": {
+          "art": "dezimal",
+          "stellen": 2,
+          "nachkomma": {
+            "min": 11,
+            "max": 99
+          }
+        }
+      },
+      "aufgabe": {
+        "id": "hundertstel-ablesen-aufgabe",
+        "typ": "zahl",
+        "frage": "Das Quadrat hat 100 gleich große Kästchen. Welche **Dezimalzahl** gibt den gefärbten Teil an?",
+        "bilder": [
+          {
+            "art": "rechteck",
+            "teile": 100,
+            "gefaerbt": "{a.z}"
+          }
+        ],
+        "antwort": "{a}",
+        "format": "dezimal",
+        "kompetenz": "MS1-ZM-05",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "fehler": [
+          "stellenwert",
+          "bruchstrich-komma"
+        ],
+        "hilfen": [
+          "Ein Kästchen ist ein Hundertstel: [[1/100]] = 0,01. Eine ganze Reihe ist ein Zehntel.",
+          "Zähle zuerst die vollen Reihen (Zehntel), dann die einzelnen Kästchen (Hundertstel)."
+        ],
+        "loesungsweg": "Es sind {a.z} von 100 Kästchen gefärbt: [[{a.z}/100]] = {a}."
+      }
+    },
+    {
+      "id": "markieren-zehntel",
+      "beschreibung": "Eine Dezimalzahl (Zehntel) im Streifen färben.",
+      "parameter": {
+        "g": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        }
+      },
+      "aufgabe": {
+        "id": "markieren-zehntel-aufgabe",
+        "typ": "markieren",
+        "frage": "Färbe **0,{g}** des Streifens.",
+        "ziel": "0,{g}",
+        "modell": "streifen",
+        "teile": 10,
+        "kompetenz": "MS1-ZM-05",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Der Streifen hat 10 gleich große Teile. Jeder Teil ist 0,1.",
+          "Wie viele Zehntel sind 0,{g}?"
+        ],
+        "loesungsweg": "0,{g} sind {g} Zehntel. Du färbst {g} von 10 Teilen."
+      }
+    },
+    {
+      "id": "zehnerbruch-zu-dezimal",
+      "beschreibung": "Einen Zehnerbruch (Nenner 100) als Dezimalzahl schreiben, auch 0,0x.",
+      "parameter": {
+        "a": {
+          "art": "dezimal",
+          "stellen": 2
+        }
+      },
+      "aufgabe": {
+        "id": "zehnerbruch-zu-dezimal-aufgabe",
+        "typ": "zahl",
+        "frage": "Schreib [[{a.z}/100]] als **Dezimalzahl**.",
+        "antwort": "{a}",
+        "format": "dezimal",
+        "kompetenz": "MS1-ZM-05",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "fehler": [
+          "bruchstrich-komma",
+          "stellenwert"
+        ],
+        "hilfen": [
+          "Der Nenner 100 bedeutet: Hundertstel. Die Hundertstel stehen an der **zweiten** Stelle nach dem Komma.",
+          "Trag die Zahl in die Stellenwerttafel ein: E | z | h. Leere Stellen füllst du mit 0."
+        ],
+        "loesungsweg": "[[{a.z}/100]] sind {a.z} Hundertstel = {a}."
+      }
+    },
+    {
+      "id": "dezimal-zu-zehnerbruch",
+      "beschreibung": "Eine Dezimalzahl als Zehnerbruch mit vorgegebenem Nenner schreiben.",
+      "parameter": {
+        "a": {
+          "art": "dezimal",
+          "stellen": 2
+        }
+      },
+      "aufgabe": {
+        "id": "dezimal-zu-zehnerbruch-aufgabe",
+        "typ": "zahl",
+        "frage": "Schreib {a} als Bruch mit dem Nenner **100**.",
+        "antwort": "{a.z}/100",
+        "format": "bruch",
+        "nenner": 100,
+        "kompetenz": "MS1-ZM-05",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "fehler": [
+          "stellenwert"
+        ],
+        "hilfen": [
+          "Zwei Stellen nach dem Komma bedeuten Hundertstel.",
+          "Lies die Zahl als Hundertstel: Wie viele Hundertstel sind es?"
+        ],
+        "loesungsweg": "{a} sind {a.z} Hundertstel, also [[{a.z}/100]]."
+      }
+    },
+    {
+      "id": "stellenwert-ziffer",
+      "beschreibung": "Die Ziffer an der Hundertstelstelle finden (alle Ziffern verschieden).",
+      "parameter": {
+        "e": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        },
+        "z": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        },
+        "h": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        },
+        "t": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        }
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "e",
+            "z",
+            "h",
+            "t"
+          ]
+        }
+      ],
+      "aufgabe": {
+        "id": "stellenwert-ziffer-aufgabe",
+        "typ": "zahl",
+        "frage": "Welche Ziffer steht in **{e},{z}{h}{t}** an der **Hundertstelstelle**?",
+        "antwort": "{h}",
+        "kompetenz": "MS1-ZM-05",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "fehler": [
+          "ziffer-zehntel",
+          "ziffer-tausendstel",
+          "ziffer-einer"
+        ],
+        "hilfen": [
+          "Nach dem Komma kommen der Reihe nach: Zehntel, Hundertstel, Tausendstel.",
+          "Die Hundertstel stehen an der **zweiten** Stelle nach dem Komma."
+        ],
+        "loesungsweg": "{e},{z}{h}{t}: {e} Einer, {z} Zehntel, {h} Hundertstel, {t} Tausendstel. An der Hundertstelstelle steht {h}."
+      }
+    },
+    {
+      "id": "zahlenstrahl-zehntel",
+      "beschreibung": "Eine Dezimalzahl (Zehntel) auf dem Zahlenstrahl von 0 bis 1 einzeichnen.",
+      "parameter": {
+        "g": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        }
+      },
+      "aufgabe": {
+        "id": "zahlenstrahl-zehntel-aufgabe",
+        "typ": "zahlenstrahl",
+        "frage": "Setze einen Punkt bei **0,{g}**.",
+        "ziel": "0,{g}",
+        "von": "0",
+        "bis": "1",
+        "einteilung": 10,
+        "kompetenz": "MS1-ZM-05",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Die Strecke von 0 bis 1 ist in 10 gleich lange Abschnitte geteilt. Jeder Abschnitt ist 0,1 lang.",
+          "Geh von 0 aus so viele Abschnitte nach rechts, wie 0,{g} Zehntel hat."
+        ],
+        "loesungsweg": "0,{g} sind {g} Zehntel. Der Punkt liegt {g} Abschnitte rechts von 0."
+      }
+    },
+    {
+      "id": "zahlenstrahl-hundertstel",
+      "beschreibung": "Hundertstel auf einem vergrößerten Zahlenstrahl (z. B. 0,3 bis 0,4) einzeichnen.",
+      "parameter": {
+        "g": {
+          "art": "ganz",
+          "min": 1,
+          "max": 8
+        },
+        "h": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        }
+      },
+      "aufgabe": {
+        "id": "zahlenstrahl-hundertstel-aufgabe",
+        "typ": "zahlenstrahl",
+        "frage": "Hier siehst du nur das Stück von 0,{g} bis {dez: (g+1)/10}. Setze einen Punkt bei **0,{g}{h}**.",
+        "ziel": "0,{g}{h}",
+        "von": "0,{g}",
+        "bis": "{dez: (g+1)/10}",
+        "einteilung": 10,
+        "kompetenz": "MS1-ZM-05",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Von 0,{g} bis {dez: (g+1)/10} ist es ein Zehntel. Es ist in 10 Abschnitte geteilt.",
+          "Ein Abschnitt ist also ein Hundertstel (0,01).",
+          "0,{g}{h} = 0,{g} + {h} Hundertstel."
+        ],
+        "loesungsweg": "0,{g}{h} liegt {h} Hundertstel rechts von 0,{g}, also {h} Abschnitte nach rechts."
+      }
+    },
+    {
+      "id": "vergleich-gleich-lang",
+      "beschreibung": "Zwei Dezimalzahlen mit gleich vielen Stellen vergleichen.",
+      "parameter": {
+        "a": {
+          "art": "dezimal",
+          "stellen": 2,
+          "nachkomma": {
+            "min": 11,
+            "max": 99
+          }
+        },
+        "b": {
+          "art": "dezimal",
+          "stellen": 2,
+          "nachkomma": {
+            "min": 11,
+            "max": 99
+          }
+        }
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        }
+      ],
+      "aufgabe": {
+        "id": "vergleich-gleich-lang-aufgabe",
+        "typ": "vergleich",
+        "frage": "Setze das richtige Zeichen ein: <, = oder >.",
+        "links": "{a}",
+        "rechts": "{b}",
+        "kompetenz": "MS1-ZM-05",
+        "handlungsbereich": "Operieren",
+        "hilfen": [
+          "Vergleiche **Stelle für Stelle von links**: zuerst die Einer, dann die Zehntel, dann die Hundertstel.",
+          "Die erste Stelle, an der sich die Zahlen unterscheiden, entscheidet."
+        ],
+        "loesungsweg": "Vergleiche Stelle für Stelle von links. Die erste Stelle, an der sich {a} und {b} unterscheiden, entscheidet."
+      }
+    },
+    {
+      "id": "vergleich-laenger-kleiner",
+      "beschreibung": "Falle: Die Zahl mit mehr Stellen ist kleiner (z. B. 0,3 und 0,25).",
+      "parameter": {
+        "a": {
+          "art": "dezimal",
+          "stellen": 1,
+          "ganze": {
+            "min": 0,
+            "max": 3
+          }
+        },
+        "b": {
+          "art": "dezimal",
+          "stellen": 2,
+          "ganze": {
+            "min": 0,
+            "max": 3
+          },
+          "nachkomma": {
+            "min": 11,
+            "max": 99
+          }
+        }
+      },
+      "bedingungen": [
+        {
+          "art": "absteigend",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        },
+        {
+          "art": "gleicheGanze",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        }
+      ],
+      "aufgabe": {
+        "id": "vergleich-laenger-kleiner-aufgabe",
+        "typ": "vergleich",
+        "frage": "Setze das richtige Zeichen ein: <, = oder >.",
+        "links": "{a}",
+        "rechts": "{b}",
+        "kompetenz": "MS1-ZM-05",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "laengere-groesser",
+          "kuerzere-groesser"
+        ],
+        "hilfen": [
+          "Vergleiche **Stelle für Stelle von links**: zuerst die Einer, dann die Zehntel, dann die Hundertstel.",
+          "Hänge Nullen an, bis beide Zahlen gleich viele Stellen nach dem Komma haben. Das ändert den Wert nicht.",
+          "Die erste Stelle, an der sich die Zahlen unterscheiden, entscheidet."
+        ],
+        "loesungsweg": "Mit einer angehängten Null: {a} = {a}0. Jetzt haben beide Zahlen zwei Stellen nach dem Komma und man sieht: {a}0 > {b}. Also {a} > {b}."
+      }
+    },
+    {
+      "id": "vergleich-kuerzer-kleiner",
+      "beschreibung": "Die Zahl mit mehr Stellen ist größer (z. B. 0,35 und 0,3).",
+      "parameter": {
+        "a": {
+          "art": "dezimal",
+          "stellen": 1,
+          "ganze": {
+            "min": 0,
+            "max": 3
+          }
+        },
+        "b": {
+          "art": "dezimal",
+          "stellen": 2,
+          "ganze": {
+            "min": 0,
+            "max": 3
+          },
+          "nachkomma": {
+            "min": 11,
+            "max": 99
+          }
+        }
+      },
+      "bedingungen": [
+        {
+          "art": "aufsteigend",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        },
+        {
+          "art": "gleicheGanze",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        }
+      ],
+      "aufgabe": {
+        "id": "vergleich-kuerzer-kleiner-aufgabe",
+        "typ": "vergleich",
+        "frage": "Setze das richtige Zeichen ein: <, = oder >.",
+        "links": "{b}",
+        "rechts": "{a}",
+        "kompetenz": "MS1-ZM-05",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "laengere-groesser",
+          "kuerzere-groesser"
+        ],
+        "hilfen": [
+          "Vergleiche **Stelle für Stelle von links**: zuerst die Einer, dann die Zehntel, dann die Hundertstel.",
+          "Hänge Nullen an, bis beide Zahlen gleich viele Stellen nach dem Komma haben. Das ändert den Wert nicht.",
+          "Die erste Stelle, an der sich die Zahlen unterscheiden, entscheidet."
+        ],
+        "loesungsweg": "Mit einer angehängten Null: {a} = {a}0. Jetzt sieht man: {b} > {a}0. Also {b} > {a}."
+      }
+    },
+    {
+      "id": "vergleich-endnull",
+      "beschreibung": "Nullen am Ende ändern den Wert nicht (0,4 = 0,40).",
+      "parameter": {
+        "a": {
+          "art": "dezimal",
+          "stellen": 1,
+          "ganze": {
+            "min": 0,
+            "max": 5
+          }
+        }
+      },
+      "aufgabe": {
+        "id": "vergleich-endnull-aufgabe",
+        "typ": "vergleich",
+        "frage": "Setze das richtige Zeichen ein: <, = oder >.",
+        "links": "{a}0",
+        "rechts": "{a}",
+        "kompetenz": "MS1-ZM-05",
+        "handlungsbereich": "Vermuten und Begründen",
+        "fehler": [
+          "laengere-groesser",
+          "kuerzere-groesser"
+        ],
+        "hilfen": [
+          "Wie viele Zehntel hat jede Zahl? Wie viele Hundertstel?",
+          "Eine Null am Ende nach dem Komma bedeutet: 0 Hundertstel."
+        ],
+        "loesungsweg": "{a}0 hat dieselben Einer und Zehntel wie {a} und dazu 0 Hundertstel. Also {a} = {a}0."
+      }
+    },
+    {
+      "id": "ordnen-dezimal",
+      "beschreibung": "Drei Dezimalzahlen mit verschieden vielen Stellen aufsteigend ordnen.",
+      "parameter": {
+        "a": {
+          "art": "dezimal",
+          "stellen": 1
+        },
+        "b": {
+          "art": "dezimal",
+          "stellen": 2,
+          "nachkomma": {
+            "min": 11,
+            "max": 99
+          }
+        },
+        "c": {
+          "art": "dezimal",
+          "stellen": 2,
+          "nachkomma": {
+            "min": 11,
+            "max": 99
+          }
+        }
+      },
+      "bedingungen": [
+        {
+          "art": "nichtGleichwertig",
+          "parameter": [
+            "a",
+            "b",
+            "c"
+          ]
+        }
+      ],
+      "aufgabe": {
+        "id": "ordnen-dezimal-aufgabe",
+        "typ": "ordnen",
+        "frage": "Ordne die Zahlen der Größe nach. Beginne mit der **kleinsten**.",
+        "zahlen": [
+          "{a}",
+          "{b}",
+          "{c}"
+        ],
+        "richtung": "aufsteigend",
+        "kompetenz": "MS1-ZM-05",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "nach-nachkomma",
+          "umgekehrt"
+        ],
+        "hilfen": [
+          "Hänge an {a} eine Null an: {a} = {a}0. Jetzt haben alle Zahlen zwei Stellen nach dem Komma.",
+          "Vergleiche zuerst die Zehntel. Sind sie gleich, entscheiden die Hundertstel."
+        ],
+        "loesungsweg": "Mit gleich vielen Stellen: {a}0, {b}, {c}. Diese Hundertstel kannst du direkt der Größe nach ordnen."
+      }
+    },
+    {
+      "id": "ordnen-tausendstel",
+      "beschreibung": "Vier Dezimalzahlen mit 1–3 Stellen absteigend ordnen (Standard AHS).",
+      "parameter": {
+        "a": {
+          "art": "dezimal",
+          "stellen": 1,
+          "ganze": {
+            "min": 1,
+            "max": 3
+          }
+        },
+        "b": {
+          "art": "dezimal",
+          "stellen": 2,
+          "ganze": {
+            "min": 1,
+            "max": 3
+          }
+        },
+        "c": {
+          "art": "dezimal",
+          "stellen": 3,
+          "ganze": {
+            "min": 1,
+            "max": 3
+          }
+        },
+        "d": {
+          "art": "dezimal",
+          "stellen": 3,
+          "ganze": {
+            "min": 1,
+            "max": 3
+          }
+        }
+      },
+      "bedingungen": [
+        {
+          "art": "nichtGleichwertig",
+          "parameter": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ]
+        },
+        {
+          "art": "gleicheGanze",
+          "parameter": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ]
+        }
+      ],
+      "aufgabe": {
+        "id": "ordnen-tausendstel-aufgabe",
+        "typ": "ordnen",
+        "frage": "Ordne die Zahlen der Größe nach. Beginne mit der **größten**.",
+        "zahlen": [
+          "{a}",
+          "{b}",
+          "{c}",
+          "{d}"
+        ],
+        "richtung": "absteigend",
+        "kompetenz": "MS1-ZM-05",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "nach-nachkomma",
+          "umgekehrt"
+        ],
+        "hilfen": [
+          "Alle Zahlen haben dieselben Einer. Schau also auf die Stellen nach dem Komma.",
+          "Hänge Nullen an, bis alle Zahlen drei Stellen nach dem Komma haben.",
+          "Dann vergleichst du Tausendstel mit Tausendstel."
+        ],
+        "loesungsweg": "Mit drei Stellen nach dem Komma: {a}00, {b}0, {c}, {d}. Jetzt ordnest du diese Zahlen von groß nach klein."
+      }
+    },
+    {
+      "id": "runden-zehntel",
+      "beschreibung": "Auf Zehntel runden.",
+      "parameter": {
+        "a": {
+          "art": "dezimal",
+          "stellen": 2,
+          "ganze": {
+            "min": 0,
+            "max": 9
+          },
+          "nachkomma": {
+            "min": 11,
+            "max": 99
+          }
+        }
+      },
+      "aufgabe": {
+        "id": "runden-zehntel-aufgabe",
+        "typ": "zahl",
+        "frage": "Runde **{a}** auf **Zehntel**.",
+        "antwort": "{a.runden1}",
+        "format": "dezimal",
+        "kompetenz": "MS1-ZM-05",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "abgeschnitten-zehntel",
+          "stellenwert"
+        ],
+        "hilfen": [
+          "Schau auf die Ziffer **rechts** neben der Stelle, auf die du rundest.",
+          "Ist diese Ziffer 0, 1, 2, 3 oder 4, wird abgerundet. Ist sie 5, 6, 7, 8 oder 9, wird aufgerundet.",
+          "Beim Runden auf Zehntel ist die Hundertstelstelle entscheidend."
+        ],
+        "loesungsweg": "Die Hundertstelstelle entscheidet. {a} ≈ {a.runden1}."
+      }
+    },
+    {
+      "id": "runden-ganze",
+      "beschreibung": "Auf Ganze (Einer) runden.",
+      "parameter": {
+        "a": {
+          "art": "dezimal",
+          "stellen": 1,
+          "ganze": {
+            "min": 1,
+            "max": 30
+          }
+        }
+      },
+      "aufgabe": {
+        "id": "runden-ganze-aufgabe",
+        "typ": "zahl",
+        "frage": "Runde **{a}** auf **Ganze** (Einer).",
+        "antwort": "{a.runden0}",
+        "format": "dezimal",
+        "kompetenz": "MS1-ZM-05",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "abgeschnitten-ganze"
+        ],
+        "hilfen": [
+          "Schau auf die Ziffer **rechts** neben der Stelle, auf die du rundest.",
+          "Ist diese Ziffer 0, 1, 2, 3 oder 4, wird abgerundet. Ist sie 5, 6, 7, 8 oder 9, wird aufgerundet.",
+          "Beim Runden auf Ganze ist die Zehntelstelle entscheidend."
+        ],
+        "loesungsweg": "Die Zehntelstelle entscheidet. {a} ≈ {a.runden0}."
+      }
+    },
+    {
+      "id": "runden-hundertstel",
+      "beschreibung": "Auf Hundertstel runden (Standard AHS).",
+      "parameter": {
+        "a": {
+          "art": "dezimal",
+          "stellen": 3,
+          "ganze": {
+            "min": 0,
+            "max": 5
+          },
+          "nachkomma": {
+            "min": 101,
+            "max": 999
+          }
+        }
+      },
+      "aufgabe": {
+        "id": "runden-hundertstel-aufgabe",
+        "typ": "zahl",
+        "frage": "Runde **{a}** auf **Hundertstel**.",
+        "antwort": "{a.runden2}",
+        "format": "dezimal",
+        "kompetenz": "MS1-ZM-05",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "abgeschnitten-hundertstel",
+          "stellenwert"
+        ],
+        "hilfen": [
+          "Schau auf die Ziffer **rechts** neben der Stelle, auf die du rundest.",
+          "Ist diese Ziffer 0, 1, 2, 3 oder 4, wird abgerundet. Ist sie 5, 6, 7, 8 oder 9, wird aufgerundet.",
+          "Beim Runden auf Hundertstel ist die Tausendstelstelle entscheidend."
+        ],
+        "loesungsweg": "Die Tausendstelstelle entscheidet. {a} ≈ {a.runden2}."
+      }
+    }
+  ],
+  "fehlerkatalog": [
+    {
+      "id": "laengere-groesser",
+      "beschreibung": "Fehlvorstellung „Die längere Zahl ist größer“: Die Ziffern nach dem Komma wurden wie ganze Zahlen verglichen (0,25 > 0,3; 0,50 > 0,5).",
+      "erkennung": {
+        "art": "vergleichNachLaenge"
+      },
+      "rueckmeldung": "Achtung: Mehr Ziffern nach dem Komma heißt **nicht** größer! Vergleiche Stelle für Stelle von links – zuerst die Zehntel. Tipp: Hänge Nullen an, bis beide Zahlen gleich viele Stellen haben."
+    },
+    {
+      "id": "kuerzere-groesser",
+      "beschreibung": "Fehlvorstellung „Die kürzere Zahl ist größer“ (weil Zehntel größer als Hundertstel sind, z. B. 0,3 > 0,35).",
+      "erkennung": {
+        "art": "vergleichKuerzerGroesser"
+      },
+      "rueckmeldung": "Schau noch einmal genau hin: Vergleiche zuerst die Zehntel. Sind sie gleich, entscheiden die Hundertstel. Hänge eine Null an, dann siehst du es besser: 0,3 = 0,30."
+    },
+    {
+      "id": "nach-nachkomma",
+      "beschreibung": "Nach den Ziffern hinter dem Komma geordnet, als wären es ganze Zahlen.",
+      "erkennung": {
+        "art": "reihenfolgeNachNachkomma"
+      },
+      "rueckmeldung": "Du hast die Ziffern nach dem Komma wie ganze Zahlen geordnet. Hänge Nullen an, bis alle Zahlen gleich viele Stellen nach dem Komma haben – dann vergleiche."
+    },
+    {
+      "id": "umgekehrt",
+      "beschreibung": "Richtig geordnet, aber in der falschen Richtung.",
+      "erkennung": {
+        "art": "reihenfolgeUmgekehrt"
+      },
+      "rueckmeldung": "Die Reihenfolge stimmt fast – aber andersherum. Lies noch einmal: Sollst du mit der kleinsten oder mit der größten Zahl beginnen?"
+    },
+    {
+      "id": "stellenwert",
+      "beschreibung": "Ziffern an der falschen Stelle: Das Ergebnis ist 10-, 100- oder 1000-mal zu groß oder zu klein (z. B. [[3/100]] = 0,3).",
+      "erkennung": {
+        "art": "stellenwertVerschoben"
+      },
+      "rueckmeldung": "Die Ziffern stimmen, aber sie stehen an der falschen Stelle. Denk an die Stellenwerttafel: Zehntel stehen direkt nach dem Komma, Hundertstel an der zweiten Stelle."
+    },
+    {
+      "id": "bruchstrich-komma",
+      "beschreibung": "Bruchstrich als Komma gelesen ([[7/100]] → 7,100).",
+      "erkennung": {
+        "art": "bruchstrichAlsKomma"
+      },
+      "rueckmeldung": "Der Bruchstrich ist kein Komma. Der Nenner sagt dir, welche Stelle gemeint ist: Zehntel, Hundertstel oder Tausendstel."
+    },
+    {
+      "id": "abgeschnitten-zehntel",
+      "beschreibung": "Beim Runden auf Zehntel die Hundertstel einfach weggelassen (statt aufzurunden).",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a.abschneiden1}"
+      },
+      "rueckmeldung": "Du hast die Hundertstel nur weggelassen. Beim Runden schaust du auf die Hundertstelstelle: Ist sie 5 oder größer, wird aufgerundet."
+    },
+    {
+      "id": "abgeschnitten-ganze",
+      "beschreibung": "Beim Runden auf Ganze die Zehntel einfach weggelassen (statt aufzurunden).",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a.abschneiden0}"
+      },
+      "rueckmeldung": "Du hast die Zehntel nur weggelassen. Beim Runden auf Ganze schaust du auf die Zehntelstelle: Ist sie 5 oder größer, wird aufgerundet."
+    },
+    {
+      "id": "abgeschnitten-hundertstel",
+      "beschreibung": "Beim Runden auf Hundertstel die Tausendstel einfach weggelassen (statt aufzurunden).",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a.abschneiden2}"
+      },
+      "rueckmeldung": "Du hast die Tausendstel nur weggelassen. Beim Runden auf Hundertstel schaust du auf die Tausendstelstelle: Ist sie 5 oder größer, wird aufgerundet."
+    },
+    {
+      "id": "ziffer-zehntel",
+      "beschreibung": "Zehntel- statt Hundertstelstelle angegeben.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{z}"
+      },
+      "rueckmeldung": "Das ist die Ziffer an der **Zehntel**stelle (erste Stelle nach dem Komma). Die Hundertstel stehen an der zweiten Stelle."
+    },
+    {
+      "id": "ziffer-tausendstel",
+      "beschreibung": "Tausendstel- statt Hundertstelstelle angegeben.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{t}"
+      },
+      "rueckmeldung": "Das ist die Ziffer an der **Tausendstel**stelle (dritte Stelle nach dem Komma). Die Hundertstel stehen an der zweiten Stelle."
+    },
+    {
+      "id": "ziffer-einer",
+      "beschreibung": "Einer- statt Hundertstelstelle angegeben.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{e}"
+      },
+      "rueckmeldung": "Das ist die Ziffer **vor** dem Komma, also die Einer. Die Hundertstel stehen an der zweiten Stelle **nach** dem Komma."
+    }
+  ],
+  "hausuebung": {
+    "einleitung": "Deine Hausübung: Löse die Aufgaben in Ruhe. Bei den Textaufgaben hilft es, die wichtigen Zahlen zuerst zu unterstreichen.",
+    "aufgaben": [
+      {
+        "vorlage": "hundertstel-ablesen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "vergleich-laenger-kleiner",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "ordnen-dezimal",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "runden-zehntel",
+        "anzahl": 1
+      },
+      {
+        "id": "h-radiergummi",
+        "typ": "zahl",
+        "frage": "Ein Radiergummi kostet **85 Cent**. Wie viel **Euro** sind das? Schreib das Ergebnis als Dezimalzahl.",
+        "antwort": "0,85",
+        "format": "dezimal",
+        "einheit": "€",
+        "textaufgabe": true,
+        "kompetenz": "MS1-ZM-05",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "stellenwert"
+        ],
+        "hilfen": [
+          "1 Euro sind 100 Cent. 1 Cent ist also ein Hundertstel Euro.",
+          "85 Cent sind 85 Hundertstel Euro."
+        ],
+        "loesungsweg": "85 Cent = [[85/100]] € = 0,85 €."
+      },
+      {
+        "id": "h-weitsprung",
+        "typ": "ordnen",
+        "frage": "Beim Weitsprung am Sporttag springen Ali 3,4 m, Mia 3,25 m, Tom 3,08 m und Eva 3,5 m. Ordne die Weiten. Beginne mit der **größten**.",
+        "zahlen": [
+          "3,4",
+          "3,25",
+          "3,08",
+          "3,5"
+        ],
+        "richtung": "absteigend",
+        "textaufgabe": true,
+        "kompetenz": "MS1-ZM-05",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "nach-nachkomma",
+          "umgekehrt"
+        ],
+        "hilfen": [
+          "Alle haben 3 ganze Meter. Schau auf die Stellen nach dem Komma.",
+          "Schreib alle Weiten mit zwei Stellen nach dem Komma: 3,40 – 3,25 – 3,08 – 3,50."
+        ],
+        "loesungsweg": "Mit zwei Stellen: 3,50 > 3,40 > 3,25 > 3,08. Eva springt am weitesten, dann Ali, Mia und Tom."
+      },
+      {
+        "id": "h-lauf",
+        "typ": "zahl",
+        "frage": "Jakob läuft 60 m in **9,46 Sekunden**. Seine Lehrerin schreibt die Zeit auf **Zehntelsekunden** gerundet auf. Was schreibt sie? (Angabe in Sekunden)",
+        "antwort": "9,5",
+        "format": "dezimal",
+        "einheit": "s",
+        "textaufgabe": true,
+        "kompetenz": "MS1-ZM-05",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "stellenwert"
+        ],
+        "hilfen": [
+          "Schau auf die Ziffer **rechts** neben der Stelle, auf die du rundest.",
+          "Ist diese Ziffer 0, 1, 2, 3 oder 4, wird abgerundet. Ist sie 5, 6, 7, 8 oder 9, wird aufgerundet."
+        ],
+        "loesungsweg": "Die Hundertstelstelle ist 6, also wird aufgerundet: 9,46 s ≈ 9,5 s."
+      }
+    ]
+  },
+  "wiederholung": {
+    "abstaendeTage": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "aufgaben": [
+      {
+        "vorlage": "hundertstel-ablesen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "vergleich-laenger-kleiner",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "zahlenstrahl-hundertstel",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "ordnen-dezimal",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "runden-zehntel",
+        "anzahl": 1
+      }
+    ]
+  },
+  "lernzielkontrolle": {
+    "einleitung": "Jetzt kannst du zeigen, was du gelernt hast – wie bei einer kleinen Schularbeit. Es gibt keine Tipps und du hast pro Aufgabe einen Versuch. Am Ende siehst du, was du schon sicher kannst und was du noch üben solltest.",
+    "aufgaben": [
+      {
+        "vorlage": "zehntel-ablesen",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "hundertstel-ablesen",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "zahlenstrahl-zehntel",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "zehnerbruch-zu-dezimal",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "vergleich-laenger-kleiner",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "stellenwert-ziffer",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "ordnen-dezimal",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "runden-zehntel",
+        "niveau": "standard"
+      },
+      {
+        "id": "t-regen",
+        "typ": "vergleich",
+        "frage": "Am Montag regnet es 0,8 cm, am Dienstag 0,75 cm. Vergleiche die Regenmengen: Montag ☐ Dienstag.",
+        "links": "0,8",
+        "rechts": "0,75",
+        "textaufgabe": true,
+        "niveau": "standard",
+        "kompetenz": "MS1-ZM-05",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "laengere-groesser",
+          "kuerzere-groesser"
+        ],
+        "hilfen": [
+          "Gib beiden Zahlen gleich viele Stellen nach dem Komma.",
+          "Vergleiche Stelle für Stelle von links."
+        ],
+        "loesungsweg": "0,8 = 0,80 und 0,80 > 0,75. Am Montag regnet es mehr."
+      },
+      {
+        "vorlage": "ordnen-tausendstel",
+        "niveau": "standardAHS"
+      },
+      {
+        "id": "t-zwischen",
+        "typ": "auswahl",
+        "frage": "Welche Zahlen liegen **zwischen** 1,5 und 1,6? Es können mehrere richtig sein.",
+        "mehrfach": true,
+        "optionen": [
+          {
+            "id": "a",
+            "text": "1,55"
+          },
+          {
+            "id": "b",
+            "text": "1,06"
+          },
+          {
+            "id": "c",
+            "text": "1,509"
+          },
+          {
+            "id": "d",
+            "text": "1,61"
+          }
+        ],
+        "richtig": [
+          "a",
+          "c"
+        ],
+        "niveau": "standardAHS",
+        "kompetenz": "MS1-ZM-05",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Schreib 1,5 und 1,6 mit mehr Stellen: 1,50 und 1,60.",
+          "Welche Zahlen sind größer als 1,50 und kleiner als 1,60?"
+        ],
+        "loesungsweg": "1,50 < 1,55 < 1,60 und 1,500 < 1,509 < 1,600. 1,06 ist kleiner als 1,5 und 1,61 größer als 1,6."
+      }
+    ]
+  }
+}

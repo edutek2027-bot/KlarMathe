@@ -369,9 +369,14 @@ export function pruefeLernpaket(daten: unknown, lehrplan?: Lehrplan): Pruefergeb
         if (werte.some((w) => typeof w === "string")) fehler(`${ort}.${feld}`, "Platzhalter wie „{a.n}“ sind nur in Vorlagen erlaubt. Hier gehört eine Zahl hin.");
       }
     }
-    for (const [i, b] of (a.bilder ?? []).entries()) {
-      if (b.art !== "zahlenstrahl" && typeof b.gefaerbt === "number" && typeof b.teile === "number" && b.gefaerbt > b.teile) {
-        fehler(`${ort}.bilder[${i}]`, `Es können nicht ${b.gefaerbt} von ${b.teile} Teilen gefärbt sein.`);
+    for (const [feld, b] of alleBilder) {
+      if (b.art === "zahlenstrahl") continue;
+      const teile = Number(b.teile);
+      if (Number.isFinite(teile) && typeof b.gefaerbt === "number" && b.gefaerbt > teile) {
+        fehler(`${ort}.${feld}`, `Es können nicht ${b.gefaerbt} von ${teile} Teilen gefärbt sein.`);
+      }
+      if (Number.isFinite(teile) && teile > 24 && b.art !== "rechteck") {
+        fehler(`${ort}.${feld}`, `Mehr als 24 Teile gehen nur beim Rechteck (z. B. 100 Teile als Hundertstel-Quadrat), nicht beim ${b.art === "kreis" ? "Kreis" : "Streifen"}.`);
       }
     }
 
@@ -450,6 +455,15 @@ export function pruefeLernpaket(daten: unknown, lehrplan?: Lehrplan): Pruefergeb
           fehler(`${pfad}.parameter.${name}.nenner`, "Der Nenner-Bereich ist ungültig (min ≥ 1 und min ≤ max).");
         }
         if (p.zaehler && p.zaehler.min > p.zaehler.max) fehler(`${pfad}.parameter.${name}.zaehler`, "„min“ ist größer als „max“.");
+      }
+      if (p.art === "dezimal") {
+        if (p.ganze && (p.ganze.min > p.ganze.max || p.ganze.min < 0)) {
+          fehler(`${pfad}.parameter.${name}.ganze`, "Der Bereich ist ungültig (min ≥ 0 und min ≤ max).");
+        }
+        const n = 10 ** p.stellen;
+        if (p.nachkomma && (p.nachkomma.min > p.nachkomma.max || p.nachkomma.min < 1 || p.nachkomma.max > n - 1)) {
+          fehler(`${pfad}.parameter.${name}.nachkomma`, `Der Bereich ist ungültig: Bei ${p.stellen} Nachkommastelle(n) geht er von 1 bis ${n - 1}.`);
+        }
       }
     }
     v.bedingungen.forEach((b, j) => {
