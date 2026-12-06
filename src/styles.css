@@ -525,3 +525,8 @@ a.knopf { display: inline-flex; align-items: center; justify-content: center; te
 .geo-winkel circle { fill: #c2561a; }
 .geo-winkelbogen { fill: rgba(240, 138, 60, 0.3); stroke: #c2561a; stroke-width: 2; }
 .geometrie figcaption { font-size: 0.9rem; margin-top: 0.3rem; text-align: center; }
+.geo-messer line { stroke: #2b5d8a; stroke-width: 1.5; }
+.geo-messer circle { fill: #2b5d8a; }
+.geo-messer-flaeche { fill: rgba(120, 170, 220, 0.16); stroke: #2b5d8a; stroke-width: 1.5; }
+.geo-messer-aussen { font-size: 14px; font-weight: 700; fill: #1d4a70; }
+.geo-messer-innen { font-size: 12px; fill: #5a7690; }

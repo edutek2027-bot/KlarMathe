@@ -100,6 +100,11 @@ const koordinate = z.union([
   z.string().regex(/^\{[^{}]+\}$/, "Hier gehört eine Zahl hin (in Vorlagen auch ein Platzhalter wie „{a}“)."),
 ]);
 const gitterpunkt = z.tuple([koordinate, koordinate]);
+/** an angle in degrees (0 … 360), in templates also a placeholder */
+const gradWert = z.union([
+  z.number().min(0).max(360),
+  z.string().regex(/^\{[^{}]+\}$/, "Hier gehört eine Gradzahl hin (in Vorlagen auch ein Platzhalter wie „{w}“)."),
+]);
 const elementName = z.string().trim().min(1).max(12).optional();
 
 /** geometry on squared paper or in a coordinate system: points, segments, rays, lines, right-angle marks */
@@ -112,7 +117,11 @@ const geometrieBild = z.strictObject({
   elemente: z
     .array(
       z.discriminatedUnion("typ", [
-        z.strictObject({ typ: z.literal("punkt"), bei: gitterpunkt, name: elementName }),
+        z.strictObject({
+          typ: z.literal("punkt"), bei: gitterpunkt, name: elementName,
+          /** where the name is written next to the point */
+          namenSeite: z.enum(["oben-rechts", "oben-links", "unten-rechts", "unten-links"]).optional(),
+        }),
         z.strictObject({ typ: z.literal("strecke"), von: gitterpunkt, bis: gitterpunkt, name: elementName, endpunkte: z.boolean().default(true), gestrichelt: z.boolean().default(false) }),
         z.strictObject({ typ: z.literal("strahl"), von: gitterpunkt, durch: gitterpunkt, name: elementName }),
         z.strictObject({ typ: z.literal("gerade"), durch: z.tuple([gitterpunkt, gitterpunkt]), name: elementName }),
@@ -120,6 +129,13 @@ const geometrieBild = z.strictObject({
         z.strictObject({ typ: z.literal("rechterWinkel"), bei: gitterpunkt, a: gitterpunkt, b: gitterpunkt }),
         /** angle at "bei", measured counter-clockwise from the ray towards "a" to the ray towards "b"; drawn as an arc */
         z.strictObject({ typ: z.literal("winkel"), bei: gitterpunkt, a: gitterpunkt, b: gitterpunkt, name: elementName, schenkel: z.boolean().default(true) }),
+        /** angle given in degrees: first leg in direction "start" (0° = to the right), opened counter-clockwise by "grad" */
+        z.strictObject({
+          typ: z.literal("winkelGrad"), bei: gitterpunkt, grad: gradWert, start: gradWert.default(0),
+          laenge: z.number().min(0.5).max(12).default(3), name: elementName, schenkel: z.boolean().default(true),
+        }),
+        /** protractor (half of a Geodreieck) with an outer and an inner scale, centre at "bei", 0° to the right */
+        z.strictObject({ typ: z.literal("winkelmesser"), bei: gitterpunkt, radius: z.number().min(2).max(6).default(3.5) }),
         /** a filled polygon, e.g. a rectangle */
         z.strictObject({ typ: z.literal("vieleck"), punkte: z.array(gitterpunkt).min(3).max(8), name: elementName }),
       ]),

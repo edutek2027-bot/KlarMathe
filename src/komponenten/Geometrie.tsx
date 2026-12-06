@@ -141,12 +141,86 @@ export function Geometrie({ breite, hoehe, hintergrund, elemente, beschreibung, 
                 </g>
               );
             }
+            case "winkelGrad": {
+              const s0 = pt(e.bei);
+              const g = n(e.grad), st = n(e.start);
+              const rad = (w: number) => (w * Math.PI) / 180;
+              const ende = (w: number, l = e.laenge): [number, number] => [s0[0] + l * Math.cos(rad(w)), s0[1] + l * Math.sin(rad(w))];
+              const [a, b] = [ende(st), ende(st + g)];
+              const r = Math.min(0.9, e.laenge * 0.4);
+              const mitte = st + g / 2;
+              const lbl = ende(mitte, r + (g < 40 ? 0.95 : 0.6));
+              let bogen;
+              if (Math.abs(g - 90) < 0.01) {
+                const q = (f: number, h: number) => ende(st, f)[0] - s0[0] + ende(st + 90, h)[0];
+                const qy = (f: number, h: number) => ende(st, f)[1] - s0[1] + ende(st + 90, h)[1];
+                const rr = 0.38;
+                bogen = (
+                  <g className="geo-winkel">
+                    <polyline points={`${X(q(rr, 0))},${Y(qy(rr, 0))} ${X(q(rr, rr))},${Y(qy(rr, rr))} ${X(q(0, rr))},${Y(qy(0, rr))}`} fill="none" />
+                    <circle cx={X(q(rr / 2, rr / 2))} cy={Y(qy(rr / 2, rr / 2))} r={2.2} />
+                  </g>
+                );
+              } else if (g >= 359.99) {
+                bogen = <circle cx={X(s0[0])} cy={Y(s0[1])} r={r * U} className="geo-winkelbogen" />;
+              } else if (g > 0) {
+                const [p1, p2] = [ende(st, r), ende(st + g, r)];
+                bogen = <path d={`M${X(s0[0])} ${Y(s0[1])} L${X(p1[0])} ${Y(p1[1])} A${r * U} ${r * U} 0 ${g > 180 ? 1 : 0} 0 ${X(p2[0])} ${Y(p2[1])} Z`} className="geo-winkelbogen" />;
+              }
+              return (
+                <g key={k}>
+                  {bogen}
+                  {e.schenkel && (
+                    <>
+                      <line x1={X(s0[0])} y1={Y(s0[1])} x2={X(a[0])} y2={Y(a[1])} className="geo-linie" />
+                      <line x1={X(s0[0])} y1={Y(s0[1])} x2={X(b[0])} y2={Y(b[1])} className="geo-linie" />
+                    </>
+                  )}
+                  {e.name && <text x={X(lbl[0])} y={Y(lbl[1]) + 6} textAnchor="middle" className="geo-name">{e.name}</text>}
+                </g>
+              );
+            }
+            case "winkelmesser": {
+              const [cx, cy] = pt(e.bei);
+              const R = e.radius;
+              const auf = (w: number, f: number): [number, number] => [X(cx + f * Math.cos((w * Math.PI) / 180)), Y(cy + f * Math.sin((w * Math.PI) / 180))];
+              const [l, r] = [auf(180, R), auf(0, R)];
+              return (
+                <g key={k} className="geo-messer">
+                  <path d={`M${l[0]} ${l[1]} A${R * U} ${R * U} 0 0 1 ${r[0]} ${r[1]} Z`} className="geo-messer-flaeche" />
+                  {Array.from({ length: 37 }, (_, i) => {
+                    const w = i * 5;
+                    const lang = w % 10 === 0 ? (w % 30 === 0 ? 0.42 : 0.28) : 0.16;
+                    const [x1, y1] = auf(w, R), [x2, y2] = auf(w, R - lang);
+                    return <line key={i} x1={x1} y1={y1} x2={x2} y2={y2} />;
+                  })}
+                  {Array.from({ length: 19 }, (_, i) => {
+                    const w = i * 10;
+                    // big protractors: outer scale every 10°, otherwise every 30°; inner scale every 30°
+                    const aussen = R >= 5 || w % 30 === 0;
+                    const [ax, ay] = auf(w, R - 0.72), [ix, iy] = auf(w, R - 1.35);
+                    return (
+                      <g key={`t${i}`}>
+                        {aussen && <text x={ax} y={ay + 5} textAnchor="middle" className="geo-messer-aussen">{w}</text>}
+                        {w % 30 === 0 && <text x={ix} y={iy + 5} textAnchor="middle" className="geo-messer-innen">{180 - w}</text>}
+                      </g>
+                    );
+                  })}
+                  <circle cx={X(cx)} cy={Y(cy)} r={3} />
+                </g>
+              );
+            }
             case "punkt": {
               const [x, y] = pt(e.bei);
               return (
                 <g key={k}>
                   <path d={`M${X(x) - 6} ${Y(y) - 6} l12 12 M${X(x) + 6} ${Y(y) - 6} l-12 12`} className="geo-punkt" />
-                  {e.name && marke(x, y, e.name, "n", x >= breite - 0.5 ? -0.7 : 0.7, y >= hoehe - 0.5 ? -0.7 : 0.7)}
+                  {e.name && (() => {
+                    const seite = e.namenSeite;
+                    const dx = seite ? (seite.endsWith("links") ? -0.7 : 0.7) : x >= breite - 0.5 ? -0.7 : 0.7;
+                    const dy = seite ? (seite.startsWith("unten") ? -0.7 : 0.7) : y >= hoehe - 0.5 ? -0.7 : 0.7;
+                    return marke(x, y, e.name, "n", dx, dy);
+                  })()}
                 </g>
               );
             }

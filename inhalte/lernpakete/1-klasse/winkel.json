@@ -1,0 +1,1450 @@
+{
+  "$schema": "../../../schema/lernpaket.schema.json",
+  "status": "fertig",
+  "id": "winkel",
+  "titel": "Winkel",
+  "version": 1,
+  "kurzbeschreibung": "Du lernst, was ein Winkel ist, unterscheidest Winkelarten, misst Winkel mit dem Geodreieck und berechnest fehlende Winkel bei 90°, 180° und 360°.",
+  "lehrplanBezug": {
+    "klasse": 1,
+    "kompetenzbereich": "Figuren und Körper",
+    "kompetenzen": [
+      "MS1-FK-02"
+    ],
+    "handlungsbereiche": [
+      "Darstellen und Interpretieren",
+      "Operieren",
+      "Vermuten und Begründen",
+      "Modellieren und Problemlösen"
+    ]
+  },
+  "vorwissenCheck": {
+    "einleitung": "Bevor wir starten: Löse diese kurzen Aufgaben zu Strahlen, Geraden und zum Rechnen mit runden Zahlen.",
+    "aufgaben": [
+      {
+        "id": "vw-strahl",
+        "typ": "auswahl",
+        "frage": "Was hat einen **Anfangspunkt**, aber **kein Ende**?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Strecke"
+          },
+          {
+            "id": "b",
+            "text": "Strahl"
+          },
+          {
+            "id": "c",
+            "text": "Gerade"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS1-FK-01",
+        "hilfen": [
+          "Denk an die Merkhilfe aus den geometrischen Grundbegriffen.",
+          "Eine Strecke hat zwei Enden, eine Gerade keines."
+        ],
+        "loesungsweg": "Ein Strahl hat einen Anfang, aber kein Ende."
+      },
+      {
+        "id": "vw-normal",
+        "typ": "auswahl",
+        "frage": "Was bedeutet **g ⊥ h**?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "g und h sind parallel."
+          },
+          {
+            "id": "b",
+            "text": "g und h bilden einen rechten Winkel."
+          },
+          {
+            "id": "c",
+            "text": "g und h sind gleich lang."
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS1-FK-01",
+        "hilfen": [
+          "⊥ sieht aus wie eine Heftecke.",
+          "„normal“ heißt rechtwinklig."
+        ],
+        "loesungsweg": "g ⊥ h: g steht normal auf h, sie bilden einen rechten Winkel."
+      },
+      {
+        "id": "vw-180",
+        "typ": "zahl",
+        "frage": "Rechne: **180 − 65**",
+        "antwort": "115",
+        "kompetenz": "MS1-ZM-02",
+        "hilfen": [
+          "180 − 60 = 120.",
+          "120 − 5."
+        ],
+        "loesungsweg": "180 − 65 = 115."
+      },
+      {
+        "id": "vw-360",
+        "typ": "zahl",
+        "frage": "Rechne: **360 : 12**",
+        "antwort": "30",
+        "kompetenz": "MS1-ZM-02",
+        "hilfen": [
+          "36 : 12 = 3.",
+          "Dann eine Null anhängen."
+        ],
+        "loesungsweg": "360 : 12 = 30."
+      },
+      {
+        "id": "vw-90",
+        "typ": "zahl",
+        "frage": "Rechne: **90 − 35**",
+        "antwort": "55",
+        "kompetenz": "MS1-ZM-02",
+        "hilfen": [
+          "90 − 30 = 60.",
+          "60 − 5."
+        ],
+        "loesungsweg": "90 − 35 = 55."
+      }
+    ],
+    "bestehensgrenze": 0.6,
+    "beiNichtBestehen": {
+      "text": "Einige Grundlagen sitzen noch nicht ganz. Wiederhole zuerst **Geometrische Grundbegriffe**. Du kannst aber auch gleich weitermachen – nimm dir dann bei den Tipps ruhig mehr Zeit.",
+      "empfehlung": [
+        "MS1-FK-01",
+        "MS1-ZM-02"
+      ]
+    }
+  },
+  "erklaerung": {
+    "einleitung": "Wie weit ist eine Tür geöffnet? Wie steil ist eine Rampe? Wie weit haben sich die Zeiger einer Uhr gedreht? Das alles beschreibt man mit **Winkeln**.",
+    "abschnitte": [
+      {
+        "titel": "Was ist ein Winkel?",
+        "text": "Zwei **Strahlen** mit demselben Anfangspunkt bilden einen **Winkel**.\nDer gemeinsame Anfangspunkt heißt **Scheitel** (S), die beiden Strahlen heißen **Schenkel**.\nWinkel bezeichnet man mit griechischen Buchstaben: α (Alpha), β (Beta), γ (Gamma), δ (Delta).\nDie Größe eines Winkels misst man in **Grad** (°).",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 9,
+            "hoehe": 6,
+            "hintergrund": "raster",
+            "elemente": [
+              {
+                "typ": "winkelGrad",
+                "bei": [
+                  1.5,
+                  1
+                ],
+                "grad": 50,
+                "start": 0,
+                "laenge": 6,
+                "schenkel": true,
+                "name": "α"
+              },
+              {
+                "typ": "punkt",
+                "bei": [
+                  1.5,
+                  1
+                ],
+                "name": "S",
+                "namenSeite": "unten-links"
+              }
+            ],
+            "beschreibung": "Ein Winkel α mit dem Scheitel S. Von S gehen zwei Schenkel aus: einer waagrecht nach rechts, einer schräg nach oben."
+          }
+        ]
+      },
+      {
+        "titel": "Winkelarten",
+        "text": "**spitzer** Winkel: kleiner als 90°\n**rechter** Winkel: genau 90° (wie eine Heftecke)\n**stumpfer** Winkel: zwischen 90° und 180°\n**gestreckter** Winkel: genau 180° (eine Gerade)\n**erhabener** Winkel: zwischen 180° und 360°\n**Vollwinkel**: genau 360° (eine ganze Drehung)",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 5,
+            "hoehe": 4,
+            "hintergrund": "raster",
+            "elemente": [
+              {
+                "typ": "winkelGrad",
+                "bei": [
+                  1,
+                  1
+                ],
+                "grad": 45,
+                "start": 0,
+                "laenge": 3,
+                "schenkel": true,
+                "name": "45°"
+              }
+            ],
+            "beschreibung": "Spitzer Winkel mit 45°."
+          },
+          {
+            "art": "geometrie",
+            "breite": 5,
+            "hoehe": 4,
+            "hintergrund": "raster",
+            "elemente": [
+              {
+                "typ": "winkelGrad",
+                "bei": [
+                  1,
+                  1
+                ],
+                "grad": 90,
+                "start": 0,
+                "laenge": 2.8,
+                "schenkel": true
+              }
+            ],
+            "beschreibung": "Rechter Winkel mit 90°, markiert mit einem kleinen Quadrat und Punkt."
+          },
+          {
+            "art": "geometrie",
+            "breite": 6,
+            "hoehe": 4,
+            "hintergrund": "raster",
+            "elemente": [
+              {
+                "typ": "winkelGrad",
+                "bei": [
+                  3.5,
+                  1
+                ],
+                "grad": 130,
+                "start": 0,
+                "laenge": 2.5,
+                "schenkel": true,
+                "name": "130°"
+              }
+            ],
+            "beschreibung": "Stumpfer Winkel mit 130°."
+          },
+          {
+            "art": "geometrie",
+            "breite": 7,
+            "hoehe": 3,
+            "hintergrund": "raster",
+            "elemente": [
+              {
+                "typ": "winkelGrad",
+                "bei": [
+                  3.5,
+                  1
+                ],
+                "grad": 180,
+                "start": 0,
+                "laenge": 3,
+                "schenkel": true,
+                "name": "180°"
+              }
+            ],
+            "beschreibung": "Gestreckter Winkel mit 180°: die Schenkel bilden eine Gerade."
+          }
+        ]
+      },
+      {
+        "titel": "Winkel messen mit dem Geodreieck",
+        "text": "1. Leg den **Nullpunkt** (die Mitte der langen Seite) genau auf den **Scheitel**.\n2. Leg die lange Seite genau auf einen **Schenkel**.\n3. Lies dort ab, wo der andere Schenkel die Skala schneidet – auf **der Skala, die beim ersten Schenkel mit 0 beginnt**.\n**Achtung:** Das Geodreieck hat zwei Skalen! Schätze vorher: Ist der Winkel spitz oder stumpf? Dann siehst du sofort, ob 50° oder 130° stimmt.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 13,
+            "hoehe": 7,
+            "hintergrund": "raster",
+            "elemente": [
+              {
+                "typ": "winkelmesser",
+                "bei": [
+                  6.5,
+                  0.5
+                ],
+                "radius": 5.5
+              },
+              {
+                "typ": "winkelGrad",
+                "bei": [
+                  6.5,
+                  0.5
+                ],
+                "grad": 50,
+                "start": 0,
+                "laenge": 6.3,
+                "schenkel": true
+              }
+            ],
+            "beschreibung": "Ein Winkelmesser liegt auf einem Winkel von 50°. Der rechte Schenkel liegt auf der 0 der äußeren Skala, der andere zeigt auf 50."
+          }
+        ]
+      },
+      {
+        "titel": "Winkel zeichnen",
+        "text": "So zeichnest du einen Winkel von 70°:\n1. Zeichne einen Schenkel und markiere den Scheitel S.\n2. Leg das Geodreieck mit dem Nullpunkt auf S und der langen Seite auf den Schenkel.\n3. Markiere bei 70° (auf der Skala, die beim Schenkel mit 0 beginnt) einen Punkt.\n4. Verbinde S mit dem Punkt – fertig. Bogen einzeichnen und beschriften!"
+      },
+      {
+        "titel": "Fehlende Winkel berechnen",
+        "text": "Liegen Winkel nebeneinander, kann man fehlende Winkel **ausrechnen**:\nZusammen ein **rechter** Winkel → 90°: 90° − 35° = 55°\nZusammen ein **gestreckter** Winkel → 180°: 180° − 65° = 115°\nRund um einen Punkt (**Vollwinkel**) → 360°: 360° − 100° − 120° = 140°",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 10,
+            "hoehe": 5,
+            "hintergrund": "raster",
+            "elemente": [
+              {
+                "typ": "gerade",
+                "durch": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    1
+                  ]
+                ]
+              },
+              {
+                "typ": "winkelGrad",
+                "bei": [
+                  5,
+                  1
+                ],
+                "grad": 65,
+                "start": 0,
+                "laenge": 3.8,
+                "schenkel": false,
+                "name": "65°"
+              },
+              {
+                "typ": "winkelGrad",
+                "bei": [
+                  5,
+                  1
+                ],
+                "grad": 115,
+                "start": 65,
+                "laenge": 3.8,
+                "schenkel": true,
+                "name": "115°"
+              }
+            ],
+            "beschreibung": "Eine Gerade mit einem Strahl: die Winkel 65° und 115° ergeben zusammen 180°."
+          }
+        ]
+      },
+      {
+        "titel": "Winkel bei der Uhr",
+        "text": "Das Zifferblatt ist ein Vollwinkel: 360°.\nEs ist in 12 Stunden geteilt: 360° : 12 = **30°** pro Stunde.\nUm 3 Uhr bilden die Zeiger also 3 · 30° = 90° – einen rechten Winkel.\nUm 6 Uhr sind es 180°.",
+        "alltag": "Auch Kompass-Richtungen sind Winkel: Osten liegt 90° von Norden entfernt."
+      }
+    ]
+  },
+  "musterbeispiele": [
+    {
+      "titel": "Einen Winkel messen",
+      "aufgabe": "Miss den Winkel und gib an, welche Winkelart es ist.",
+      "bilder": [
+        {
+          "art": "geometrie",
+          "breite": 13,
+          "hoehe": 7,
+          "hintergrund": "raster",
+          "elemente": [
+            {
+              "typ": "winkelmesser",
+              "bei": [
+                6.5,
+                0.5
+              ],
+              "radius": 5.5
+            },
+            {
+              "typ": "winkelGrad",
+              "bei": [
+                6.5,
+                0.5
+              ],
+              "grad": 50,
+              "start": 0,
+              "laenge": 6.3,
+              "schenkel": true
+            }
+          ],
+          "beschreibung": "Ein Winkelmesser liegt auf einem Winkel von 50°. Der rechte Schenkel liegt auf der 0 der äußeren Skala, der andere zeigt auf 50."
+        }
+      ],
+      "schritte": [
+        {
+          "schritt": "Schätzen: kleiner als ein rechter Winkel → spitz",
+          "begruendung": "So kann ich das Ergebnis kontrollieren."
+        },
+        {
+          "schritt": "Nullpunkt auf den Scheitel, lange Seite auf den rechten Schenkel",
+          "begruendung": "So liegt der rechte Schenkel bei 0°."
+        },
+        {
+          "schritt": "Äußere Skala ablesen: 50°",
+          "begruendung": "Die äußere Skala beginnt rechts bei 0. Die innere würde 130° zeigen – das passt nicht zu „spitz“."
+        }
+      ],
+      "ergebnis": "Der Winkel hat 50°, er ist spitz."
+    },
+    {
+      "titel": "Einen fehlenden Winkel berechnen",
+      "aufgabe": "Zwei Winkel liegen an einer Geraden. Einer hat 72°. Wie groß ist der andere?",
+      "schritte": [
+        {
+          "schritt": "An einer Geraden: zusammen 180°",
+          "begruendung": "Die beiden Winkel bilden einen gestreckten Winkel."
+        },
+        {
+          "schritt": "180° − 72° = 108°",
+          "begruendung": "Der fehlende Teil."
+        },
+        {
+          "schritt": "Probe: 72° + 108° = 180° ✓",
+          "begruendung": "Und: 108° ist stumpf, das passt zur Zeichnung."
+        }
+      ],
+      "ergebnis": "Der andere Winkel hat 108°."
+    },
+    {
+      "titel": "Die Uhrzeiger",
+      "aufgabe": "Welchen Winkel bilden die Zeiger um 4 Uhr?",
+      "schritte": [
+        {
+          "schritt": "360° : 12 = 30° pro Stunde",
+          "begruendung": "Zwischen zwei Zahlen am Zifferblatt liegen 30°."
+        },
+        {
+          "schritt": "Von 12 bis 4 sind es 4 Abschnitte",
+          "begruendung": "Der große Zeiger steht auf 12, der kleine auf 4."
+        },
+        {
+          "schritt": "4 · 30° = 120°",
+          "begruendung": "Das ist ein stumpfer Winkel."
+        }
+      ],
+      "ergebnis": "Um 4 Uhr bilden die Zeiger einen Winkel von 120°."
+    }
+  ],
+  "ueben": {
+    "grundlagen": [
+      {
+        "id": "g-scheitel",
+        "typ": "auswahl",
+        "frage": "Wie heißt der gemeinsame Anfangspunkt der beiden Schenkel eines Winkels?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Scheitel"
+          },
+          {
+            "id": "b",
+            "text": "Schnittpunkt"
+          },
+          {
+            "id": "c",
+            "text": "Mittelpunkt"
+          },
+          {
+            "id": "d",
+            "text": "Endpunkt"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS1-FK-02",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Schau dir die Erklärung „Was ist ein Winkel?“ an.",
+          "Er wird oft mit S bezeichnet."
+        ],
+        "loesungsweg": "Der Anfangspunkt heißt Scheitel."
+      },
+      {
+        "vorlage": "winkelart",
+        "anzahl": 4
+      },
+      {
+        "vorlage": "rest-90",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "nebenwinkel",
+        "anzahl": 2
+      },
+      {
+        "id": "g-grad",
+        "typ": "auswahl",
+        "frage": "Ein Winkel hat **135°**. Welche Winkelart ist das?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "spitz"
+          },
+          {
+            "id": "b",
+            "text": "recht"
+          },
+          {
+            "id": "c",
+            "text": "stumpf"
+          },
+          {
+            "id": "d",
+            "text": "erhaben"
+          }
+        ],
+        "richtig": [
+          "c"
+        ],
+        "kompetenz": "MS1-FK-02",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Liegt 135° zwischen 0° und 90°, zwischen 90° und 180° oder über 180°?",
+          "Zwischen 90° und 180° → stumpf."
+        ],
+        "loesungsweg": "135° liegt zwischen 90° und 180°: ein stumpfer Winkel."
+      }
+    ],
+    "standard": [
+      {
+        "vorlage": "messen",
+        "anzahl": 4
+      },
+      {
+        "vorlage": "nebenwinkel",
+        "anzahl": 2
+      },
+      {
+        "id": "s-schaetzen",
+        "typ": "auswahl",
+        "frage": "Ein Winkel ist etwas **kleiner als ein rechter Winkel**. Welche Größe kann er haben?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "35°"
+          },
+          {
+            "id": "b",
+            "text": "85°"
+          },
+          {
+            "id": "c",
+            "text": "95°"
+          },
+          {
+            "id": "d",
+            "text": "170°"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS1-FK-02",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Ein rechter Winkel hat 90°.",
+          "„etwas kleiner“: nur ein bisschen unter 90°."
+        ],
+        "loesungsweg": "85° ist etwas kleiner als 90°. 35° ist viel kleiner, 95° und 170° sind größer."
+      },
+      {
+        "id": "s-uhr-3",
+        "typ": "zahl",
+        "frage": "Welchen Winkel bilden die Uhrzeiger um **3 Uhr**?",
+        "antwort": "90",
+        "einheit": "°",
+        "kompetenz": "MS1-FK-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Zwischen zwei Zahlen am Zifferblatt liegen 30°.",
+          "Von 12 bis 3 sind es 3 Abschnitte."
+        ],
+        "loesungsweg": "3 · 30° = 90°."
+      }
+    ],
+    "standardAHS": [
+      {
+        "vorlage": "vollwinkel",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "uhr",
+        "anzahl": 2
+      },
+      {
+        "id": "a-aussage",
+        "typ": "auswahl",
+        "frage": "Welche Aussage ist **immer** richtig?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Zwei spitze Winkel ergeben zusammen einen stumpfen Winkel."
+          },
+          {
+            "id": "b",
+            "text": "Zwei rechte Winkel ergeben zusammen einen gestreckten Winkel."
+          },
+          {
+            "id": "c",
+            "text": "Ein stumpfer Winkel ist doppelt so groß wie ein spitzer."
+          },
+          {
+            "id": "d",
+            "text": "Ein erhabener Winkel ist kleiner als 180°."
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS1-FK-02",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Prüfe jede Aussage mit einem Beispiel: 20° + 30° = ?",
+          "90° + 90° = ?"
+        ],
+        "loesungsweg": "90° + 90° = 180°: immer ein gestreckter Winkel. Zwei spitze Winkel können auch zusammen spitz sein (20° + 30° = 50°)."
+      },
+      {
+        "id": "a-drehung",
+        "typ": "zahl",
+        "frage": "Ein Riesenrad hat **8 Gondeln**, gleichmäßig verteilt. Wie groß ist der Winkel zwischen zwei benachbarten Gondeln (vom Mittelpunkt aus)?",
+        "antwort": "45",
+        "einheit": "°",
+        "textaufgabe": true,
+        "kompetenz": "MS1-FK-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Eine ganze Drehung sind 360°.",
+          "360° werden in 8 gleiche Teile geteilt."
+        ],
+        "loesungsweg": "360° : 8 = 45°."
+      }
+    ]
+  },
+  "vorlagen": [
+    {
+      "id": "winkelart",
+      "beschreibung": "Winkelart erkennen (spitz, recht, stumpf, gestreckt, erhaben).",
+      "parameter": {
+        "e": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "w": 25,
+              "s": 0,
+              "r": "spitzer Winkel",
+              "f": "stumpfer Winkel",
+              "g": "rechter Winkel"
+            },
+            {
+              "w": 35,
+              "s": 20,
+              "r": "spitzer Winkel",
+              "f": "stumpfer Winkel",
+              "g": "rechter Winkel"
+            },
+            {
+              "w": 40,
+              "s": 40,
+              "r": "spitzer Winkel",
+              "f": "stumpfer Winkel",
+              "g": "rechter Winkel"
+            },
+            {
+              "w": 55,
+              "s": 160,
+              "r": "spitzer Winkel",
+              "f": "stumpfer Winkel",
+              "g": "rechter Winkel"
+            },
+            {
+              "w": 65,
+              "s": 200,
+              "r": "spitzer Winkel",
+              "f": "stumpfer Winkel",
+              "g": "rechter Winkel"
+            },
+            {
+              "w": 70,
+              "s": 0,
+              "r": "spitzer Winkel",
+              "f": "stumpfer Winkel",
+              "g": "rechter Winkel"
+            },
+            {
+              "w": 80,
+              "s": 20,
+              "r": "spitzer Winkel",
+              "f": "stumpfer Winkel",
+              "g": "rechter Winkel"
+            },
+            {
+              "w": 90,
+              "s": 40,
+              "r": "rechter Winkel",
+              "f": "spitzer Winkel",
+              "g": "stumpfer Winkel"
+            },
+            {
+              "w": 90,
+              "s": 160,
+              "r": "rechter Winkel",
+              "f": "spitzer Winkel",
+              "g": "stumpfer Winkel"
+            },
+            {
+              "w": 100,
+              "s": 200,
+              "r": "stumpfer Winkel",
+              "f": "spitzer Winkel",
+              "g": "gestreckter Winkel"
+            },
+            {
+              "w": 115,
+              "s": 0,
+              "r": "stumpfer Winkel",
+              "f": "spitzer Winkel",
+              "g": "gestreckter Winkel"
+            },
+            {
+              "w": 125,
+              "s": 20,
+              "r": "stumpfer Winkel",
+              "f": "spitzer Winkel",
+              "g": "gestreckter Winkel"
+            },
+            {
+              "w": 140,
+              "s": 40,
+              "r": "stumpfer Winkel",
+              "f": "spitzer Winkel",
+              "g": "gestreckter Winkel"
+            },
+            {
+              "w": 150,
+              "s": 160,
+              "r": "stumpfer Winkel",
+              "f": "spitzer Winkel",
+              "g": "gestreckter Winkel"
+            },
+            {
+              "w": 165,
+              "s": 200,
+              "r": "stumpfer Winkel",
+              "f": "spitzer Winkel",
+              "g": "gestreckter Winkel"
+            },
+            {
+              "w": 180,
+              "s": 0,
+              "r": "gestreckter Winkel",
+              "f": "stumpfer Winkel",
+              "g": "erhabener Winkel"
+            },
+            {
+              "w": 200,
+              "s": 20,
+              "r": "erhabener Winkel",
+              "f": "stumpfer Winkel",
+              "g": "gestreckter Winkel"
+            },
+            {
+              "w": 230,
+              "s": 40,
+              "r": "erhabener Winkel",
+              "f": "stumpfer Winkel",
+              "g": "gestreckter Winkel"
+            },
+            {
+              "w": 250,
+              "s": 160,
+              "r": "erhabener Winkel",
+              "f": "stumpfer Winkel",
+              "g": "gestreckter Winkel"
+            },
+            {
+              "w": 280,
+              "s": 200,
+              "r": "erhabener Winkel",
+              "f": "stumpfer Winkel",
+              "g": "gestreckter Winkel"
+            },
+            {
+              "w": 310,
+              "s": 0,
+              "r": "erhabener Winkel",
+              "f": "stumpfer Winkel",
+              "g": "gestreckter Winkel"
+            },
+            {
+              "w": 330,
+              "s": 20,
+              "r": "erhabener Winkel",
+              "f": "stumpfer Winkel",
+              "g": "gestreckter Winkel"
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "winkelart-aufgabe",
+        "typ": "auswahl",
+        "frage": "Welche **Art** von Winkel ist der markierte Winkel?",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 10,
+            "hoehe": 8,
+            "hintergrund": "raster",
+            "elemente": [
+              {
+                "typ": "winkelGrad",
+                "bei": [
+                  5,
+                  4
+                ],
+                "grad": "{e.w}",
+                "start": "{e.s}",
+                "laenge": 3,
+                "schenkel": true
+              }
+            ],
+            "beschreibung": "Ein Winkel mit dem Scheitel in der Mitte. Der markierte Bogen zeigt den Winkel, der gemessen werden soll."
+          }
+        ],
+        "optionen": [
+          {
+            "id": "a",
+            "text": "{e.r}"
+          },
+          {
+            "id": "b",
+            "text": "{e.f}"
+          },
+          {
+            "id": "c",
+            "text": "{e.g}"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS1-FK-02",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Vergleiche mit einem **rechten Winkel** (90°, wie eine Heftecke) und mit einem **gestreckten Winkel** (180°, eine gerade Linie).",
+          "kleiner als 90° → spitz, zwischen 90° und 180° → stumpf, mehr als 180° → erhaben."
+        ],
+        "loesungsweg": "Der Winkel hat {e.w}°. Das ist ein {e.r}."
+      }
+    },
+    {
+      "id": "messen",
+      "beschreibung": "Winkel am Winkelmesser (Geodreieck) ablesen – Falle: falsche Skala.",
+      "parameter": {
+        "k": {
+          "art": "ganz",
+          "min": 3,
+          "max": 33
+        }
+      },
+      "bedingungen": [],
+      "aufgabe": {
+        "id": "messen-aufgabe",
+        "typ": "zahl",
+        "frage": "Lies den Winkel am Winkelmesser ab. Wie groß ist er?",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 13,
+            "hoehe": 7,
+            "hintergrund": "raster",
+            "elemente": [
+              {
+                "typ": "winkelmesser",
+                "bei": [
+                  6.5,
+                  0.5
+                ],
+                "radius": 5.5
+              },
+              {
+                "typ": "winkelGrad",
+                "bei": [
+                  6.5,
+                  0.5
+                ],
+                "grad": "{5*k}",
+                "start": 0,
+                "laenge": 6.3,
+                "schenkel": true
+              }
+            ],
+            "beschreibung": "Ein Winkelmesser liegt mit dem Mittelpunkt auf dem Scheitel. Ein Schenkel zeigt nach rechts zur 0, der andere schräg nach oben."
+          }
+        ],
+        "antwort": "{5*k}",
+        "einheit": "°",
+        "kompetenz": "MS1-FK-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "falsche-skala"
+        ],
+        "hilfen": [
+          "Ein Schenkel liegt auf der **0°-Linie rechts**. Lies auf **der Skala** ab, die dort mit **0** beginnt – das ist die äußere.",
+          "Schätze zuerst: Ist der Winkel spitz (unter 90°) oder stumpf (über 90°)?"
+        ],
+        "loesungsweg": "Der Winkel beginnt rechts bei 0° auf der äußeren Skala. Der andere Schenkel zeigt auf {5*k}°."
+      }
+    },
+    {
+      "id": "nebenwinkel",
+      "beschreibung": "Ergänzung zu 180° (gestreckter Winkel).",
+      "parameter": {
+        "k": {
+          "art": "ganz",
+          "min": 4,
+          "max": 32
+        }
+      },
+      "aufgabe": {
+        "id": "nebenwinkel-aufgabe",
+        "typ": "zahl",
+        "frage": "Die beiden Winkel bilden zusammen einen **gestreckten Winkel**. Wie groß ist β?",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 10,
+            "hoehe": 5,
+            "hintergrund": "raster",
+            "elemente": [
+              {
+                "typ": "gerade",
+                "durch": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    1
+                  ]
+                ]
+              },
+              {
+                "typ": "winkelGrad",
+                "bei": [
+                  5,
+                  1
+                ],
+                "grad": "{5*k}",
+                "start": 0,
+                "laenge": 3.8,
+                "schenkel": false,
+                "name": "{5*k}°"
+              },
+              {
+                "typ": "winkelGrad",
+                "bei": [
+                  5,
+                  1
+                ],
+                "grad": "{180-5*k}",
+                "start": "{5*k}",
+                "laenge": 3.8,
+                "schenkel": true,
+                "name": "β"
+              }
+            ],
+            "beschreibung": "Eine waagrechte Gerade, von einem Punkt darauf geht ein Strahl schräg nach oben. Rechts liegt der Winkel {5*k}°, links der Winkel β."
+          }
+        ],
+        "antwort": "{180-5*k}",
+        "einheit": "°",
+        "kompetenz": "MS1-FK-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "voll-statt-gestreckt",
+          "recht-statt-gestreckt"
+        ],
+        "hilfen": [
+          "Ein gestreckter Winkel hat **180°**.",
+          "Rechne 180° − {5*k}°."
+        ],
+        "loesungsweg": "180° − {5*k}° = {180-5*k}°."
+      }
+    },
+    {
+      "id": "rest-90",
+      "beschreibung": "Einen rechten Winkel aufteilen: Ergänzung zu 90°.",
+      "parameter": {
+        "k": {
+          "art": "ganz",
+          "min": 12,
+          "max": 78
+        }
+      },
+      "aufgabe": {
+        "id": "rest-90-aufgabe",
+        "typ": "zahl",
+        "frage": "Der ganze Winkel ist ein **rechter Winkel**. Wie groß ist β?",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 7,
+            "hoehe": 7,
+            "hintergrund": "raster",
+            "elemente": [
+              {
+                "typ": "winkelGrad",
+                "bei": [
+                  1,
+                  1
+                ],
+                "grad": 90,
+                "start": 0,
+                "laenge": 5.5,
+                "schenkel": true
+              },
+              {
+                "typ": "winkelGrad",
+                "bei": [
+                  1,
+                  1
+                ],
+                "grad": "{k}",
+                "start": 0,
+                "laenge": 5.5,
+                "schenkel": true,
+                "name": "{k}°"
+              },
+              {
+                "typ": "winkelGrad",
+                "bei": [
+                  1,
+                  1
+                ],
+                "grad": "{90-k}",
+                "start": "{k}",
+                "laenge": 5.5,
+                "schenkel": false,
+                "name": "β"
+              }
+            ],
+            "beschreibung": "Ein rechter Winkel, der durch einen Strahl in zwei Teile geteilt ist: unten {k}°, oben β."
+          }
+        ],
+        "antwort": "{90-k}",
+        "einheit": "°",
+        "kompetenz": "MS1-FK-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "gestreckt-statt-recht"
+        ],
+        "hilfen": [
+          "Ein rechter Winkel hat **90°**.",
+          "Rechne 90° − {k}°."
+        ],
+        "loesungsweg": "90° − {k}° = {90-k}°."
+      }
+    },
+    {
+      "id": "vollwinkel",
+      "beschreibung": "Drei Winkel um einen Punkt ergeben 360°. (Standard AHS)",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 8,
+          "max": 14
+        },
+        "b": {
+          "art": "ganz",
+          "min": 7,
+          "max": 13
+        }
+      },
+      "aufgabe": {
+        "id": "vollwinkel-aufgabe",
+        "typ": "zahl",
+        "frage": "Die drei Winkel liegen rund um einen Punkt. Wie groß ist γ?",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 8,
+            "hoehe": 8,
+            "hintergrund": "raster",
+            "elemente": [
+              {
+                "typ": "winkelGrad",
+                "bei": [
+                  4,
+                  4
+                ],
+                "grad": "{10*a}",
+                "start": 0,
+                "laenge": 3.4,
+                "schenkel": true,
+                "name": "{10*a}°"
+              },
+              {
+                "typ": "winkelGrad",
+                "bei": [
+                  4,
+                  4
+                ],
+                "grad": "{10*b}",
+                "start": "{10*a}",
+                "laenge": 3.4,
+                "schenkel": true,
+                "name": "{10*b}°"
+              },
+              {
+                "typ": "winkelGrad",
+                "bei": [
+                  4,
+                  4
+                ],
+                "grad": "{360-10*a-10*b}",
+                "start": "{10*a+10*b}",
+                "laenge": 3.4,
+                "schenkel": true,
+                "name": "γ"
+              }
+            ],
+            "beschreibung": "Drei Strahlen gehen von einem Punkt aus und teilen den Vollwinkel in drei Winkel: {10*a}°, {10*b}° und γ."
+          }
+        ],
+        "antwort": "{360-10*a-10*b}",
+        "einheit": "°",
+        "kompetenz": "MS1-FK-02",
+        "handlungsbereich": "Vermuten und Begründen",
+        "fehler": [
+          "gestreckt-statt-voll",
+          "summe"
+        ],
+        "hilfen": [
+          "Alle Winkel rund um einen Punkt ergeben zusammen einen **Vollwinkel**: 360°.",
+          "Rechne 360° − {10*a}° − {10*b}°."
+        ],
+        "loesungsweg": "{10*a}° + {10*b}° = {10*a+10*b}°. 360° − {10*a+10*b}° = {360-10*a-10*b}°."
+      }
+    },
+    {
+      "id": "uhr",
+      "beschreibung": "Winkel zwischen den Uhrzeigern zu vollen Stunden. (Standard AHS)",
+      "parameter": {
+        "h": {
+          "art": "ganz",
+          "min": 1,
+          "max": 5
+        },
+        "e": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "v": "Uhr"
+            },
+            {
+              "v": "Uhr in der Früh"
+            },
+            {
+              "v": "Uhr am Nachmittag"
+            },
+            {
+              "v": "Uhr am Abend"
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "uhr-aufgabe",
+        "typ": "zahl",
+        "frage": "Wie groß ist der (kleinere) Winkel zwischen dem großen und dem kleinen Zeiger um **{h} {e.v}**?",
+        "antwort": "{30*h}",
+        "einheit": "°",
+        "textaufgabe": true,
+        "kompetenz": "MS1-FK-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "minuten-gezaehlt"
+        ],
+        "hilfen": [
+          "Das Zifferblatt (360°) ist in 12 Stunden geteilt. Wie viel Grad liegen zwischen zwei Zahlen?",
+          "360° : 12 = 30°. Der große Zeiger steht auf 12, der kleine auf {h}."
+        ],
+        "loesungsweg": "Zwischen 12 und {h} liegen {h} Abschnitte zu je 30°: {h} · 30° = {30*h}°."
+      }
+    }
+  ],
+  "fehlerkatalog": [
+    {
+      "id": "falsche-skala",
+      "beschreibung": "Auf der falschen (inneren) Skala abgelesen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{180-5*k}"
+      },
+      "rueckmeldung": "Du hast auf der **falschen Skala** abgelesen. Der Schenkel rechts liegt bei der äußeren **0**. Mach die Probe: Ist der Winkel spitz oder stumpf?"
+    },
+    {
+      "id": "voll-statt-gestreckt",
+      "beschreibung": "Mit 360° statt 180° gerechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{360-5*k}"
+      },
+      "rueckmeldung": "Du hast mit 360° gerechnet. Ein **gestreckter** Winkel (eine gerade Linie) hat **180°**."
+    },
+    {
+      "id": "recht-statt-gestreckt",
+      "beschreibung": "Mit 90° statt 180° gerechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{90-5*k}"
+      },
+      "rueckmeldung": "Du hast mit 90° gerechnet. Die beiden Winkel liegen an einer **Geraden** – zusammen sind das **180°**."
+    },
+    {
+      "id": "gestreckt-statt-recht",
+      "beschreibung": "Mit 180° statt 90° gerechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{180-k}"
+      },
+      "rueckmeldung": "Du hast mit 180° gerechnet. Der ganze Winkel ist aber ein **rechter** Winkel: **90°**."
+    },
+    {
+      "id": "gestreckt-statt-voll",
+      "beschreibung": "Mit 180° statt 360° gerechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{10*a+10*b-180}"
+      },
+      "rueckmeldung": "Rund um einen Punkt sind es nicht 180°, sondern **360°** (ein Vollwinkel)."
+    },
+    {
+      "id": "summe",
+      "beschreibung": "Nur die beiden gegebenen Winkel addiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{10*a+10*b}"
+      },
+      "rueckmeldung": "Das ist die Summe der beiden gegebenen Winkel. γ ist das, was auf **360°** noch fehlt."
+    },
+    {
+      "id": "minuten-gezaehlt",
+      "beschreibung": "Jede Stunde als 6° (Minutenschritt) gezählt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{6*h}"
+      },
+      "rueckmeldung": "6° ist der Winkel für **eine Minute**. Zwischen zwei Stundenzahlen liegen 5 Minuten-Striche, also 30°."
+    }
+  ],
+  "hausuebung": {
+    "einleitung": "Deine Hausübung: Schätze bei jedem Winkel zuerst, ob er spitz, recht oder stumpf ist.",
+    "aufgaben": [
+      {
+        "vorlage": "winkelart",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "messen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "nebenwinkel",
+        "anzahl": 1
+      },
+      {
+        "id": "h-tuer",
+        "typ": "zahl",
+        "frage": "Eine Tür ist ganz geschlossen bei 0° und ganz offen bei **105°**. Jetzt ist sie bei **40°**. Um wie viel Grad kann man sie noch weiter öffnen?",
+        "antwort": "65",
+        "einheit": "°",
+        "textaufgabe": true,
+        "kompetenz": "MS1-FK-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Wie viel fehlt von 40° bis 105°?",
+          "105° − 40°."
+        ],
+        "loesungsweg": "105° − 40° = 65°."
+      },
+      {
+        "id": "h-pizza",
+        "typ": "zahl",
+        "frage": "Eine Pizza wird in **6 gleich große Stücke** geschnitten. Wie groß ist der Winkel an der Spitze eines Stücks?",
+        "antwort": "60",
+        "einheit": "°",
+        "textaufgabe": true,
+        "kompetenz": "MS1-FK-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Die ganze Pizza ist ein Vollwinkel: 360°.",
+          "360° : 6."
+        ],
+        "loesungsweg": "360° : 6 = 60°."
+      },
+      {
+        "id": "h-uhr",
+        "typ": "zahl",
+        "frage": "Wie viel Grad dreht sich der **große Zeiger** einer Uhr in **15 Minuten**?",
+        "antwort": "90",
+        "einheit": "°",
+        "textaufgabe": true,
+        "kompetenz": "MS1-FK-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "In 60 Minuten dreht er sich einmal ganz herum: 360°.",
+          "15 Minuten sind ein Viertel einer Stunde."
+        ],
+        "loesungsweg": "360° : 4 = 90°."
+      }
+    ]
+  },
+  "wiederholung": {
+    "abstaendeTage": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "aufgaben": [
+      {
+        "vorlage": "winkelart",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "messen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "rest-90",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "nebenwinkel",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "vollwinkel",
+        "anzahl": 1
+      }
+    ]
+  },
+  "lernzielkontrolle": {
+    "einleitung": "Jetzt kannst du zeigen, was du gelernt hast – wie bei einer kleinen Schularbeit. Es gibt keine Tipps und du hast pro Aufgabe einen Versuch. Am Ende siehst du, was du schon sicher kannst und was du noch üben solltest.",
+    "aufgaben": [
+      {
+        "vorlage": "winkelart",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "winkelart",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "rest-90",
+        "niveau": "grundlagen"
+      },
+      {
+        "id": "t-gestreckt",
+        "typ": "auswahl",
+        "frage": "Wie viel Grad hat ein **gestreckter** Winkel?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "90°"
+          },
+          {
+            "id": "b",
+            "text": "180°"
+          },
+          {
+            "id": "c",
+            "text": "270°"
+          },
+          {
+            "id": "d",
+            "text": "360°"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "niveau": "grundlagen",
+        "kompetenz": "MS1-FK-02",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Die Schenkel bilden eine Gerade.",
+          "Das sind zwei rechte Winkel."
+        ],
+        "loesungsweg": "Ein gestreckter Winkel hat 180°."
+      },
+      {
+        "vorlage": "messen",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "messen",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "nebenwinkel",
+        "niveau": "standard"
+      },
+      {
+        "id": "t-uhr-5",
+        "typ": "zahl",
+        "frage": "Welchen Winkel bilden die Uhrzeiger um **5 Uhr**?",
+        "antwort": "150",
+        "einheit": "°",
+        "niveau": "standard",
+        "kompetenz": "MS1-FK-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "30° pro Stunde.",
+          "5 · 30°."
+        ],
+        "loesungsweg": "5 · 30° = 150°."
+      },
+      {
+        "vorlage": "vollwinkel",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "uhr",
+        "niveau": "standardAHS"
+      },
+      {
+        "id": "t-stern",
+        "typ": "zahl",
+        "frage": "Von einem Punkt gehen **5 Strahlen** aus, die den Vollwinkel in **gleich große** Winkel teilen. Wie groß ist ein Winkel?",
+        "antwort": "72",
+        "einheit": "°",
+        "niveau": "standardAHS",
+        "kompetenz": "MS1-FK-02",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Rund um einen Punkt: 360°.",
+          "In 5 gleiche Teile."
+        ],
+        "loesungsweg": "360° : 5 = 72°."
+      }
+    ]
+  }
+}

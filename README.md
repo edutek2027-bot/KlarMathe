@@ -4,8 +4,8 @@ Avusturya'daki Mittelschule öğrencileri için, özel ders (Nachhilfe) alıyorm
 başına matematik çalışılabilecek bir web uygulaması. Uygulamanın tamamı Almanca
 (Avusturya Almancası) hazırlanır.
 
-> **Durum:** Pilot tamam (9 adım). On ünite baştan sona çalışılabiliyor (1. Klasse):
-> "Natürliche Zahlen darstellen und ordnen", "Mit natürlichen Zahlen rechnen", "Teiler und Vielfache", "Geometrische Grundbegriffe", "Bruchzahlen darstellen und vergleichen", "Dezimalzahlen darstellen und vergleichen",
+> **Durum:** Pilot tamam (9 adım). On bir ünite baştan sona çalışılabiliyor (1. Klasse):
+> "Natürliche Zahlen darstellen und ordnen", "Mit natürlichen Zahlen rechnen", "Teiler und Vielfache", "Geometrische Grundbegriffe", "Winkel", "Bruchzahlen darstellen und vergleichen", "Dezimalzahlen darstellen und vergleichen",
 > "Mit Dezimalzahlen rechnen", "Größen und Maßeinheiten" "Variablen als Platzhalter verwenden" ve
 > "Zuordnungen in Tabellen darstellen". Her ünitede açıklama, alıştırma, Hausübung, test,
 > sonuç, aralıklı tekrar ve öğrenci/veli ilerleme sayfası var. Uygulama, öğrencinin kendi başına
@@ -245,6 +245,21 @@ Dosya: `inhalte/lernpakete/1-klasse/variablen-als-platzhalter.json` (yetkinlik `
 - **Hausübung:** 3 Textaufgabe (koleksiyon kartları, sinema biletleri, bisiklet kiralama)
 - **Wiederholung:** 5 soru; **Lernzielkontrolle:** 12 soru, üç seviyeden
 
+### 7.0k On birinci ünite: Winkel
+Dosya: `inhalte/lernpakete/1-klasse/winkel.json` (yetkinlik `MS1-FK-02`)
+
+İçindekiler:
+- **Vorwissen-Check:** 5 soru (ışın, diklik, 180/360/90 ile hesap). Başarısızlıkta `MS1-FK-01`, `MS1-ZM-02` önerilir.
+- **Erklärung:** 6 bölüm, çizimli: açı, köşe (Scheitel) ve kollar (Schenkel), açı türleri (dar, dik,
+  geniş, doğru, yansıyan/erhaben, tam), Geodreieck ile ölçme (iki ölçek!), açı çizme,
+  eksik açıyı hesaplama (90°, 180°, 360°), saat kollarının açısı
+- **Musterbeispiele:** 3 (açı ölçme, eksik açı, saat 4)
+- **Üben:** 3 seviye, 6 şablon. Ölçme sorularında ekranda açıölçer (Winkelmesser) çizili.
+- **Fehlerkatalog:** 7 tipik hata, ör. açıölçerde yanlış ölçekten okumak (50° yerine 130°),
+  180° yerine 360° veya 90° ile hesaplamak, saatte saat başına 6° saymak
+- **Hausübung:** 3 Textaufgabe (kapı, pizza dilimi, yelkovan)
+- **Wiederholung:** 5 soru; **Lernzielkontrolle:** 11 soru, üç seviyeden
+
 ### 7.0j Onuncu ünite: Geometrische Grundbegriffe
 Dosya: `inhalte/lernpakete/1-klasse/geometrische-grundbegriffe.json` (yetkinlik `MS1-FK-01`)
 
@@ -388,7 +403,8 @@ Geometri görseli (kareli kâğıt veya koordinat sistemi):
 - `hintergrund`: `raster` (kareli), `koordinaten` (eksenli ve sayılı) veya `leer` (boş)
 - `elemente`: `punkt` (`bei`), `strecke` (`von`, `bis`, isteğe bağlı `gestrichelt`), `strahl` (`von`, `durch`),
   `gerade` (`durch`: iki nokta), `rechterWinkel` (`bei`, `a`, `b`), `winkel` (yay, `bei`, `a`, `b`),
-  `vieleck` (`punkte`). Koordinatlar kare cinsindendir; şablonlarda `"{a}"` gibi yer tutucular olabilir.
+  `vieleck` (`punkte`), `winkelGrad` (derece ile açı: `bei`, `grad`, `start`, `laenge`),
+  `winkelmesser` (açıölçer: `bei`, `radius`). Noktaların adı için `namenSeite` (ör. `unten-links`). Koordinatlar kare cinsindendir; şablonlarda `"{a}"` gibi yer tutucular olabilir.
 - `beschreibung` **zorunludur**: ekran okuyucular için resimde ne olduğunu anlatır.
 
 Değer tablosu görseli:

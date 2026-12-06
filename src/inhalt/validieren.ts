@@ -323,6 +323,20 @@ export function pruefeLernpaket(daten: unknown, lehrplan?: Lehrplan): Pruefergeb
         if (gleich(e.durch[0], e.durch[1])) fehler(`${pfad}.${ort}`, "Eine Gerade braucht zwei verschiedene Punkte.");
       }
       if (e.typ === "rechterWinkel" || e.typ === "winkel") { drin(e.bei, `${ort}.bei`); drin(e.a, `${ort}.a`); drin(e.b, `${ort}.b`); }
+      if (e.typ === "winkelmesser") drin(e.bei, `${ort}.bei`);
+      if (e.typ === "winkelGrad") {
+        drin(e.bei, `${ort}.bei`);
+        const [x, y, g, st] = [e.bei[0], e.bei[1], e.grad, e.start].map(zahl);
+        if (x !== null && y !== null && g !== null && st !== null) {
+          for (const w of [st, st + g]) {
+            const ex = x + e.laenge * Math.cos((w * Math.PI) / 180), ey = y + e.laenge * Math.sin((w * Math.PI) / 180);
+            if (ex < -0.01 || ey < -0.01 || ex > b.breite + 0.01 || ey > b.hoehe + 0.01) {
+              fehler(`${pfad}.${ort}`, `Ein Schenkel des Winkels ragt aus der Zeichenfläche hinaus. Mach „laenge“ kleiner oder die Zeichenfläche größer.`);
+              break;
+            }
+          }
+        }
+      }
       if (e.typ === "vieleck") e.punkte.forEach((q, j) => drin(q, `${ort}.punkte[${j}]`));
     });
   };
@@ -422,7 +436,8 @@ export function pruefeLernpaket(daten: unknown, lehrplan?: Lehrplan): Pruefergeb
       for (const [feld, b] of alleBilder) {
         const werte =
           b.art === "zahlenstrahl" ? [b.einteilung]
-          : b.art === "geometrie" ? b.elemente.flatMap((e) => Object.values(e).filter(Array.isArray).flat(3))
+          : b.art === "geometrie"
+            ? b.elemente.flatMap((e) => [...Object.values(e).filter(Array.isArray).flat(3), ...(e.typ === "winkelGrad" ? [e.grad, e.start] : [])])
           : b.art === "rechnung" || b.art === "tabelle" ? [] : [b.teile, b.gefaerbt];
         if (werte.some((w) => typeof w === "string")) fehler(`${ort}.${feld}`, "Platzhalter wie „{a.n}“ sind nur in Vorlagen erlaubt. Hier gehört eine Zahl hin.");
       }
