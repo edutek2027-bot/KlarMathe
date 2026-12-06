@@ -1,6 +1,7 @@
+import { BruchAnimation } from "./komponenten/BruchAnimation";
 import { formatiereDezimal } from "./mathe/format";
 
-// Start page (step 1): only a placeholder. Unit selection follows later.
+// Start page (step 1): placeholder. Unit selection follows later.
 export function App() {
   return (
     <div className="seite">
@@ -10,14 +11,19 @@ export function App() {
       </header>
 
       <main className="inhalt">
-        <h1>Servus! Willkommen bei KlarMathe.</h1>
-        <p className="einleitung">
-          Hier lernst du Mathematik Schritt für Schritt – so, als hättest du
-          Nachhilfe. Du bekommst Erklärungen, Übungen, Tipps und am Ende einen
-          kurzen Test.
-        </p>
+        <section className="held einblenden">
+          <div className="held-text">
+            <h1>Servus! Willkommen bei KlarMathe.</h1>
+            <p className="einleitung">
+              Hier lernst du Mathematik Schritt für Schritt – so, als hättest du
+              Nachhilfe. Du bekommst Erklärungen, Übungen, Tipps und am Ende einen
+              kurzen Test.
+            </p>
+          </div>
+          <BruchAnimation />
+        </section>
 
-        <section className="karte" aria-labelledby="einheiten-titel">
+        <section className="karte einblenden verzoegert-1" aria-labelledby="einheiten-titel">
           <h2 id="einheiten-titel">Deine Lerneinheiten</h2>
           <div className="einheit">
             <div>
@@ -30,7 +36,7 @@ export function App() {
           </div>
         </section>
 
-        <p className="hinweis">
+        <p className="hinweis einblenden verzoegert-2">
           Beispiel für die österreichische Schreibweise: ein Halb ist{" "}
           <strong>{formatiereDezimal(0.5)}</strong>.
         </p>
