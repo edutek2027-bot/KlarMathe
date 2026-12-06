@@ -1,0 +1,1949 @@
+{
+  "$schema": "../../../schema/lernpaket.schema.json",
+  "status": "fertig",
+  "id": "teiler-und-vielfache",
+  "titel": "Teiler und Vielfache",
+  "version": 1,
+  "kurzbeschreibung": "Du findest Teiler und Vielfache, verwendest Teilbarkeitsregeln (2, 3, 4, 5, 9, 10), erkennst Primzahlen und bestimmst ggT und kgV.",
+  "lehrplanBezug": {
+    "klasse": 1,
+    "kompetenzbereich": "Zahlen und Maße",
+    "kompetenzen": [
+      "MS1-ZM-03"
+    ],
+    "handlungsbereiche": [
+      "Darstellen und Interpretieren",
+      "Operieren",
+      "Vermuten und Begründen",
+      "Modellieren und Problemlösen"
+    ]
+  },
+  "vorwissenCheck": {
+    "einleitung": "Bevor wir starten: Löse diese kurzen Aufgaben. Für Teiler und Vielfache brauchst du vor allem das Einmaleins.",
+    "aufgaben": [
+      {
+        "id": "vw-mal",
+        "typ": "zahl",
+        "frage": "Rechne: **7 · 9**",
+        "antwort": "63",
+        "kompetenz": "MS1-ZM-02",
+        "hilfen": [
+          "Denk an die Neunerreihe.",
+          "7 · 10 − 7."
+        ],
+        "loesungsweg": "7 · 9 = 63."
+      },
+      {
+        "id": "vw-durch",
+        "typ": "zahl",
+        "frage": "Rechne: **56 : 8**",
+        "antwort": "7",
+        "kompetenz": "MS1-ZM-02",
+        "hilfen": [
+          "Welche Zahl mal 8 ergibt 56?",
+          "Denk an die Achterreihe."
+        ],
+        "loesungsweg": "56 : 8 = 7."
+      },
+      {
+        "id": "vw-rest",
+        "typ": "zahl",
+        "frage": "**38 : 5** = 7 Rest ☐. Wie groß ist der Rest?",
+        "antwort": "3",
+        "kompetenz": "MS1-ZM-02",
+        "hilfen": [
+          "7 · 5 = 35.",
+          "38 − 35."
+        ],
+        "loesungsweg": "38 − 35 = 3."
+      },
+      {
+        "id": "vw-reihe",
+        "typ": "zahl",
+        "frage": "Wie geht die Sechserreihe weiter? **6, 12, 18, 24, ☐**",
+        "antwort": "30",
+        "kompetenz": "MS1-ZM-02",
+        "hilfen": [
+          "Es kommt immer 6 dazu.",
+          "24 + 6."
+        ],
+        "loesungsweg": "24 + 6 = 30."
+      },
+      {
+        "id": "vw-gerade",
+        "typ": "auswahl",
+        "frage": "Welche Zahl ist **gerade**?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "47"
+          },
+          {
+            "id": "b",
+            "text": "53"
+          },
+          {
+            "id": "c",
+            "text": "68"
+          },
+          {
+            "id": "d",
+            "text": "71"
+          }
+        ],
+        "richtig": [
+          "c"
+        ],
+        "kompetenz": "MS1-ZM-02",
+        "hilfen": [
+          "Gerade Zahlen enden auf 0, 2, 4, 6 oder 8.",
+          "Schau auf die letzte Ziffer."
+        ],
+        "loesungsweg": "68 endet auf 8, also gerade."
+      }
+    ],
+    "bestehensgrenze": 0.6,
+    "beiNichtBestehen": {
+      "text": "Einige Grundlagen sitzen noch nicht ganz. Wiederhole zuerst **Mit natürlichen Zahlen rechnen**, besonders das Einmaleins und die Division mit Rest. Du kannst aber auch gleich weitermachen – nimm dir dann bei den Tipps ruhig mehr Zeit.",
+      "empfehlung": [
+        "MS1-ZM-02"
+      ]
+    }
+  },
+  "erklaerung": {
+    "einleitung": "Kann man 24 Kinder gleichmäßig auf Gruppen aufteilen? In Gruppen zu 4 ja, in Gruppen zu 5 nicht. Solche Fragen beantworten **Teiler** und **Vielfache**.",
+    "abschnitte": [
+      {
+        "titel": "Was ist ein Teiler?",
+        "text": "Eine Zahl ist ein **Teiler** von 24, wenn 24 **ohne Rest** durch sie teilbar ist.\n24 : 4 = 6 → 4 ist ein Teiler von 24. Man schreibt: 4 | 24 (sprich: „4 teilt 24“).\n24 : 5 = 4 Rest 4 → 5 ist **kein** Teiler von 24.\n1 und die Zahl selbst sind immer Teiler."
+      },
+      {
+        "titel": "Alle Teiler finden",
+        "text": "Suche die Teiler in **Paaren**, deren Produkt die Zahl ergibt:\n1 · 36, 2 · 18, 3 · 12, 4 · 9, 6 · 6\nWenn sich die Paare wiederholen würden, bist du fertig.\nDie **Teilermenge** von 36: T₃₆ = {1, 2, 3, 4, 6, 9, 12, 18, 36}."
+      },
+      {
+        "titel": "Vielfache",
+        "text": "Die **Vielfachen** einer Zahl sind die Zahlen ihrer Malreihe:\nV₆ = {6, 12, 18, 24, 30, …}\nEs gibt unendlich viele Vielfache.\nTeiler und Vielfache gehören zusammen: 4 ist ein Teiler von 24, und 24 ist ein Vielfaches von 4."
+      },
+      {
+        "titel": "Teilbarkeitsregeln: 2, 5 und 10",
+        "text": "Hier genügt ein Blick auf die **letzte Ziffer**:\ndurch **2**: letzte Ziffer 0, 2, 4, 6 oder 8 (gerade Zahl)\ndurch **5**: letzte Ziffer 0 oder 5\ndurch **10**: letzte Ziffer 0"
+      },
+      {
+        "titel": "Teilbarkeitsregel: 4",
+        "text": "Eine Zahl ist durch **4** teilbar, wenn die Zahl aus ihren **letzten zwei Ziffern** durch 4 teilbar ist.\n3 716 → 16 : 4 = 4 ✓, also ist 3 716 durch 4 teilbar.\n3 718 → 18 ist nicht durch 4 teilbar. **Achtung:** Gerade allein reicht nicht!"
+      },
+      {
+        "titel": "Teilbarkeitsregeln: 3 und 9",
+        "text": "Hier hilft die **Quersumme** (Summe aller Ziffern).\n4 722 → Quersumme 4 + 7 + 2 + 2 = 15\nQuersumme durch **3** teilbar → Zahl durch 3 teilbar: 15 ✓\nQuersumme durch **9** teilbar → Zahl durch 9 teilbar: 15 ✗\nAlso: 4 722 ist durch 3, aber nicht durch 9 teilbar.\n**Achtung:** Bei 3 und 9 ist die letzte Ziffer egal! 13 endet auf 3, ist aber nicht durch 3 teilbar."
+      },
+      {
+        "titel": "Primzahlen",
+        "text": "Eine **Primzahl** hat **genau zwei** Teiler: 1 und sich selbst.\nDie Primzahlen bis 50: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47.\n1 ist **keine** Primzahl (nur ein Teiler). 2 ist die einzige gerade Primzahl.\n**Achtung:** Nicht jede ungerade Zahl ist eine Primzahl: 9 = 3 · 3, 21 = 3 · 7, 51 = 3 · 17, 91 = 7 · 13."
+      },
+      {
+        "titel": "Größter gemeinsamer Teiler (ggT)",
+        "text": "T₁₂ = {**1**, **2**, **3**, 4, **6**, 12}\nT₁₈ = {**1**, **2**, **3**, **6**, 9, 18}\nGemeinsame Teiler: 1, 2, 3, 6. Der größte ist 6: **ggT(12, 18) = 6**.",
+        "alltag": "Mit dem ggT findest du die größten gleich großen Stücke, in die man zwei Bänder oder Bretter ohne Rest schneiden kann."
+      },
+      {
+        "titel": "Kleinstes gemeinsames Vielfaches (kgV)",
+        "text": "V₄ = {4, 8, **12**, 16, 20, **24**, …}\nV₆ = {6, **12**, 18, **24**, …}\nGemeinsame Vielfache: 12, 24, 36, … Das kleinste ist 12: **kgV(4, 6) = 12**.\nTipp: Schreib die Vielfachen der **größeren** Zahl auf und prüfe, welches durch die kleinere teilbar ist.\n**Achtung:** 4 · 6 = 24 ist zwar ein gemeinsames Vielfaches, aber nicht das kleinste!",
+        "alltag": "Mit dem kgV findest du heraus, wann zwei Busse, die in verschiedenen Takten fahren, wieder gleichzeitig abfahren."
+      }
+    ]
+  },
+  "musterbeispiele": [
+    {
+      "titel": "Alle Teiler von 48",
+      "aufgabe": "Bestimme alle Teiler von 48.",
+      "schritte": [
+        {
+          "schritt": "1 · 48, 2 · 24, 3 · 16, 4 · 12, 6 · 8",
+          "begruendung": "Ich probiere 1, 2, 3, … der Reihe nach. 5 und 7 gehen nicht."
+        },
+        {
+          "schritt": "Nach 6 · 8 käme 8 · 6 – das Paar habe ich schon.",
+          "begruendung": "Dann bin ich fertig."
+        },
+        {
+          "schritt": "T₄₈ = {1, 2, 3, 4, 6, 8, 12, 16, 24, 48}",
+          "begruendung": "Alle Zahlen aus den Paaren, der Größe nach."
+        }
+      ],
+      "ergebnis": "48 hat 10 Teiler."
+    },
+    {
+      "titel": "Teilbarkeit prüfen",
+      "aufgabe": "Ist 5 832 durch 2, 3, 4, 5 und 9 teilbar?",
+      "schritte": [
+        {
+          "schritt": "durch 2: ja",
+          "begruendung": "Die letzte Ziffer 2 ist gerade."
+        },
+        {
+          "schritt": "durch 4: ja",
+          "begruendung": "32 : 4 = 8."
+        },
+        {
+          "schritt": "durch 5: nein",
+          "begruendung": "Die letzte Ziffer ist weder 0 noch 5."
+        },
+        {
+          "schritt": "Quersumme: 5 + 8 + 3 + 2 = 18",
+          "begruendung": "Für die Regeln von 3 und 9."
+        },
+        {
+          "schritt": "durch 3: ja, durch 9: ja",
+          "begruendung": "18 ist durch 3 und durch 9 teilbar."
+        }
+      ],
+      "ergebnis": "5 832 ist durch 2, 3, 4 und 9 teilbar, aber nicht durch 5."
+    },
+    {
+      "titel": "Zwei Lichter blinken",
+      "aufgabe": "Ein Licht blinkt alle 6 Sekunden, ein anderes alle 8 Sekunden. Gerade haben beide gleichzeitig geblinkt. Wann wieder?",
+      "schritte": [
+        {
+          "schritt": "Vielfache von 8: 8, 16, 24, …",
+          "begruendung": "Ich nehme die größere Zahl."
+        },
+        {
+          "schritt": "8 : 6 geht nicht, 16 : 6 geht nicht, 24 : 6 = 4 ✓",
+          "begruendung": "Das erste, das auch durch 6 teilbar ist."
+        },
+        {
+          "schritt": "kgV(6, 8) = 24",
+          "begruendung": "Nicht 6 · 8 = 48 – das wäre erst das zweite Mal."
+        }
+      ],
+      "ergebnis": "Nach 24 Sekunden blinken beide wieder gleichzeitig."
+    }
+  ],
+  "ueben": {
+    "grundlagen": [
+      {
+        "vorlage": "vielfaches",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "teiler-fehlt",
+        "anzahl": 3
+      },
+      {
+        "id": "g-teiler",
+        "typ": "auswahl",
+        "frage": "Welche Zahlen sind **Teiler von 30**? Wähle alle richtigen aus.",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "4"
+          },
+          {
+            "id": "b",
+            "text": "5"
+          },
+          {
+            "id": "c",
+            "text": "6"
+          },
+          {
+            "id": "d",
+            "text": "8"
+          },
+          {
+            "id": "e",
+            "text": "15"
+          }
+        ],
+        "richtig": [
+          "b",
+          "c",
+          "e"
+        ],
+        "mehrfach": true,
+        "kompetenz": "MS1-ZM-03",
+        "handlungsbereich": "Operieren",
+        "hilfen": [
+          "Teile 30 durch jede Zahl. Bleibt ein Rest?",
+          "30 : 5 = 6, 30 : 6 = 5, 30 : 15 = 2."
+        ],
+        "loesungsweg": "5, 6 und 15 teilen 30 ohne Rest. 30 : 4 und 30 : 8 lassen einen Rest."
+      },
+      {
+        "id": "g-teilbar-5",
+        "typ": "auswahl",
+        "frage": "Welche Zahlen sind **durch 5 teilbar**? Wähle alle richtigen aus.",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "1 255"
+          },
+          {
+            "id": "b",
+            "text": "3 052"
+          },
+          {
+            "id": "c",
+            "text": "870"
+          },
+          {
+            "id": "d",
+            "text": "5 551"
+          }
+        ],
+        "richtig": [
+          "a",
+          "c"
+        ],
+        "mehrfach": true,
+        "kompetenz": "MS1-ZM-03",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Schau auf die letzte Ziffer.",
+          "Durch 5 teilbar: letzte Ziffer 0 oder 5."
+        ],
+        "loesungsweg": "1 255 endet auf 5, 870 auf 0. 3 052 und 5 551 nicht."
+      },
+      {
+        "vorlage": "teilbar-3",
+        "anzahl": 2
+      },
+      {
+        "id": "g-vielfaches",
+        "typ": "auswahl",
+        "frage": "Welche Zahl ist **kein** Vielfaches von 7?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "42"
+          },
+          {
+            "id": "b",
+            "text": "56"
+          },
+          {
+            "id": "c",
+            "text": "64"
+          },
+          {
+            "id": "d",
+            "text": "70"
+          }
+        ],
+        "richtig": [
+          "c"
+        ],
+        "kompetenz": "MS1-ZM-03",
+        "handlungsbereich": "Operieren",
+        "hilfen": [
+          "Denk an die Siebenerreihe: 7, 14, 21, …",
+          "Ist 64 : 7 ohne Rest?"
+        ],
+        "loesungsweg": "42 = 6 · 7, 56 = 8 · 7, 70 = 10 · 7. 64 ist kein Vielfaches von 7 (63 wäre eines)."
+      }
+    ],
+    "standard": [
+      {
+        "vorlage": "teiler-anzahl",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "teilbar-9",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "teilbar-4",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "primzahl",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "ggt",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "kgv",
+        "anzahl": 2
+      },
+      {
+        "id": "s-primzahl-1",
+        "typ": "auswahl",
+        "frage": "Welche Aussage stimmt?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "1 ist eine Primzahl."
+          },
+          {
+            "id": "b",
+            "text": "Alle ungeraden Zahlen sind Primzahlen."
+          },
+          {
+            "id": "c",
+            "text": "2 ist eine Primzahl."
+          },
+          {
+            "id": "d",
+            "text": "Primzahlen haben keine Teiler."
+          }
+        ],
+        "richtig": [
+          "c"
+        ],
+        "kompetenz": "MS1-ZM-03",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Eine Primzahl hat **genau zwei** Teiler.",
+          "Welche Teiler haben 1, 2 und 9?"
+        ],
+        "loesungsweg": "2 hat genau die Teiler 1 und 2 – also ist 2 eine Primzahl. 1 hat nur einen Teiler, 9 ist ungerade, aber 3 · 3."
+      }
+    ],
+    "standardAHS": [
+      {
+        "vorlage": "bus",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "baender",
+        "anzahl": 2
+      },
+      {
+        "id": "a-ziffer",
+        "typ": "zahl",
+        "frage": "Setze für ☐ die **kleinste** Ziffer ein, sodass **4 7☐2** durch 9 teilbar ist.",
+        "antwort": "5",
+        "kompetenz": "MS1-ZM-03",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Bilde die Quersumme der bekannten Ziffern: 4 + 7 + 2.",
+          "13 + ☐ muss durch 9 teilbar sein."
+        ],
+        "loesungsweg": "4 + 7 + 2 = 13. 13 + 5 = 18 ist durch 9 teilbar. Die Zahl ist 4 752."
+      },
+      {
+        "id": "a-gruppen",
+        "typ": "zahl",
+        "frage": "In einer Klasse sind **24** Kinder. Wie viele Möglichkeiten gibt es, sie in **gleich große Gruppen** mit **mindestens 2 und höchstens 12** Kindern aufzuteilen?",
+        "antwort": "6",
+        "textaufgabe": true,
+        "kompetenz": "MS1-ZM-03",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Die Gruppengröße muss ein Teiler von 24 sein.",
+          "Teiler von 24: 1, 2, 3, 4, 6, 8, 12, 24. Welche liegen zwischen 2 und 12?"
+        ],
+        "loesungsweg": "Gruppen zu 2, 3, 4, 6, 8 oder 12 Kindern – das sind 6 Möglichkeiten."
+      },
+      {
+        "id": "a-aussage",
+        "typ": "auswahl",
+        "frage": "Lukas sagt: „Jede Zahl, die durch 6 teilbar ist, ist auch durch 2 und durch 3 teilbar.“ Stimmt das?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Ja, weil 6 = 2 · 3 ist."
+          },
+          {
+            "id": "b",
+            "text": "Nein, 18 ist durch 6, aber nicht durch 2 teilbar."
+          },
+          {
+            "id": "c",
+            "text": "Nur bei geraden Zahlen."
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS1-ZM-03",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Schreib einige Vielfache von 6 auf: 6, 12, 18, 24 …",
+          "Wenn 6 eine Zahl teilt, dann auch jeder Teiler von 6."
+        ],
+        "loesungsweg": "Richtig: Ist eine Zahl ein Vielfaches von 6 = 2 · 3, ist sie auch ein Vielfaches von 2 und von 3."
+      }
+    ]
+  },
+  "vorlagen": [
+    {
+      "id": "vielfaches",
+      "beschreibung": "Das k-te Vielfache einer Zahl.",
+      "parameter": {
+        "n": {
+          "art": "ganz",
+          "min": 3,
+          "max": 15
+        },
+        "k": {
+          "art": "ganz",
+          "min": 4,
+          "max": 12
+        }
+      },
+      "aufgabe": {
+        "id": "vielfaches-aufgabe",
+        "typ": "zahl",
+        "frage": "Die Vielfachen von {n} sind {n}, {2*n}, {3*n}, … Wie heißt das **{k}. Vielfache** von {n}?",
+        "antwort": "{k*n}",
+        "kompetenz": "MS1-ZM-03",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "vielfaches-addiert"
+        ],
+        "hilfen": [
+          "Das 1. Vielfache ist {n} = 1 · {n}, das 2. ist {2*n} = 2 · {n}.",
+          "Das {k}. Vielfache ist {k} · {n}."
+        ],
+        "loesungsweg": "{k} · {n} = {k*n}."
+      }
+    },
+    {
+      "id": "teiler-fehlt",
+      "beschreibung": "Fehlenden Teiler in der Teilermenge ergänzen.",
+      "parameter": {
+        "e": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "n": 12,
+              "liste": "1, 2, 3, ☐, 6, 12",
+              "fehlt": 4,
+              "alle": "1, 2, 3, 4, 6, 12",
+              "anzahl": 6,
+              "ohne": 4
+            },
+            {
+              "n": 18,
+              "liste": "1, 2, 3, ☐, 9, 18",
+              "fehlt": 6,
+              "alle": "1, 2, 3, 6, 9, 18",
+              "anzahl": 6,
+              "ohne": 4
+            },
+            {
+              "n": 20,
+              "liste": "1, 2, 4, ☐, 10, 20",
+              "fehlt": 5,
+              "alle": "1, 2, 4, 5, 10, 20",
+              "anzahl": 6,
+              "ohne": 4
+            },
+            {
+              "n": 24,
+              "liste": "1, 2, 3, 4, ☐, 8, 12, 24",
+              "fehlt": 6,
+              "alle": "1, 2, 3, 4, 6, 8, 12, 24",
+              "anzahl": 8,
+              "ohne": 6
+            },
+            {
+              "n": 28,
+              "liste": "1, 2, 4, ☐, 14, 28",
+              "fehlt": 7,
+              "alle": "1, 2, 4, 7, 14, 28",
+              "anzahl": 6,
+              "ohne": 4
+            },
+            {
+              "n": 30,
+              "liste": "1, 2, 3, 5, ☐, 10, 15, 30",
+              "fehlt": 6,
+              "alle": "1, 2, 3, 5, 6, 10, 15, 30",
+              "anzahl": 8,
+              "ohne": 6
+            },
+            {
+              "n": 32,
+              "liste": "1, 2, 4, ☐, 16, 32",
+              "fehlt": 8,
+              "alle": "1, 2, 4, 8, 16, 32",
+              "anzahl": 6,
+              "ohne": 4
+            },
+            {
+              "n": 36,
+              "liste": "1, 2, 3, 4, ☐, 9, 12, 18, 36",
+              "fehlt": 6,
+              "alle": "1, 2, 3, 4, 6, 9, 12, 18, 36",
+              "anzahl": 9,
+              "ohne": 7
+            },
+            {
+              "n": 40,
+              "liste": "1, 2, 4, 5, ☐, 10, 20, 40",
+              "fehlt": 8,
+              "alle": "1, 2, 4, 5, 8, 10, 20, 40",
+              "anzahl": 8,
+              "ohne": 6
+            },
+            {
+              "n": 42,
+              "liste": "1, 2, 3, 6, ☐, 14, 21, 42",
+              "fehlt": 7,
+              "alle": "1, 2, 3, 6, 7, 14, 21, 42",
+              "anzahl": 8,
+              "ohne": 6
+            },
+            {
+              "n": 45,
+              "liste": "1, 3, 5, ☐, 15, 45",
+              "fehlt": 9,
+              "alle": "1, 3, 5, 9, 15, 45",
+              "anzahl": 6,
+              "ohne": 4
+            },
+            {
+              "n": 48,
+              "liste": "1, 2, 3, 4, 6, ☐, 12, 16, 24, 48",
+              "fehlt": 8,
+              "alle": "1, 2, 3, 4, 6, 8, 12, 16, 24, 48",
+              "anzahl": 10,
+              "ohne": 8
+            },
+            {
+              "n": 50,
+              "liste": "1, 2, 5, ☐, 25, 50",
+              "fehlt": 10,
+              "alle": "1, 2, 5, 10, 25, 50",
+              "anzahl": 6,
+              "ohne": 4
+            },
+            {
+              "n": 54,
+              "liste": "1, 2, 3, 6, ☐, 18, 27, 54",
+              "fehlt": 9,
+              "alle": "1, 2, 3, 6, 9, 18, 27, 54",
+              "anzahl": 8,
+              "ohne": 6
+            },
+            {
+              "n": 56,
+              "liste": "1, 2, 4, 7, ☐, 14, 28, 56",
+              "fehlt": 8,
+              "alle": "1, 2, 4, 7, 8, 14, 28, 56",
+              "anzahl": 8,
+              "ohne": 6
+            },
+            {
+              "n": 60,
+              "liste": "1, 2, 3, 4, 5, 6, ☐, 12, 15, 20, 30, 60",
+              "fehlt": 10,
+              "alle": "1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30, 60",
+              "anzahl": 12,
+              "ohne": 10
+            },
+            {
+              "n": 63,
+              "liste": "1, 3, 7, ☐, 21, 63",
+              "fehlt": 9,
+              "alle": "1, 3, 7, 9, 21, 63",
+              "anzahl": 6,
+              "ohne": 4
+            },
+            {
+              "n": 64,
+              "liste": "1, 2, 4, ☐, 16, 32, 64",
+              "fehlt": 8,
+              "alle": "1, 2, 4, 8, 16, 32, 64",
+              "anzahl": 7,
+              "ohne": 5
+            },
+            {
+              "n": 72,
+              "liste": "1, 2, 3, 4, 6, 8, ☐, 12, 18, 24, 36, 72",
+              "fehlt": 9,
+              "alle": "1, 2, 3, 4, 6, 8, 9, 12, 18, 24, 36, 72",
+              "anzahl": 12,
+              "ohne": 10
+            },
+            {
+              "n": 80,
+              "liste": "1, 2, 4, 5, 8, ☐, 16, 20, 40, 80",
+              "fehlt": 10,
+              "alle": "1, 2, 4, 5, 8, 10, 16, 20, 40, 80",
+              "anzahl": 10,
+              "ohne": 8
+            },
+            {
+              "n": 84,
+              "liste": "1, 2, 3, 4, 6, 7, ☐, 14, 21, 28, 42, 84",
+              "fehlt": 12,
+              "alle": "1, 2, 3, 4, 6, 7, 12, 14, 21, 28, 42, 84",
+              "anzahl": 12,
+              "ohne": 10
+            },
+            {
+              "n": 90,
+              "liste": "1, 2, 3, 5, 6, 9, ☐, 15, 18, 30, 45, 90",
+              "fehlt": 10,
+              "alle": "1, 2, 3, 5, 6, 9, 10, 15, 18, 30, 45, 90",
+              "anzahl": 12,
+              "ohne": 10
+            },
+            {
+              "n": 96,
+              "liste": "1, 2, 3, 4, 6, 8, ☐, 16, 24, 32, 48, 96",
+              "fehlt": 12,
+              "alle": "1, 2, 3, 4, 6, 8, 12, 16, 24, 32, 48, 96",
+              "anzahl": 12,
+              "ohne": 10
+            },
+            {
+              "n": 100,
+              "liste": "1, 2, 4, 5, ☐, 20, 25, 50, 100",
+              "fehlt": 10,
+              "alle": "1, 2, 4, 5, 10, 20, 25, 50, 100",
+              "anzahl": 9,
+              "ohne": 7
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "teiler-fehlt-aufgabe",
+        "typ": "zahl",
+        "frage": "Das sind alle Teiler von **{e.n}**: {e.liste}. Welcher Teiler fehlt?",
+        "antwort": "{e.fehlt}",
+        "kompetenz": "MS1-ZM-03",
+        "handlungsbereich": "Operieren",
+        "hilfen": [
+          "Teiler findest du in **Paaren**: 1 · {e.n}, 2 · …, 3 · …",
+          "Probiere die Zahlen zwischen den Nachbarn der Lücke: Geht {e.n} : diese Zahl ohne Rest?"
+        ],
+        "loesungsweg": "{e.n} : {e.fehlt} = {e.n/e.fehlt}, also ist {e.fehlt} ein Teiler von {e.n}."
+      }
+    },
+    {
+      "id": "teiler-anzahl",
+      "beschreibung": "Anzahl der Teiler einer Zahl bestimmen.",
+      "parameter": {
+        "e": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "n": 12,
+              "liste": "1, 2, 3, ☐, 6, 12",
+              "fehlt": 4,
+              "alle": "1, 2, 3, 4, 6, 12",
+              "anzahl": 6,
+              "ohne": 4
+            },
+            {
+              "n": 18,
+              "liste": "1, 2, 3, ☐, 9, 18",
+              "fehlt": 6,
+              "alle": "1, 2, 3, 6, 9, 18",
+              "anzahl": 6,
+              "ohne": 4
+            },
+            {
+              "n": 20,
+              "liste": "1, 2, 4, ☐, 10, 20",
+              "fehlt": 5,
+              "alle": "1, 2, 4, 5, 10, 20",
+              "anzahl": 6,
+              "ohne": 4
+            },
+            {
+              "n": 24,
+              "liste": "1, 2, 3, 4, ☐, 8, 12, 24",
+              "fehlt": 6,
+              "alle": "1, 2, 3, 4, 6, 8, 12, 24",
+              "anzahl": 8,
+              "ohne": 6
+            },
+            {
+              "n": 28,
+              "liste": "1, 2, 4, ☐, 14, 28",
+              "fehlt": 7,
+              "alle": "1, 2, 4, 7, 14, 28",
+              "anzahl": 6,
+              "ohne": 4
+            },
+            {
+              "n": 30,
+              "liste": "1, 2, 3, 5, ☐, 10, 15, 30",
+              "fehlt": 6,
+              "alle": "1, 2, 3, 5, 6, 10, 15, 30",
+              "anzahl": 8,
+              "ohne": 6
+            },
+            {
+              "n": 32,
+              "liste": "1, 2, 4, ☐, 16, 32",
+              "fehlt": 8,
+              "alle": "1, 2, 4, 8, 16, 32",
+              "anzahl": 6,
+              "ohne": 4
+            },
+            {
+              "n": 36,
+              "liste": "1, 2, 3, 4, ☐, 9, 12, 18, 36",
+              "fehlt": 6,
+              "alle": "1, 2, 3, 4, 6, 9, 12, 18, 36",
+              "anzahl": 9,
+              "ohne": 7
+            },
+            {
+              "n": 40,
+              "liste": "1, 2, 4, 5, ☐, 10, 20, 40",
+              "fehlt": 8,
+              "alle": "1, 2, 4, 5, 8, 10, 20, 40",
+              "anzahl": 8,
+              "ohne": 6
+            },
+            {
+              "n": 42,
+              "liste": "1, 2, 3, 6, ☐, 14, 21, 42",
+              "fehlt": 7,
+              "alle": "1, 2, 3, 6, 7, 14, 21, 42",
+              "anzahl": 8,
+              "ohne": 6
+            },
+            {
+              "n": 45,
+              "liste": "1, 3, 5, ☐, 15, 45",
+              "fehlt": 9,
+              "alle": "1, 3, 5, 9, 15, 45",
+              "anzahl": 6,
+              "ohne": 4
+            },
+            {
+              "n": 48,
+              "liste": "1, 2, 3, 4, 6, ☐, 12, 16, 24, 48",
+              "fehlt": 8,
+              "alle": "1, 2, 3, 4, 6, 8, 12, 16, 24, 48",
+              "anzahl": 10,
+              "ohne": 8
+            },
+            {
+              "n": 50,
+              "liste": "1, 2, 5, ☐, 25, 50",
+              "fehlt": 10,
+              "alle": "1, 2, 5, 10, 25, 50",
+              "anzahl": 6,
+              "ohne": 4
+            },
+            {
+              "n": 54,
+              "liste": "1, 2, 3, 6, ☐, 18, 27, 54",
+              "fehlt": 9,
+              "alle": "1, 2, 3, 6, 9, 18, 27, 54",
+              "anzahl": 8,
+              "ohne": 6
+            },
+            {
+              "n": 56,
+              "liste": "1, 2, 4, 7, ☐, 14, 28, 56",
+              "fehlt": 8,
+              "alle": "1, 2, 4, 7, 8, 14, 28, 56",
+              "anzahl": 8,
+              "ohne": 6
+            },
+            {
+              "n": 60,
+              "liste": "1, 2, 3, 4, 5, 6, ☐, 12, 15, 20, 30, 60",
+              "fehlt": 10,
+              "alle": "1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30, 60",
+              "anzahl": 12,
+              "ohne": 10
+            },
+            {
+              "n": 63,
+              "liste": "1, 3, 7, ☐, 21, 63",
+              "fehlt": 9,
+              "alle": "1, 3, 7, 9, 21, 63",
+              "anzahl": 6,
+              "ohne": 4
+            },
+            {
+              "n": 64,
+              "liste": "1, 2, 4, ☐, 16, 32, 64",
+              "fehlt": 8,
+              "alle": "1, 2, 4, 8, 16, 32, 64",
+              "anzahl": 7,
+              "ohne": 5
+            },
+            {
+              "n": 72,
+              "liste": "1, 2, 3, 4, 6, 8, ☐, 12, 18, 24, 36, 72",
+              "fehlt": 9,
+              "alle": "1, 2, 3, 4, 6, 8, 9, 12, 18, 24, 36, 72",
+              "anzahl": 12,
+              "ohne": 10
+            },
+            {
+              "n": 80,
+              "liste": "1, 2, 4, 5, 8, ☐, 16, 20, 40, 80",
+              "fehlt": 10,
+              "alle": "1, 2, 4, 5, 8, 10, 16, 20, 40, 80",
+              "anzahl": 10,
+              "ohne": 8
+            },
+            {
+              "n": 84,
+              "liste": "1, 2, 3, 4, 6, 7, ☐, 14, 21, 28, 42, 84",
+              "fehlt": 12,
+              "alle": "1, 2, 3, 4, 6, 7, 12, 14, 21, 28, 42, 84",
+              "anzahl": 12,
+              "ohne": 10
+            },
+            {
+              "n": 90,
+              "liste": "1, 2, 3, 5, 6, 9, ☐, 15, 18, 30, 45, 90",
+              "fehlt": 10,
+              "alle": "1, 2, 3, 5, 6, 9, 10, 15, 18, 30, 45, 90",
+              "anzahl": 12,
+              "ohne": 10
+            },
+            {
+              "n": 96,
+              "liste": "1, 2, 3, 4, 6, 8, ☐, 16, 24, 32, 48, 96",
+              "fehlt": 12,
+              "alle": "1, 2, 3, 4, 6, 8, 12, 16, 24, 32, 48, 96",
+              "anzahl": 12,
+              "ohne": 10
+            },
+            {
+              "n": 100,
+              "liste": "1, 2, 4, 5, ☐, 20, 25, 50, 100",
+              "fehlt": 10,
+              "alle": "1, 2, 4, 5, 10, 20, 25, 50, 100",
+              "anzahl": 9,
+              "ohne": 7
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "teiler-anzahl-aufgabe",
+        "typ": "zahl",
+        "frage": "Wie viele **Teiler** hat die Zahl **{e.n}**?",
+        "antwort": "{e.anzahl}",
+        "kompetenz": "MS1-ZM-03",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "eins-und-selbst"
+        ],
+        "hilfen": [
+          "Suche Teilerpaare: 1 · {e.n}, 2 · …, 3 · … – bis sich die Paare wiederholen.",
+          "Vergiss nicht: **1** und **{e.n}** selbst sind auch Teiler."
+        ],
+        "loesungsweg": "Teiler von {e.n}: {e.alle}. Das sind {e.anzahl} Teiler."
+      }
+    },
+    {
+      "id": "teilbar-3",
+      "beschreibung": "Mit der Quersumme erkennen, welche Zahlen durch 3 teilbar sind.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 340,
+          "max": 3300
+        },
+        "b": {
+          "art": "ganz",
+          "min": 340,
+          "max": 3300
+        },
+        "c": {
+          "art": "ganz",
+          "min": 340,
+          "max": 3300
+        },
+        "d": {
+          "art": "ganz",
+          "min": 340,
+          "max": 3300
+        }
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "a",
+            "c"
+          ]
+        }
+      ],
+      "aufgabe": {
+        "id": "teilbar-3-aufgabe",
+        "typ": "auswahl",
+        "frage": "Welche Zahlen sind **durch 3 teilbar**? Wähle alle richtigen aus.",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "{tsd: 3*a}"
+          },
+          {
+            "id": "b",
+            "text": "{tsd: 3*b+1}"
+          },
+          {
+            "id": "c",
+            "text": "{tsd: 3*c}"
+          },
+          {
+            "id": "d",
+            "text": "{tsd: 3*d+2}"
+          }
+        ],
+        "richtig": [
+          "a",
+          "c"
+        ],
+        "mehrfach": true,
+        "kompetenz": "MS1-ZM-03",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Bilde die **Quersumme**: Zähle alle Ziffern zusammen.",
+          "Ist die Quersumme durch 3 teilbar, dann auch die Zahl. Auf die letzte Ziffer kommt es hier **nicht** an!"
+        ],
+        "loesungsweg": "{tsd: 3*a} und {tsd: 3*c} sind durch 3 teilbar (Quersumme durch 3 teilbar). Bei {tsd: 3*b+1} bleibt Rest 1, bei {tsd: 3*d+2} Rest 2."
+      }
+    },
+    {
+      "id": "teilbar-9",
+      "beschreibung": "Teilbarkeit durch 9 (Quersumme), Falle: nur durch 3 teilbar.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 120,
+          "max": 1100
+        },
+        "b": {
+          "art": "ganz",
+          "min": 120,
+          "max": 1100
+        },
+        "c": {
+          "art": "ganz",
+          "min": 120,
+          "max": 1100
+        },
+        "d": {
+          "art": "ganz",
+          "min": 120,
+          "max": 1100
+        }
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "a",
+            "c"
+          ]
+        }
+      ],
+      "aufgabe": {
+        "id": "teilbar-9-aufgabe",
+        "typ": "auswahl",
+        "frage": "Welche Zahlen sind **durch 9 teilbar**? Wähle alle richtigen aus.",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "{tsd: 9*a}"
+          },
+          {
+            "id": "b",
+            "text": "{tsd: 9*b+3}"
+          },
+          {
+            "id": "c",
+            "text": "{tsd: 9*c}"
+          },
+          {
+            "id": "d",
+            "text": "{tsd: 9*d+6}"
+          }
+        ],
+        "richtig": [
+          "a",
+          "c"
+        ],
+        "mehrfach": true,
+        "kompetenz": "MS1-ZM-03",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Bilde die Quersumme.",
+          "Nur wenn die Quersumme durch **9** teilbar ist, ist die Zahl durch 9 teilbar. Durch 3 teilbar reicht nicht!"
+        ],
+        "loesungsweg": "{tsd: 9*a} und {tsd: 9*c} sind durch 9 teilbar. {tsd: 9*b+3} und {tsd: 9*d+6} sind nur durch 3 teilbar, nicht durch 9."
+      }
+    },
+    {
+      "id": "teilbar-4",
+      "beschreibung": "Teilbarkeit durch 4 (letzte zwei Ziffern), Falle: gerade Zahlen.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 250,
+          "max": 2400
+        },
+        "b": {
+          "art": "ganz",
+          "min": 250,
+          "max": 2400
+        },
+        "c": {
+          "art": "ganz",
+          "min": 250,
+          "max": 2400
+        },
+        "d": {
+          "art": "ganz",
+          "min": 250,
+          "max": 2400
+        }
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "a",
+            "c"
+          ]
+        }
+      ],
+      "aufgabe": {
+        "id": "teilbar-4-aufgabe",
+        "typ": "auswahl",
+        "frage": "Welche Zahlen sind **durch 4 teilbar**? Wähle alle richtigen aus.",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "{tsd: 4*a}"
+          },
+          {
+            "id": "b",
+            "text": "{tsd: 4*b+2}"
+          },
+          {
+            "id": "c",
+            "text": "{tsd: 4*c}"
+          },
+          {
+            "id": "d",
+            "text": "{tsd: 4*d+1}"
+          }
+        ],
+        "richtig": [
+          "a",
+          "c"
+        ],
+        "mehrfach": true,
+        "kompetenz": "MS1-ZM-03",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Schau nur auf die **letzten zwei Ziffern**.",
+          "Ist die Zahl aus den letzten zwei Ziffern durch 4 teilbar, dann auch die ganze Zahl. Gerade allein reicht nicht!"
+        ],
+        "loesungsweg": "{tsd: 4*a} und {tsd: 4*c} sind durch 4 teilbar. {tsd: 4*b+2} ist gerade, aber nicht durch 4 teilbar. {tsd: 4*d+1} ist ungerade."
+      }
+    },
+    {
+      "id": "primzahl",
+      "beschreibung": "Die Primzahl unter ungeraden Zahlen finden.",
+      "parameter": {
+        "e": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "p": 37,
+              "x": 39,
+              "y": 81,
+              "z": 33
+            },
+            {
+              "p": 83,
+              "x": 93,
+              "y": 69,
+              "z": 57
+            },
+            {
+              "p": 79,
+              "x": 87,
+              "y": 21,
+              "z": 81
+            },
+            {
+              "p": 23,
+              "x": 91,
+              "y": 27,
+              "z": 33
+            },
+            {
+              "p": 53,
+              "x": 91,
+              "y": 77,
+              "z": 21
+            },
+            {
+              "p": 71,
+              "x": 49,
+              "y": 91,
+              "z": 21
+            },
+            {
+              "p": 47,
+              "x": 93,
+              "y": 49,
+              "z": 63
+            },
+            {
+              "p": 43,
+              "x": 77,
+              "y": 87,
+              "z": 57
+            },
+            {
+              "p": 13,
+              "x": 87,
+              "y": 91,
+              "z": 57
+            },
+            {
+              "p": 61,
+              "x": 57,
+              "y": 87,
+              "z": 77
+            },
+            {
+              "p": 11,
+              "x": 63,
+              "y": 33,
+              "z": 51
+            },
+            {
+              "p": 97,
+              "x": 27,
+              "y": 21,
+              "z": 33
+            },
+            {
+              "p": 89,
+              "x": 63,
+              "y": 39,
+              "z": 49
+            },
+            {
+              "p": 19,
+              "x": 81,
+              "y": 57,
+              "z": 93
+            },
+            {
+              "p": 59,
+              "x": 93,
+              "y": 49,
+              "z": 57
+            },
+            {
+              "p": 29,
+              "x": 69,
+              "y": 57,
+              "z": 77
+            },
+            {
+              "p": 73,
+              "x": 51,
+              "y": 69,
+              "z": 77
+            },
+            {
+              "p": 41,
+              "x": 57,
+              "y": 77,
+              "z": 39
+            },
+            {
+              "p": 31,
+              "x": 51,
+              "y": 81,
+              "z": 21
+            },
+            {
+              "p": 67,
+              "x": 93,
+              "y": 49,
+              "z": 77
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "primzahl-aufgabe",
+        "typ": "auswahl",
+        "frage": "Nur eine dieser Zahlen ist eine **Primzahl**. Welche?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "{e.p}"
+          },
+          {
+            "id": "b",
+            "text": "{e.x}"
+          },
+          {
+            "id": "c",
+            "text": "{e.y}"
+          },
+          {
+            "id": "d",
+            "text": "{e.z}"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS1-ZM-03",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Eine Primzahl hat **genau zwei** Teiler: 1 und sich selbst.",
+          "Prüfe die anderen Zahlen: Sind sie durch 3, 7 oder 9 teilbar? Ungerade heißt noch nicht Primzahl!"
+        ],
+        "loesungsweg": "{e.p} hat nur die Teiler 1 und {e.p}. {e.x}, {e.y} und {e.z} haben weitere Teiler (z. B. 3 oder 7)."
+      }
+    },
+    {
+      "id": "ggt",
+      "beschreibung": "Größter gemeinsamer Teiler zweier Zahlen.",
+      "parameter": {
+        "e": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "a": 2,
+              "b": 3
+            },
+            {
+              "a": 3,
+              "b": 4
+            },
+            {
+              "a": 2,
+              "b": 5
+            },
+            {
+              "a": 3,
+              "b": 5
+            },
+            {
+              "a": 4,
+              "b": 5
+            },
+            {
+              "a": 5,
+              "b": 6
+            },
+            {
+              "a": 2,
+              "b": 7
+            },
+            {
+              "a": 3,
+              "b": 7
+            },
+            {
+              "a": 4,
+              "b": 7
+            },
+            {
+              "a": 5,
+              "b": 7
+            },
+            {
+              "a": 3,
+              "b": 8
+            },
+            {
+              "a": 5,
+              "b": 8
+            },
+            {
+              "a": 7,
+              "b": 8
+            },
+            {
+              "a": 4,
+              "b": 9
+            },
+            {
+              "a": 7,
+              "b": 9
+            },
+            {
+              "a": 2,
+              "b": 9
+            }
+          ]
+        },
+        "g": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        }
+      },
+      "aufgabe": {
+        "id": "ggt-aufgabe",
+        "typ": "zahl",
+        "frage": "Bestimme den **größten gemeinsamen Teiler**: ggT({e.a*g}, {e.b*g}) = ?",
+        "antwort": "{g}",
+        "kompetenz": "MS1-ZM-03",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "kgv-statt-ggt",
+          "irgendein-teiler"
+        ],
+        "hilfen": [
+          "Schreib die Teiler beider Zahlen auf und markiere die gemeinsamen.",
+          "Oder: Probiere von groß nach klein – welche Zahl teilt **beide**?"
+        ],
+        "loesungsweg": "{e.a*g} = {e.a} · {g} und {e.b*g} = {e.b} · {g}. Der größte gemeinsame Teiler ist {g}."
+      }
+    },
+    {
+      "id": "kgv",
+      "beschreibung": "Kleinstes gemeinsames Vielfaches zweier Zahlen.",
+      "parameter": {
+        "e": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "a": 2,
+              "b": 3
+            },
+            {
+              "a": 3,
+              "b": 4
+            },
+            {
+              "a": 2,
+              "b": 5
+            },
+            {
+              "a": 3,
+              "b": 5
+            },
+            {
+              "a": 4,
+              "b": 5
+            },
+            {
+              "a": 5,
+              "b": 6
+            },
+            {
+              "a": 2,
+              "b": 7
+            },
+            {
+              "a": 3,
+              "b": 7
+            },
+            {
+              "a": 4,
+              "b": 7
+            },
+            {
+              "a": 5,
+              "b": 7
+            },
+            {
+              "a": 3,
+              "b": 8
+            },
+            {
+              "a": 5,
+              "b": 8
+            },
+            {
+              "a": 7,
+              "b": 8
+            },
+            {
+              "a": 4,
+              "b": 9
+            },
+            {
+              "a": 7,
+              "b": 9
+            },
+            {
+              "a": 2,
+              "b": 9
+            }
+          ]
+        },
+        "g": {
+          "art": "ganz",
+          "min": 2,
+          "max": 6
+        }
+      },
+      "aufgabe": {
+        "id": "kgv-aufgabe",
+        "typ": "zahl",
+        "frage": "Bestimme das **kleinste gemeinsame Vielfache**: kgV({e.a*g}, {e.b*g}) = ?",
+        "antwort": "{e.a*e.b*g}",
+        "kompetenz": "MS1-ZM-03",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "produkt",
+          "ggt-statt-kgv"
+        ],
+        "hilfen": [
+          "Schreib die Vielfachen der größeren Zahl auf: {e.b*g}, {2*e.b*g}, {3*e.b*g}, …",
+          "Welches davon ist auch ein Vielfaches von {e.a*g}?"
+        ],
+        "loesungsweg": "Vielfache von {e.b*g}: … Das erste, das auch durch {e.a*g} teilbar ist, ist {e.a*e.b*g}."
+      }
+    },
+    {
+      "id": "bus",
+      "beschreibung": "Sachaufgabe zum kgV: Wann treffen sich zwei Busse wieder? (Standard AHS)",
+      "parameter": {
+        "e": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "a": 2,
+              "b": 3
+            },
+            {
+              "a": 3,
+              "b": 4
+            },
+            {
+              "a": 2,
+              "b": 5
+            },
+            {
+              "a": 3,
+              "b": 5
+            },
+            {
+              "a": 4,
+              "b": 5
+            },
+            {
+              "a": 5,
+              "b": 6
+            },
+            {
+              "a": 2,
+              "b": 7
+            },
+            {
+              "a": 3,
+              "b": 7
+            },
+            {
+              "a": 4,
+              "b": 7
+            },
+            {
+              "a": 5,
+              "b": 7
+            },
+            {
+              "a": 3,
+              "b": 8
+            },
+            {
+              "a": 5,
+              "b": 8
+            },
+            {
+              "a": 7,
+              "b": 8
+            },
+            {
+              "a": 4,
+              "b": 9
+            },
+            {
+              "a": 7,
+              "b": 9
+            },
+            {
+              "a": 2,
+              "b": 9
+            }
+          ]
+        },
+        "g": {
+          "art": "ganz",
+          "min": 2,
+          "max": 5
+        }
+      },
+      "aufgabe": {
+        "id": "bus-aufgabe",
+        "typ": "zahl",
+        "frage": "Am Busbahnhof fährt die Linie A alle **{e.a*g} Minuten**, die Linie B alle **{e.b*g} Minuten**. Um 8:00 Uhr fahren beide gleichzeitig ab. Nach wie vielen Minuten fahren sie **das nächste Mal** gleichzeitig ab?",
+        "antwort": "{e.a*e.b*g}",
+        "einheit": "min",
+        "textaufgabe": true,
+        "kompetenz": "MS1-ZM-03",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "produkt",
+          "ggt-statt-kgv"
+        ],
+        "hilfen": [
+          "Linie A fährt nach {e.a*g}, {2*e.a*g}, {3*e.a*g}, … Minuten. Linie B nach {e.b*g}, {2*e.b*g}, … Minuten.",
+          "Gesucht ist das **kleinste gemeinsame Vielfache**."
+        ],
+        "loesungsweg": "kgV({e.a*g}, {e.b*g}) = {e.a*e.b*g}. Nach {e.a*e.b*g} Minuten fahren beide wieder gleichzeitig."
+      }
+    },
+    {
+      "id": "baender",
+      "beschreibung": "Sachaufgabe zum ggT: Bänder in möglichst lange gleiche Stücke schneiden. (Standard AHS)",
+      "parameter": {
+        "e": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "a": 2,
+              "b": 3
+            },
+            {
+              "a": 3,
+              "b": 4
+            },
+            {
+              "a": 2,
+              "b": 5
+            },
+            {
+              "a": 3,
+              "b": 5
+            },
+            {
+              "a": 4,
+              "b": 5
+            },
+            {
+              "a": 5,
+              "b": 6
+            },
+            {
+              "a": 2,
+              "b": 7
+            },
+            {
+              "a": 3,
+              "b": 7
+            },
+            {
+              "a": 4,
+              "b": 7
+            },
+            {
+              "a": 5,
+              "b": 7
+            },
+            {
+              "a": 3,
+              "b": 8
+            },
+            {
+              "a": 5,
+              "b": 8
+            },
+            {
+              "a": 7,
+              "b": 8
+            },
+            {
+              "a": 4,
+              "b": 9
+            },
+            {
+              "a": 7,
+              "b": 9
+            },
+            {
+              "a": 2,
+              "b": 9
+            }
+          ]
+        },
+        "g": {
+          "art": "ganz",
+          "min": 3,
+          "max": 12
+        }
+      },
+      "aufgabe": {
+        "id": "baender-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein rotes Band ist **{e.a*g} cm**, ein blaues **{e.b*g} cm** lang. Beide sollen ohne Rest in **gleich lange** Stücke geschnitten werden – und die Stücke sollen **so lang wie möglich** sein. Wie lang ist ein Stück?",
+        "antwort": "{g}",
+        "einheit": "cm",
+        "textaufgabe": true,
+        "kompetenz": "MS1-ZM-03",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "kgv-statt-ggt"
+        ],
+        "hilfen": [
+          "Die Stücklänge muss ein Teiler von {e.a*g} **und** von {e.b*g} sein.",
+          "Gesucht ist der **größte gemeinsame Teiler**."
+        ],
+        "loesungsweg": "ggT({e.a*g}, {e.b*g}) = {g}. Ein Stück ist {g} cm lang."
+      }
+    }
+  ],
+  "fehlerkatalog": [
+    {
+      "id": "vielfaches-addiert",
+      "beschreibung": "Addiert statt multipliziert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{k+n}"
+      },
+      "rueckmeldung": "Du hast addiert. Das {k}. Vielfache ist {k}-**mal** {n}."
+    },
+    {
+      "id": "eins-und-selbst",
+      "beschreibung": "Die Teiler 1 und die Zahl selbst vergessen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{e.ohne}"
+      },
+      "rueckmeldung": "Fast! Hast du an die **1** und an **{e.n}** selbst gedacht? Auch sie sind Teiler von {e.n}."
+    },
+    {
+      "id": "kgv-statt-ggt",
+      "beschreibung": "kgV statt ggT berechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{e.a*e.b*g}"
+      },
+      "rueckmeldung": "Das ist ein gemeinsames **Vielfaches**. Gesucht ist ein gemeinsamer **Teiler** – der muss kleiner sein als die beiden Zahlen."
+    },
+    {
+      "id": "irgendein-teiler",
+      "beschreibung": "Einen gemeinsamen Teiler, aber nicht den größten gefunden.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "1"
+      },
+      "rueckmeldung": "1 teilt zwar jede Zahl – aber gibt es einen **größeren** gemeinsamen Teiler?"
+    },
+    {
+      "id": "produkt",
+      "beschreibung": "Einfach die beiden Zahlen multipliziert (ein gemeinsames, aber nicht das kleinste Vielfache).",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{e.a*e.b*g*g}"
+      },
+      "rueckmeldung": "Das ist zwar ein gemeinsames Vielfaches – aber nicht das **kleinste**. Schreib die Vielfachen der größeren Zahl auf und prüfe sie der Reihe nach."
+    },
+    {
+      "id": "ggt-statt-kgv",
+      "beschreibung": "ggT statt kgV berechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{g}"
+      },
+      "rueckmeldung": "Das ist ein gemeinsamer **Teiler**. Gesucht ist ein gemeinsames **Vielfaches** – das ist mindestens so groß wie die größere Zahl."
+    }
+  ],
+  "hausuebung": {
+    "einleitung": "Deine Hausübung: Nutze die Teilbarkeitsregeln und schreib bei ggT und kgV die Teiler bzw. Vielfachen auf.",
+    "aufgaben": [
+      {
+        "vorlage": "teiler-anzahl",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "teilbar-3",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "ggt",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "kgv",
+        "anzahl": 1
+      },
+      {
+        "id": "h-kekse",
+        "typ": "zahl",
+        "frage": "Oma hat **36 Schokokekse** und **48 Vanillekekse**. Sie will sie so auf Teller verteilen, dass auf jedem Teller gleich viele Schoko- und gleich viele Vanillekekse liegen. Wie viele Teller kann sie **höchstens** füllen?",
+        "antwort": "12",
+        "textaufgabe": true,
+        "kompetenz": "MS1-ZM-03",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Die Anzahl der Teller muss 36 **und** 48 teilen.",
+          "Gesucht ist ggT(36, 48)."
+        ],
+        "loesungsweg": "ggT(36, 48) = 12. Auf jedem der 12 Teller liegen 3 Schoko- und 4 Vanillekekse."
+      },
+      {
+        "id": "h-training",
+        "typ": "zahl",
+        "frage": "Anna trainiert jeden **4.** Tag, Ben jeden **6.** Tag. Heute trainieren beide. In wie vielen Tagen trainieren sie wieder am **selben** Tag?",
+        "antwort": "12",
+        "einheit": "Tagen",
+        "textaufgabe": true,
+        "kompetenz": "MS1-ZM-03",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Annas Trainingstage: 4, 8, 12, … Bens: 6, 12, …",
+          "Gesucht ist das kgV(4, 6)."
+        ],
+        "loesungsweg": "kgV(4, 6) = 12. In 12 Tagen trainieren beide wieder am selben Tag."
+      },
+      {
+        "id": "h-schachteln",
+        "typ": "zahl",
+        "frage": "Ein Bäcker hat **84 Semmeln**. Er will sie in Säcke mit gleich vielen Semmeln packen, und es soll keine übrig bleiben. In einen Sack passen höchstens **10** Semmeln. Wie viele Semmeln gibt er **höchstens** in einen Sack?",
+        "antwort": "7",
+        "textaufgabe": true,
+        "kompetenz": "MS1-ZM-03",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Die Anzahl pro Sack muss ein Teiler von 84 sein.",
+          "Teiler von 84 bis 10: 1, 2, 3, 4, 6, 7. Welcher ist der größte?"
+        ],
+        "loesungsweg": "84 : 7 = 12. Höchstens 7 Semmeln pro Sack (8, 9 und 10 teilen 84 nicht)."
+      }
+    ]
+  },
+  "wiederholung": {
+    "abstaendeTage": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "aufgaben": [
+      {
+        "vorlage": "teiler-fehlt",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "teilbar-9",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "primzahl",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "ggt",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "kgv",
+        "anzahl": 1
+      }
+    ]
+  },
+  "lernzielkontrolle": {
+    "einleitung": "Jetzt kannst du zeigen, was du gelernt hast – wie bei einer kleinen Schularbeit. Es gibt keine Tipps und du hast pro Aufgabe einen Versuch. Am Ende siehst du, was du schon sicher kannst und was du noch üben solltest.",
+    "aufgaben": [
+      {
+        "vorlage": "vielfaches",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "teiler-fehlt",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "teilbar-3",
+        "niveau": "grundlagen"
+      },
+      {
+        "id": "t-teilbar-10",
+        "typ": "auswahl",
+        "frage": "Welche Zahl ist durch **2, 5 und 10** teilbar?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "2 255"
+          },
+          {
+            "id": "b",
+            "text": "4 120"
+          },
+          {
+            "id": "c",
+            "text": "5 012"
+          },
+          {
+            "id": "d",
+            "text": "1 005"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "niveau": "grundlagen",
+        "kompetenz": "MS1-ZM-03",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Durch 10 teilbar: letzte Ziffer 0.",
+          "Dann ist sie auch durch 2 und 5 teilbar."
+        ],
+        "loesungsweg": "4 120 endet auf 0 und ist daher durch 2, 5 und 10 teilbar."
+      },
+      {
+        "vorlage": "teiler-anzahl",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "teilbar-4",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "primzahl",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "ggt",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "kgv",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "bus",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "baender",
+        "niveau": "standardAHS"
+      },
+      {
+        "id": "t-ziffer",
+        "typ": "zahl",
+        "frage": "Setze für ☐ die **größte** Ziffer ein, sodass **5 3☐6** durch 3 teilbar ist.",
+        "antwort": "7",
+        "niveau": "standardAHS",
+        "kompetenz": "MS1-ZM-03",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Quersumme der bekannten Ziffern: 5 + 3 + 6 = 14.",
+          "14 + ☐ muss durch 3 teilbar sein."
+        ],
+        "loesungsweg": "14 + 7 = 21 ist durch 3 teilbar (auch 1 und 4 gingen, aber 7 ist die größte)."
+      }
+    ]
+  }
+}

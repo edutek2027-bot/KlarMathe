@@ -4,8 +4,8 @@ Avusturya'daki Mittelschule öğrencileri için, özel ders (Nachhilfe) alıyorm
 başına matematik çalışılabilecek bir web uygulaması. Uygulamanın tamamı Almanca
 (Avusturya Almancası) hazırlanır.
 
-> **Durum:** Pilot tamam (9 adım). Sekiz ünite baştan sona çalışılabiliyor (1. Klasse):
-> "Natürliche Zahlen darstellen und ordnen", "Mit natürlichen Zahlen rechnen", "Bruchzahlen darstellen und vergleichen", "Dezimalzahlen darstellen und vergleichen",
+> **Durum:** Pilot tamam (9 adım). Dokuz ünite baştan sona çalışılabiliyor (1. Klasse):
+> "Natürliche Zahlen darstellen und ordnen", "Mit natürlichen Zahlen rechnen", "Teiler und Vielfache", "Bruchzahlen darstellen und vergleichen", "Dezimalzahlen darstellen und vergleichen",
 > "Mit Dezimalzahlen rechnen", "Größen und Maßeinheiten" "Variablen als Platzhalter verwenden" ve
 > "Zuordnungen in Tabellen darstellen". Her ünitede açıklama, alıştırma, Hausübung, test,
 > sonuç, aralıklı tekrar ve öğrenci/veli ilerleme sayfası var. Uygulama, öğrencinin kendi başına
@@ -243,6 +243,21 @@ Dosya: `inhalte/lernpakete/1-klasse/variablen-als-platzhalter.json` (yetkinlik `
   işlem önceliğini unutmak, parantezi görmezden gelmek, "4a"yı 46 diye okumak,
   çevre yerine a + b ya da a · b hesaplamak, geriye hesapta sırayı karıştırmak
 - **Hausübung:** 3 Textaufgabe (koleksiyon kartları, sinema biletleri, bisiklet kiralama)
+- **Wiederholung:** 5 soru; **Lernzielkontrolle:** 12 soru, üç seviyeden
+
+### 7.0i Dokuzuncu ünite: Teiler und Vielfache
+Dosya: `inhalte/lernpakete/1-klasse/teiler-und-vielfache.json` (yetkinlik `MS1-ZM-03`)
+
+İçindekiler:
+- **Vorwissen-Check:** 5 soru (çarpım tablosu, bölme, kalan, katlar, çift sayılar). Başarısızlıkta `MS1-ZM-02` önerilir.
+- **Erklärung:** 9 bölüm: bölen, tüm bölenleri çiftler halinde bulma, katlar, bölünebilme kuralları
+  (2, 5, 10 son rakam; 4 son iki rakam; 3 ve 9 rakamlar toplamı), asal sayılar, EBOB (ggT), EKOK (kgV)
+- **Musterbeispiele:** 3 (48'in bölenleri, 5 832'nin bölünebilirliği, iki yanıp sönen ışık)
+- **Üben:** 3 seviye, 11 şablon. Otobüs (kgV) ve kurdele (ggT) problemleri sadece Standard AHS'de.
+- **Fehlerkatalog:** 6 tipik hata, ör. 1'i ve sayının kendisini bölen saymamak, ggT ile kgV'yi
+  karıştırmak, kgV yerine iki sayıyı çarpmak. Bölünebilme sorularında tuzak seçenekler var
+  (çift ama 4'e bölünmeyen, 3'e bölünen ama 9'a bölünmeyen, tek ama asal olmayan sayılar).
+- **Hausübung:** 3 Textaufgabe (kurabiye tabakları, antrenman günleri, ekmek poşetleri)
 - **Wiederholung:** 5 soru; **Lernzielkontrolle:** 12 soru, üç seviyeden
 
 ### 7.0h Sekizinci ünite: Mit natürlichen Zahlen rechnen
