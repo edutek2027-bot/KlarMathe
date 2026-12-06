@@ -1,4 +1,5 @@
 import { BruchAnimation } from "./komponenten/BruchAnimation";
+import { Logo } from "./komponenten/Logo";
 import { formatiereDezimal } from "./mathe/format";
 
 // Start page (step 1): placeholder. Unit selection follows later.
@@ -6,7 +7,7 @@ export function App() {
   return (
     <div className="seite">
       <header className="kopf">
-        <span className="logo" aria-hidden="true">½</span>
+        <Logo />
         <span className="name">KlarMathe</span>
       </header>
 
