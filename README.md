@@ -4,8 +4,8 @@ Avusturya'daki Mittelschule öğrencileri için, özel ders (Nachhilfe) alıyorm
 başına matematik çalışılabilecek bir web uygulaması. Uygulamanın tamamı Almanca
 (Avusturya Almancası) hazırlanır.
 
-> **Durum:** Pilot tamam (9 adım). On bir ünite baştan sona çalışılabiliyor (1. Klasse):
-> "Natürliche Zahlen darstellen und ordnen", "Mit natürlichen Zahlen rechnen", "Teiler und Vielfache", "Geometrische Grundbegriffe", "Winkel", "Bruchzahlen darstellen und vergleichen", "Dezimalzahlen darstellen und vergleichen",
+> **Durum:** Pilot tamam (9 adım). On iki ünite baştan sona çalışılabiliyor (1. Klasse):
+> "Natürliche Zahlen darstellen und ordnen", "Mit natürlichen Zahlen rechnen", "Teiler und Vielfache", "Geometrische Grundbegriffe", "Winkel", "Rechteck und Quadrat", "Bruchzahlen darstellen und vergleichen", "Dezimalzahlen darstellen und vergleichen",
 > "Mit Dezimalzahlen rechnen", "Größen und Maßeinheiten" "Variablen als Platzhalter verwenden" ve
 > "Zuordnungen in Tabellen darstellen". Her ünitede açıklama, alıştırma, Hausübung, test,
 > sonuç, aralıklı tekrar ve öğrenci/veli ilerleme sayfası var. Uygulama, öğrencinin kendi başına
@@ -244,6 +244,24 @@ Dosya: `inhalte/lernpakete/1-klasse/variablen-als-platzhalter.json` (yetkinlik `
   çevre yerine a + b ya da a · b hesaplamak, geriye hesapta sırayı karıştırmak
 - **Hausübung:** 3 Textaufgabe (koleksiyon kartları, sinema biletleri, bisiklet kiralama)
 - **Wiederholung:** 5 soru; **Lernzielkontrolle:** 12 soru, üç seviyeden
+
+### 7.0l On ikinci ünite: Rechteck und Quadrat (Umfang und Flächeninhalt)
+Dosya: `inhalte/lernpakete/1-klasse/rechteck-und-quadrat.json` (yetkinlik `MS1-FK-03`)
+
+İçindekiler:
+- **Vorwissen-Check:** 5 soru (çarpım tablosu, m–cm, formüle yerine koyma, dik açı).
+- **Erklärung:** 8 bölüm, çizimli: dikdörtgen ve kare, çevre (u = 2·a + 2·b, u = 4·a),
+  alan (A = a·b, kareleri sayarak), çevre mi alan mı?, alan birimleri (mm² … km², a, ha),
+  alan birimi çevirme (**çarpan 100**, uzunluktaki gibi 10 değil), birleşik şekiller, eksik kenar
+- **Musterbeispiele:** 3 (çevre ve alan, m² → dm², banyo fayansı)
+- **Üben:** 3 seviye, 11 şablon (kareli kâğıtta sayma, formüller, kare, birim çevirme;
+  Standard AHS'de alandan/çevreden kenar bulma, L-şekli, bahçe çiti)
+- **Fehlerkatalog:** 15 tipik hata, ör. çevre ile alanı karıştırmak, sadece a + b toplamak,
+  karede a·2 hesaplamak, alan çevirisinde 100 yerine 10 kullanmak, kapıyı (Tor) çıkarmayı unutmak
+- **Hausübung:** 3 Textaufgabe (resim çerçevesi, çim gübresi, kare oyun alanı)
+- **Wiederholung:** 5 soru; **Lernzielkontrolle:** 12 soru, üç seviyeden
+
+Not: Şekillerdeki kenar yazıları ("8 cm") artık çizginin yanından başlıyor, çizginin üstüne binmiyor.
 
 ### 7.0k On birinci ünite: Winkel
 Dosya: `inhalte/lernpakete/1-klasse/winkel.json` (yetkinlik `MS1-FK-02`)

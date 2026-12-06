@@ -41,8 +41,11 @@ export function Geometrie({ breite, hoehe, hintergrund, elemente, beschreibung, 
   /** a name next to a point, pushed away from the direction (dx, dy) */
   const marke = (x: number, y: number, text: string, key: string, dx = 0.7, dy = 0.7, klasse = "geo-name") => {
     const l = Math.hypot(dx, dy) || 1;
+    // labels clearly to the left or right start at the line, so longer texts ("8 cm") never cover it
+    const seitlich = Math.abs(dx / l) > 0.8;
+    const anker = seitlich ? (dx > 0 ? "start" : "end") : "middle";
     return (
-      <text key={key} x={X(x) + (dx / l) * 16} y={Y(y) - (dy / l) * 16 + 6} className={klasse} textAnchor="middle">{text}</text>
+      <text key={key} x={X(x) + (dx / l) * (seitlich ? 8 : 16)} y={Y(y) - (dy / l) * 16 + 6} className={klasse} textAnchor={anker}>{text}</text>
     );
   };
 

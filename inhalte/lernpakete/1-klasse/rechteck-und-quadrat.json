@@ -1,0 +1,1661 @@
+{
+  "$schema": "../../../schema/lernpaket.schema.json",
+  "status": "fertig",
+  "id": "rechteck-und-quadrat",
+  "titel": "Rechteck und Quadrat: Umfang und Flächeninhalt",
+  "version": 1,
+  "kurzbeschreibung": "Du lernst die Eigenschaften von Rechteck und Quadrat, berechnest Umfang und Flächeninhalt, rechnest Flächenmaße um und löst Sachaufgaben.",
+  "lehrplanBezug": {
+    "klasse": 1,
+    "kompetenzbereich": "Figuren und Körper",
+    "kompetenzen": [
+      "MS1-FK-03"
+    ],
+    "handlungsbereiche": [
+      "Darstellen und Interpretieren",
+      "Operieren",
+      "Vermuten und Begründen",
+      "Modellieren und Problemlösen"
+    ]
+  },
+  "vorwissenCheck": {
+    "einleitung": "Bevor wir starten: Löse diese kurzen Aufgaben zu Längen, zum Einmaleins und zum rechten Winkel.",
+    "aufgaben": [
+      {
+        "id": "vw-mal",
+        "typ": "zahl",
+        "frage": "Rechne: **7 · 8**",
+        "antwort": "56",
+        "kompetenz": "MS1-ZM-02",
+        "hilfen": [
+          "Siebenerreihe.",
+          "7 · 8 = 56."
+        ],
+        "loesungsweg": "7 · 8 = 56."
+      },
+      {
+        "id": "vw-m-cm",
+        "typ": "zahl",
+        "frage": "Wie viele **cm** sind **3 m**?",
+        "antwort": "300",
+        "einheit": "cm",
+        "kompetenz": "MS1-ZM-07",
+        "hilfen": [
+          "1 m = 100 cm.",
+          "3 · 100."
+        ],
+        "loesungsweg": "3 m = 300 cm."
+      },
+      {
+        "id": "vw-formel",
+        "typ": "zahl",
+        "frage": "Berechne **2 · a + 2 · b** für a = 6 und b = 4.",
+        "antwort": "20",
+        "kompetenz": "MS1-VF-01",
+        "hilfen": [
+          "Setze ein: 2 · 6 + 2 · 4.",
+          "Punkt vor Strich."
+        ],
+        "loesungsweg": "12 + 8 = 20."
+      },
+      {
+        "id": "vw-rechter",
+        "typ": "auswahl",
+        "frage": "Wie viel Grad hat ein **rechter Winkel**?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "45°"
+          },
+          {
+            "id": "b",
+            "text": "90°"
+          },
+          {
+            "id": "c",
+            "text": "180°"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS1-FK-02",
+        "hilfen": [
+          "Denk an eine Heftecke.",
+          "Zwei rechte Winkel ergeben eine Gerade (180°)."
+        ],
+        "loesungsweg": "Ein rechter Winkel hat 90°."
+      },
+      {
+        "id": "vw-zaehlen",
+        "typ": "zahl",
+        "frage": "Eine Schokoladentafel hat **4 Reihen** mit je **6 Stücken**. Wie viele Stücke sind das?",
+        "antwort": "24",
+        "kompetenz": "MS1-ZM-02",
+        "hilfen": [
+          "Gleich viele in jeder Reihe: multiplizieren.",
+          "4 · 6."
+        ],
+        "loesungsweg": "4 · 6 = 24 Stücke."
+      }
+    ],
+    "bestehensgrenze": 0.6,
+    "beiNichtBestehen": {
+      "text": "Einige Grundlagen sitzen noch nicht ganz. Wiederhole zuerst **Größen und Maßeinheiten** und **Winkel**. Du kannst aber auch gleich weitermachen – nimm dir dann bei den Tipps ruhig mehr Zeit.",
+      "empfehlung": [
+        "MS1-ZM-07",
+        "MS1-FK-02",
+        "MS1-FK-01"
+      ]
+    }
+  },
+  "erklaerung": {
+    "einleitung": "Wie viel Zaun braucht ein Garten? Wie viele Fliesen braucht ein Badezimmer? Für die erste Frage brauchst du den **Umfang**, für die zweite den **Flächeninhalt**.",
+    "abschnitte": [
+      {
+        "titel": "Rechteck und Quadrat",
+        "text": "Ein **Rechteck** hat **vier rechte Winkel**. Gegenüberliegende Seiten sind **gleich lang** und **parallel**.\nDie Seiten heißen **Länge a** und **Breite b**.\nEin **Quadrat** ist ein besonderes Rechteck: Alle **vier Seiten** sind gleich lang.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 10,
+            "hoehe": 6,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    8,
+                    1
+                  ],
+                  [
+                    8,
+                    5
+                  ],
+                  [
+                    1,
+                    5
+                  ]
+                ]
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  8,
+                  1
+                ],
+                "bis": [
+                  1,
+                  1
+                ],
+                "name": "a",
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  8,
+                  5
+                ],
+                "bis": [
+                  8,
+                  1
+                ],
+                "name": "b",
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  1,
+                  5
+                ],
+                "bis": [
+                  8,
+                  5
+                ],
+                "name": "a",
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  1,
+                  1
+                ],
+                "bis": [
+                  1,
+                  5
+                ],
+                "name": "b",
+                "endpunkte": false
+              },
+              {
+                "typ": "rechterWinkel",
+                "bei": [
+                  1,
+                  1
+                ],
+                "a": [
+                  2,
+                  1
+                ],
+                "b": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "typ": "rechterWinkel",
+                "bei": [
+                  8,
+                  1
+                ],
+                "a": [
+                  8,
+                  2
+                ],
+                "b": [
+                  7,
+                  1
+                ]
+              },
+              {
+                "typ": "rechterWinkel",
+                "bei": [
+                  8,
+                  5
+                ],
+                "a": [
+                  7,
+                  5
+                ],
+                "b": [
+                  8,
+                  4
+                ]
+              },
+              {
+                "typ": "rechterWinkel",
+                "bei": [
+                  1,
+                  5
+                ],
+                "a": [
+                  1,
+                  4
+                ],
+                "b": [
+                  2,
+                  5
+                ]
+              }
+            ],
+            "beschreibung": "Ein Rechteck mit vier rechten Winkeln. Die gegenüberliegenden Seiten heißen beide a (unten und oben) bzw. beide b (links und rechts)."
+          }
+        ]
+      },
+      {
+        "titel": "Der Umfang",
+        "text": "Der **Umfang u** ist die Länge des Randes – einmal **rundherum**.\nRechteck: u = a + b + a + b = **2 · a + 2 · b**\nQuadrat: u = **4 · a**\nBeispiel: a = 5 cm, b = 3 cm → u = 10 cm + 6 cm = 16 cm.\nDer Umfang ist eine **Länge**: mm, cm, m, km."
+      },
+      {
+        "titel": "Der Flächeninhalt",
+        "text": "Der **Flächeninhalt A** sagt, wie viel Platz die Fläche bedeckt.\nMan misst ihn mit **Einheitsquadraten**: 1 cm² ist ein Quadrat mit 1 cm Seitenlänge.\nIn dieses Rechteck passen 3 Reihen mit je 5 Quadraten: 5 · 3 = 15 cm².\nRechteck: **A = a · b**\nQuadrat: **A = a · a**",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 8,
+            "hoehe": 5,
+            "hintergrund": "raster",
+            "elemente": [
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    6,
+                    1
+                  ],
+                  [
+                    6,
+                    4
+                  ],
+                  [
+                    1,
+                    4
+                  ]
+                ]
+              }
+            ],
+            "beschreibung": "Ein Rechteck auf Kästchenpapier, 5 Kästchen breit und 3 Kästchen hoch: 15 Kästchen."
+          }
+        ]
+      },
+      {
+        "titel": "Umfang oder Flächeninhalt?",
+        "text": "**Umfang** → der **Rand** (Zaun, Bilderrahmen, Sockelleiste). Einheit: cm, m.\n**Flächeninhalt** → die **Fläche** (Rasen, Fliesen, Teppich). Einheit: cm², m².\n**Achtung:** Zwei Rechtecke mit gleichem Umfang können verschiedene Flächeninhalte haben: 6 cm × 2 cm (u = 16 cm, A = 12 cm²) und 4 cm × 4 cm (u = 16 cm, A = 16 cm²)."
+      },
+      {
+        "titel": "Flächenmaße",
+        "text": "1 mm² – so groß wie ein Stecknadelkopf\n1 cm² – so groß wie ein Fingernagel\n1 dm² – so groß wie eine Handfläche\n1 m² – ein Quadrat mit 1 m Seitenlänge\n1 a (Ar) = 100 m² – etwa ein Klassenzimmer mal zwei\n1 ha (Hektar) = 100 a – etwa ein Fußballfeld\n1 km² = 100 ha"
+      },
+      {
+        "titel": "Flächenmaße umrechnen",
+        "text": "Bei Flächenmaßen ist die **Umrechnungszahl 100** (nicht 10 wie bei Längen)!\nWarum? 1 dm = 10 cm, also ist ein Quadrat mit 1 dm Seite **10 · 10 = 100** cm² groß.\nmm² ←100→ cm² ←100→ dm² ←100→ m² ←100→ a ←100→ ha ←100→ km²\nBeispiele: 3 m² = 300 dm², 500 cm² = 5 dm², 2 ha = 200 a",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 12,
+            "hoehe": 12,
+            "hintergrund": "raster",
+            "elemente": [
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    11,
+                    1
+                  ],
+                  [
+                    11,
+                    11
+                  ],
+                  [
+                    1,
+                    11
+                  ]
+                ],
+                "name": "1 dm²"
+              }
+            ],
+            "beschreibung": "Ein Quadrat mit 10 mal 10 Kästchen: 1 dm² besteht aus 100 cm²."
+          }
+        ]
+      },
+      {
+        "titel": "Zusammengesetzte Figuren",
+        "text": "Figuren, die aus Rechtecken bestehen, kann man **zerlegen**: die Teilflächen ausrechnen und addieren.\nOder man **ergänzt** zu einem großen Rechteck und zieht das fehlende Stück ab.\nBeide Wege führen zum gleichen Ergebnis."
+      },
+      {
+        "titel": "Eine fehlende Seite berechnen",
+        "text": "Kennst du den **Flächeninhalt** und eine Seite: b = A : a.\nBeispiel: A = 24 cm², a = 6 cm → b = 24 : 6 = 4 cm.\nKennst du den **Umfang** und eine Seite: Zieh 2 · a ab und teile durch 2.\nBeispiel: u = 30 cm, a = 9 cm → 30 − 18 = 12, b = 12 : 2 = 6 cm."
+      }
+    ]
+  },
+  "musterbeispiele": [
+    {
+      "titel": "Umfang und Flächeninhalt",
+      "aufgabe": "Ein Rechteck ist 8 cm lang und 5 cm breit. Berechne Umfang und Flächeninhalt.",
+      "schritte": [
+        {
+          "schritt": "u = 2 · 8 cm + 2 · 5 cm = 16 cm + 10 cm = 26 cm",
+          "begruendung": "Zwei lange und zwei kurze Seiten."
+        },
+        {
+          "schritt": "A = 8 cm · 5 cm = 40 cm²",
+          "begruendung": "5 Reihen zu je 8 Zentimeter-Quadraten."
+        }
+      ],
+      "ergebnis": "u = 26 cm, A = 40 cm²."
+    },
+    {
+      "titel": "Flächenmaße umrechnen",
+      "aufgabe": "Ein Zimmer hat 18 m². Wie viele dm² sind das?",
+      "schritte": [
+        {
+          "schritt": "m² → dm²: in die kleinere Einheit",
+          "begruendung": "Die Maßzahl wird größer."
+        },
+        {
+          "schritt": "Umrechnungszahl 100",
+          "begruendung": "Bei Flächenmaßen immer 100."
+        },
+        {
+          "schritt": "18 · 100 = 1 800",
+          "begruendung": "Zwei Nullen anhängen."
+        }
+      ],
+      "ergebnis": "18 m² = 1 800 dm²."
+    },
+    {
+      "titel": "Fliesen für das Bad",
+      "aufgabe": "Eine Wand im Bad ist 3 m breit und 2 m hoch. Eine Fliese ist 1 dm² groß. Wie viele Fliesen braucht man?",
+      "schritte": [
+        {
+          "schritt": "A = 3 m · 2 m = 6 m²",
+          "begruendung": "Flächeninhalt der Wand."
+        },
+        {
+          "schritt": "6 m² = 600 dm²",
+          "begruendung": "Umrechnungszahl 100."
+        },
+        {
+          "schritt": "600 dm² : 1 dm² = 600",
+          "begruendung": "Jede Fliese bedeckt 1 dm²."
+        }
+      ],
+      "ergebnis": "Man braucht 600 Fliesen."
+    }
+  ],
+  "ueben": {
+    "grundlagen": [
+      {
+        "vorlage": "flaeche-kaestchen",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "umfang-kaestchen",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "umfang-rechteck",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "quadrat-umfang",
+        "anzahl": 1
+      },
+      {
+        "id": "g-quadrat",
+        "typ": "auswahl",
+        "frage": "Welche Aussage über das **Quadrat** stimmt?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Ein Quadrat hat vier gleich lange Seiten und vier rechte Winkel."
+          },
+          {
+            "id": "b",
+            "text": "Ein Quadrat ist kein Rechteck."
+          },
+          {
+            "id": "c",
+            "text": "Beim Quadrat sind nur zwei Seiten gleich lang."
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS1-FK-03",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Wie viele Seiten sind beim Quadrat gleich lang?",
+          "Hat ein Quadrat rechte Winkel?"
+        ],
+        "loesungsweg": "Ein Quadrat hat vier gleich lange Seiten und vier rechte Winkel – es ist ein besonderes Rechteck."
+      },
+      {
+        "id": "g-einheit",
+        "typ": "auswahl",
+        "frage": "In welcher Einheit gibt man einen **Flächeninhalt** an?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "cm"
+          },
+          {
+            "id": "b",
+            "text": "cm²"
+          },
+          {
+            "id": "c",
+            "text": "kg"
+          },
+          {
+            "id": "d",
+            "text": "l"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS1-FK-03",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Flächen misst man mit kleinen Quadraten.",
+          "Das kleine ² steht für „Quadrat“."
+        ],
+        "loesungsweg": "Flächeninhalte haben Flächenmaße wie cm² oder m²."
+      }
+    ],
+    "standard": [
+      {
+        "vorlage": "flaeche-rechteck",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "quadrat",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "umrechnen",
+        "anzahl": 3
+      },
+      {
+        "id": "s-was",
+        "typ": "auswahl",
+        "frage": "Du willst wissen, wie viel **Teppich** du für dein Zimmer brauchst. Was musst du berechnen?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "den Umfang"
+          },
+          {
+            "id": "b",
+            "text": "den Flächeninhalt"
+          },
+          {
+            "id": "c",
+            "text": "beides"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS1-FK-03",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Liegt der Teppich am Rand oder bedeckt er den Boden?",
+          "Rand → Umfang, Fläche → Flächeninhalt."
+        ],
+        "loesungsweg": "Der Teppich bedeckt den Boden: Flächeninhalt."
+      },
+      {
+        "id": "s-umrechnen-zurueck",
+        "typ": "zahl",
+        "frage": "Rechne um: **700 cm² = ☐ dm²**",
+        "antwort": "7",
+        "kompetenz": "MS1-FK-03",
+        "handlungsbereich": "Operieren",
+        "fehler": [],
+        "hilfen": [
+          "In die größere Einheit: die Maßzahl wird kleiner.",
+          "700 : 100."
+        ],
+        "loesungsweg": "700 cm² = 7 dm²."
+      }
+    ],
+    "standardAHS": [
+      {
+        "vorlage": "seite-aus-flaeche",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "seite-aus-umfang",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "l-form",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "zaun",
+        "anzahl": 1
+      },
+      {
+        "id": "a-gleicher-umfang",
+        "typ": "auswahl",
+        "frage": "Welches Rechteck hat den **größten Flächeninhalt**? Alle haben den Umfang 20 cm.",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "9 cm × 1 cm"
+          },
+          {
+            "id": "b",
+            "text": "7 cm × 3 cm"
+          },
+          {
+            "id": "c",
+            "text": "5 cm × 5 cm"
+          },
+          {
+            "id": "d",
+            "text": "8 cm × 2 cm"
+          }
+        ],
+        "richtig": [
+          "c"
+        ],
+        "kompetenz": "MS1-FK-03",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Rechne für jedes Rechteck a · b.",
+          "9, 21, 25, 16 – welcher Wert ist am größten?"
+        ],
+        "loesungsweg": "5 · 5 = 25 cm² ist am größten. Bei gleichem Umfang hat das Quadrat den größten Flächeninhalt."
+      }
+    ]
+  },
+  "vorlagen": [
+    {
+      "id": "flaeche-kaestchen",
+      "beschreibung": "Flächeninhalt eines Rechtecks durch Zählen bzw. Rechnen (1 Kästchen = 1 cm²).",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 3,
+          "max": 9
+        },
+        "b": {
+          "art": "ganz",
+          "min": 2,
+          "max": 6
+        }
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        }
+      ],
+      "aufgabe": {
+        "id": "flaeche-kaestchen-aufgabe",
+        "typ": "zahl",
+        "frage": "Jedes Kästchen ist **1 cm²** groß. Wie groß ist der **Flächeninhalt** des Rechtecks?",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 11,
+            "hoehe": 8,
+            "hintergrund": "raster",
+            "elemente": [
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    "{1+a}",
+                    1
+                  ],
+                  [
+                    "{1+a}",
+                    "{1+b}"
+                  ],
+                  [
+                    1,
+                    "{1+b}"
+                  ]
+                ]
+              }
+            ],
+            "beschreibung": "Ein Rechteck auf Kästchenpapier, {a} Kästchen breit und {b} Kästchen hoch."
+          }
+        ],
+        "antwort": "{a*b}",
+        "einheit": "cm²",
+        "kompetenz": "MS1-FK-03",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "umfang-statt-flaeche",
+          "nur-addiert"
+        ],
+        "hilfen": [
+          "Wie viele Kästchen liegen in einer Reihe? Wie viele Reihen gibt es?",
+          "Statt alle zu zählen: Kästchen pro Reihe · Anzahl der Reihen."
+        ],
+        "loesungsweg": "{b} Reihen zu je {a} Kästchen: {a} · {b} = {a*b} Kästchen, also {a*b} cm²."
+      }
+    },
+    {
+      "id": "umfang-kaestchen",
+      "beschreibung": "Umfang eines Rechtecks auf Kästchenpapier (1 Kästchen = 1 cm).",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 3,
+          "max": 9
+        },
+        "b": {
+          "art": "ganz",
+          "min": 2,
+          "max": 6
+        }
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        }
+      ],
+      "aufgabe": {
+        "id": "umfang-kaestchen-aufgabe",
+        "typ": "zahl",
+        "frage": "Jedes Kästchen ist **1 cm** breit. Wie groß ist der **Umfang** des Rechtecks?",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 11,
+            "hoehe": 8,
+            "hintergrund": "raster",
+            "elemente": [
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    "{1+a}",
+                    1
+                  ],
+                  [
+                    "{1+a}",
+                    "{1+b}"
+                  ],
+                  [
+                    1,
+                    "{1+b}"
+                  ]
+                ]
+              }
+            ],
+            "beschreibung": "Ein Rechteck auf Kästchenpapier, {a} Kästchen breit und {b} Kästchen hoch."
+          }
+        ],
+        "antwort": "{2*a+2*b}",
+        "einheit": "cm",
+        "kompetenz": "MS1-FK-03",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "flaeche-statt-umfang",
+          "nur-addiert"
+        ],
+        "hilfen": [
+          "Der Umfang ist der Weg **einmal rundherum** um das Rechteck.",
+          "Zähle alle vier Seiten zusammen: {a} + {b} + {a} + {b}."
+        ],
+        "loesungsweg": "u = {a} + {b} + {a} + {b} = 2 · {a} + 2 · {b} = {2*a+2*b} cm."
+      }
+    },
+    {
+      "id": "umfang-rechteck",
+      "beschreibung": "Umfang eines Rechtecks aus den Seitenlängen.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 5,
+          "max": 12
+        },
+        "b": {
+          "art": "ganz",
+          "min": 2,
+          "max": 8
+        }
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        }
+      ],
+      "aufgabe": {
+        "id": "umfang-rechteck-aufgabe",
+        "typ": "zahl",
+        "frage": "Berechne den **Umfang** des Rechtecks mit a = {a} cm und b = {b} cm.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 15,
+            "hoehe": 10,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    "{1+a}",
+                    1
+                  ],
+                  [
+                    "{1+a}",
+                    "{1+b}"
+                  ],
+                  [
+                    1,
+                    "{1+b}"
+                  ]
+                ]
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  "{1+a}",
+                  1
+                ],
+                "bis": [
+                  1,
+                  1
+                ],
+                "name": "{a} cm",
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  "{1+a}",
+                  "{1+b}"
+                ],
+                "bis": [
+                  "{1+a}",
+                  1
+                ],
+                "name": "{b} cm",
+                "endpunkte": false
+              }
+            ],
+            "beschreibung": "Ein Rechteck mit der Länge {a} cm und der Breite {b} cm."
+          }
+        ],
+        "antwort": "{2*a+2*b}",
+        "einheit": "cm",
+        "kompetenz": "MS1-FK-03",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "flaeche-statt-umfang",
+          "nur-addiert"
+        ],
+        "hilfen": [
+          "Ein Rechteck hat **zwei** Seiten a und **zwei** Seiten b.",
+          "u = 2 · a + 2 · b"
+        ],
+        "loesungsweg": "u = 2 · {a} cm + 2 · {b} cm = {2*a} cm + {2*b} cm = {2*a+2*b} cm."
+      }
+    },
+    {
+      "id": "flaeche-rechteck",
+      "beschreibung": "Flächeninhalt eines Rechtecks aus den Seitenlängen.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 5,
+          "max": 12
+        },
+        "b": {
+          "art": "ganz",
+          "min": 2,
+          "max": 8
+        }
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        }
+      ],
+      "aufgabe": {
+        "id": "flaeche-rechteck-aufgabe",
+        "typ": "zahl",
+        "frage": "Berechne den **Flächeninhalt** des Rechtecks mit a = {a} cm und b = {b} cm.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 15,
+            "hoehe": 10,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    "{1+a}",
+                    1
+                  ],
+                  [
+                    "{1+a}",
+                    "{1+b}"
+                  ],
+                  [
+                    1,
+                    "{1+b}"
+                  ]
+                ]
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  "{1+a}",
+                  1
+                ],
+                "bis": [
+                  1,
+                  1
+                ],
+                "name": "{a} cm",
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  "{1+a}",
+                  "{1+b}"
+                ],
+                "bis": [
+                  "{1+a}",
+                  1
+                ],
+                "name": "{b} cm",
+                "endpunkte": false
+              }
+            ],
+            "beschreibung": "Ein Rechteck mit der Länge {a} cm und der Breite {b} cm."
+          }
+        ],
+        "antwort": "{a*b}",
+        "einheit": "cm²",
+        "kompetenz": "MS1-FK-03",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "umfang-statt-flaeche",
+          "nur-addiert"
+        ],
+        "hilfen": [
+          "Stell dir das Rechteck mit Zentimeter-Quadraten ausgelegt vor.",
+          "A = a · b"
+        ],
+        "loesungsweg": "A = {a} cm · {b} cm = {a*b} cm²."
+      }
+    },
+    {
+      "id": "quadrat",
+      "beschreibung": "Umfang und Flächeninhalt eines Quadrats (Flächeninhalt gefragt).",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 3,
+          "max": 8
+        },
+        "o": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "n": "Eine quadratische Fliese"
+            },
+            {
+              "n": "Ein quadratischer Notizzettel"
+            },
+            {
+              "n": "Eine quadratische Serviette"
+            },
+            {
+              "n": "Ein quadratisches Foto"
+            },
+            {
+              "n": "Ein Quadrat"
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "quadrat-aufgabe",
+        "typ": "zahl",
+        "frage": "{o.n} hat die Seitenlänge a = {a} cm. Wie groß ist sein **Flächeninhalt**?",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 15,
+            "hoehe": 10,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    "{1+a}",
+                    1
+                  ],
+                  [
+                    "{1+a}",
+                    "{1+a}"
+                  ],
+                  [
+                    1,
+                    "{1+a}"
+                  ]
+                ]
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  "{1+a}",
+                  1
+                ],
+                "bis": [
+                  1,
+                  1
+                ],
+                "name": "{a} cm",
+                "endpunkte": false
+              }
+            ],
+            "beschreibung": "Ein Quadrat mit der Seitenlänge {a} cm."
+          }
+        ],
+        "antwort": "{a*a}",
+        "einheit": "cm²",
+        "kompetenz": "MS1-FK-03",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "quadrat-umfang",
+          "quadrat-mal-2"
+        ],
+        "hilfen": [
+          "Beim Quadrat sind alle vier Seiten gleich lang.",
+          "A = a · a"
+        ],
+        "loesungsweg": "A = {a} cm · {a} cm = {a*a} cm²."
+      }
+    },
+    {
+      "id": "quadrat-umfang",
+      "beschreibung": "Umfang eines Quadrats.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 3,
+          "max": 25
+        }
+      },
+      "aufgabe": {
+        "id": "quadrat-umfang-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein Quadrat hat die Seitenlänge **{a} cm**. Wie groß ist sein **Umfang**?",
+        "antwort": "{4*a}",
+        "einheit": "cm",
+        "kompetenz": "MS1-FK-03",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "quadrat-flaeche-statt-umfang",
+          "quadrat-zwei-seiten"
+        ],
+        "hilfen": [
+          "Ein Quadrat hat vier gleich lange Seiten.",
+          "u = 4 · a"
+        ],
+        "loesungsweg": "u = 4 · {a} cm = {4*a} cm."
+      }
+    },
+    {
+      "id": "umrechnen",
+      "beschreibung": "Flächenmaße umrechnen (Umrechnungszahl 100).",
+      "parameter": {
+        "x": {
+          "art": "ganz",
+          "min": 2,
+          "max": 95
+        },
+        "e": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "g": "m²",
+              "k": "dm²"
+            },
+            {
+              "g": "dm²",
+              "k": "cm²"
+            },
+            {
+              "g": "cm²",
+              "k": "mm²"
+            },
+            {
+              "g": "ha",
+              "k": "a"
+            },
+            {
+              "g": "a",
+              "k": "m²"
+            },
+            {
+              "g": "km²",
+              "k": "ha"
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "umrechnen-aufgabe",
+        "typ": "zahl",
+        "frage": "Rechne um: **{x} {e.g} = ☐ {e.k}**",
+        "antwort": "{tsd: 100*x}",
+        "kompetenz": "MS1-FK-03",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "faktor-10",
+          "falsche-richtung"
+        ],
+        "hilfen": [
+          "Bei Flächenmaßen ist die Umrechnungszahl **100**, nicht 10!",
+          "1 {e.g} = 100 {e.k}. Also {x} {e.g} = {x} · 100 {e.k}."
+        ],
+        "loesungsweg": "{x} {e.g} = {x} · 100 {e.k} = {tsd: 100*x} {e.k}."
+      }
+    },
+    {
+      "id": "seite-aus-flaeche",
+      "beschreibung": "Fehlende Seite eines Rechtecks aus dem Flächeninhalt. (Standard AHS)",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 4,
+          "max": 12
+        },
+        "b": {
+          "art": "ganz",
+          "min": 3,
+          "max": 9
+        }
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        }
+      ],
+      "aufgabe": {
+        "id": "seite-aus-flaeche-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein Rechteck hat den Flächeninhalt **{a*b} cm²** und die Länge **a = {a} cm**. Wie breit ist es?",
+        "antwort": "{b}",
+        "einheit": "cm",
+        "kompetenz": "MS1-FK-03",
+        "handlungsbereich": "Vermuten und Begründen",
+        "fehler": [
+          "minus-statt-durch"
+        ],
+        "hilfen": [
+          "A = a · b, also {a*b} = {a} · b.",
+          "Die Umkehrung von „mal“ ist „durch“: b = {a*b} : {a}."
+        ],
+        "loesungsweg": "b = {a*b} : {a} = {b} cm. Probe: {a} · {b} = {a*b} ✓"
+      }
+    },
+    {
+      "id": "seite-aus-umfang",
+      "beschreibung": "Fehlende Seite eines Rechtecks aus dem Umfang. (Standard AHS)",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 6,
+          "max": 15
+        },
+        "b": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        }
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        }
+      ],
+      "aufgabe": {
+        "id": "seite-aus-umfang-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein Rechteck hat den Umfang **{2*a+2*b} cm** und die Länge **a = {a} cm**. Wie breit ist es?",
+        "antwort": "{b}",
+        "einheit": "cm",
+        "kompetenz": "MS1-FK-03",
+        "handlungsbereich": "Vermuten und Begründen",
+        "fehler": [
+          "nicht-halbiert",
+          "nur-eine-seite-abgezogen"
+        ],
+        "hilfen": [
+          "Zwei Seiten a sind zusammen {2*a} cm. Wie viel bleibt für die beiden Seiten b?",
+          "{2*a+2*b} − {2*a} = {2*b}. Das sind **zwei** Seiten b."
+        ],
+        "loesungsweg": "{2*a+2*b} − 2 · {a} = {2*b} cm für zwei Seiten b. b = {2*b} : 2 = {b} cm."
+      }
+    },
+    {
+      "id": "l-form",
+      "beschreibung": "Flächeninhalt einer zusammengesetzten Figur (L-Form). (Standard AHS)",
+      "parameter": {
+        "w": {
+          "art": "ganz",
+          "min": 6,
+          "max": 9
+        },
+        "h": {
+          "art": "ganz",
+          "min": 4,
+          "max": 6
+        },
+        "c": {
+          "art": "ganz",
+          "min": 2,
+          "max": 4
+        },
+        "d": {
+          "art": "ganz",
+          "min": 1,
+          "max": 3
+        }
+      },
+      "aufgabe": {
+        "id": "l-form-aufgabe",
+        "typ": "zahl",
+        "frage": "Jedes Kästchen ist **1 cm²**. Wie groß ist der Flächeninhalt der Figur?",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 11,
+            "hoehe": 8,
+            "hintergrund": "raster",
+            "elemente": [
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    "{1+w}",
+                    1
+                  ],
+                  [
+                    "{1+w}",
+                    "{1+h-d}"
+                  ],
+                  [
+                    "{1+w-c}",
+                    "{1+h-d}"
+                  ],
+                  [
+                    "{1+w-c}",
+                    "{1+h}"
+                  ],
+                  [
+                    1,
+                    "{1+h}"
+                  ]
+                ]
+              }
+            ],
+            "beschreibung": "Eine L-förmige Figur auf Kästchenpapier: ein Rechteck {w} mal {h} Kästchen, bei dem rechts oben ein Stück von {c} mal {d} Kästchen fehlt."
+          }
+        ],
+        "antwort": "{w*h-c*d}",
+        "einheit": "cm²",
+        "kompetenz": "MS1-FK-03",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "ecke-vergessen"
+        ],
+        "hilfen": [
+          "Zerlege die Figur in zwei Rechtecke – oder ergänze sie zu einem großen Rechteck.",
+          "Großes Rechteck: {w} · {h}. Davon fehlt ein kleines Rechteck {c} · {d}."
+        ],
+        "loesungsweg": "{w} · {h} − {c} · {d} = {w*h} − {c*d} = {w*h-c*d} cm²."
+      }
+    },
+    {
+      "id": "zaun",
+      "beschreibung": "Sachaufgabe: Zaun um einen Garten mit Tor. (Standard AHS)",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 12,
+          "max": 30
+        },
+        "b": {
+          "art": "ganz",
+          "min": 8,
+          "max": 20
+        },
+        "t": {
+          "art": "ganz",
+          "min": 2,
+          "max": 4
+        }
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        }
+      ],
+      "aufgabe": {
+        "id": "zaun-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein rechteckiger Garten ist **{a} m** lang und **{b} m** breit. Er bekommt rundherum einen Zaun – nur für das **Tor** bleiben **{t} m** frei. Wie viele Meter Zaun braucht man?",
+        "antwort": "{2*a+2*b-t}",
+        "einheit": "m",
+        "textaufgabe": true,
+        "kompetenz": "MS1-FK-03",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "tor-vergessen",
+          "zaun-flaeche"
+        ],
+        "hilfen": [
+          "Rundherum: Das ist der Umfang des Gartens.",
+          "Rechne den Umfang aus und zieh dann die {t} m für das Tor ab."
+        ],
+        "loesungsweg": "u = 2 · {a} + 2 · {b} = {2*a+2*b} m. Ohne Tor: {2*a+2*b} − {t} = {2*a+2*b-t} m."
+      }
+    }
+  ],
+  "fehlerkatalog": [
+    {
+      "id": "umfang-statt-flaeche",
+      "beschreibung": "Umfang statt Flächeninhalt berechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{2*a+2*b}"
+      },
+      "rueckmeldung": "Das ist der **Umfang** (der Rand). Gefragt ist der **Flächeninhalt**: Wie viele Zentimeter-Quadrate passen hinein? A = a · b."
+    },
+    {
+      "id": "flaeche-statt-umfang",
+      "beschreibung": "Flächeninhalt statt Umfang berechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a*b}"
+      },
+      "rueckmeldung": "Das ist der **Flächeninhalt**. Gefragt ist der **Umfang**: der Weg einmal rundherum. u = 2 · a + 2 · b."
+    },
+    {
+      "id": "nur-addiert",
+      "beschreibung": "Nur a + b gerechnet (zwei statt vier Seiten).",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a+b}"
+      },
+      "rueckmeldung": "Du hast nur **zwei** Seiten addiert. Ein Rechteck hat aber **vier** Seiten – und beim Flächeninhalt wird multipliziert."
+    },
+    {
+      "id": "quadrat-umfang",
+      "beschreibung": "Beim Quadrat den Umfang statt der Fläche.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{4*a}"
+      },
+      "rueckmeldung": "Das ist der **Umfang** des Quadrats. Für den Flächeninhalt rechnest du a · a."
+    },
+    {
+      "id": "quadrat-mal-2",
+      "beschreibung": "a · 2 statt a · a gerechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{2*a}"
+      },
+      "rueckmeldung": "Du hast {a} · 2 gerechnet. Der Flächeninhalt ist aber {a} · **{a}** (Seite mal Seite)."
+    },
+    {
+      "id": "quadrat-flaeche-statt-umfang",
+      "beschreibung": "Beim Quadrat die Fläche statt des Umfangs.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a*a}"
+      },
+      "rueckmeldung": "Das ist der **Flächeninhalt**. Der Umfang ist der Rand: vier Seiten, also 4 · a."
+    },
+    {
+      "id": "quadrat-zwei-seiten",
+      "beschreibung": "Nur zwei Seiten gerechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{2*a}"
+      },
+      "rueckmeldung": "Ein Quadrat hat **vier** gleich lange Seiten, nicht zwei."
+    },
+    {
+      "id": "faktor-10",
+      "beschreibung": "Mit der Umrechnungszahl 10 statt 100 gerechnet (wie bei Längen).",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{10*x}"
+      },
+      "rueckmeldung": "Du hast mit **10** umgerechnet – so wie bei Längen. Bei Flächenmaßen ist die Umrechnungszahl aber **100**: Ein Quadrat mit 1 dm Seite besteht aus 10 · 10 = 100 cm²."
+    },
+    {
+      "id": "falsche-richtung",
+      "beschreibung": "In die falsche Richtung umgerechnet (dividiert statt multipliziert).",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{dez: x/100}"
+      },
+      "rueckmeldung": "Prüfe die Richtung: Eine **kleinere** Einheit braucht eine **größere** Maßzahl. Also mal 100."
+    },
+    {
+      "id": "minus-statt-durch",
+      "beschreibung": "A − a statt A : a gerechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a*b-a}"
+      },
+      "rueckmeldung": "Du hast subtrahiert. Weil A = a · b ist, musst du **dividieren**: b = A : a."
+    },
+    {
+      "id": "nicht-halbiert",
+      "beschreibung": "Vergessen, durch 2 zu teilen (beide Seiten b zusammen).",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{2*b}"
+      },
+      "rueckmeldung": "Das sind **beide** Seiten b zusammen. Eine Seite ist die Hälfte davon."
+    },
+    {
+      "id": "nur-eine-seite-abgezogen",
+      "beschreibung": "Nur eine Seite a vom Umfang abgezogen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a+2*b}"
+      },
+      "rueckmeldung": "Im Umfang kommt a **zweimal** vor. Zieh 2 · a ab und teile den Rest durch 2."
+    },
+    {
+      "id": "ecke-vergessen",
+      "beschreibung": "Das fehlende Stück nicht abgezogen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{w*h}"
+      },
+      "rueckmeldung": "Das ist das **ganze** Rechteck. Rechts oben fehlt aber ein Stück – das musst du abziehen."
+    },
+    {
+      "id": "tor-vergessen",
+      "beschreibung": "Das Tor nicht abgezogen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{2*a+2*b}"
+      },
+      "rueckmeldung": "Fast! Das ist der ganze Umfang. Für das **Tor** brauchst du aber keinen Zaun."
+    },
+    {
+      "id": "zaun-flaeche",
+      "beschreibung": "Flächeninhalt statt Umfang beim Zaun.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a*b}"
+      },
+      "rueckmeldung": "Das ist die **Fläche** des Gartens in m². Ein Zaun läuft am **Rand** entlang – du brauchst den Umfang."
+    }
+  ],
+  "hausuebung": {
+    "einleitung": "Deine Hausübung: Überlege bei jeder Aufgabe zuerst: Geht es um den Rand (Umfang) oder um die Fläche (Flächeninhalt)?",
+    "aufgaben": [
+      {
+        "vorlage": "umfang-rechteck",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "flaeche-rechteck",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "umrechnen",
+        "anzahl": 1
+      },
+      {
+        "id": "h-rahmen",
+        "typ": "zahl",
+        "frage": "Ein Bild ist **40 cm** breit und **30 cm** hoch. Wie viel cm Rahmenleiste braucht man rundherum?",
+        "antwort": "140",
+        "einheit": "cm",
+        "textaufgabe": true,
+        "kompetenz": "MS1-FK-03",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Die Leiste läuft am Rand: Umfang.",
+          "2 · 40 + 2 · 30."
+        ],
+        "loesungsweg": "u = 80 cm + 60 cm = 140 cm."
+      },
+      {
+        "id": "h-rasen",
+        "typ": "zahl",
+        "frage": "Ein rechteckiger Rasen ist **12 m** lang und **8 m** breit. Ein Sack Rasendünger reicht für **32 m²**. Wie viele Säcke braucht man?",
+        "antwort": "3",
+        "textaufgabe": true,
+        "kompetenz": "MS1-FK-03",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Zuerst den Flächeninhalt ausrechnen.",
+          "Dann: Wie oft passen 32 m² hinein?"
+        ],
+        "loesungsweg": "A = 12 · 8 = 96 m². 96 : 32 = 3 Säcke."
+      },
+      {
+        "id": "h-quadrat",
+        "typ": "zahl",
+        "frage": "Ein quadratischer Spielplatz hat einen Umfang von **48 m**. Wie groß ist sein Flächeninhalt (in m²)?",
+        "antwort": "144",
+        "einheit": "m²",
+        "textaufgabe": true,
+        "kompetenz": "MS1-FK-03",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Ein Quadrat hat vier gleich lange Seiten: Wie lang ist eine?",
+          "48 : 4 = 12 m. Dann a · a."
+        ],
+        "loesungsweg": "a = 48 : 4 = 12 m. A = 12 · 12 = 144 m²."
+      }
+    ]
+  },
+  "wiederholung": {
+    "abstaendeTage": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "aufgaben": [
+      {
+        "vorlage": "umfang-rechteck",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "flaeche-rechteck",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "quadrat",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "umrechnen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "seite-aus-flaeche",
+        "anzahl": 1
+      }
+    ]
+  },
+  "lernzielkontrolle": {
+    "einleitung": "Jetzt kannst du zeigen, was du gelernt hast – wie bei einer kleinen Schularbeit. Es gibt keine Tipps und du hast pro Aufgabe einen Versuch. Am Ende siehst du, was du schon sicher kannst und was du noch üben solltest.",
+    "aufgaben": [
+      {
+        "vorlage": "flaeche-kaestchen",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "umfang-rechteck",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "quadrat-umfang",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "flaeche-rechteck",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "quadrat",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "umrechnen",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "umrechnen",
+        "niveau": "standard"
+      },
+      {
+        "id": "t-was",
+        "typ": "auswahl",
+        "frage": "Wofür braucht man den **Umfang**?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Fliesen für den Boden"
+          },
+          {
+            "id": "b",
+            "text": "eine Hecke rund um den Garten"
+          },
+          {
+            "id": "c",
+            "text": "Farbe für eine Wand"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "niveau": "standard",
+        "kompetenz": "MS1-FK-03",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Umfang = Rand.",
+          "Was läuft am Rand entlang?"
+        ],
+        "loesungsweg": "Eine Hecke läuft am Rand: Umfang."
+      },
+      {
+        "vorlage": "seite-aus-flaeche",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "seite-aus-umfang",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "l-form",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "zaun",
+        "niveau": "standardAHS"
+      }
+    ]
+  }
+}
