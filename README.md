@@ -4,8 +4,8 @@ Avusturya'daki Mittelschule öğrencileri için, özel ders (Nachhilfe) alıyorm
 başına matematik çalışılabilecek bir web uygulaması. Uygulamanın tamamı Almanca
 (Avusturya Almancası) hazırlanır.
 
-> **Durum:** Pilot tamam (9 adım). Yedi ünite baştan sona çalışılabiliyor (1. Klasse):
-> "Natürliche Zahlen darstellen und ordnen", "Bruchzahlen darstellen und vergleichen", "Dezimalzahlen darstellen und vergleichen",
+> **Durum:** Pilot tamam (9 adım). Sekiz ünite baştan sona çalışılabiliyor (1. Klasse):
+> "Natürliche Zahlen darstellen und ordnen", "Mit natürlichen Zahlen rechnen", "Bruchzahlen darstellen und vergleichen", "Dezimalzahlen darstellen und vergleichen",
 > "Mit Dezimalzahlen rechnen", "Größen und Maßeinheiten" "Variablen als Platzhalter verwenden" ve
 > "Zuordnungen in Tabellen darstellen". Her ünitede açıklama, alıştırma, Hausübung, test,
 > sonuç, aralıklı tekrar ve öğrenci/veli ilerleme sayfası var. Uygulama, öğrencinin kendi başına
@@ -243,6 +243,24 @@ Dosya: `inhalte/lernpakete/1-klasse/variablen-als-platzhalter.json` (yetkinlik `
   işlem önceliğini unutmak, parantezi görmezden gelmek, "4a"yı 46 diye okumak,
   çevre yerine a + b ya da a · b hesaplamak, geriye hesapta sırayı karıştırmak
 - **Hausübung:** 3 Textaufgabe (koleksiyon kartları, sinema biletleri, bisiklet kiralama)
+- **Wiederholung:** 5 soru; **Lernzielkontrolle:** 12 soru, üç seviyeden
+
+### 7.0h Sekizinci ünite: Mit natürlichen Zahlen rechnen
+Dosya: `inhalte/lernpakete/1-klasse/mit-natuerlichen-zahlen-rechnen.json` (yetkinlik `MS1-ZM-02`)
+
+İçindekiler:
+- **Vorwissen-Check:** 5 soru (çarpım tablosu, bölme, zihinden toplama, yuvarlama, sonraki sayı).
+  Başarısızlıkta `MS1-ZM-01` önerilir.
+- **Erklärung:** 10 bölüm: terimler (Summe, Differenz, Produkt, Quotient), yazılı toplama (elde),
+  yazılı çıkarma (borç alma), yazılı çarpma (tek ve iki basamaklı, kaydırma), sıfırlı sayılarla çarpma,
+  yazılı bölme (sonuçta 0, kalanlı bölme), 0 ve 1 ile hesap (0'a bölünmez), işlem önceliği,
+  hesap kuralları ve akıllı hesap, tahmini hesap (Überschlag) ve sağlama (Probe)
+- **Musterbeispiele:** 3 (6 403 − 2 768, 5 628 : 7 = 804, çok adımlı problem)
+- **Üben:** 3 seviye, 11 şablon. Akıllı hesap (m · 99) ve gezi problemi sadece Standard AHS'de.
+- **Fehlerkatalog:** 11 tipik hata, ör. eldeyi unutmak, çıkarmada "büyükten küçüğü" çıkarmak,
+  borç aldıktan sonra üstteki onluğu azaltmamak, iki basamaklı çarpmada kaydırmamak,
+  bölmede sonuçtaki 0'ı unutmak, kalan yerine bölümü yazmak, işlem önceliğini unutmak
+- **Hausübung:** 3 Textaufgabe (harçlık biriktirme, yumurta kutuları, sinema)
 - **Wiederholung:** 5 soru; **Lernzielkontrolle:** 12 soru, üç seviyeden
 
 ### 7.0g Yedinci ünite: Natürliche Zahlen darstellen und ordnen

@@ -1,0 +1,1230 @@
+{
+  "$schema": "../../../schema/lernpaket.schema.json",
+  "status": "fertig",
+  "id": "mit-natuerlichen-zahlen-rechnen",
+  "titel": "Mit natürlichen Zahlen rechnen",
+  "version": 1,
+  "kurzbeschreibung": "Du rechnest schriftlich plus, minus, mal und durch, wendest Punkt vor Strich und Klammern richtig an, rechnest geschickt und kontrollierst mit Überschlag und Probe.",
+  "lehrplanBezug": {
+    "klasse": 1,
+    "kompetenzbereich": "Zahlen und Maße",
+    "kompetenzen": [
+      "MS1-ZM-02"
+    ],
+    "handlungsbereiche": [
+      "Darstellen und Interpretieren",
+      "Operieren",
+      "Vermuten und Begründen",
+      "Modellieren und Problemlösen"
+    ]
+  },
+  "vorwissenCheck": {
+    "einleitung": "Bevor wir starten: Löse diese kurzen Aufgaben. Sie zeigen, ob das Einmaleins und die großen Zahlen sitzen.",
+    "aufgaben": [
+      {
+        "id": "vw-einmaleins",
+        "typ": "zahl",
+        "frage": "Rechne: **8 · 7**",
+        "antwort": "56",
+        "kompetenz": "MS1-ZM-02",
+        "hilfen": [
+          "Denk an die Siebenerreihe.",
+          "8 · 7 = 7 · 8."
+        ],
+        "loesungsweg": "8 · 7 = 56."
+      },
+      {
+        "id": "vw-durch",
+        "typ": "zahl",
+        "frage": "Rechne: **72 : 9**",
+        "antwort": "8",
+        "kompetenz": "MS1-ZM-02",
+        "hilfen": [
+          "Welche Zahl mal 9 ergibt 72?",
+          "Denk an die Neunerreihe."
+        ],
+        "loesungsweg": "72 : 9 = 8."
+      },
+      {
+        "id": "vw-plus",
+        "typ": "zahl",
+        "frage": "Rechne im Kopf: **348 + 57**",
+        "antwort": "405",
+        "kompetenz": "MS1-ZM-02",
+        "hilfen": [
+          "Rechne zuerst 348 + 50.",
+          "398 + 7."
+        ],
+        "loesungsweg": "348 + 50 = 398, 398 + 7 = 405."
+      },
+      {
+        "id": "vw-runden",
+        "typ": "zahl",
+        "frage": "Runde **4 738** auf Hunderter.",
+        "antwort": "4 700",
+        "kompetenz": "MS1-ZM-01",
+        "hilfen": [
+          "Schau auf die Zehnerziffer.",
+          "3 < 5, also abrunden."
+        ],
+        "loesungsweg": "4 738 ≈ 4 700."
+      },
+      {
+        "id": "vw-nachfolger",
+        "typ": "zahl",
+        "frage": "Wie heißt der Nachfolger von **39 999**?",
+        "antwort": "40 000",
+        "kompetenz": "MS1-ZM-01",
+        "hilfen": [
+          "Der Nachfolger ist um 1 größer.",
+          "Überall entsteht ein Übertrag."
+        ],
+        "loesungsweg": "39 999 + 1 = 40 000."
+      }
+    ],
+    "bestehensgrenze": 0.6,
+    "beiNichtBestehen": {
+      "text": "Einige Grundlagen sitzen noch nicht ganz. Wiederhole zuerst **Natürliche Zahlen darstellen und ordnen** und übe das Einmaleins. Du kannst aber auch gleich weitermachen – nimm dir dann bei den Tipps ruhig mehr Zeit.",
+      "empfehlung": [
+        "MS1-ZM-01"
+      ]
+    }
+  },
+  "erklaerung": {
+    "einleitung": "Rechnen brauchst du jeden Tag: beim Einkaufen, beim Sparen, beim Planen eines Ausflugs. In dieser Einheit wiederholst du die vier Grundrechnungsarten mit großen Zahlen und lernst, wie man **sicher und geschickt** rechnet.",
+    "abschnitte": [
+      {
+        "titel": "Die Fachbegriffe",
+        "text": "**Addieren** (plus): 12 + 5 = 17. Das Ergebnis heißt **Summe**.\n**Subtrahieren** (minus): 12 − 5 = 7. Das Ergebnis heißt **Differenz**.\n**Multiplizieren** (mal): 12 · 5 = 60. Das Ergebnis heißt **Produkt**.\n**Dividieren** (durch): 12 : 4 = 3. Das Ergebnis heißt **Quotient**."
+      },
+      {
+        "titel": "Schriftlich addieren",
+        "text": "Schreib die Zahlen **Stelle unter Stelle**: Einer unter Einer, Zehner unter Zehner …\nRechne **von rechts nach links**. Ist eine Stellensumme 10 oder mehr, schreibst du nur die Einerziffer an und nimmst den **Übertrag** zur nächsten Stelle mit.\nHier: 6 + 8 = 14 → schreibe 4, Übertrag 1.",
+        "bilder": [
+          {
+            "art": "rechnung",
+            "zahlen": [
+              "2346",
+              "1238"
+            ],
+            "rechenzeichen": "+",
+            "ergebnis": "3584"
+          }
+        ]
+      },
+      {
+        "titel": "Schriftlich subtrahieren",
+        "text": "Auch hier: Stelle unter Stelle, von rechts nach links, immer **oben minus unten**.\nIst oben die Ziffer zu klein, **borgst** du dir einen Zehner von der nächsten Stelle: 2 − 7 geht nicht, also 12 − 7 = 5. Dafür ist oben bei den Zehnern einer weniger.\n**Probe:** Ergebnis + untere Zahl = obere Zahl: 2 335 + 3 417 = 5 752 ✓",
+        "bilder": [
+          {
+            "art": "rechnung",
+            "zahlen": [
+              "5752",
+              "3417"
+            ],
+            "rechenzeichen": "−",
+            "ergebnis": "2335"
+          }
+        ]
+      },
+      {
+        "titel": "Schriftlich multiplizieren",
+        "text": "**Mal einstellig:** 324 · 6 → von rechts: 4 · 6 = 24 (schreibe 4, Übertrag 2), 2 · 6 + 2 = 14 (schreibe 4, Übertrag 1), 3 · 6 + 1 = 19. Ergebnis: 1 944.\n**Mal zweistellig:** 213 · 34 = 213 · 30 + 213 · 4\n213 · 3 = 639 → um **eine Stelle eingerückt** = 6 390\n213 · 4 = 852\nZusammen: 6 390 + 852 = 7 242.",
+        "alltag": "Ein Kinosaal hat 14 Reihen mit je 22 Plätzen: 14 · 22 = 308 Plätze."
+      },
+      {
+        "titel": "Mit Zehnerzahlen multiplizieren",
+        "text": "Rechne zuerst **ohne Nullen** und häng dann **alle Nullen** an:\n30 · 400 → 3 · 4 = 12, dazu 3 Nullen → 12 000.\n50 · 60 → 5 · 6 = 30, dazu 2 Nullen → 3 000 (die 0 von der 30 bleibt!)."
+      },
+      {
+        "titel": "Schriftlich dividieren",
+        "text": "Beim Dividieren arbeitest du **von links nach rechts**:\n2 436 : 4 → 24 : 4 = 6, dann 3 : 4 = **0** (passt nicht, also 0 ins Ergebnis!), dann 36 : 4 = 9. Ergebnis: 609.\n**Probe:** 609 · 4 = 2 436 ✓\nGeht es nicht genau auf, bleibt ein **Rest**: 47 : 5 = 9 Rest 2, denn 9 · 5 = 45 und 47 − 45 = 2. Der Rest ist immer kleiner als die Zahl, durch die du dividierst."
+      },
+      {
+        "titel": "Rechnen mit 0 und 1",
+        "text": "a + 0 = a, a · 1 = a, a : 1 = a\na · 0 = 0 und 0 : a = 0\n**Durch 0 kann man nicht dividieren!** Es gibt keine Zahl, die mal 0 zum Beispiel 5 ergibt."
+      },
+      {
+        "titel": "Vorrangregeln",
+        "text": "1. Was in **Klammern** steht, wird zuerst gerechnet.\n2. **Punkt vor Strich**: · und : vor + und −.\n3. Sonst wird **von links nach rechts** gerechnet.\nBeispiele: 20 + 4 · 5 = 20 + 20 = 40\n(20 + 4) · 5 = 24 · 5 = 120\n50 − (20 − 5) = 50 − 15 = 35"
+      },
+      {
+        "titel": "Rechengesetze und geschicktes Rechnen",
+        "text": "**Vertauschen** darf man bei plus und mal: 4 · 37 · 25 = 4 · 25 · 37 = 100 · 37 = 3 700.\n**Verteilen**: 7 · 99 = 7 · 100 − 7 · 1 = 700 − 7 = 693.\n**Achtung:** Bei minus und durch darf man **nicht** vertauschen: 10 − 4 ist nicht 4 − 10."
+      },
+      {
+        "titel": "Überschlag und Probe",
+        "text": "Vor dem genauen Rechnen hilft ein **Überschlag** mit gerundeten Zahlen:\n412 · 19 ≈ 400 · 20 = 8 000. Das Ergebnis muss also in der Nähe von 8 000 liegen. Genau: 7 828 ✓\nKommt etwas ganz anderes heraus (z. B. 78 280), hast du dich verrechnet.\nDie **Probe** mit der Umkehrrechnung zeigt dir, ob dein Ergebnis genau stimmt.",
+        "alltag": "Im Supermarkt: 3 Packungen zu je 2,95 € kosten ungefähr 3 · 3 € = 9 €."
+      }
+    ]
+  },
+  "musterbeispiele": [
+    {
+      "titel": "Schriftlich subtrahieren mit Borgen",
+      "aufgabe": "Rechne: 6 403 − 2 768",
+      "bilder": [
+        {
+          "art": "rechnung",
+          "zahlen": [
+            "6403",
+            "2768"
+          ],
+          "rechenzeichen": "−",
+          "ergebnis": "3635"
+        }
+      ],
+      "schritte": [
+        {
+          "schritt": "Einer: 3 − 8 geht nicht → 13 − 8 = 5",
+          "begruendung": "Ich borge einen Zehner. Oben gibt es aber keine Zehner (0) – also borge ich zuerst einen Hunderter: 4 H 0 Z = 3 H 10 Z."
+        },
+        {
+          "schritt": "Zehner: jetzt 9 − 6 = 3",
+          "begruendung": "Von den 10 Zehnern habe ich einen an die Einer weitergegeben."
+        },
+        {
+          "schritt": "Hunderter: 3 − 7 geht nicht → 13 − 7 = 6",
+          "begruendung": "Wieder borgen, diesmal einen Tausender."
+        },
+        {
+          "schritt": "Tausender: 5 − 2 = 3",
+          "begruendung": "Oben ist jetzt ein Tausender weniger."
+        },
+        {
+          "schritt": "Probe: 3 635 + 2 768 = 6 403 ✓",
+          "begruendung": "Die Umkehrrechnung bestätigt das Ergebnis."
+        }
+      ],
+      "ergebnis": "6 403 − 2 768 = 3 635"
+    },
+    {
+      "titel": "Schriftlich dividieren mit 0 im Ergebnis",
+      "aufgabe": "Rechne: 5 628 : 7",
+      "schritte": [
+        {
+          "schritt": "56 : 7 = 8",
+          "begruendung": "5 : 7 passt nicht, also nehme ich gleich 56."
+        },
+        {
+          "schritt": "2 : 7 = 0, Rest 2",
+          "begruendung": "7 passt nicht in 2 – ich schreibe **0** ins Ergebnis."
+        },
+        {
+          "schritt": "28 : 7 = 4",
+          "begruendung": "Ich nehme die nächste Ziffer dazu: 28."
+        },
+        {
+          "schritt": "Probe: 804 · 7 = 5 628 ✓",
+          "begruendung": "Ohne die 0 wäre das Ergebnis 84 – das ist viel zu klein (Überschlag: 5 600 : 7 = 800)."
+        }
+      ],
+      "ergebnis": "5 628 : 7 = 804"
+    },
+    {
+      "titel": "Eine Textaufgabe in Schritten",
+      "aufgabe": "Eine Schule kauft 24 Taschenrechner zu je 13 € und 5 Packungen Papier zu je 6 €. Wie viel bezahlt sie insgesamt?",
+      "schritte": [
+        {
+          "schritt": "Taschenrechner: 24 · 13 € = 312 €",
+          "begruendung": "Gleich viele Stück zum gleichen Preis: multiplizieren."
+        },
+        {
+          "schritt": "Papier: 5 · 6 € = 30 €",
+          "begruendung": "Ebenso."
+        },
+        {
+          "schritt": "Gesamt: 312 € + 30 € = 342 €",
+          "begruendung": "Als eine Rechnung: 24 · 13 + 5 · 6 = 342 (Punkt vor Strich!)."
+        }
+      ],
+      "ergebnis": "Die Schule bezahlt 342 €."
+    }
+  ],
+  "ueben": {
+    "grundlagen": [
+      {
+        "vorlage": "addieren",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "subtrahieren",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "mal-einstellig",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "punkt-vor-strich",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "dividieren-rest",
+        "anzahl": 1
+      },
+      {
+        "id": "g-begriffe",
+        "typ": "auswahl",
+        "frage": "Wie heißt das Ergebnis einer **Multiplikation**?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Summe"
+          },
+          {
+            "id": "b",
+            "text": "Differenz"
+          },
+          {
+            "id": "c",
+            "text": "Produkt"
+          },
+          {
+            "id": "d",
+            "text": "Quotient"
+          }
+        ],
+        "richtig": [
+          "c"
+        ],
+        "kompetenz": "MS1-ZM-02",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Multiplizieren = mal rechnen.",
+          "Summe gehört zu plus, Differenz zu minus, Quotient zu durch."
+        ],
+        "loesungsweg": "Das Ergebnis einer Multiplikation heißt **Produkt**."
+      },
+      {
+        "id": "g-null",
+        "typ": "zahl",
+        "frage": "Rechne: **0 · 4 589**",
+        "antwort": "0",
+        "kompetenz": "MS1-ZM-02",
+        "handlungsbereich": "Operieren",
+        "hilfen": [
+          "Was ist 0-mal irgendetwas?",
+          "Wenn du etwas 0-mal nimmst, hast du nichts."
+        ],
+        "loesungsweg": "Jede Zahl mal 0 ergibt 0."
+      }
+    ],
+    "standard": [
+      {
+        "vorlage": "mal-zweistellig",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "mal-nullen",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "dividieren-null",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "klammer-minus",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "subtrahieren",
+        "anzahl": 1
+      },
+      {
+        "id": "s-ueberschlag",
+        "typ": "auswahl",
+        "frage": "Welches Ergebnis kann für **596 · 31** stimmen? Mach einen Überschlag.",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "1 847"
+          },
+          {
+            "id": "b",
+            "text": "18 476"
+          },
+          {
+            "id": "c",
+            "text": "184 760"
+          },
+          {
+            "id": "d",
+            "text": "29 800"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS1-ZM-02",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Runde: 596 ≈ 600, 31 ≈ 30.",
+          "600 · 30 = 18 000. Welches Ergebnis liegt in der Nähe?"
+        ],
+        "loesungsweg": "Überschlag: 600 · 30 = 18 000. Nur 18 476 passt. (Und 6 · 1 = 6 am Ende ✓)"
+      },
+      {
+        "id": "s-durch-null",
+        "typ": "auswahl",
+        "frage": "Welche Rechnung hat **kein** Ergebnis?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "0 : 8"
+          },
+          {
+            "id": "b",
+            "text": "8 : 0"
+          },
+          {
+            "id": "c",
+            "text": "8 · 0"
+          },
+          {
+            "id": "d",
+            "text": "8 − 8"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS1-ZM-02",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Drei dieser Rechnungen ergeben 0.",
+          "Welche Zahl mal 0 ergibt 8?"
+        ],
+        "loesungsweg": "Durch 0 kann man nicht dividieren: Keine Zahl mal 0 ergibt 8. Die anderen ergeben alle 0."
+      }
+    ],
+    "standardAHS": [
+      {
+        "vorlage": "geschickt-99",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "ausflug",
+        "anzahl": 2
+      },
+      {
+        "id": "a-geschickt",
+        "typ": "zahl",
+        "frage": "Rechne geschickt: **25 · 39 · 4**",
+        "antwort": "3 900",
+        "kompetenz": "MS1-ZM-02",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Welche zwei Zahlen ergeben zusammen eine schöne runde Zahl?",
+          "25 · 4 = 100. Vertausche die Reihenfolge."
+        ],
+        "loesungsweg": "25 · 4 · 39 = 100 · 39 = 3 900."
+      },
+      {
+        "id": "a-klammern",
+        "typ": "zahl",
+        "frage": "Berechne: **(48 − 18) : 6 + 4 · (7 − 2)**",
+        "antwort": "25",
+        "kompetenz": "MS1-ZM-02",
+        "handlungsbereich": "Operieren",
+        "hilfen": [
+          "Zuerst beide Klammern: 48 − 18 und 7 − 2.",
+          "Dann Punkt vor Strich: 30 : 6 und 4 · 5."
+        ],
+        "loesungsweg": "(48 − 18) : 6 + 4 · (7 − 2) = 30 : 6 + 4 · 5 = 5 + 20 = 25."
+      },
+      {
+        "id": "a-gesetz",
+        "typ": "auswahl",
+        "frage": "Welche Rechnung ist **falsch**?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "17 · 6 = 6 · 17"
+          },
+          {
+            "id": "b",
+            "text": "40 − 15 = 15 − 40"
+          },
+          {
+            "id": "c",
+            "text": "8 · 102 = 8 · 100 + 8 · 2"
+          },
+          {
+            "id": "d",
+            "text": "(3 + 7) + 9 = 3 + (7 + 9)"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS1-ZM-02",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Bei welchen Rechenarten darf man vertauschen?",
+          "Rechne beide Seiten aus."
+        ],
+        "loesungsweg": "Bei Minus darf man nicht vertauschen: 40 − 15 = 25, aber 15 − 40 geht mit natürlichen Zahlen gar nicht."
+      }
+    ]
+  },
+  "vorlagen": [
+    {
+      "id": "addieren",
+      "beschreibung": "Schriftlich addieren mit Übertrag bei den Einern.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 1,
+          "max": 4
+        },
+        "d": {
+          "art": "ganz",
+          "min": 1,
+          "max": 4
+        },
+        "b": {
+          "art": "ganz",
+          "min": 0,
+          "max": 4
+        },
+        "c": {
+          "art": "ganz",
+          "min": 0,
+          "max": 4
+        },
+        "e": {
+          "art": "ganz",
+          "min": 0,
+          "max": 4
+        },
+        "f": {
+          "art": "ganz",
+          "min": 0,
+          "max": 4
+        },
+        "x": {
+          "art": "ganz",
+          "min": 0,
+          "max": 4
+        },
+        "y": {
+          "art": "ganz",
+          "min": 0,
+          "max": 4
+        }
+      },
+      "aufgabe": {
+        "id": "addieren-aufgabe",
+        "typ": "zahl",
+        "frage": "Rechne schriftlich: **{tsd: 1000*a+100*b+10*c+5+x} + {tsd: 1000*d+100*e+10*f+5+y}**",
+        "bilder": [
+          {
+            "art": "rechnung",
+            "zahlen": [
+              "{1000*a+100*b+10*c+5+x}",
+              "{1000*d+100*e+10*f+5+y}"
+            ],
+            "rechenzeichen": "+"
+          }
+        ],
+        "antwort": "{tsd: 1000*a+100*b+10*c+5+x+1000*d+100*e+10*f+5+y}",
+        "kompetenz": "MS1-ZM-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "uebertrag-vergessen"
+        ],
+        "hilfen": [
+          "Rechne von rechts nach links: zuerst die Einer.",
+          "Einer: {5+x} + {5+y} = {10+x+y}. Schreib {x+y} an und merk dir **1** Zehner als Übertrag."
+        ],
+        "loesungsweg": "Einer: {5+x} + {5+y} = {10+x+y}, schreibe {x+y}, Übertrag 1. Dann Zehner, Hunderter und Tausender. Ergebnis: {tsd: 1000*a+100*b+10*c+5+x+1000*d+100*e+10*f+5+y}."
+      }
+    },
+    {
+      "id": "subtrahieren",
+      "beschreibung": "Schriftlich subtrahieren mit Borgen (Entbündeln) bei den Einern.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 5,
+          "max": 9
+        },
+        "b": {
+          "art": "ganz",
+          "min": 5,
+          "max": 9
+        },
+        "c": {
+          "art": "ganz",
+          "min": 0,
+          "max": 4
+        },
+        "x": {
+          "art": "ganz",
+          "min": 0,
+          "max": 4
+        },
+        "d": {
+          "art": "ganz",
+          "min": 1,
+          "max": 4
+        },
+        "e": {
+          "art": "ganz",
+          "min": 0,
+          "max": 4
+        },
+        "f": {
+          "art": "ganz",
+          "min": 0,
+          "max": 3
+        },
+        "y": {
+          "art": "ganz",
+          "min": 0,
+          "max": 4
+        }
+      },
+      "aufgabe": {
+        "id": "subtrahieren-aufgabe",
+        "typ": "zahl",
+        "frage": "Rechne schriftlich: **{tsd: 1000*a+100*b+10*(5+c)+x} − {tsd: 1000*d+100*e+10*f+5+y}**",
+        "bilder": [
+          {
+            "art": "rechnung",
+            "zahlen": [
+              "{1000*a+100*b+10*(5+c)+x}",
+              "{1000*d+100*e+10*f+5+y}"
+            ],
+            "rechenzeichen": "−"
+          }
+        ],
+        "antwort": "{tsd: 1000*a+100*b+10*(5+c)+x-(1000*d+100*e+10*f+5+y)}",
+        "kompetenz": "MS1-ZM-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "kleiner-minus-groesser",
+          "borgen-vergessen"
+        ],
+        "hilfen": [
+          "Rechne von rechts nach links: zuerst die Einer.",
+          "Bei den Einern ist oben {x}, unten {5+y}. Das geht nicht – nimm 1 Zehner dazu: {10+x} − {5+y}."
+        ],
+        "loesungsweg": "Einer: {10+x} − {5+y} = {5+x-y}, dafür ist oben ein Zehner weniger. Dann Zehner, Hunderter, Tausender. Ergebnis: {tsd: 1000*a+100*b+10*(5+c)+x-(1000*d+100*e+10*f+5+y)}."
+      }
+    },
+    {
+      "id": "mal-einstellig",
+      "beschreibung": "Mehrstellige Zahl mal einstellige Zahl.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 112,
+          "max": 989
+        },
+        "m": {
+          "art": "ganz",
+          "min": 3,
+          "max": 9
+        }
+      },
+      "aufgabe": {
+        "id": "mal-einstellig-aufgabe",
+        "typ": "zahl",
+        "frage": "Rechne schriftlich: **{a} · {m}**",
+        "antwort": "{tsd: a*m}",
+        "kompetenz": "MS1-ZM-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "stellenwert"
+        ],
+        "hilfen": [
+          "Rechne von rechts nach links: Einer, Zehner, Hunderter – jeweils mal {m}.",
+          "Vergiss die Überträge nicht. Überschlag: Runde {a} auf Hunderter und rechne mal {m}."
+        ],
+        "loesungsweg": "{a} · {m} = {tsd: a*m}."
+      }
+    },
+    {
+      "id": "mal-zweistellig",
+      "beschreibung": "Mehrstellige Zahl mal zweistellige Zahl (Teilprodukte einrücken).",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 102,
+          "max": 499
+        },
+        "t": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        },
+        "u": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        }
+      },
+      "aufgabe": {
+        "id": "mal-zweistellig-aufgabe",
+        "typ": "zahl",
+        "frage": "Rechne schriftlich: **{a} · {10*t+u}**",
+        "antwort": "{tsd: a*(10*t+u)}",
+        "kompetenz": "MS1-ZM-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "nicht-eingerueckt",
+          "stellenwert"
+        ],
+        "hilfen": [
+          "Zerlege {10*t+u} in {10*t} und {u}. Rechne {a} · {t} und {a} · {u}.",
+          "Das Teilprodukt mit den Zehnern ({a} · {t}) wird **um eine Stelle nach links eingerückt** – es ist ja {a} · {10*t}."
+        ],
+        "loesungsweg": "{a} · {10*t} = {tsd: a*10*t}, {a} · {u} = {tsd: a*u}. Zusammen: {tsd: a*10*t} + {tsd: a*u} = {tsd: a*(10*t+u)}."
+      }
+    },
+    {
+      "id": "mal-nullen",
+      "beschreibung": "Mit Zehnerzahlen multiplizieren (Nullen anhängen).",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        },
+        "b": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        },
+        "e": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "f": 10
+            },
+            {
+              "f": 100
+            }
+          ]
+        },
+        "g": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "f": 10
+            },
+            {
+              "f": 100
+            },
+            {
+              "f": 1000
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "mal-nullen-aufgabe",
+        "typ": "zahl",
+        "frage": "Rechne im Kopf: **{a*e.f} · {tsd: b*g.f}**",
+        "antwort": "{tsd: a*b*e.f*g.f}",
+        "kompetenz": "MS1-ZM-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "stellenwert"
+        ],
+        "hilfen": [
+          "Rechne zuerst ohne Nullen: {a} · {b} = {a*b}.",
+          "Häng dann **alle** Nullen beider Zahlen an."
+        ],
+        "loesungsweg": "{a} · {b} = {a*b}. Dazu kommen alle Nullen: {tsd: a*b*e.f*g.f}."
+      }
+    },
+    {
+      "id": "dividieren-null",
+      "beschreibung": "Schriftlich dividieren, wobei im Ergebnis eine 0 entsteht.",
+      "parameter": {
+        "h": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        },
+        "u": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        },
+        "d": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        }
+      },
+      "aufgabe": {
+        "id": "dividieren-null-aufgabe",
+        "typ": "zahl",
+        "frage": "Rechne schriftlich: **{tsd: (100*h+u)*d} : {d}**",
+        "antwort": "{100*h+u}",
+        "kompetenz": "MS1-ZM-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "null-im-ergebnis"
+        ],
+        "hilfen": [
+          "Geh Stelle für Stelle vor: Wie oft passt {d} in die ersten Ziffern?",
+          "Passt {d} in eine Stelle **nicht**, schreibst du im Ergebnis eine **0** und nimmst die nächste Ziffer dazu."
+        ],
+        "loesungsweg": "{tsd: (100*h+u)*d} : {d} = {100*h+u}. Probe: {100*h+u} · {d} = {tsd: (100*h+u)*d}."
+      }
+    },
+    {
+      "id": "dividieren-rest",
+      "beschreibung": "Division mit Rest: den Rest bestimmen.",
+      "parameter": {
+        "q": {
+          "art": "ganz",
+          "min": 12,
+          "max": 99
+        },
+        "d": {
+          "art": "ganz",
+          "min": 6,
+          "max": 9
+        },
+        "r": {
+          "art": "ganz",
+          "min": 1,
+          "max": 5
+        }
+      },
+      "aufgabe": {
+        "id": "dividieren-rest-aufgabe",
+        "typ": "zahl",
+        "frage": "**{q*d+r} : {d}** = {q} Rest ☐. Wie groß ist der **Rest**?",
+        "antwort": "{r}",
+        "kompetenz": "MS1-ZM-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "rest-ganze-zahl"
+        ],
+        "hilfen": [
+          "Rechne {q} · {d}.",
+          "Der Rest ist das, was von {q*d+r} übrig bleibt: {q*d+r} − {q*d}."
+        ],
+        "loesungsweg": "{q} · {d} = {q*d}. {q*d+r} − {q*d} = {r}. Also {q*d+r} : {d} = {q} Rest {r}."
+      }
+    },
+    {
+      "id": "punkt-vor-strich",
+      "beschreibung": "Punkt vor Strich.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 10,
+          "max": 90
+        },
+        "b": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        },
+        "c": {
+          "art": "ganz",
+          "min": 3,
+          "max": 12
+        }
+      },
+      "aufgabe": {
+        "id": "punkt-vor-strich-aufgabe",
+        "typ": "zahl",
+        "frage": "Berechne: **{a} + {b} · {c}**",
+        "antwort": "{a+b*c}",
+        "kompetenz": "MS1-ZM-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "punkt-vor-strich"
+        ],
+        "hilfen": [
+          "Was wird zuerst gerechnet: Plus oder Mal?",
+          "**Punkt vor Strich**: zuerst {b} · {c}."
+        ],
+        "loesungsweg": "{a} + {b} · {c} = {a} + {b*c} = {a+b*c}."
+      }
+    },
+    {
+      "id": "klammer-minus",
+      "beschreibung": "Minus vor der Klammer: a − (b − c).",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 60,
+          "max": 150
+        },
+        "b": {
+          "art": "ganz",
+          "min": 20,
+          "max": 50
+        },
+        "c": {
+          "art": "ganz",
+          "min": 3,
+          "max": 15
+        }
+      },
+      "aufgabe": {
+        "id": "klammer-minus-aufgabe",
+        "typ": "zahl",
+        "frage": "Berechne: **{a} − ({b} − {c})**",
+        "antwort": "{a-b+c}",
+        "kompetenz": "MS1-ZM-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "klammer-ignoriert"
+        ],
+        "hilfen": [
+          "Was in der Klammer steht, wird **zuerst** gerechnet.",
+          "Klammer: {b} − {c} = {b-c}. Dann {a} − {b-c}."
+        ],
+        "loesungsweg": "{a} − ({b} − {c}) = {a} − {b-c} = {a-b+c}."
+      }
+    },
+    {
+      "id": "geschickt-99",
+      "beschreibung": "Geschickt rechnen mit dem Verteilungsgesetz: m · 99 = m · 100 − m. (Standard AHS)",
+      "parameter": {
+        "m": {
+          "art": "ganz",
+          "min": 12,
+          "max": 89
+        },
+        "e": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "n": 99,
+              "k": 1
+            },
+            {
+              "n": 98,
+              "k": 2
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "geschickt-99-aufgabe",
+        "typ": "zahl",
+        "frage": "Rechne geschickt im Kopf: **{m} · {e.n}**",
+        "antwort": "{tsd: m*e.n}",
+        "kompetenz": "MS1-ZM-02",
+        "handlungsbereich": "Vermuten und Begründen",
+        "fehler": [
+          "nur-zahl-korrigiert"
+        ],
+        "hilfen": [
+          "{e.n} liegt ganz nah bei 100. Rechne zuerst {m} · 100.",
+          "Korrigiere dann: {m} · {e.n} = {m} · 100 − {m} · {e.k}. Du ziehst also {e.k}-mal {m} ab."
+        ],
+        "loesungsweg": "{m} · 100 − {m} · {e.k} = {tsd: m*100} − {e.k*m} = {tsd: m*e.n}."
+      }
+    },
+    {
+      "id": "ausflug",
+      "beschreibung": "Textaufgabe mit mehreren Rechenschritten. (Standard AHS)",
+      "parameter": {
+        "k": {
+          "art": "ganz",
+          "min": 18,
+          "max": 28
+        },
+        "p": {
+          "art": "ganz",
+          "min": 12,
+          "max": 25
+        },
+        "r": {
+          "art": "ganz",
+          "min": 20,
+          "max": 120
+        }
+      },
+      "aufgabe": {
+        "id": "ausflug-aufgabe",
+        "typ": "zahl",
+        "frage": "Für den Klassenausflug zahlen **{k} Kinder je {p} €** ein. Der Bus kostet **{k*p-r} €**. Wie viel Geld bleibt übrig?",
+        "antwort": "{r}",
+        "einheit": "€",
+        "textaufgabe": true,
+        "kompetenz": "MS1-ZM-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "nur-eingesammelt"
+        ],
+        "hilfen": [
+          "Wie viel Geld wird insgesamt eingesammelt?",
+          "Rechne {k} · {p} € und zieh dann die Buskosten ab."
+        ],
+        "loesungsweg": "Eingesammelt: {k} · {p} € = {k*p} €. Übrig: {k*p} € − {k*p-r} € = {r} €."
+      }
+    }
+  ],
+  "fehlerkatalog": [
+    {
+      "id": "uebertrag-vergessen",
+      "beschreibung": "Beim schriftlichen Addieren den Übertrag nicht dazugezählt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{1000*a+100*b+10*c+5+x+1000*d+100*e+10*f+5+y-10}"
+      },
+      "rueckmeldung": "Fast! Bei den Einern gibt es einen **Übertrag**: {5+x} + {5+y} = {10+x+y}. Den Zehner musst du bei den Zehnern dazuzählen."
+    },
+    {
+      "id": "kleiner-minus-groesser",
+      "beschreibung": "Bei den Einern einfach die kleinere von der größeren Ziffer abgezogen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{1000*a+100*b+10*(5+c)+x-(1000*d+100*e+10*f+5+y)+2*(5+y-x)}"
+      },
+      "rueckmeldung": "Bei den Einern hast du {5+y} − {x} gerechnet. Es heißt aber **oben minus unten**: {x} − {5+y} geht nicht – nimm einen Zehner dazu (borgen)."
+    },
+    {
+      "id": "borgen-vergessen",
+      "beschreibung": "Geborgt, aber den Zehner oben nicht weggenommen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{1000*a+100*b+10*(5+c)+x-(1000*d+100*e+10*f+5+y)+10}"
+      },
+      "rueckmeldung": "Die Einer stimmen! Aber du hast dir einen Zehner geborgt – bei den Zehnern ist oben jetzt **einer weniger**."
+    },
+    {
+      "id": "nicht-eingerueckt",
+      "beschreibung": "Das Zehner-Teilprodukt nicht eingerückt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a*(t+u)}"
+      },
+      "rueckmeldung": "Du hast die beiden Teilprodukte untereinander addiert, ohne einzurücken. {a} · {t} sind eigentlich {a} · {10*t} – dieses Teilprodukt gehört **eine Stelle nach links**."
+    },
+    {
+      "id": "stellenwert",
+      "beschreibung": "Ergebnis 10-, 100- oder 1000-mal zu groß oder zu klein (Nullen falsch gezählt).",
+      "erkennung": {
+        "art": "stellenwertVerschoben"
+      },
+      "rueckmeldung": "Die Ziffern stimmen, aber die **Anzahl der Stellen** nicht. Zähle die Nullen nach oder mach einen Überschlag."
+    },
+    {
+      "id": "null-im-ergebnis",
+      "beschreibung": "Bei der Division die 0 im Ergebnis vergessen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{10*h+u}"
+      },
+      "rueckmeldung": "Im Ergebnis fehlt eine **0**. Wenn {d} in eine Stelle nicht hineinpasst, schreibst du 0 ins Ergebnis. Mach die Probe: Dein Ergebnis mal {d}."
+    },
+    {
+      "id": "rest-ganze-zahl",
+      "beschreibung": "Das Ergebnis der Division statt des Rests angegeben.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{q}"
+      },
+      "rueckmeldung": "{q} ist das Ergebnis der Division. Gefragt ist der **Rest**: Was bleibt übrig?"
+    },
+    {
+      "id": "punkt-vor-strich",
+      "beschreibung": "Von links nach rechts gerechnet statt Punkt vor Strich.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{(a+b)*c}"
+      },
+      "rueckmeldung": "Du hast von links nach rechts gerechnet. Es gilt aber **Punkt vor Strich**: Zuerst {b} · {c}."
+    },
+    {
+      "id": "klammer-ignoriert",
+      "beschreibung": "Klammer nicht beachtet (a − b − c).",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a-b-c}"
+      },
+      "rueckmeldung": "Du hast die Klammer weggelassen. Rechne **zuerst die Klammer** aus: {b} − {c}."
+    },
+    {
+      "id": "nur-zahl-korrigiert",
+      "beschreibung": "Bei m · 99 nur 1 (statt m) abgezogen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{m*100-e.k}"
+      },
+      "rueckmeldung": "Du hast nur {e.k} korrigiert. Aber {m} · {e.n} ist um {e.k} · **{m}** anders als {m} · 100."
+    },
+    {
+      "id": "nur-eingesammelt",
+      "beschreibung": "Nur das eingesammelte Geld berechnet, Buskosten vergessen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{k*p}"
+      },
+      "rueckmeldung": "So viel Geld wird **eingesammelt**. Gefragt ist, wie viel **übrig bleibt**, wenn der Bus bezahlt ist."
+    }
+  ],
+  "hausuebung": {
+    "einleitung": "Deine Hausübung: Mach bei jeder Rechnung einen Überschlag und bei den Divisionen die Probe.",
+    "aufgaben": [
+      {
+        "vorlage": "addieren",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "subtrahieren",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "mal-zweistellig",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "dividieren-null",
+        "anzahl": 1
+      },
+      {
+        "id": "h-sparen",
+        "typ": "zahl",
+        "frage": "Lena spart jede Woche **15 €**. Wie viel hat sie nach einem Jahr (**52 Wochen**) gespart?",
+        "antwort": "780",
+        "einheit": "€",
+        "textaufgabe": true,
+        "kompetenz": "MS1-ZM-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Jede Woche gleich viel: multiplizieren.",
+          "Rechne 52 · 15."
+        ],
+        "loesungsweg": "52 · 15 € = 780 €."
+      },
+      {
+        "id": "h-eier",
+        "typ": "zahl",
+        "frage": "Ein Bauernhof hat **1 350 Eier**. Sie werden in Schachteln zu je **6 Eiern** verpackt. Wie viele Schachteln werden voll?",
+        "antwort": "225",
+        "textaufgabe": true,
+        "kompetenz": "MS1-ZM-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Wie oft passt 6 in 1 350?",
+          "Rechne 1 350 : 6 schriftlich."
+        ],
+        "loesungsweg": "1 350 : 6 = 225. Es werden 225 Schachteln voll."
+      },
+      {
+        "id": "h-kino",
+        "typ": "zahl",
+        "frage": "Eine Familie geht ins Kino: **2 Erwachsene zu je 12 €** und **3 Kinder zu je 8 €**. Sie zahlen mit einem **100-€-Schein**. Wie viel bekommen sie zurück?",
+        "antwort": "52",
+        "einheit": "€",
+        "textaufgabe": true,
+        "kompetenz": "MS1-ZM-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Rechne zuerst die Kosten für die Erwachsenen und für die Kinder.",
+          "100 − (2 · 12 + 3 · 8)"
+        ],
+        "loesungsweg": "2 · 12 € + 3 · 8 € = 24 € + 24 € = 48 €. 100 € − 48 € = 52 €."
+      }
+    ]
+  },
+  "wiederholung": {
+    "abstaendeTage": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "aufgaben": [
+      {
+        "vorlage": "subtrahieren",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "mal-zweistellig",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "dividieren-null",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "punkt-vor-strich",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "mal-nullen",
+        "anzahl": 1
+      }
+    ]
+  },
+  "lernzielkontrolle": {
+    "einleitung": "Jetzt kannst du zeigen, was du gelernt hast – wie bei einer kleinen Schularbeit. Es gibt keine Tipps und du hast pro Aufgabe einen Versuch. Am Ende siehst du, was du schon sicher kannst und was du noch üben solltest.",
+    "aufgaben": [
+      {
+        "vorlage": "addieren",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "subtrahieren",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "mal-einstellig",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "punkt-vor-strich",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "mal-zweistellig",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "mal-nullen",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "dividieren-null",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "dividieren-rest",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "klammer-minus",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "geschickt-99",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "ausflug",
+        "niveau": "standardAHS"
+      },
+      {
+        "id": "t-klammern",
+        "typ": "zahl",
+        "frage": "Berechne: **120 − 4 · (35 − 17)**",
+        "antwort": "48",
+        "niveau": "standardAHS",
+        "kompetenz": "MS1-ZM-02",
+        "handlungsbereich": "Operieren",
+        "hilfen": [
+          "Zuerst die Klammer.",
+          "Dann Punkt vor Strich."
+        ],
+        "loesungsweg": "120 − 4 · 18 = 120 − 72 = 48."
+      }
+    ]
+  }
+}

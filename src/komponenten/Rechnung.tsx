@@ -18,7 +18,8 @@ function teile(zahl: string): [string, string] {
 
 export function rechnungBeschreibung({ zahlen, rechenzeichen, ergebnis }: Props): string {
   const zeichen = rechenzeichen === "+" ? " plus " : " minus ";
-  return `Schriftliche Rechnung, Komma unter Komma: ${zahlen.join(zeichen)}${ergebnis ? ` gleich ${ergebnis}` : ""}`;
+  const art = zahlen.some((z) => /[,.]/.test(z)) ? "Komma unter Komma" : "Stelle unter Stelle";
+  return `Schriftliche Rechnung, ${art}: ${zahlen.join(zeichen)}${ergebnis ? ` gleich ${ergebnis}` : ""}`;
 }
 
 export function Rechnung(props: Props) {
