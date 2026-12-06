@@ -160,6 +160,26 @@ h2 { font-size: 1.2rem; margin: 0 0 0.8rem; }
 .einheit {
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.8rem;
 }
+.klassen-frage { margin: 0.2rem 0 0.5rem; font-weight: 600; }
+.klassen-wahl { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.4rem; margin-bottom: 0.8rem; }
+.klassen-knopf {
+  min-height: 3rem; padding: 0.35rem 0.2rem; border: 2px solid var(--farbe-primaer); border-radius: 12px;
+  background: #fff; color: var(--farbe-primaer-dunkel); font: inherit; font-size: 0.9rem; font-weight: 600; cursor: pointer;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1.15;
+}
+.klassen-zahl { font-size: 1.35rem; font-weight: 800; }
+.klassen-knopf { min-width: 0; }
+@media (max-width: 24rem) { .klassen-knopf { font-size: 0.74rem; padding-inline: 0; } }
+.bereich .einheit { padding: 0.65rem 0; border-bottom: 1px solid var(--farbe-rand); }
+.bereich .einheit:last-child { border-bottom: 0; }
+.klassen-knopf[aria-pressed="true"] { background: var(--farbe-primaer); color: #fff; }
+.klassen-knopf:hover { background: #eef5f1; }
+.klassen-knopf[aria-pressed="true"]:hover { background: var(--farbe-primaer-dunkel); }
+.klassen-knopf:focus-visible { outline: var(--fokus); outline-offset: 2px; }
+.klassen-info { margin: 0 0 0.3rem; font-size: 0.9rem; color: var(--farbe-gedaempft); }
+.klassen-leer { padding: 0.8rem; background: var(--farbe-akzent-hell); border-radius: 10px; }
+.bereich + .bereich { margin-top: 0.6rem; }
+.bereich-titel { font-size: 1.05rem; margin: 0.9rem 0 0.2rem; color: var(--farbe-primaer-dunkel); padding-bottom: 0.2rem; border-bottom: 2px solid var(--farbe-akzent-hell); }
 .einheit-klasse { font-size: 0.85rem; color: var(--farbe-gedaempft); }
 .einheit-titel { font-weight: 600; }
 

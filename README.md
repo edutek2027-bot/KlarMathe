@@ -581,7 +581,7 @@ dilediğiniz gibi değiştirebilirsiniz.
 
 ## 8. Öğrenci akışı ve değerlendirme
 
-Ana sayfada üniteye "Starten" ile girilir. Üstteki adım çubuğu (1–7) nerede olunduğunu gösterir;
+Ana sayfada önce **sınıf seçilir** (1.–4. Klasse düğmeleri; seçim cihazda hatırlanır). Sonra o sınıfın üniteleri, Lehrplan sırasıyla ve yetkinlik alanına göre gruplanmış olarak görünür (Zahlen und Maße, Variablen und Funktionen, Figuren und Körper, Daten und Zufall). Henüz ünitesi olmayan sınıflar için "in Arbeit" notu çıkar. Üniteye "Starten" ile girilir. Üstteki adım çubuğu (1–7) nerede olunduğunu gösterir;
 daha önce gelinen adımlara geri dönülebilir (örneğin Erklärung'a tekrar bakmak için).
 
 | Adım | Ne olur? |

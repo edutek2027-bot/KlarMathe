@@ -1,10 +1,10 @@
 import { useEffect, useState } from "react";
 import { Begruessung } from "./komponenten/Begruessung";
 import { ThemenAnimation } from "./komponenten/ThemenAnimation";
+import { KlassenWahl } from "./komponenten/KlassenWahl";
 import { Logo } from "./komponenten/Logo";
 import { inhalte } from "./inhalt/laden";
 import { ladeFortschritt } from "./lernen/fortschritt";
-import { LERNSTAND_NAMEN } from "./lernen/anzeige";
 import { alsDatum, faelligAm, istFaellig } from "./lernen/wiederholung";
 import { datumLang } from "./lernen/anzeige";
 import { Einheit } from "./seiten/Einheit";
@@ -77,42 +77,7 @@ function Startseite() {
 
       <HeuteWiederholen />
 
-      <section className="karte einblenden verzoegert-1" aria-labelledby="einheiten-titel">
-        <h2 id="einheiten-titel">Deine Lerneinheiten</h2>
-        {inhalte.lernpakete.length === 0 ? (
-          <div className="einheit">
-            <div>
-              <div className="einheit-klasse">1. Klasse · Zahlen und Maße</div>
-              <div className="einheit-titel">Bruchzahlen darstellen und vergleichen</div>
-            </div>
-            <button type="button" className="knopf" disabled>
-              Bald verfügbar
-            </button>
-          </div>
-        ) : (
-          inhalte.lernpakete.map((lp) => {
-            const f = ladeFortschritt(lp);
-            return (
-              <div className="einheit" key={lp.id}>
-                <div>
-                  <div className="einheit-klasse">
-                    {lp.lehrplanBezug.klasse}. Klasse · {lp.lehrplanBezug.kompetenzbereich}
-                  </div>
-                  <div className="einheit-titel">{lp.titel}</div>
-                  {f && (
-                    <div className="einheit-stand">
-                      Lernstand: <span className={`lernstand lernstand-${f.lernstand}`}>{LERNSTAND_NAMEN[f.lernstand]}</span>
-                    </div>
-                  )}
-                </div>
-                <a className="knopf" href={`#/einheit/${encodeURIComponent(lp.id)}`}>
-                  {f ? "Weitermachen" : "Starten"}
-                </a>
-              </div>
-            );
-          })
-        )}
-      </section>
+      <KlassenWahl />
 
       <p className="hinweis einblenden verzoegert-2">
         Beispiel für die österreichische Schreibweise: ein Halb ist{" "}
