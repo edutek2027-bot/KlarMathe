@@ -1,0 +1,1186 @@
+{
+  "$schema": "../../../schema/lernpaket.schema.json",
+  "status": "fertig",
+  "id": "variablen-als-platzhalter",
+  "titel": "Variablen als Platzhalter verwenden",
+  "version": 1,
+  "kurzbeschreibung": "Du lernst, was Platzhalter und Variablen sind, löst einfache Gleichungen mit der Umkehrrechnung, berechnest den Wert von Termen, setzt in Formeln ein und löst Zahlenrätsel.",
+  "lehrplanBezug": {
+    "klasse": 1,
+    "kompetenzbereich": "Variablen und Funktionen",
+    "kompetenzen": [
+      "MS1-VF-01"
+    ],
+    "handlungsbereiche": [
+      "Darstellen und Interpretieren",
+      "Operieren",
+      "Vermuten und Begründen",
+      "Modellieren und Problemlösen"
+    ]
+  },
+  "vorwissenCheck": {
+    "einleitung": "Bevor wir starten: Löse diese kurzen Aufgaben. So sehen wir, ob du alles mitbringst, was du für Variablen brauchst.",
+    "aufgaben": [
+      {
+        "id": "vw-minus",
+        "typ": "zahl",
+        "frage": "Rechne: **72 − 38**",
+        "antwort": "34",
+        "kompetenz": "MS1-ZM-02",
+        "hilfen": [
+          "Rechne zuerst 72 − 30, dann noch − 8.",
+          "72 − 30 = 42."
+        ],
+        "loesungsweg": "72 − 38 = 34. Probe: 34 + 38 = 72."
+      },
+      {
+        "id": "vw-durch",
+        "typ": "zahl",
+        "frage": "Rechne: **56 : 8**",
+        "antwort": "7",
+        "kompetenz": "MS1-ZM-02",
+        "hilfen": [
+          "Welche Zahl mal 8 ergibt 56?",
+          "Denk an die Achterreihe."
+        ],
+        "loesungsweg": "56 : 8 = 7, denn 7 · 8 = 56."
+      },
+      {
+        "id": "vw-punkt-strich",
+        "typ": "zahl",
+        "frage": "Rechne: **3 + 4 · 5**",
+        "antwort": "23",
+        "kompetenz": "MS1-ZM-02",
+        "hilfen": [
+          "Denk an die Regel Punkt vor Strich.",
+          "Rechne zuerst 4 · 5."
+        ],
+        "loesungsweg": "Punkt vor Strich: 4 · 5 = 20, dann 3 + 20 = 23."
+      },
+      {
+        "id": "vw-klammer",
+        "typ": "zahl",
+        "frage": "Rechne: **(6 + 2) · 3**",
+        "antwort": "24",
+        "kompetenz": "MS1-ZM-02",
+        "hilfen": [
+          "Was in der Klammer steht, rechnest du zuerst.",
+          "6 + 2 = 8."
+        ],
+        "loesungsweg": "(6 + 2) · 3 = 8 · 3 = 24."
+      },
+      {
+        "id": "vw-umkehr",
+        "typ": "auswahl",
+        "frage": "Mit welcher Rechnung kannst du **15 − 6 = 9** überprüfen?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "9 + 6 = 15"
+          },
+          {
+            "id": "b",
+            "text": "15 + 6 = 21"
+          },
+          {
+            "id": "c",
+            "text": "9 − 6 = 3"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS1-ZM-02",
+        "hilfen": [
+          "Die Umkehrrechnung von − ist +.",
+          "Zähle zum Ergebnis die abgezogene Zahl wieder dazu."
+        ],
+        "loesungsweg": "Probe mit der Umkehrrechnung: 9 + 6 = 15. Das stimmt."
+      }
+    ],
+    "bestehensgrenze": 0.6,
+    "beiNichtBestehen": {
+      "text": "Einige Grundlagen sitzen noch nicht ganz. Wiederhole zuerst **Mit natürlichen Zahlen rechnen**, besonders die Umkehrrechnung und die Regel Punkt vor Strich. Du kannst aber auch gleich weitermachen – nimm dir dann bei den Tipps ruhig mehr Zeit.",
+      "empfehlung": [
+        "MS1-ZM-02"
+      ]
+    }
+  },
+  "erklaerung": {
+    "einleitung": "In der Mathematik steht oft ein Kästchen oder ein Buchstabe für eine Zahl, die man noch nicht kennt. Damit kann man Rätsel lösen, Regeln kurz aufschreiben und Formeln verwenden.",
+    "abschnitte": [
+      {
+        "titel": "Platzhalter",
+        "text": "Ein **Platzhalter** steht für eine Zahl, die man sucht.\n5 + ☐ = 12\nWelche Zahl gehört in das Kästchen? 5 + **7** = 12, also ☐ = 7.",
+        "alltag": "Du hast 5 € und möchtest ein Spiel um 12 € kaufen. Wie viel fehlt dir noch? 5 + ☐ = 12."
+      },
+      {
+        "titel": "Variablen",
+        "text": "Statt eines Kästchens schreibt man oft einen **Buchstaben**, zum Beispiel x oder a. So ein Buchstabe heißt **Variable**.\nx + 5 = 12 bedeutet dasselbe wie ☐ + 5 = 12.\nEine Rechnung mit einem Gleichheitszeichen und einer Variablen heißt **Gleichung**.\n**Wichtig:** Kommt derselbe Buchstabe in einer Aufgabe mehrmals vor, steht er immer für **dieselbe Zahl**."
+      },
+      {
+        "titel": "Gleichungen lösen mit der Umkehrrechnung",
+        "text": "Mit der **Umkehrrechnung** machst du eine Rechnung rückgängig:\n+ und − sind Umkehrrechnungen.\n· und : sind Umkehrrechnungen.\nBeispiel: x + 7 = 15\nZu x wurde 7 dazugezählt. Rückgängig: 15 − 7 = 8. Also **x = 8**.\nBeispiel: x − 4 = 10\nVon x wurde 4 abgezogen. Rückgängig: 10 + 4 = 14. Also **x = 14**."
+      },
+      {
+        "titel": "Mal und durch",
+        "text": "Beispiel: 4 · x = 28\nx wurde mit 4 multipliziert. Rückgängig: 28 : 4 = 7. Also **x = 7**.\nBeispiel: x : 3 = 6\nx wurde durch 3 dividiert. Rückgängig: 6 · 3 = 18. Also **x = 18**."
+      },
+      {
+        "titel": "Die Probe",
+        "text": "Mit der **Probe** prüfst du, ob deine Lösung stimmt: Setze die Zahl für die Variable ein.\nx + 7 = 15 mit x = 8: 8 + 7 = 15 ✓\n4 · x = 28 mit x = 7: 4 · 7 = 28 ✓\nStimmt die Gleichung, ist deine Lösung richtig."
+      },
+      {
+        "titel": "Terme",
+        "text": "Ein **Term** ist ein Rechenausdruck, zum Beispiel 3 · a + 2. Für a kann man verschiedene Zahlen einsetzen:\nfür a = 5: 3 · 5 + 2 = 15 + 2 = 17\nfür a = 10: 3 · 10 + 2 = 30 + 2 = 32\nDenk an **Punkt vor Strich**: zuerst · und :, dann + und −.\nOft lässt man das Malzeichen weg: **3a** bedeutet 3 · a (nicht „dreißig und a“!)."
+      },
+      {
+        "titel": "Klammern",
+        "text": "Was in einer **Klammer** steht, rechnest du **zuerst**.\n(a + 4) · 3 für a = 5: (5 + 4) · 3 = 9 · 3 = 27\nOhne Klammer wäre es anders: 5 + 4 · 3 = 5 + 12 = 17."
+      },
+      {
+        "titel": "Formeln",
+        "text": "Eine **Formel** ist eine Rechenregel mit Variablen. Für den Umfang u eines Rechtecks mit den Seiten a und b gilt:\n**u = 2 · a + 2 · b**\nFür a = 5 cm und b = 3 cm: u = 2 · 5 + 2 · 3 = 10 + 6 = 16 cm.",
+        "alltag": "Ein Fahrradverleih verlangt 3 € Grundgebühr und 2 € pro Stunde. Formel: Preis = 3 + 2 · h. Für 4 Stunden: 3 + 2 · 4 = 11 €."
+      },
+      {
+        "titel": "Zahlenrätsel: rückwärts rechnen",
+        "text": "„Ich denke mir eine Zahl, multipliziere sie mit 3 und addiere 4. Ich erhalte 19.“\nAls Gleichung: 3 · x + 4 = 19\nRechne **rückwärts** und mach den letzten Schritt zuerst rückgängig:\n19 − 4 = 15, dann 15 : 3 = 5. Also **x = 5**.\nProbe: 3 · 5 + 4 = 19 ✓"
+      }
+    ]
+  },
+  "musterbeispiele": [
+    {
+      "titel": "Eine Gleichung lösen",
+      "aufgabe": "Löse die Gleichung x − 15 = 27.",
+      "schritte": [
+        {
+          "schritt": "Von x wird 15 abgezogen.",
+          "begruendung": "So liest man die Gleichung."
+        },
+        {
+          "schritt": "Umkehrrechnung: x = 27 + 15 = 42",
+          "begruendung": "Die Umkehrrechnung von − 15 ist + 15."
+        },
+        {
+          "schritt": "Probe: 42 − 15 = 27 ✓",
+          "begruendung": "Wir setzen die Lösung ein. Die Gleichung stimmt."
+        }
+      ],
+      "ergebnis": "x = 42"
+    },
+    {
+      "titel": "Den Wert eines Terms berechnen",
+      "aufgabe": "Berechne 4 · a + 5 für a = 6.",
+      "schritte": [
+        {
+          "schritt": "Einsetzen: 4 · 6 + 5",
+          "begruendung": "Für a schreiben wir die Zahl 6."
+        },
+        {
+          "schritt": "4 · 6 = 24",
+          "begruendung": "Punkt vor Strich: zuerst multiplizieren."
+        },
+        {
+          "schritt": "24 + 5 = 29",
+          "begruendung": "Dann addieren."
+        }
+      ],
+      "ergebnis": "Der Term hat für a = 6 den Wert 29."
+    },
+    {
+      "titel": "Ein Zahlenrätsel",
+      "aufgabe": "Ich denke mir eine Zahl. Ich multipliziere sie mit 6 und ziehe dann 8 ab. Ich erhalte 34. Welche Zahl ist es?",
+      "schritte": [
+        {
+          "schritt": "Gleichung: 6 · x − 8 = 34",
+          "begruendung": "Die gedachte Zahl nennen wir x."
+        },
+        {
+          "schritt": "Letzten Schritt rückgängig machen: 34 + 8 = 42",
+          "begruendung": "Zuletzt wurde 8 abgezogen, also zählen wir 8 dazu."
+        },
+        {
+          "schritt": "Dann: 42 : 6 = 7",
+          "begruendung": "Vorher wurde mit 6 multipliziert, also dividieren wir durch 6."
+        },
+        {
+          "schritt": "Probe: 6 · 7 − 8 = 42 − 8 = 34 ✓",
+          "begruendung": "Die Lösung passt."
+        }
+      ],
+      "ergebnis": "Die gedachte Zahl ist 7."
+    }
+  ],
+  "ueben": {
+    "grundlagen": [
+      {
+        "id": "g-bedeutung",
+        "typ": "auswahl",
+        "frage": "Was bedeutet das **x** in der Gleichung **x + 3 = 10**?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Eine Zahl, die wir noch nicht kennen und suchen"
+          },
+          {
+            "id": "b",
+            "text": "Ein Malzeichen"
+          },
+          {
+            "id": "c",
+            "text": "Immer die Zahl 10"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS1-VF-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Ein Buchstabe in einer Gleichung ist ein Platzhalter.",
+          "Wofür steht ein Kästchen ☐ in 5 + ☐ = 12?"
+        ],
+        "loesungsweg": "x ist eine Variable: ein Platzhalter für eine gesuchte Zahl. Hier ist x = 7."
+      },
+      {
+        "vorlage": "kaestchen-plus",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "kaestchen-mal",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "gleichung-plus",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "gleichung-minus",
+        "anzahl": 2
+      },
+      {
+        "id": "g-umkehr",
+        "typ": "auswahl",
+        "frage": "Wie berechnest du x bei **x + 9 = 20**?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "20 + 9"
+          },
+          {
+            "id": "b",
+            "text": "20 − 9"
+          },
+          {
+            "id": "c",
+            "text": "9 − 20"
+          },
+          {
+            "id": "d",
+            "text": "20 · 9"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS1-VF-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Zu x wird 9 dazugezählt.",
+          "Welche Rechnung macht + 9 rückgängig?"
+        ],
+        "loesungsweg": "Die Umkehrrechnung von + 9 ist − 9: x = 20 − 9 = 11."
+      }
+    ],
+    "standard": [
+      {
+        "vorlage": "gleichung-mal",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "gleichung-durch",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "term-einsetzen",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "term-klammer",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "formel-umfang",
+        "anzahl": 2
+      },
+      {
+        "id": "s-gleichung-text",
+        "typ": "auswahl",
+        "frage": "Lisa hat einige Sticker. Sie bekommt **8** dazu und hat jetzt **23**. Welche Gleichung passt, wenn x die Anzahl der Sticker am Anfang ist?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "x + 8 = 23"
+          },
+          {
+            "id": "b",
+            "text": "x − 8 = 23"
+          },
+          {
+            "id": "c",
+            "text": "8 · x = 23"
+          },
+          {
+            "id": "d",
+            "text": "x + 23 = 8"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "textaufgabe": true,
+        "kompetenz": "MS1-VF-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Am Anfang hat Lisa x Sticker.",
+          "„Bekommt dazu“ bedeutet: plus."
+        ],
+        "loesungsweg": "Am Anfang x Sticker, dazu 8, jetzt 23: x + 8 = 23. (Lösung: x = 15)"
+      },
+      {
+        "id": "s-taxi",
+        "typ": "zahl",
+        "frage": "Eine Taxifahrt kostet **4 €** Grundgebühr und **2 €** pro Kilometer. Formel: **P = 4 + 2 · k** (k = Anzahl der Kilometer). Wie viel kostet eine Fahrt über **7 km**?",
+        "antwort": "18",
+        "einheit": "€",
+        "textaufgabe": true,
+        "kompetenz": "MS1-VF-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Setze für k die Zahl 7 ein.",
+          "Punkt vor Strich: zuerst 2 · 7."
+        ],
+        "loesungsweg": "P = 4 + 2 · 7 = 4 + 14 = 18 €."
+      }
+    ],
+    "standardAHS": [
+      {
+        "vorlage": "gleichung-zwei",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "zahlenraetsel",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "term-ohne-punkt",
+        "anzahl": 1
+      },
+      {
+        "id": "a-aufstellen",
+        "typ": "auswahl",
+        "frage": "**3** gleich teure Hefte und ein Stift um **2 €** kosten zusammen **11 €**. Welche Gleichung passt für den Preis x eines Heftes?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "3 · x + 2 = 11"
+          },
+          {
+            "id": "b",
+            "text": "3 + x + 2 = 11"
+          },
+          {
+            "id": "c",
+            "text": "3 · (x + 2) = 11"
+          },
+          {
+            "id": "d",
+            "text": "x + 2 = 11 · 3"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "textaufgabe": true,
+        "kompetenz": "MS1-VF-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Drei Hefte kosten 3 · x.",
+          "Dazu kommt der Stift."
+        ],
+        "loesungsweg": "3 Hefte: 3 · x, dazu der Stift: + 2. Zusammen 11: 3 · x + 2 = 11."
+      },
+      {
+        "id": "a-heftpreis",
+        "typ": "zahl",
+        "frage": "Löse die Gleichung **3 · x + 2 = 11**. Wie viel kostet ein Heft?",
+        "antwort": "3",
+        "einheit": "€",
+        "textaufgabe": true,
+        "kompetenz": "MS1-VF-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Rechne rückwärts: zuerst − 2.",
+          "Dann durch 3."
+        ],
+        "loesungsweg": "11 − 2 = 9, 9 : 3 = 3. Ein Heft kostet 3 €. Probe: 3 · 3 + 2 = 11."
+      },
+      {
+        "id": "a-gleiche-variable",
+        "typ": "auswahl",
+        "frage": "In der Gleichung **a + a + a = 21** – was ist a?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "7"
+          },
+          {
+            "id": "b",
+            "text": "21"
+          },
+          {
+            "id": "c",
+            "text": "Jedes a kann eine andere Zahl sein."
+          },
+          {
+            "id": "d",
+            "text": "3"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS1-VF-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Derselbe Buchstabe steht immer für dieselbe Zahl.",
+          "a + a + a ist dasselbe wie 3 · a."
+        ],
+        "loesungsweg": "a + a + a = 3 · a = 21, also a = 21 : 3 = 7."
+      }
+    ]
+  },
+  "vorlagen": [
+    {
+      "id": "kaestchen-plus",
+      "beschreibung": "Platzhalter ☐ bei einer Addition finden.",
+      "parameter": {
+        "x": {
+          "art": "ganz",
+          "min": 2,
+          "max": 30
+        },
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 30
+        }
+      },
+      "aufgabe": {
+        "id": "kaestchen-plus-aufgabe",
+        "typ": "zahl",
+        "frage": "Welche Zahl gehört in das Kästchen? **{a} + ☐ = {x+a}**",
+        "antwort": "{x}",
+        "kompetenz": "MS1-VF-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "umkehr-plus-kaestchen"
+        ],
+        "hilfen": [
+          "Wie viel fehlt von {a} bis {x+a}?",
+          "Die Umkehrrechnung von + ist −. Rechne {x+a} − {a}.",
+          "Mach die Probe: Setze deine Zahl ein. Stimmt die Gleichung?"
+        ],
+        "loesungsweg": "☐ = {x+a} − {a} = {x}. Probe: {a} + {x} = {x+a}."
+      }
+    },
+    {
+      "id": "kaestchen-mal",
+      "beschreibung": "Platzhalter ☐ bei einer Multiplikation finden (Einmaleins).",
+      "parameter": {
+        "x": {
+          "art": "ganz",
+          "min": 2,
+          "max": 10
+        },
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 10
+        }
+      },
+      "aufgabe": {
+        "id": "kaestchen-mal-aufgabe",
+        "typ": "zahl",
+        "frage": "Welche Zahl gehört in das Kästchen? **{a} · ☐ = {x*a}**",
+        "antwort": "{x}",
+        "kompetenz": "MS1-VF-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "minus-statt-durch"
+        ],
+        "hilfen": [
+          "Welche Zahl mal {a} ergibt {x*a}? Denk an das Einmaleins.",
+          "Die Umkehrrechnung von · ist :. Rechne {x*a} : {a}.",
+          "Mach die Probe: Setze deine Zahl ein. Stimmt die Gleichung?"
+        ],
+        "loesungsweg": "☐ = {x*a} : {a} = {x}. Probe: {a} · {x} = {x*a}."
+      }
+    },
+    {
+      "id": "gleichung-plus",
+      "beschreibung": "Gleichung x + a = b durch Umkehrrechnung lösen.",
+      "parameter": {
+        "x": {
+          "art": "ganz",
+          "min": 5,
+          "max": 80
+        },
+        "a": {
+          "art": "ganz",
+          "min": 3,
+          "max": 50
+        }
+      },
+      "aufgabe": {
+        "id": "gleichung-plus-aufgabe",
+        "typ": "zahl",
+        "frage": "Löse die Gleichung: **x + {a} = {x+a}**\nx = ?",
+        "antwort": "{x}",
+        "kompetenz": "MS1-VF-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "umkehr-plus"
+        ],
+        "hilfen": [
+          "Zu x wird {a} dazugezählt. Was musst du tun, um wieder zu x zu kommen?",
+          "Die Umkehrrechnung von + {a} ist − {a}.",
+          "Mach die Probe: Setze deine Zahl ein. Stimmt die Gleichung?"
+        ],
+        "loesungsweg": "x = {x+a} − {a} = {x}. Probe: {x} + {a} = {x+a}."
+      }
+    },
+    {
+      "id": "gleichung-minus",
+      "beschreibung": "Gleichung x − a = b durch Umkehrrechnung lösen.",
+      "parameter": {
+        "x": {
+          "art": "ganz",
+          "min": 20,
+          "max": 90
+        },
+        "a": {
+          "art": "ganz",
+          "min": 3,
+          "max": 19
+        }
+      },
+      "aufgabe": {
+        "id": "gleichung-minus-aufgabe",
+        "typ": "zahl",
+        "frage": "Löse die Gleichung: **x − {a} = {x-a}**\nx = ?",
+        "antwort": "{x}",
+        "kompetenz": "MS1-VF-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "umkehr-minus"
+        ],
+        "hilfen": [
+          "Von x wird {a} abgezogen. Was musst du tun, um wieder zu x zu kommen?",
+          "Die Umkehrrechnung von − {a} ist + {a}.",
+          "Mach die Probe: Setze deine Zahl ein. Stimmt die Gleichung?"
+        ],
+        "loesungsweg": "x = {x-a} + {a} = {x}. Probe: {x} − {a} = {x-a}."
+      }
+    },
+    {
+      "id": "gleichung-mal",
+      "beschreibung": "Gleichung a · x = b durch Umkehrrechnung lösen.",
+      "parameter": {
+        "x": {
+          "art": "ganz",
+          "min": 2,
+          "max": 15
+        },
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 12
+        }
+      },
+      "aufgabe": {
+        "id": "gleichung-mal-aufgabe",
+        "typ": "zahl",
+        "frage": "Löse die Gleichung: **{a} · x = {x*a}**\nx = ?",
+        "antwort": "{x}",
+        "kompetenz": "MS1-VF-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "umkehr-mal",
+          "minus-statt-durch"
+        ],
+        "hilfen": [
+          "x wird mit {a} multipliziert. Was ist die Umkehrrechnung von · {a}?",
+          "Rechne {x*a} : {a}.",
+          "Mach die Probe: Setze deine Zahl ein. Stimmt die Gleichung?"
+        ],
+        "loesungsweg": "x = {x*a} : {a} = {x}. Probe: {a} · {x} = {x*a}."
+      }
+    },
+    {
+      "id": "gleichung-durch",
+      "beschreibung": "Gleichung x : a = q durch Umkehrrechnung lösen.",
+      "parameter": {
+        "q": {
+          "art": "ganz",
+          "min": 2,
+          "max": 12
+        },
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 10
+        }
+      },
+      "aufgabe": {
+        "id": "gleichung-durch-aufgabe",
+        "typ": "zahl",
+        "frage": "Löse die Gleichung: **x : {a} = {q}**\nx = ?",
+        "antwort": "{q*a}",
+        "kompetenz": "MS1-VF-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "umkehr-durch"
+        ],
+        "hilfen": [
+          "x wird durch {a} dividiert. Was ist die Umkehrrechnung von : {a}?",
+          "Rechne {q} · {a}.",
+          "Mach die Probe: Setze deine Zahl ein. Stimmt die Gleichung?"
+        ],
+        "loesungsweg": "x = {q} · {a} = {q*a}. Probe: {q*a} : {a} = {q}."
+      }
+    },
+    {
+      "id": "term-einsetzen",
+      "beschreibung": "Wert eines Terms m · a + c berechnen (Punkt vor Strich).",
+      "parameter": {
+        "m": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        },
+        "c": {
+          "art": "ganz",
+          "min": 1,
+          "max": 20
+        },
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 12
+        }
+      },
+      "aufgabe": {
+        "id": "term-einsetzen-aufgabe",
+        "typ": "zahl",
+        "frage": "Berechne den Wert des Terms **{m} · a + {c}** für **a = {a}**.",
+        "antwort": "{m*a+c}",
+        "kompetenz": "MS1-VF-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "punkt-vor-strich"
+        ],
+        "hilfen": [
+          "Setze {a} für a ein: {m} · {a} + {c}.",
+          "Denk an die Regel **Punkt vor Strich**: zuerst multiplizieren, dann addieren."
+        ],
+        "loesungsweg": "{m} · {a} + {c} = {m*a} + {c} = {m*a+c}."
+      }
+    },
+    {
+      "id": "term-klammer",
+      "beschreibung": "Wert eines Terms (a + c) · m berechnen (Klammer zuerst).",
+      "parameter": {
+        "m": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        },
+        "c": {
+          "art": "ganz",
+          "min": 1,
+          "max": 15
+        },
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 15
+        }
+      },
+      "aufgabe": {
+        "id": "term-klammer-aufgabe",
+        "typ": "zahl",
+        "frage": "Berechne den Wert des Terms **(a + {c}) · {m}** für **a = {a}**.",
+        "antwort": "{(a+c)*m}",
+        "kompetenz": "MS1-VF-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "klammer-ignoriert"
+        ],
+        "hilfen": [
+          "Setze {a} für a ein: ({a} + {c}) · {m}.",
+          "Was in der **Klammer** steht, rechnest du zuerst."
+        ],
+        "loesungsweg": "({a} + {c}) · {m} = {a+c} · {m} = {(a+c)*m}."
+      }
+    },
+    {
+      "id": "term-ohne-punkt",
+      "beschreibung": "Terme der Form 4a + 3: Das Malzeichen wird weggelassen (Standard AHS).",
+      "parameter": {
+        "m": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        },
+        "c": {
+          "art": "ganz",
+          "min": 1,
+          "max": 20
+        },
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        }
+      },
+      "aufgabe": {
+        "id": "term-ohne-punkt-aufgabe",
+        "typ": "zahl",
+        "frage": "Berechne **{m}a + {c}** für **a = {a}**.",
+        "antwort": "{m*a+c}",
+        "kompetenz": "MS1-VF-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "zusammengeschrieben",
+          "punkt-vor-strich"
+        ],
+        "hilfen": [
+          "{m}a bedeutet {m} · a. Zwischen Zahl und Buchstabe steht ein unsichtbares Malzeichen.",
+          "Setze ein und denk an Punkt vor Strich."
+        ],
+        "loesungsweg": "{m}a + {c} = {m} · {a} + {c} = {m*a} + {c} = {m*a+c}."
+      }
+    },
+    {
+      "id": "formel-umfang",
+      "beschreibung": "Formel u = 2 · a + 2 · b für den Umfang eines Rechtecks verwenden.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 3,
+          "max": 25
+        },
+        "b": {
+          "art": "ganz",
+          "min": 2,
+          "max": 15
+        }
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        }
+      ],
+      "aufgabe": {
+        "id": "formel-umfang-aufgabe",
+        "typ": "zahl",
+        "frage": "Den Umfang eines Rechtecks berechnet man mit der Formel **u = 2 · a + 2 · b**. Berechne u für **a = {a} cm** und **b = {b} cm**.",
+        "antwort": "{2*a+2*b}",
+        "einheit": "cm",
+        "kompetenz": "MS1-VF-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "umfang-halb",
+          "flaeche-statt-umfang"
+        ],
+        "hilfen": [
+          "Setze für a die Zahl {a} und für b die Zahl {b} ein.",
+          "Rechne zuerst 2 · {a} und 2 · {b}, dann addiere."
+        ],
+        "loesungsweg": "u = 2 · {a} + 2 · {b} = {2*a} + {2*b} = {2*a+2*b} cm."
+      }
+    },
+    {
+      "id": "gleichung-zwei",
+      "beschreibung": "Gleichung m · x + c = b in zwei Schritten lösen (Standard AHS).",
+      "parameter": {
+        "x": {
+          "art": "ganz",
+          "min": 2,
+          "max": 12
+        },
+        "m": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        },
+        "c": {
+          "art": "ganz",
+          "min": 1,
+          "max": 20
+        }
+      },
+      "aufgabe": {
+        "id": "gleichung-zwei-aufgabe",
+        "typ": "zahl",
+        "frage": "Löse die Gleichung: **{m} · x + {c} = {m*x+c}**\nx = ?",
+        "antwort": "{x}",
+        "kompetenz": "MS1-VF-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "reihenfolge-rueckwaerts"
+        ],
+        "hilfen": [
+          "Rechne **rückwärts**: Zuletzt wurde {c} dazugezählt. Mach das zuerst rückgängig.",
+          "{m*x+c} − {c} = {m*x}. Jetzt gilt {m} · x = {m*x}.",
+          "Mach die Probe: Setze deine Zahl ein. Stimmt die Gleichung?"
+        ],
+        "loesungsweg": "Zuerst − {c}: {m} · x = {m*x}. Dann : {m}: x = {x}. Probe: {m} · {x} + {c} = {m*x} + {c} = {m*x+c}."
+      }
+    },
+    {
+      "id": "zahlenraetsel",
+      "beschreibung": "Zahlenrätsel durch Rückwärtsrechnen lösen (Standard AHS).",
+      "parameter": {
+        "x": {
+          "art": "ganz",
+          "min": 2,
+          "max": 15
+        },
+        "m": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        },
+        "c": {
+          "art": "ganz",
+          "min": 1,
+          "max": 20
+        }
+      },
+      "aufgabe": {
+        "id": "zahlenraetsel-aufgabe",
+        "typ": "zahl",
+        "frage": "Ich denke mir eine Zahl. Ich multipliziere sie mit **{m}** und addiere dann **{c}**. Ich erhalte **{m*x+c}**. Welche Zahl habe ich mir gedacht?",
+        "antwort": "{x}",
+        "textaufgabe": true,
+        "kompetenz": "MS1-VF-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "reihenfolge-rueckwaerts"
+        ],
+        "hilfen": [
+          "Nenne die gesuchte Zahl x und schreib eine Gleichung: {m} · x + {c} = {m*x+c}.",
+          "Rechne rückwärts: Mach zuerst das Addieren rückgängig, dann das Multiplizieren.",
+          "Mach die Probe: Setze deine Zahl ein. Stimmt die Gleichung?"
+        ],
+        "loesungsweg": "{m} · x + {c} = {m*x+c}. Rückwärts: {m*x+c} − {c} = {m*x}, dann {m*x} : {m} = {x}. Probe: {m} · {x} + {c} = {m*x+c}."
+      }
+    }
+  ],
+  "fehlerkatalog": [
+    {
+      "id": "umkehr-plus",
+      "beschreibung": "Bei x + a = b addiert statt subtrahiert (b + a).",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{x+2*a}"
+      },
+      "rueckmeldung": "Du hast {a} dazugezählt. Aber bei x wurde {a} schon **dazugezählt** – um das rückgängig zu machen, musst du {a} **abziehen**. Mach die Probe!"
+    },
+    {
+      "id": "umkehr-plus-kaestchen",
+      "beschreibung": "Bei a + ☐ = b die beiden Zahlen addiert statt subtrahiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{x+2*a}"
+      },
+      "rueckmeldung": "Du hast die beiden Zahlen zusammengezählt. Gesucht ist aber, **wie viel fehlt**. Rechne mit der Umkehrrechnung: minus statt plus."
+    },
+    {
+      "id": "umkehr-minus",
+      "beschreibung": "Bei x − a = b subtrahiert statt addiert (b − a).",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{x-2*a}"
+      },
+      "rueckmeldung": "Du hast {a} abgezogen. Aber von x wurde {a} schon **abgezogen** – um das rückgängig zu machen, musst du {a} **dazuzählen**. Mach die Probe!"
+    },
+    {
+      "id": "umkehr-mal",
+      "beschreibung": "Bei a · x = b multipliziert statt dividiert (b · a).",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{x*a*a}"
+      },
+      "rueckmeldung": "Du hast multipliziert. Die Umkehrrechnung von **mal** ist **durch**. Mach die Probe: Setze deine Zahl ein."
+    },
+    {
+      "id": "minus-statt-durch",
+      "beschreibung": "Bei a · x = b subtrahiert statt dividiert (b − a).",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{x*a-a}"
+      },
+      "rueckmeldung": "Du hast {a} abgezogen. Aber x wird mit {a} **multipliziert**. Die Umkehrrechnung von **mal** ist **durch**."
+    },
+    {
+      "id": "umkehr-durch",
+      "beschreibung": "Bei x : a = q dividiert statt multipliziert (q : a).",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{q/a}"
+      },
+      "rueckmeldung": "Du hast dividiert. Die Umkehrrechnung von **durch** ist **mal**. Mach die Probe: Setze deine Zahl ein."
+    },
+    {
+      "id": "zusammengeschrieben",
+      "beschreibung": "4a für a = 6 als 46 gelesen statt als 4 · 6.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{m*10+a+c}"
+      },
+      "rueckmeldung": "{m}a bedeutet **{m} · a** – nicht, dass man die Ziffern nebeneinander schreibt. Setze ein und multipliziere."
+    },
+    {
+      "id": "punkt-vor-strich",
+      "beschreibung": "Punkt vor Strich nicht beachtet: zuerst addiert, dann multipliziert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{m*(a+c)}"
+      },
+      "rueckmeldung": "Achtung: **Punkt vor Strich**! Zuerst wird multipliziert, erst dann addiert."
+    },
+    {
+      "id": "klammer-ignoriert",
+      "beschreibung": "Die Klammer nicht beachtet (Punkt vor Strich statt Klammer zuerst).",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a+c*m}"
+      },
+      "rueckmeldung": "Die **Klammer** kommt zuerst! Rechne zuerst aus, was in der Klammer steht, und multipliziere dann."
+    },
+    {
+      "id": "umfang-halb",
+      "beschreibung": "Beim Umfang nur a + b gerechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a+b}"
+      },
+      "rueckmeldung": "Du hast jede Seite nur einmal gezählt. Ein Rechteck hat **zwei** Seiten mit Länge a und **zwei** mit Länge b. Schau dir die Formel noch einmal an."
+    },
+    {
+      "id": "flaeche-statt-umfang",
+      "beschreibung": "a · b gerechnet (Fläche statt Umfang).",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a*b}"
+      },
+      "rueckmeldung": "Du hast a · b gerechnet – das ist der Flächeninhalt. Für den Umfang setzt du in die Formel u = 2 · a + 2 · b ein."
+    },
+    {
+      "id": "reihenfolge-rueckwaerts",
+      "beschreibung": "Beim Rückwärtsrechnen die Reihenfolge vertauscht (zuerst dividiert, dann subtrahiert).",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{x+c/m-c}"
+      },
+      "rueckmeldung": "Beim Rückwärtsrechnen machst du den **letzten** Schritt zuerst rückgängig. Zuletzt wurde {c} addiert – zieh also zuerst {c} ab und dividiere erst dann."
+    }
+  ],
+  "hausuebung": {
+    "einleitung": "Deine Hausübung: Löse die Aufgaben in Ruhe und mach bei jeder Gleichung die Probe.",
+    "aufgaben": [
+      {
+        "vorlage": "gleichung-plus",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "gleichung-mal",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "gleichung-durch",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "term-einsetzen",
+        "anzahl": 1
+      },
+      {
+        "id": "h-sammelkarten",
+        "typ": "zahl",
+        "frage": "Tom hat **x** Sammelkarten. Er verschenkt **12** und hat dann noch **35**. Wie viele Karten hatte er am Anfang?",
+        "antwort": "47",
+        "textaufgabe": true,
+        "kompetenz": "MS1-VF-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Als Gleichung: x − 12 = 35.",
+          "Die Umkehrrechnung von − 12 ist + 12."
+        ],
+        "loesungsweg": "x − 12 = 35, also x = 35 + 12 = 47. Probe: 47 − 12 = 35."
+      },
+      {
+        "id": "h-kino",
+        "typ": "zahl",
+        "frage": "**4** Kinokarten kosten zusammen **36 €**. Eine Karte kostet **x** €. Es gilt: **4 · x = 36**. Wie viel kostet eine Karte?",
+        "antwort": "9",
+        "einheit": "€",
+        "textaufgabe": true,
+        "kompetenz": "MS1-VF-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Die Umkehrrechnung von · 4 ist : 4.",
+          "Rechne 36 : 4."
+        ],
+        "loesungsweg": "x = 36 : 4 = 9 €. Probe: 4 · 9 = 36."
+      },
+      {
+        "id": "h-fahrrad",
+        "typ": "zahl",
+        "frage": "Ein Fahrradverleih rechnet so: **Preis = 3 + 2 · h** (h = Anzahl der Stunden). Wie viel kostet es, ein Fahrrad **5 Stunden** auszuleihen?",
+        "antwort": "13",
+        "einheit": "€",
+        "textaufgabe": true,
+        "kompetenz": "MS1-VF-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Setze für h die Zahl 5 ein.",
+          "Punkt vor Strich: zuerst 2 · 5."
+        ],
+        "loesungsweg": "Preis = 3 + 2 · 5 = 3 + 10 = 13 €."
+      }
+    ]
+  },
+  "wiederholung": {
+    "abstaendeTage": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "aufgaben": [
+      {
+        "vorlage": "gleichung-plus",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "gleichung-mal",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "gleichung-durch",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "term-einsetzen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "formel-umfang",
+        "anzahl": 1
+      }
+    ]
+  },
+  "lernzielkontrolle": {
+    "einleitung": "Jetzt kannst du zeigen, was du gelernt hast – wie bei einer kleinen Schularbeit. Es gibt keine Tipps und du hast pro Aufgabe einen Versuch. Am Ende siehst du, was du schon sicher kannst und was du noch üben solltest.",
+    "aufgaben": [
+      {
+        "vorlage": "kaestchen-plus",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "kaestchen-mal",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "gleichung-plus",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "gleichung-minus",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "gleichung-mal",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "gleichung-durch",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "term-einsetzen",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "term-klammer",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "formel-umfang",
+        "niveau": "standard"
+      },
+      {
+        "id": "t-gleichung-text",
+        "typ": "auswahl",
+        "frage": "Max hat einige Euro gespart. Er gibt **15 €** aus und hat dann noch **28 €**. Welche Gleichung passt, wenn x sein Erspartes ist?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "x + 15 = 28"
+          },
+          {
+            "id": "b",
+            "text": "x − 15 = 28"
+          },
+          {
+            "id": "c",
+            "text": "15 − x = 28"
+          },
+          {
+            "id": "d",
+            "text": "x · 15 = 28"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "textaufgabe": true,
+        "niveau": "standard",
+        "kompetenz": "MS1-VF-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Am Anfang hat Max x Euro.",
+          "„Gibt aus“ bedeutet: minus."
+        ],
+        "loesungsweg": "Am Anfang x Euro, 15 € ausgegeben, noch 28 €: x − 15 = 28. (Lösung: x = 43)"
+      },
+      {
+        "vorlage": "gleichung-zwei",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "zahlenraetsel",
+        "niveau": "standardAHS"
+      }
+    ]
+  }
+}

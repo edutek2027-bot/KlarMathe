@@ -9,19 +9,22 @@ type Modus = "bruch" | "gemischt" | "zahl";
 interface Props {
   format: "beliebig" | "bruch" | "gekuerzt" | "dezimal" | "gemischt";
   einheit?: string;
+  /** the answer is a whole number: start with the single field, not with the fraction boxes */
+  ganzzahlig?: boolean;
   gesperrt: boolean;
   onAenderung: (text: string) => void;
   onAbschicken: () => void;
 }
 
-function startModus(format: Props["format"]): Modus {
+function startModus(format: Props["format"], ganzzahlig: boolean): Modus {
   if (format === "dezimal") return "zahl";
+  if (format === "beliebig" && ganzzahlig) return "zahl";
   if (format === "gemischt") return "gemischt";
   return "bruch";
 }
 
-export function ZahlEingabe({ format, einheit, gesperrt, onAenderung, onAbschicken }: Props) {
-  const [modus, setModus] = useState<Modus>(startModus(format));
+export function ZahlEingabe({ format, einheit, ganzzahlig = false, gesperrt, onAenderung, onAbschicken }: Props) {
+  const [modus, setModus] = useState<Modus>(startModus(format, ganzzahlig));
   const [ganze, setGanze] = useState("");
   const [zaehler, setZaehler] = useState("");
   const [nenner, setNenner] = useState("");
@@ -66,10 +69,10 @@ export function ZahlEingabe({ format, einheit, gesperrt, onAenderung, onAbschick
           <input
             className="eingabe-feld eingabe-breit"
             value={zahl}
-            inputMode="decimal"
+            inputMode={ganzzahlig ? "numeric" : "decimal"}
             autoComplete="off"
             aria-label="Deine Antwort"
-            placeholder="z. B. 0,75"
+            placeholder={ganzzahlig ? "z. B. 12" : "z. B. 0,75"}
             disabled={gesperrt}
             onChange={(e) => setZahl(e.target.value.replace(/[^\d,.\-\s/]/g, "").slice(0, 12))}
             onKeyDown={enter}
@@ -86,7 +89,7 @@ export function ZahlEingabe({ format, einheit, gesperrt, onAenderung, onAbschick
         )}
         {einheit && <span className="eingabe-einheit">{einheit}</span>}
       </div>
-      {format === "beliebig" && !gesperrt && (
+      {format === "beliebig" && !ganzzahlig && !gesperrt && (
         <button type="button" className="link-knopf" onClick={() => setModus(modus === "zahl" ? "bruch" : "zahl")}>
           {modus === "zahl" ? "Lieber als Bruch eingeben" : "Lieber als Dezimalzahl oder ganze Zahl eingeben"}
         </button>

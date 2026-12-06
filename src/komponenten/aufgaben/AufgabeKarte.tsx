@@ -16,6 +16,12 @@ import { VergleichWahl } from "./VergleichWahl";
 import { ZahlEingabe } from "./ZahlEingabe";
 import { ZahlenstrahlEingabe } from "./ZahlenstrahlEingabe";
 
+/** whole-number answers (e.g. "x = 47", "300 cm") get a single input field */
+function istGanzzahlig(antwort: string): boolean {
+  const e = leseEingabe(antwort);
+  return e.ok && e.form === "ganz";
+}
+
 // One task on screen: question, pictures, answer input, "Prüfen",
 // feedback (with Fehlerkatalog), graded hints ("Tipp") and – only at the end –
 // the worked solution. The answer itself is never shown directly.
@@ -161,7 +167,7 @@ export function AufgabeKarte({ aufgabe, fehlerkatalog = [], onErgebnis, onWeiter
 
       <div className="aufgabe-eingabe">
         {aufgabe.typ === "zahl" && (
-          <ZahlEingabe format={aufgabe.format} einheit={aufgabe.einheit} gesperrt={gesperrt}
+          <ZahlEingabe format={aufgabe.format} einheit={aufgabe.einheit} ganzzahlig={istGanzzahlig(aufgabe.antwort)} gesperrt={gesperrt}
             onAenderung={zahlGeaendert} onAbschicken={pruefen} />
         )}
         {aufgabe.typ === "vergleich" && antwort.typ === "vergleich" && (

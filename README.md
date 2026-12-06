@@ -4,9 +4,9 @@ Avusturya'daki Mittelschule öğrencileri için, özel ders (Nachhilfe) alıyorm
 başına matematik çalışılabilecek bir web uygulaması. Uygulamanın tamamı Almanca
 (Avusturya Almancası) hazırlanır.
 
-> **Durum:** Pilot tamam (9 adım). Dört ünite baştan sona çalışılabiliyor (1. Klasse):
+> **Durum:** Pilot tamam (9 adım). Beş ünite baştan sona çalışılabiliyor (1. Klasse):
 > "Bruchzahlen darstellen und vergleichen", "Dezimalzahlen darstellen und vergleichen",
-> "Mit Dezimalzahlen rechnen" ve "Größen und Maßeinheiten" . Her ünitede açıklama, alıştırma, Hausübung, test,
+> "Mit Dezimalzahlen rechnen", "Größen und Maßeinheiten" ve "Variablen als Platzhalter verwenden". Her ünitede açıklama, alıştırma, Hausübung, test,
 > sonuç, aralıklı tekrar ve öğrenci/veli ilerleme sayfası var. Uygulama, öğrencinin kendi başına
 > (gerekirse Claude gibi bir yapay zekâ yardımıyla) çalışması için tasarlandı.
 >
@@ -225,6 +225,24 @@ Dosya: `inhalte/lernpakete/1-klasse/groessen-und-masseinheiten.json` (yetkinlik 
 - **Hausübung:** 3 Textaufgabe (okul çantası, tren yolculuğu, hediye kurdelesi)
 - **Wiederholung:** 5 soru; **Lernzielkontrolle:** 12 soru, üç seviyeden
 
+
+### 7.0e Beşinci ünite: Variablen als Platzhalter verwenden
+Dosya: `inhalte/lernpakete/1-klasse/variablen-als-platzhalter.json` (yetkinlik `MS1-VF-01`)
+
+İçindekiler:
+- **Vorwissen-Check:** 5 soru (çıkarma, bölme, işlem önceliği, parantez, ters işlemle sağlama).
+  Başarısızlıkta `MS1-ZM-02` önerilir.
+- **Erklärung:** 9 bölüm: kutucuk (☐) yer tutucu, değişken (x, a), ters işlemle denklem çözme
+  (+/−, ·/:), sağlama (Probe), terimler ve "3a = 3 · a", parantez, formüller
+  (dikdörtgenin çevresi, bisiklet kiralama), sayı bilmeceleri (geriye doğru hesap)
+- **Musterbeispiele:** 3 (x − 15 = 27, 4 · a + 5 için a = 6, sayı bilmecesi)
+- **Üben:** 3 seviye, 12 şablon. İki adımlı denklemler, sayı bilmeceleri ve "4a" yazımı
+  sadece Standard AHS'de.
+- **Fehlerkatalog:** 12 tipik hata, ör. ters işlemi karıştırmak (x + 38 = 102 için 140),
+  işlem önceliğini unutmak, parantezi görmezden gelmek, "4a"yı 46 diye okumak,
+  çevre yerine a + b ya da a · b hesaplamak, geriye hesapta sırayı karıştırmak
+- **Hausübung:** 3 Textaufgabe (koleksiyon kartları, sinema biletleri, bisiklet kiralama)
+- **Wiederholung:** 5 soru; **Lernzielkontrolle:** 12 soru, üç seviyeden
 
 ### 7.1 Lehrplan metinlerini doldurmak
 `inhalte/lehrplan/mittelschule.json` dosyasında 1. Klasse için 14 yetkinlik var. Örneğin
