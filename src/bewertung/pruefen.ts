@@ -6,7 +6,7 @@ import { leseEingabe } from "../mathe/eingabe";
 import type { Bewertung } from "./typen";
 
 export const MELDUNGEN = {
-  richtig: "Richtig! Gut gemacht.",
+  richtig: "Gut gemacht.",
   falsch: "Das stimmt leider noch nicht. Schau dir die Aufgabe noch einmal genau an.",
   nichtGekuerzt: "Richtig gerechnet! Kürze den Bruch aber noch so weit wie möglich.",
   alsBruch: "Der Wert stimmt! Gib das Ergebnis aber als Bruch an, z. B. 3/4.",

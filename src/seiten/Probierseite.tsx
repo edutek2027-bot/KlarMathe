@@ -43,6 +43,10 @@ export function Probierseite() {
         Diese Seite ist nur zum Testen und wird später entfernt.
       </p>
 
+      <p>
+        <a href="#/aufgabentypen">→ Bilder und alle Aufgabentypen ausprobieren</a>
+      </p>
+
       <GeneratorDemo />
 
       <h2>Antwortprüfung</h2>

@@ -4,7 +4,7 @@ Avusturya'daki Mittelschule öğrencileri için, özel ders (Nachhilfe) alıyorm
 başına matematik çalışılabilecek bir web uygulaması. Uygulamanın tamamı Almanca
 (Avusturya Almancası) hazırlanır.
 
-> **Durum:** Pilot, 4. adım tamam (soru üretici ve Fehlerkatalog). İlk ünite olan
+> **Durum:** Pilot, 5. adım tamam (görseller ve bütün soru tiplerinin ekranları). İlk ünite olan
 > "Bruchzahlen darstellen und vergleichen" (1. Klasse) henüz yapım aşamasında.
 >
 > **Canlı sürüm:** https://edutek2027-bot.github.io/KlarMathe/
@@ -89,7 +89,9 @@ Sonuçta `Tests ... passed` yazmalı. Kırmızı `failed` yazısı bir sorun old
 
 **Tarayıcıda denemek:** Sayfanın en altındaki "Testseite" bağlantısına tıklayın (veya
 adresin sonuna `#/probieren` ekleyin). Orada (1) her seferinde yeni sayılarla soru üreten
-**Aufgaben-Generator** ve (2) **Antwortprüfung** var. Bu sayfa geçicidir.
+**Aufgaben-Generator** ve (2) **Antwortprüfung** var. Aynı sayfadaki
+"Bilder und alle Aufgabentypen" bağlantısı (`#/aufgabentypen`) bütün görselleri ve 6 soru
+tipini gösterir. Bu sayfalar geçicidir.
 
 ### Cevap kontrolü neyi kabul ediyor?
 
@@ -134,6 +136,8 @@ npm run preview
 | `src/mathe/` | Kesin kesir hesabı, öğrenci girdisini okuma, Avusturya yazımı (0,5) |
 | `src/bewertung/` | Cevap kontrolü (bütün soru tipleri) ve Fehlerkatalog |
 | `src/aufgaben/` | Şablonlardan soru üretimi, yer tutucular, tekrarlanabilir rastgele sayılar |
+| `src/komponenten/` | Görseller (kesir, daire/şerit/dikdörtgen modeli, sayı doğrusu) ve metin gösterimi |
+| `src/komponenten/aufgaben/` | Soru tiplerinin ekranları ve soru kartı (ipuçları, geri bildirim) |
 | `src/seiten/` | Sayfalar |
 | `public/` | Simge gibi sabit dosyalar |
 
@@ -190,7 +194,7 @@ Her soruda **2–3 `hilfen`** (ipucu) ve bir **`loesungsweg`** (çözüm yolu) z
 | `vergleich` | <, > veya = seçmek | `links`, `rechts` |
 | `auswahl` | Çoktan seçmeli | `optionen` (`id` + `text` veya `bild`), `richtig`, `mehrfach` |
 | `ordnen` | Sürükle-bırak ile sıralama | `zahlen`, `richtung`: `aufsteigend`/`absteigend` |
-| `zahlenstrahl` | Sayı doğrusunda yer gösterme | `ziel`, `von`, `bis`, `einteilung` |
+| `zahlenstrahl` | Sayı doğrusunda yer gösterme (nokta en yakın çizgiye oturur) | `ziel`, `von`, `bis`, `einteilung`; hedef bir çizginin üzerinde olmalı |
 | `markieren` | Kesir modelinde boyama ("Markiere 3/4") | `ziel`, `modell`: `kreis`/`streifen`/`rechteck`, `teile` |
 
 Görseller (`bilder`): `{"art": "kreis", "teile": 4, "gefaerbt": 3}` veya

@@ -131,3 +131,134 @@ a { color: var(--farbe-primaer); font-weight: 600; }
 .zeichen-knoepfe .knopf { font-size: 1.6rem; min-width: 64px; }
 .knopf-zweit { background: #fff; color: var(--farbe-primaer); border: 2px solid var(--farbe-primaer); }
 .knopf-zweit:hover:not(:disabled) { background: #eef5f1; }
+
+/* ---------- Brüche im Text ---------- */
+.bruch-gruppe { display: inline-flex; align-items: center; gap: 0.15em; vertical-align: middle; margin: 0 0.1em; }
+.bruch {
+  display: inline-flex; flex-direction: column; align-items: center;
+  font-size: 0.85em; line-height: 1.05; vertical-align: middle; font-variant-numeric: tabular-nums;
+}
+.bruch-z { padding: 0 0.15em; border-bottom: 2px solid currentColor; }
+.bruch-n { padding: 0 0.15em; }
+.bruch-gross { font-size: 1.9rem; font-weight: 700; color: var(--farbe-primaer); }
+.bruch-gross .bruch-z { border-bottom-width: 3px; }
+.zahl-gross { font-size: 1.9rem; font-weight: 700; color: var(--farbe-primaer); }
+
+/* ---------- Bruchmodelle ---------- */
+.bilder { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; justify-content: center; margin: 0.8rem 0; }
+.modell { margin: 0; text-align: center; }
+.modell svg { display: block; margin: 0 auto; overflow: visible; }
+.modell-kreis svg { width: 9rem; }
+.modell-streifen svg { width: min(18rem, 80vw); }
+.modell-rechteck svg { width: 11rem; }
+.modell-klein.modell-kreis svg { width: 5rem; }
+.modell-klein.modell-streifen svg { width: 9rem; }
+.modell-klein.modell-rechteck svg { width: 6rem; }
+.modell figcaption { font-size: 0.85rem; color: var(--farbe-gedaempft); margin-top: 0.3rem; }
+.modell-teil { fill: #fff; stroke: var(--farbe-primaer); stroke-width: 2; vector-effect: non-scaling-stroke; transition: fill 0.2s ease; }
+.modell-teil-voll { fill: var(--farbe-akzent); }
+.modell-teil-aktiv { cursor: pointer; }
+.modell-teil-aktiv:hover:not(.modell-teil-voll) { fill: var(--farbe-akzent-hell); }
+.modell-teil-aktiv:focus-visible { outline: none; stroke: #b45309; stroke-width: 5; }
+.modell-gross-ziel svg { width: 13rem; }
+.markieren .modell-kreis svg { width: 13rem; }
+.markieren .modell-rechteck svg { width: 15rem; }
+.markieren .modell-streifen svg { width: min(26rem, 85vw); }
+.markieren-zaehler { text-align: center; font-weight: 600; color: var(--farbe-gedaempft); }
+
+/* ---------- Zahlenstrahl ---------- */
+.zahlenstrahl { position: relative; width: 100%; max-width: 36rem; margin: 1rem auto 2.4rem; touch-action: none; }
+.zahlenstrahl-mit-punkten { margin-top: 4.2rem; }
+.zahlenstrahl svg { display: block; width: 100%; height: auto; }
+.zahlenstrahl-aktiv { cursor: pointer; border-radius: 10px; }
+.zahlenstrahl-aktiv:focus-visible { outline: var(--fokus); outline-offset: 6px; }
+.zs-linie { stroke: var(--farbe-text); stroke-width: 3; }
+.zs-pfeil { fill: var(--farbe-text); }
+.zs-strich { stroke: var(--farbe-text); stroke-width: 2.5; }
+.zs-auswahl { fill: var(--farbe-akzent); stroke: #fff; stroke-width: 3; }
+.zs-beschriftung, .zs-punkte { position: absolute; left: 0; right: 0; height: 0; }
+.zs-beschriftung { top: 100%; }
+.zs-beschriftung > span { position: absolute; transform: translateX(-50%); top: 0.1rem; font-weight: 600; }
+.zs-punkte { top: 0; }
+.zs-punkt { position: absolute; transform: translate(-50%, -100%); display: flex; flex-direction: column; align-items: center; color: var(--farbe-akzent); font-weight: 700; }
+.zs-punkt-marke { width: 3px; height: 0.9rem; background: var(--farbe-akzent); margin-top: 0.1rem; }
+
+/* ---------- Aufgaben ---------- */
+.aufgabe { display: flex; flex-direction: column; gap: 0.9rem; }
+.aufgabe-frage p { margin: 0; font-size: 1.1rem; font-weight: 600; }
+.aufgabe-knoepfe { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.aufgabe-knoepfe .knopf { flex: 1 1 auto; }
+.link-knopf {
+  background: none; border: none; padding: 0.4rem 0; font: inherit; font-size: 0.9rem;
+  color: var(--farbe-primaer); text-decoration: underline; cursor: pointer; min-height: 44px;
+}
+.meldung-hinweis { margin-top: 0.4rem; font-size: 0.95rem; }
+
+/* number input: numerator over denominator */
+.zahl-eingabe { display: flex; flex-direction: column; align-items: center; gap: 0.3rem; }
+.zahl-eingabe-zeile { display: flex; align-items: center; gap: 0.6rem; }
+.eingabe-feld {
+  width: 4.2rem; min-height: 52px; font: inherit; font-size: 1.5rem; font-weight: 700; text-align: center;
+  border: 2px solid var(--farbe-rand); border-radius: 10px; background: #fff; color: var(--farbe-text);
+}
+.eingabe-feld:focus { border-color: var(--farbe-primaer); outline: none; box-shadow: 0 0 0 3px var(--farbe-akzent-hell); }
+.eingabe-feld:disabled { background: #f3f1ec; }
+.eingabe-breit { width: 10rem; }
+.eingabe-ganze { width: 3.6rem; }
+.eingabe-bruch { display: inline-flex; flex-direction: column; align-items: center; gap: 0.3rem; }
+.eingabe-bruchstrich { width: 4.8rem; height: 4px; border-radius: 2px; background: var(--farbe-text); }
+.eingabe-einheit { font-size: 1.2rem; font-weight: 600; }
+
+/* comparison */
+.vergleich { display: flex; flex-direction: column; align-items: center; gap: 1rem; }
+.vergleich-zeile { display: flex; align-items: center; gap: 1.2rem; }
+.vergleich-feld {
+  display: inline-grid; place-items: center; width: 3.2rem; height: 3.2rem; border: 3px dashed var(--farbe-rand);
+  border-radius: 10px; font-size: 1.8rem; font-weight: 700; color: var(--farbe-primaer);
+}
+.vergleich-feld-voll { border-style: solid; border-color: var(--farbe-primaer); }
+.knopf-wahl { background: #fff; color: var(--farbe-primaer); border: 2px solid var(--farbe-primaer); }
+.knopf-wahl:hover:not(:disabled) { background: #eef5f1; }
+.knopf-gewaehlt, .knopf-gewaehlt:hover:not(:disabled) { background: var(--farbe-primaer); color: #fff; }
+
+/* multiple choice */
+.auswahl { display: grid; gap: 0.6rem; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); }
+.auswahl > .hinweis { grid-column: 1 / -1; margin: 0; }
+.auswahl-option {
+  display: flex; align-items: center; gap: 0.7rem; min-height: 56px; padding: 0.6rem 0.8rem;
+  border: 2px solid var(--farbe-rand); border-radius: 12px; background: #fff; font: inherit; color: inherit;
+  cursor: pointer; text-align: left;
+}
+.auswahl-option:hover:not(:disabled) { border-color: var(--farbe-primaer); }
+.auswahl-gewaehlt { border-color: var(--farbe-primaer); background: #eef5f1; }
+.auswahl-option:disabled { cursor: default; }
+.auswahl-marke {
+  flex: none; display: inline-grid; place-items: center; width: 1.6rem; height: 1.6rem;
+  border: 2px solid var(--farbe-primaer); border-radius: 50%; color: #fff; font-weight: 700; font-size: 0.9rem;
+}
+.auswahl-marke-eckig { border-radius: 6px; }
+.auswahl-gewaehlt .auswahl-marke { background: var(--farbe-primaer); }
+.auswahl-inhalt { display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; }
+
+/* ordering */
+.ordnen-hilfe { margin-top: 0; }
+.ordnen-richtung { display: flex; justify-content: space-between; font-size: 0.85rem; color: var(--farbe-gedaempft); }
+.ordnen-richtung span::before { content: "↑ "; }
+.ordnen-liste { list-style: none; display: flex; gap: 0.5rem; padding: 0; margin: 0.3rem 0 0; }
+.ordnen-karte {
+  flex: 1 1 0; max-width: 6rem; display: grid; place-items: center; min-height: 5.4rem; padding: 0.4rem 0.2rem;
+  background: #fff; border: 2px solid var(--farbe-primaer); border-radius: 12px; cursor: grab;
+  touch-action: none; user-select: none; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+.ordnen-karte .bruch-gross, .ordnen-karte .zahl-gross { font-size: 1.6rem; }
+.ordnen-liste { justify-content: center; }
+.ordnen-karte:focus-visible { outline: var(--fokus); outline-offset: 3px; }
+.ordnen-karte-zieht { cursor: grabbing; box-shadow: 0 8px 18px rgba(0, 0, 0, 0.18); z-index: 2; background: var(--farbe-akzent-hell); }
+
+/* hints and solution */
+.hilfen { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.5rem; }
+.hilfe { background: #f4f1fa; border-left: 6px solid #7a5fb0; border-radius: 10px; padding: 0.7rem 0.9rem; }
+.hilfe-titel { font-weight: 700; color: #5a428c; }
+.loesungsweg { background: #eef5f1; border-radius: 10px; padding: 0.7rem 0.9rem; }
+.loesungsweg h3 { margin: 0 0 0.3rem; font-size: 1rem; }
+.loesungsweg p { margin: 0; }

@@ -397,6 +397,13 @@ export function pruefeLernpaket(daten: unknown, lehrplan?: Lehrplan): Pruefergeb
         else if (ziel && von && bis && (ziel.vergleiche(von) < 0 || ziel.vergleiche(bis) > 0)) {
           fehler(`${ort}.ziel`, `${a.ziel} liegt nicht zwischen ${a.von} und ${a.bis}.`);
         }
+        else if (ziel && von && bis && typeof a.einteilung === "number") {
+          // the point snaps to scale marks, so the target must be on one of them
+          const schritte = ziel.minus(von).mal(Bruch.ganz(a.einteilung)).durch(bis.minus(von));
+          if (!schritte.istGanz()) {
+            fehler(`${ort}.einteilung`, `${a.ziel} liegt auf keinem Teilstrich (Einteilung ${a.einteilung}). Wähle z. B. eine Einteilung, die ein Vielfaches des Nenners ist.`);
+          }
+        }
         break;
       }
       case "zahl": {

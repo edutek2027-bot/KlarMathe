@@ -120,6 +120,9 @@ describe("inhaltliche Prüfungen", () => {
   it("Zahlenstrahl: Ziel außerhalb", () => {
     expect(texte(mitAenderung((lp) => (lp.ueben.standardAHS[2].ziel = "3/2")))).toMatch(/liegt nicht zwischen 0 und 1/);
   });
+  it("Zahlenstrahl: Ziel liegt auf keinem Teilstrich", () => {
+    expect(texte(mitAenderung((lp) => (lp.ueben.standardAHS[2].ziel = "1/3")))).toMatch(/1\/3 liegt auf keinem Teilstrich/);
+  });
   it("Bild: mehr gefärbt als Teile", () => {
     expect(texte(mitAenderung((lp) => (lp.ueben.grundlagen[0].bilder = [{ art: "streifen", teile: 4, gefaerbt: 5 }])))).toMatch(/nicht 5 von 4 Teilen/);
   });

@@ -3,6 +3,7 @@ import { BruchAnimation } from "./komponenten/BruchAnimation";
 import { Logo } from "./komponenten/Logo";
 import { inhalte } from "./inhalt/laden";
 import { formatiereDezimal } from "./mathe/format";
+import { Aufgabentypen } from "./seiten/Aufgabentypen";
 import { Probierseite } from "./seiten/Probierseite";
 
 function useHash(): string {
@@ -17,6 +18,8 @@ function useHash(): string {
 
 export function App() {
   const hash = useHash();
+  // scroll to top when the page changes
+  useEffect(() => window.scrollTo(0, 0), [hash]);
   return (
     <div className="seite">
       <header className="kopf">
@@ -24,7 +27,7 @@ export function App() {
         <span className="name">KlarMathe</span>
       </header>
 
-      {hash === "#/probieren" ? <Probierseite /> : <Startseite />}
+      {hash === "#/probieren" ? <Probierseite /> : hash === "#/aufgabentypen" ? <Aufgabentypen /> : <Startseite />}
 
       <footer className="fuss">
         Deine Daten bleiben auf diesem Gerät. Es wird nichts ins Internet geschickt.
