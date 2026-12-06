@@ -1,0 +1,40 @@
+import { describe, expect, it } from "vitest";
+import { ersetzePlatzhalter, PlatzhalterFehler, type Kontext } from "./platzhalter";
+
+const k: Kontext = {
+  a: { art: "bruch", z: 6, n: 8 },
+  b: { art: "bruch", z: 1, n: 3 },
+  k: { art: "ganz", wert: 3 },
+};
+
+describe("Platzhalter", () => {
+  it.each([
+    ["{a}", "6/8"],
+    ["{a.z}", "6"],
+    ["{a.n}", "8"],
+    ["{a.gekuerzt}", "3/4"],
+    ["{a.dezimal}", "0,75"],
+    ["{k}", "3"],
+    ["{a.n*k}", "24"],
+    ["{a.z*k}/{a.n*k}", "18/24"],
+    ["{a+b}", "13/12"],
+    ["{a*2}", "3/2"],
+    ["{(a.z+2)*2}", "16"],
+    ["{1-a}", "1/4"],
+    ["Vergleiche {a} und {b}.", "Vergleiche 6/8 und 1/3."],
+  ])("%s → %s", (text, erwartet) => {
+    expect(ersetzePlatzhalter(text, k)).toBe(erwartet);
+  });
+
+  it("gemischte Zahl", () => {
+    expect(ersetzePlatzhalter("{a.gemischt}", { a: { art: "bruch", z: 7, n: 4 } })).toBe("1 3/4");
+  });
+
+  it("meldet unbekannte Parameter und Fehler verständlich", () => {
+    expect(() => ersetzePlatzhalter("{c}", k)).toThrow(/Parameter „c“ ist nicht definiert/);
+    expect(() => ersetzePlatzhalter("{k.n}", k)).toThrow(/ganze Zahl/);
+    expect(() => ersetzePlatzhalter("{b.dezimal}", k)).toThrow(/keine endliche Dezimaldarstellung/);
+    expect(() => ersetzePlatzhalter("{a +}", k)).toThrow(PlatzhalterFehler);
+    expect(() => ersetzePlatzhalter("{a ? b}", k)).toThrow(PlatzhalterFehler);
+  });
+});

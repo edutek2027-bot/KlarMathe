@@ -126,3 +126,8 @@ a { color: var(--farbe-primaer); font-weight: 600; }
 .meldung-fast { background: #fff4e0; border-color: #e09a1f; }
 .meldung-falsch { background: #fdeaea; border-color: #c0392b; }
 .meldung-ungueltig { background: #eef1f4; border-color: #6b7a88; }
+.demo-frage { font-size: 2rem; font-weight: 700; text-align: center; margin: 0.4rem 0; color: var(--farbe-primaer); }
+.zeichen-knoepfe { display: flex; justify-content: center; gap: 0.8rem; }
+.zeichen-knoepfe .knopf { font-size: 1.6rem; min-width: 64px; }
+.knopf-zweit { background: #fff; color: var(--farbe-primaer); border: 2px solid var(--farbe-primaer); }
+.knopf-zweit:hover:not(:disabled) { background: #eef5f1; }

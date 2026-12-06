@@ -29,7 +29,7 @@ export function App() {
       <footer className="fuss">
         Deine Daten bleiben auf diesem Gerät. Es wird nichts ins Internet geschickt.
         <br />
-        <a href="#/probieren">Testseite: Antwortprüfung</a>
+        <a href="#/probieren">Testseite: Generator und Antwortprüfung</a>
       </footer>
     </div>
   );

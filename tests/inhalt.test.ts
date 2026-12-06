@@ -174,3 +174,24 @@ describe("schema/-Dateien", () => {
     }
   });
 });
+
+describe("Vorlagen werden beim Prüfen ausprobiert", () => {
+  it("unerfüllbare Regeln", () => {
+    const t = texte(mitAenderung((lp) => (lp.vorlagen[0].parameter.a = { art: "bruch", nenner: [2, 3], kuerzbar: true })));
+    expect(t).toMatch(/vorlagen\[0\] \(bei ID „vergleich-zufall“\): .*zu streng/);
+  });
+  it("erzeugte Aufgabe ist inhaltlich falsch (Markieren nicht möglich)", () => {
+    const t = texte(mitAenderung((lp) => {
+      lp.vorlagen.push({
+        id: "markieren-zufall",
+        parameter: { a: { art: "bruch", nenner: { min: 2, max: 6 } } },
+        aufgabe: { id: "mz", typ: "markieren", frage: "Markiere {a}.", hilfen: ["1", "2"], loesungsweg: "x", ziel: "{a}", modell: "kreis", teile: 5 },
+      });
+    }));
+    expect(t).toMatch(/erzeugte Aufgabe „Markiere .*“.*nicht genau markieren/);
+  });
+  it("Platzhalter in normalen Aufgaben sind verboten", () => {
+    expect(texte(mitAenderung((lp) => (lp.ueben.grundlagen[0].frage = "Was ist {a}?")))).toMatch(/nur in Vorlagen erlaubt/);
+    expect(texte(mitAenderung((lp) => (lp.ueben.grundlagen[1].teile = "{a.n}")))).toMatch(/nur in Vorlagen erlaubt/);
+  });
+});

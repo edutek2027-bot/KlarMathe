@@ -39,6 +39,16 @@ export const kompetenzCode = z
   .string()
   .regex(/^(MS|VS)\d-(ZM|VF|FK|DZ)-\d{2}$/, "Ein Kompetenz-Code sieht so aus: MS1-ZM-04.");
 
+/**
+ * A whole number. Inside "vorlagen" it may also be a placeholder text like "{a.n}"
+ * or "{a.n*2}"; in normal tasks only real numbers are allowed (checked in validieren.ts).
+ */
+const ganzOderPlatzhalter = (min: number, max: number) =>
+  z.union([
+    z.number().int().min(min).max(max),
+    z.string().regex(/^\{[^{}]+\}$/, "Hier gehört eine ganze Zahl hin (in Vorlagen auch ein Platzhalter wie „{a.n}“)."),
+  ]);
+
 /** A number written as text: "3/4", "0,5", "2", "1 1/2". Checked further in validieren.ts. */
 const zahlText = z.string().trim().min(1, "Hier fehlt eine Zahl, z. B. „3/4“ oder „0,5“.");
 
@@ -93,7 +103,7 @@ const zahlAufgabe = z.strictObject({
   typ: z.literal("zahl"),
   antwort: zahlText,
   format: z.enum(["beliebig", "bruch", "gekuerzt", "dezimal", "gemischt"]).default("beliebig"),
-  nenner: z.number().int().min(1).optional(),
+  nenner: ganzOderPlatzhalter(1, 1000).optional(),
   /** short text shown after the input field, e.g. "kg" */
   einheit: z.string().optional(),
 });
@@ -129,7 +139,7 @@ const zahlenstrahlAufgabe = z.strictObject({
   ziel: zahlText,
   von: zahlText.default("0"),
   bis: zahlText.default("1"),
-  einteilung: z.number().int().min(1).max(24),
+  einteilung: ganzOderPlatzhalter(1, 24),
 });
 
 const markierenAufgabe = z.strictObject({
@@ -137,7 +147,7 @@ const markierenAufgabe = z.strictObject({
   typ: z.literal("markieren"),
   ziel: zahlText,
   modell: z.enum(["kreis", "streifen", "rechteck"]),
-  teile: z.number().int().min(1).max(24),
+  teile: ganzOderPlatzhalter(1, 24),
 });
 
 export const aufgabe = z.discriminatedUnion("typ", [
@@ -219,7 +229,7 @@ export const FEHLER_ERKENNUNG = [
   "zahlenstrahlFalscheEinteilung", // counted scale steps as if they were the denominator
   "reihenfolgeNachNenner", // ordered by denominator only
   "reihenfolgeUmgekehrt", // right order, but the wrong direction
-  "antwortGleich", // answer equals a given value (field "wert")
+  "antwortGleich", // answer equals a given value (field "wert", may use placeholders of the template)
 ] as const;
 
 export const fehlerEintrag = z.strictObject({

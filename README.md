@@ -4,7 +4,7 @@ Avusturya'daki Mittelschule öğrencileri için, özel ders (Nachhilfe) alıyorm
 başına matematik çalışılabilecek bir web uygulaması. Uygulamanın tamamı Almanca
 (Avusturya Almancası) hazırlanır.
 
-> **Durum:** Pilot, 3. adım tamam (içerik şeması, Lehrplan tablosu, `npm run pruefen`). İlk ünite olan
+> **Durum:** Pilot, 4. adım tamam (soru üretici ve Fehlerkatalog). İlk ünite olan
 > "Bruchzahlen darstellen und vergleichen" (1. Klasse) henüz yapım aşamasında.
 >
 > **Canlı sürüm:** https://edutek2027-bot.github.io/KlarMathe/
@@ -87,9 +87,9 @@ npm test
 
 Sonuçta `Tests ... passed` yazmalı. Kırmızı `failed` yazısı bir sorun olduğunu gösterir.
 
-**Cevap kontrolünü tarayıcıda denemek:** Sayfanın en altındaki "Testseite: Antwortprüfung"
-bağlantısına tıklayın (veya adresin sonuna `#/probieren` ekleyin). Doğru çözümü, istenen
-biçimi ve öğrencinin cevabını yazıp "Prüfen"e basın. Bu sayfa geçicidir.
+**Tarayıcıda denemek:** Sayfanın en altındaki "Testseite" bağlantısına tıklayın (veya
+adresin sonuna `#/probieren` ekleyin). Orada (1) her seferinde yeni sayılarla soru üreten
+**Aufgaben-Generator** ve (2) **Antwortprüfung** var. Bu sayfa geçicidir.
 
 ### Cevap kontrolü neyi kabul ediyor?
 
@@ -132,7 +132,8 @@ npm run preview
 | `scripts/` | `npm run pruefen` ve `npm run schema` komutlarının kodu |
 | `src/` | Uygulamanın kodu |
 | `src/mathe/` | Kesin kesir hesabı, öğrenci girdisini okuma, Avusturya yazımı (0,5) |
-| `src/bewertung/` | Cevap kontrolü (bütün soru tipleri) |
+| `src/bewertung/` | Cevap kontrolü (bütün soru tipleri) ve Fehlerkatalog |
+| `src/aufgaben/` | Şablonlardan soru üretimi, yer tutucular, tekrarlanabilir rastgele sayılar |
 | `src/seiten/` | Sayfalar |
 | `public/` | Simge gibi sabit dosyalar |
 
@@ -216,16 +217,71 @@ iki kesrin paydaları farklı":
 }
 ```
 
-Alıştırma listesinde kullanımı: `{ "vorlage": "vergleich-zufall", "anzahl": 3 }`.
-Yer tutucular: `{a}` kesrin tamamı, `{a.z}` pay (Zähler), `{a.n}` payda (Nenner).
-(Diğer yer tutucular ve üretim kuralları 4. adımda eklenecek.)
+Alıştırma listesinde kullanımı: `{ "vorlage": "vergleich-zufall", "anzahl": 3 }`
+(isteğe bağlı `"niveau": "standardAHS"`). Aynı listede aynı soru iki kez gelmez.
 
-### 7.6 Ayarlar (`inhalte/einstellungen.json`)
+**Parametreler**
+
+| Tür | Alanlar |
+|---|---|
+| `"art": "bruch"` | `nenner`: aralık `{ "min": 2, "max": 12 }` veya liste `[2, 4, 8]`; isteğe bağlı `zaehler` aralığı; `kuerzbar`: `true` (her zaman sadeleşir) / `false` (hiç sadeleşmez) / yazılmazsa ikisi de; `echt`: `true` (varsayılan, kesir < 1) / `false` |
+| `"art": "ganz"` | `min`, `max` (tam sayı, örn. genişletme çarpanı) |
+
+**Koşullar (`bedingungen`)**: `verschieden` (yazılışları farklı), `nichtGleichwertig`
+(değerleri farklı), `gleicherNenner`, `verschiedenerNenner`, `gleicherZaehler`, `verschiedenerZaehler`.
+
+**Yer tutucular**
+
+| Yazım | Sonuç (a = 6/8, k = 3 için) |
+|---|---|
+| `{a}` | `6/8` (üretildiği gibi, sadeleştirilmemiş) |
+| `{a.z}` / `{a.n}` | `6` / `8` |
+| `{a.gekuerzt}` | `3/4` |
+| `{a.dezimal}` | `0,75` |
+| `{a.gemischt}` | tam sayılı kesir, örn. `1 3/4` |
+| `{k}` | `3` |
+| `{a.n*k}`, `{a+b}`, `{1-a}` | küçük hesaplar (+ − · : ve parantez), sonuç sadeleştirilmiş |
+
+Sayı alanları (`nenner`, `teile`, `einteilung`) şablonlarda yer tutucu da olabilir, örn.
+`"teile": "{a.n*2}"`. Normal (sabit) sorularda yer tutucu kullanılamaz.
+
+`npm run pruefen` her şablondan **30 örnek soru üretip** kontrol eder. Kurallar çelişkiliyse
+(örn. "payda 2 veya 3 ve her zaman sadeleşir" imkânsızdır) ya da üretilen bir soru
+anlamsızsa (örn. 5 parçalık bir resimde 1/2 işaretlemek) hata verir.
+
+### 7.6 Fehlerkatalog (tipik hatalar)
+
+```json
+{ "id": "nur-nenner",
+  "beschreibung": "Größerer Nenner = größerer Bruch",
+  "erkennung": { "art": "vergleichNachNenner" },
+  "rueckmeldung": "Du hast nur die Nenner verglichen – schau dir die Bruchstreifen an." }
+```
+
+| `erkennung.art` | Tanıdığı hata | Soru tipi |
+|---|---|---|
+| `vergleichNachNenner` | "Payda büyükse kesir de büyüktür" (1/3 < 1/5) | vergleich |
+| `vergleichNachZaehler` | Sadece paylar karşılaştırılmış (1/3 = 1/5) | vergleich |
+| `kehrwert` | Pay ve payda yer değiştirmiş (4/3 yerine 3/4) | zahl |
+| `bruchstrichAlsKomma` | 1/4 → `1,4` | zahl |
+| `markiertZaehlerStattAnteil` | 8 parçalık resimde 3/4 için 3 parça boyanmış | markieren |
+| `zahlenstrahlFalscheEinteilung` | Çizgiler sayılmış, ölçek dikkate alınmamış (3/4 yerine 3/8) | zahlenstrahl |
+| `reihenfolgeNachNenner` | Paydaya göre sıralanmış | ordnen |
+| `reihenfolgeUmgekehrt` | Doğru sıra ama ters yönde | ordnen |
+| `antwortGleich` | Cevap belli bir değere eşit; `wert` alanı şablon yer tutucularını kullanabilir, örn. `"{a.z+b.z}/{a.n+b.n}"` | zahl |
+
+- Bir soruda `"fehler": ["nur-nenner"]` yazılırsa sadece bu hatalar aranır. Yazılmazsa
+  katalogdaki bütün uygun hatalar aranır.
+- Bir cevap iki hataya birden uyuyorsa katalogda **önce yazılan** geçerli olur. Örneğin
+  2/3 < 3/5 cevabı hem "paydaları karşılaştırdı" hem de "payları karşılaştırdı" ile açıklanabilir.
+- Geri bildirimler (`rueckmeldung`) şablon yer tutucularını içerebilir. **Cevabı söylememelidir.**
+
+### 7.7 Ayarlar (`inhalte/einstellungen.json`)
 Not anahtarı (Richtwert), örneğin `"1": 0.89` = %89'dan itibaren 1. "gefestigt" ve "sicher"
 eşikleri ve "Standard AHS" seviyesi için gereken oran da bu dosyada. Bunlar benim önerim,
 dilediğiniz gibi değiştirebilirsiniz.
 
-### 7.7 Hata olursa
+### 7.8 Hata olursa
 - `npm run pruefen` hatanın **yerini** (örn. `ueben.grundlagen[0].hilfen (bei ID „g-1")`)
   ve **nedenini** (örn. "Jede Aufgabe braucht mindestens 2 Hilfen.") Almanca olarak gösterir.
 - `[0]` listedeki 1. eleman, `[1]` 2. eleman demektir (saymaya 0'dan başlanır).

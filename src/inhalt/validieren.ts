@@ -7,6 +7,7 @@
 import { z } from "zod";
 import { Bruch } from "../mathe/bruch";
 import { leseEingabe } from "../mathe/eingabe";
+import { erzeugeAusVorlage } from "../aufgaben/erzeugen";
 import {
   einstellungen as einstellungenSchema,
   lehrplan as lehrplanSchema,
@@ -219,6 +220,12 @@ export function pruefeEinstellungen(daten: unknown): Pruefergebnis<Einstellungen
 // ---------------------------------------------------------------------------
 
 const PLATZHALTER = /\{([^{}]*)\}/g;
+/** how many example tasks are generated from each template during the check */
+const VORLAGEN_PROBEN = 30;
+
+function kurz(a: Aufgabe): string {
+  return a.frage.length > 60 ? a.frage.slice(0, 57) + "…" : a.frage;
+}
 
 function istVerweis(e: AufgabenEintrag): e is Extract<AufgabenEintrag, { vorlage: string }> {
   return "vorlage" in e;
@@ -314,15 +321,34 @@ export function pruefeLernpaket(daten: unknown, lehrplan?: Lehrplan): Pruefergeb
   });
 
   const aufgabenIds = new Map<string, string>();
-  const pruefeAufgabe = (a: Aufgabe, pfad: string, inVorlage: boolean) => {
-    const ort = `${pfad} (bei ID „${a.id}“)`;
-    if (aufgabenIds.has(a.id)) fehler(ort, `Die Aufgaben-ID „${a.id}“ kommt doppelt vor (auch in ${aufgabenIds.get(a.id)}).`);
-    aufgabenIds.set(a.id, pfad);
-
-    if (a.kompetenz) pruefeCode(`${ort}.kompetenz`, a.kompetenz);
-    (a.fehler ?? []).forEach((f, i) => {
-      if (!fehlerIds.has(f)) fehler(`${ort}.fehler[${i}]`, `Den Fehler „${f}“ gibt es im Fehlerkatalog nicht.`);
-    });
+  /**
+   * modus "normal": a fixed task; "vorlage": the task inside a template (may contain
+   * placeholders); "erzeugt": a task generated from a template (only content checks).
+   */
+  const pruefeAufgabe = (a: Aufgabe, pfad: string, modus: "normal" | "vorlage" | "erzeugt") => {
+    const inVorlage = modus === "vorlage";
+    const ort = modus === "erzeugt" ? pfad : `${pfad} (bei ID „${a.id}“)`;
+    if (modus !== "erzeugt") {
+      if (aufgabenIds.has(a.id)) fehler(ort, `Die Aufgaben-ID „${a.id}“ kommt doppelt vor (auch in ${aufgabenIds.get(a.id)}).`);
+      aufgabenIds.set(a.id, pfad);
+      if (a.kompetenz) pruefeCode(`${ort}.kompetenz`, a.kompetenz);
+      (a.fehler ?? []).forEach((f, i) => {
+        if (!fehlerIds.has(f)) fehler(`${ort}.fehler[${i}]`, `Den Fehler „${f}“ gibt es im Fehlerkatalog nicht.`);
+      });
+    }
+    if (modus === "normal") {
+      const platzhalterFelder: [string, unknown][] = [
+        ["nenner", a.typ === "zahl" ? a.nenner : undefined],
+        ["teile", a.typ === "markieren" ? a.teile : undefined],
+        ["einteilung", a.typ === "zahlenstrahl" ? a.einteilung : undefined],
+      ];
+      for (const [feld, w] of platzhalterFelder) {
+        if (typeof w === "string") fehler(`${ort}.${feld}`, `Platzhalter wie „${w}“ sind nur in Vorlagen erlaubt. Hier gehört eine Zahl hin.`);
+      }
+      for (const [feld, t] of alleTexte(a, "")) {
+        if (/\{[^{}]*\}/.test(t)) fehler(`${ort}.${feld}`, `Platzhalter wie „{a}“ sind nur in Vorlagen erlaubt.`);
+      }
+    }
 
     // numbers must be readable (in templates only if they contain no placeholder)
     const zahlen = new Map<string, Bruch>();
@@ -357,6 +383,7 @@ export function pruefeLernpaket(daten: unknown, lehrplan?: Lehrplan): Pruefergeb
       }
       case "markieren": {
         const ziel = zahlen.get("ziel");
+        if (typeof a.teile !== "number") break;
         if (ziel && (ziel.vergleiche(Bruch.ganz(1)) > 0 || ziel.zaehler < 0)) {
           fehler(`${ort}.ziel`, "Man kann höchstens das ganze Bild markieren (Ziel zwischen 0 und 1).");
         } else if (ziel && (a.teile * ziel.zaehler) % ziel.nenner !== 0) {
@@ -374,7 +401,7 @@ export function pruefeLernpaket(daten: unknown, lehrplan?: Lehrplan): Pruefergeb
       }
       case "zahl": {
         const antwort = zahlen.get("antwort");
-        if (antwort && a.nenner !== undefined && !antwort.mitNenner(a.nenner)) {
+        if (antwort && typeof a.nenner === "number" && !antwort.mitNenner(a.nenner)) {
           fehler(`${ort}.nenner`, `${a.antwort} lässt sich nicht mit dem Nenner ${a.nenner} schreiben.`);
         }
         if (antwort && a.format === "dezimal" && !antwort.hatEndlicheDezimaldarstellung()) {
@@ -391,13 +418,14 @@ export function pruefeLernpaket(daten: unknown, lehrplan?: Lehrplan): Pruefergeb
     if (istVerweis(e)) {
       if (!vorlagen.has(e.vorlage)) fehler(`${pfad}.vorlage`, `Die Vorlage „${e.vorlage}“ gibt es nicht (siehe „vorlagen“).`);
     } else {
-      pruefeAufgabe(e, pfad, false);
+      pruefeAufgabe(e, pfad, "normal");
     }
   };
 
   // --- templates -----------------------------------------------------------
   lp.vorlagen.forEach((v, i) => {
     const pfad = `vorlagen[${i}] (bei ID „${v.id}“)`;
+    const fehlerVorher = ergebnis.fehler.length;
     for (const [name, p] of Object.entries(v.parameter)) {
       if (p.art === "ganz" && p.min > p.max) fehler(`${pfad}.parameter.${name}`, "„min“ ist größer als „max“.");
       if (p.art === "bruch") {
@@ -421,11 +449,27 @@ export function pruefeLernpaket(daten: unknown, lehrplan?: Lehrplan): Pruefergeb
         }
       }
     }
-    pruefeAufgabe(v.aufgabe, `${pfad}.aufgabe`, true);
+    pruefeAufgabe(v.aufgabe, `${pfad}.aufgabe`, "vorlage");
+
+    // try the template (only if it has no errors so far): generate some tasks
+    // and check them like normal tasks
+    if (ergebnis.fehler.length === fehlerVorher) {
+      for (let seed = 1; seed <= VORLAGEN_PROBEN; seed++) {
+        try {
+          const erzeugt = erzeugeAusVorlage(v, seed);
+          const anzahl = ergebnis.fehler.length;
+          pruefeAufgabe(erzeugt, `${pfad} → erzeugte Aufgabe „${kurz(erzeugt)}“`, "erzeugt");
+          if (ergebnis.fehler.length > anzahl) break; // one example is enough
+        } catch (e) {
+          fehler(pfad, e instanceof Error ? e.message : String(e));
+          break;
+        }
+      }
+    }
   });
 
   // --- all task lists ------------------------------------------------------
-  lp.vorwissenCheck.aufgaben.forEach((a, i) => pruefeAufgabe(a, `vorwissenCheck.aufgaben[${i}]`, false));
+  lp.vorwissenCheck.aufgaben.forEach((a, i) => pruefeAufgabe(a, `vorwissenCheck.aufgaben[${i}]`, "normal"));
   for (const stufe of ["grundlagen", "standard", "standardAHS"] as const) {
     lp.ueben[stufe].forEach((e, i) => pruefeEintrag(e, `ueben.${stufe}[${i}]`));
   }

@@ -2,6 +2,7 @@ import { useState } from "react";
 import { pruefeZahl, type Antwortformat } from "../bewertung/pruefen";
 import type { Bewertung } from "../bewertung/typen";
 import { leseEingabe } from "../mathe/eingabe";
+import { GeneratorDemo } from "./GeneratorDemo";
 
 // Temporary test page for step 2: try out the answer checker in the browser.
 const FORMATE: { wert: Antwortformat; text: string }[] = [
@@ -36,11 +37,15 @@ export function Probierseite() {
   return (
     <main className="inhalt">
       <p><a href="#/">← Zur Startseite</a></p>
-      <h1>Testseite: Antwortprüfung</h1>
+      <h1>Testseite</h1>
       <p className="einleitung">
-        Hier kannst du ausprobieren, wie KlarMathe Antworten prüft. Diese Seite ist nur
-        zum Testen und wird später entfernt.
+        Hier kannst du ausprobieren, wie KlarMathe Aufgaben erzeugt und Antworten prüft.
+        Diese Seite ist nur zum Testen und wird später entfernt.
       </p>
+
+      <GeneratorDemo />
+
+      <h2>Antwortprüfung</h2>
 
       <form className="karte formular" onSubmit={pruefen}>
         <label>

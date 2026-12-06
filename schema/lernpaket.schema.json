@@ -254,9 +254,17 @@
                     ]
                   },
                   "nenner": {
-                    "type": "integer",
-                    "minimum": 1,
-                    "maximum": 9007199254740991
+                    "anyOf": [
+                      {
+                        "type": "integer",
+                        "minimum": 1,
+                        "maximum": 1000
+                      },
+                      {
+                        "type": "string",
+                        "pattern": "^\\{[^{}]+\\}$"
+                      }
+                    ]
                   },
                   "einheit": {
                     "type": "string"
@@ -1058,9 +1066,17 @@
                     "minLength": 1
                   },
                   "einteilung": {
-                    "type": "integer",
-                    "minimum": 1,
-                    "maximum": 24
+                    "anyOf": [
+                      {
+                        "type": "integer",
+                        "minimum": 1,
+                        "maximum": 24
+                      },
+                      {
+                        "type": "string",
+                        "pattern": "^\\{[^{}]+\\}$"
+                      }
+                    ]
                   }
                 },
                 "required": [
@@ -1235,9 +1251,17 @@
                     ]
                   },
                   "teile": {
-                    "type": "integer",
-                    "minimum": 1,
-                    "maximum": 24
+                    "anyOf": [
+                      {
+                        "type": "integer",
+                        "minimum": 1,
+                        "maximum": 24
+                      },
+                      {
+                        "type": "string",
+                        "pattern": "^\\{[^{}]+\\}$"
+                      }
+                    ]
                   }
                 },
                 "required": [
@@ -1760,9 +1784,17 @@
                         ]
                       },
                       "nenner": {
-                        "type": "integer",
-                        "minimum": 1,
-                        "maximum": 9007199254740991
+                        "anyOf": [
+                          {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 1000
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^\\{[^{}]+\\}$"
+                          }
+                        ]
                       },
                       "einheit": {
                         "type": "string"
@@ -2564,9 +2596,17 @@
                         "minLength": 1
                       },
                       "einteilung": {
-                        "type": "integer",
-                        "minimum": 1,
-                        "maximum": 24
+                        "anyOf": [
+                          {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 24
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^\\{[^{}]+\\}$"
+                          }
+                        ]
                       }
                     },
                     "required": [
@@ -2741,9 +2781,17 @@
                         ]
                       },
                       "teile": {
-                        "type": "integer",
-                        "minimum": 1,
-                        "maximum": 24
+                        "anyOf": [
+                          {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 24
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^\\{[^{}]+\\}$"
+                          }
+                        ]
                       }
                     },
                     "required": [
@@ -2961,9 +3009,17 @@
                         ]
                       },
                       "nenner": {
-                        "type": "integer",
-                        "minimum": 1,
-                        "maximum": 9007199254740991
+                        "anyOf": [
+                          {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 1000
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^\\{[^{}]+\\}$"
+                          }
+                        ]
                       },
                       "einheit": {
                         "type": "string"
@@ -3765,9 +3821,17 @@
                         "minLength": 1
                       },
                       "einteilung": {
-                        "type": "integer",
-                        "minimum": 1,
-                        "maximum": 24
+                        "anyOf": [
+                          {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 24
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^\\{[^{}]+\\}$"
+                          }
+                        ]
                       }
                     },
                     "required": [
@@ -3942,9 +4006,17 @@
                         ]
                       },
                       "teile": {
-                        "type": "integer",
-                        "minimum": 1,
-                        "maximum": 24
+                        "anyOf": [
+                          {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 24
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^\\{[^{}]+\\}$"
+                          }
+                        ]
                       }
                     },
                     "required": [
@@ -4162,9 +4234,17 @@
                         ]
                       },
                       "nenner": {
-                        "type": "integer",
-                        "minimum": 1,
-                        "maximum": 9007199254740991
+                        "anyOf": [
+                          {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 1000
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^\\{[^{}]+\\}$"
+                          }
+                        ]
                       },
                       "einheit": {
                         "type": "string"
@@ -4966,9 +5046,17 @@
                         "minLength": 1
                       },
                       "einteilung": {
-                        "type": "integer",
-                        "minimum": 1,
-                        "maximum": 24
+                        "anyOf": [
+                          {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 24
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^\\{[^{}]+\\}$"
+                          }
+                        ]
                       }
                     },
                     "required": [
@@ -5143,9 +5231,17 @@
                         ]
                       },
                       "teile": {
-                        "type": "integer",
-                        "minimum": 1,
-                        "maximum": 24
+                        "anyOf": [
+                          {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 24
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^\\{[^{}]+\\}$"
+                          }
+                        ]
                       }
                     },
                     "required": [
@@ -5494,9 +5590,17 @@
                     ]
                   },
                   "nenner": {
-                    "type": "integer",
-                    "minimum": 1,
-                    "maximum": 9007199254740991
+                    "anyOf": [
+                      {
+                        "type": "integer",
+                        "minimum": 1,
+                        "maximum": 1000
+                      },
+                      {
+                        "type": "string",
+                        "pattern": "^\\{[^{}]+\\}$"
+                      }
+                    ]
                   },
                   "einheit": {
                     "type": "string"
@@ -6298,9 +6402,17 @@
                     "minLength": 1
                   },
                   "einteilung": {
-                    "type": "integer",
-                    "minimum": 1,
-                    "maximum": 24
+                    "anyOf": [
+                      {
+                        "type": "integer",
+                        "minimum": 1,
+                        "maximum": 24
+                      },
+                      {
+                        "type": "string",
+                        "pattern": "^\\{[^{}]+\\}$"
+                      }
+                    ]
                   }
                 },
                 "required": [
@@ -6475,9 +6587,17 @@
                     ]
                   },
                   "teile": {
-                    "type": "integer",
-                    "minimum": 1,
-                    "maximum": 24
+                    "anyOf": [
+                      {
+                        "type": "integer",
+                        "minimum": 1,
+                        "maximum": 24
+                      },
+                      {
+                        "type": "string",
+                        "pattern": "^\\{[^{}]+\\}$"
+                      }
+                    ]
                   }
                 },
                 "required": [
@@ -6762,9 +6882,17 @@
                         ]
                       },
                       "nenner": {
-                        "type": "integer",
-                        "minimum": 1,
-                        "maximum": 9007199254740991
+                        "anyOf": [
+                          {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 1000
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^\\{[^{}]+\\}$"
+                          }
+                        ]
                       },
                       "einheit": {
                         "type": "string"
@@ -7566,9 +7694,17 @@
                         "minLength": 1
                       },
                       "einteilung": {
-                        "type": "integer",
-                        "minimum": 1,
-                        "maximum": 24
+                        "anyOf": [
+                          {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 24
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^\\{[^{}]+\\}$"
+                          }
+                        ]
                       }
                     },
                     "required": [
@@ -7743,9 +7879,17 @@
                         ]
                       },
                       "teile": {
-                        "type": "integer",
-                        "minimum": 1,
-                        "maximum": 24
+                        "anyOf": [
+                          {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 24
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^\\{[^{}]+\\}$"
+                          }
+                        ]
                       }
                     },
                     "required": [
@@ -7982,9 +8126,17 @@
                         ]
                       },
                       "nenner": {
-                        "type": "integer",
-                        "minimum": 1,
-                        "maximum": 9007199254740991
+                        "anyOf": [
+                          {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 1000
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^\\{[^{}]+\\}$"
+                          }
+                        ]
                       },
                       "einheit": {
                         "type": "string"
@@ -8786,9 +8938,17 @@
                         "minLength": 1
                       },
                       "einteilung": {
-                        "type": "integer",
-                        "minimum": 1,
-                        "maximum": 24
+                        "anyOf": [
+                          {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 24
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^\\{[^{}]+\\}$"
+                          }
+                        ]
                       }
                     },
                     "required": [
@@ -8963,9 +9123,17 @@
                         ]
                       },
                       "teile": {
-                        "type": "integer",
-                        "minimum": 1,
-                        "maximum": 24
+                        "anyOf": [
+                          {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 24
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^\\{[^{}]+\\}$"
+                          }
+                        ]
                       }
                     },
                     "required": [
@@ -9198,9 +9366,17 @@
                         ]
                       },
                       "nenner": {
-                        "type": "integer",
-                        "minimum": 1,
-                        "maximum": 9007199254740991
+                        "anyOf": [
+                          {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 1000
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^\\{[^{}]+\\}$"
+                          }
+                        ]
                       },
                       "einheit": {
                         "type": "string"
@@ -10002,9 +10178,17 @@
                         "minLength": 1
                       },
                       "einteilung": {
-                        "type": "integer",
-                        "minimum": 1,
-                        "maximum": 24
+                        "anyOf": [
+                          {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 24
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^\\{[^{}]+\\}$"
+                          }
+                        ]
                       }
                     },
                     "required": [
@@ -10179,9 +10363,17 @@
                         ]
                       },
                       "teile": {
-                        "type": "integer",
-                        "minimum": 1,
-                        "maximum": 24
+                        "anyOf": [
+                          {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 24
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^\\{[^{}]+\\}$"
+                          }
+                        ]
                       }
                     },
                     "required": [
