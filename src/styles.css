@@ -294,7 +294,12 @@ a { color: var(--farbe-primaer); font-weight: 600; }
 
 /* comparison */
 .vergleich { display: flex; flex-direction: column; align-items: center; gap: 1rem; }
-.vergleich-zeile { display: flex; align-items: center; gap: 1.2rem; }
+.vergleich-zeile { display: flex; align-items: center; gap: 1.2rem; max-width: 100%; }
+.vergleich-zeile .zahl-gross { white-space: nowrap; }
+@media (max-width: 30rem) {
+  .vergleich-zeile { gap: 0.6rem; }
+  .vergleich-zeile .zahl-gross { font-size: clamp(1.25rem, 7vw, 1.9rem); }
+}
 .vergleich-feld {
   display: inline-grid; place-items: center; width: 3.2rem; height: 3.2rem; border: 3px dashed var(--farbe-rand);
   border-radius: 10px; font-size: 1.8rem; font-weight: 700; color: var(--farbe-primaer);
@@ -327,13 +332,14 @@ a { color: var(--farbe-primaer); font-weight: 600; }
 .ordnen-hilfe { margin-top: 0; }
 .ordnen-richtung { display: flex; justify-content: space-between; font-size: 0.85rem; color: var(--farbe-gedaempft); }
 .ordnen-richtung span::before { content: "↑ "; }
-.ordnen-liste { list-style: none; display: flex; gap: 0.5rem; padding: 0; margin: 0.3rem 0 0; }
+.ordnen-liste { list-style: none; display: flex; flex-wrap: wrap; gap: 0.5rem; padding: 0; margin: 0.3rem 0 0; }
 .ordnen-karte {
-  flex: 1 1 0; max-width: 6rem; display: grid; place-items: center; min-height: 5.4rem; padding: 0.4rem 0.2rem;
+  flex: 1 1 0; min-width: fit-content; max-width: 6rem; display: grid; place-items: center; min-height: 5.4rem; padding: 0.4rem 0.2rem;
   background: #fff; border: 2px solid var(--farbe-primaer); border-radius: 12px; cursor: grab;
   touch-action: none; user-select: none; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
 }
 .ordnen-karte .bruch-gross, .ordnen-karte .zahl-gross { font-size: 1.6rem; }
+.ordnen-karte .zahl-gross { white-space: nowrap; padding: 0 0.3rem; }
 .ordnen-liste { justify-content: center; }
 .ordnen-karte:focus-visible { outline: var(--fokus); outline-offset: 3px; }
 .ordnen-karte-zieht { cursor: grabbing; box-shadow: 0 8px 18px rgba(0, 0, 0, 0.18); z-index: 2; background: var(--farbe-akzent-hell); }
@@ -489,7 +495,6 @@ a.knopf { display: inline-flex; align-items: center; justify-content: center; te
 .wertetabelle-rahmen { margin: 0; max-width: 100%; min-width: 0; }
 .wertetabelle { border-collapse: collapse; font-size: 1.1rem; font-variant-numeric: tabular-nums; background: #fff; }
 .wertetabelle th, .wertetabelle td { border: 2px solid var(--farbe-primaer); padding: 0.35rem 0.6rem; text-align: center; min-width: 2.4rem; }
-.wertetabelle td { white-space: nowrap; }
 .wertetabelle th { background: #eef5f1; text-align: left; font-weight: 700; hyphens: auto; }
 @media (max-width: 30rem) {
   .wertetabelle { font-size: 1rem; }

@@ -10682,7 +10682,8 @@
                   "vergleichNachLaenge",
                   "vergleichKuerzerGroesser",
                   "reihenfolgeNachNachkomma",
-                  "stellenwertVerschoben"
+                  "stellenwertVerschoben",
+                  "vergleichNachErsterZiffer"
                 ]
               },
               "wert": {

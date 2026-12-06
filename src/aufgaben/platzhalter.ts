@@ -141,8 +141,20 @@ function aufStellen(b: Bruch, stellen: number, art: "runden" | "abschneiden"): s
   return mitStellen(ganz, faktor, stellen);
 }
 
+/** Whole number with thin groups of three, as written in Austria: 12 345 (no-break spaces). */
+export function mitTausendern(z: number): string {
+  const t = String(Math.abs(z)).replace(/\B(?=(\d{3})+(?!\d))/g, "\u00a0");
+  return z < 0 ? `−${t}` : t;
+}
+
 /** Value of one placeholder (without braces) as text. */
 export function platzhalterText(inhalt: string, kontext: Kontext): string {
+  const tsd = inhalt.trim().match(/^tsd:\s*(.+)$/);
+  if (tsd) {
+    const b = rechne(tsd[1], kontext);
+    if (b.nenner !== 1) throw new PlatzhalterFehler(`„{${inhalt}}“ ist keine ganze Zahl.`);
+    return mitTausendern(b.zaehler);
+  }
   const dez = inhalt.trim().match(/^dez:\s*(.+)$/);
   if (dez) {
     const d = bruchAlsDezimal(rechne(dez[1], kontext));

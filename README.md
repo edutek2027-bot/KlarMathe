@@ -4,8 +4,8 @@ Avusturya'daki Mittelschule öğrencileri için, özel ders (Nachhilfe) alıyorm
 başına matematik çalışılabilecek bir web uygulaması. Uygulamanın tamamı Almanca
 (Avusturya Almancası) hazırlanır.
 
-> **Durum:** Pilot tamam (9 adım). Altı ünite baştan sona çalışılabiliyor (1. Klasse):
-> "Bruchzahlen darstellen und vergleichen", "Dezimalzahlen darstellen und vergleichen",
+> **Durum:** Pilot tamam (9 adım). Yedi ünite baştan sona çalışılabiliyor (1. Klasse):
+> "Natürliche Zahlen darstellen und ordnen", "Bruchzahlen darstellen und vergleichen", "Dezimalzahlen darstellen und vergleichen",
 > "Mit Dezimalzahlen rechnen", "Größen und Maßeinheiten" "Variablen als Platzhalter verwenden" ve
 > "Zuordnungen in Tabellen darstellen". Her ünitede açıklama, alıştırma, Hausübung, test,
 > sonuç, aralıklı tekrar ve öğrenci/veli ilerleme sayfası var. Uygulama, öğrencinin kendi başına
@@ -245,6 +245,23 @@ Dosya: `inhalte/lernpakete/1-klasse/variablen-als-platzhalter.json` (yetkinlik `
 - **Hausübung:** 3 Textaufgabe (koleksiyon kartları, sinema biletleri, bisiklet kiralama)
 - **Wiederholung:** 5 soru; **Lernzielkontrolle:** 12 soru, üç seviyeden
 
+### 7.0g Yedinci ünite: Natürliche Zahlen darstellen und ordnen
+Dosya: `inhalte/lernpakete/1-klasse/natuerliche-zahlen-darstellen-ordnen.json` (yetkinlik `MS1-ZM-01`).
+Lehrplan'daki ilk konu olduğu için uygulamada listenin en başında görünür.
+
+İçindekiler:
+- **Vorwissen-Check:** 5 soru (ilkokul konuları: basamaklar, 0'lı sayılar, karşılaştırma, 999 + 1, onluğa yuvarlama)
+- **Erklärung:** 9 bölüm: rakam ve sayı, basamak tablosu (E, Z, H, T, ZT, HT, M), büyük sayıları
+  okuma/yazma (üçlü gruplar), sayıyı ayırma, önceki/sonraki sayı, sayı doğrusu, karşılaştırma
+  ve sıralama, yuvarlama, Roma rakamları
+- **Musterbeispiele:** 3 (basamak tablosu, sıralama, eldeli yuvarlama 59 712 ≈ 60 000)
+- **Üben:** 3 seviye, 17 şablon. Eldeli yuvarlama ve Roma rakamları sadece Standard AHS'de.
+- **Fehlerkatalog:** 20 tipik hata, ör. boş basamaktaki 0'ı unutmak, rakam ile basamak değerini
+  karıştırmak, sadece ilk rakama bakarak karşılaştırmak, sayı doğrusunda her aralığı 10 saymak,
+  yanlış yuvarlamak, Roma rakamlarında her şeyi toplamak (IV = 6)
+- **Hausübung:** 3 Textaufgabe (şehir nüfusu, Großglockner–Wildspitze, Mozart'ın doğum yılı MDCCLVI)
+- **Wiederholung:** 5 soru; **Lernzielkontrolle:** 12 soru, üç seviyeden
+
 ### 7.0f Altıncı ünite: Zuordnungen in Tabellen darstellen
 Dosya: `inhalte/lernpakete/1-klasse/zuordnungen-in-tabellen.json` (yetkinlik `MS1-VF-02`)
 
@@ -379,6 +396,7 @@ Alıştırma listesinde kullanımı: `{ "vorlage": "vergleich-zufall", "anzahl":
 | `{d.runden1}` … `{d.runden3}`, `{d.runden0}` | yuvarlanmış, örn. `0,4` (5'ten itibaren yukarı) |
 | `{d.abschneiden1}` … | yuvarlamadan kesilmiş, örn. `0,3` (tipik hatalar için) |
 | `{dez: d*10}` | hesap sonucu ondalık yazılır, örn. `3,5` |
+| `{tsd: a*1000}` | tam sayı binlik boşluklarla yazılır, örn. `12 345` (satır sonunda bölünmez) |
 | `{a.n*k}`, `{a+b}`, `{1-a}` | küçük hesaplar (+ − · : ve parantez), sonuç sadeleştirilmiş |
 
 Sayı alanları (`nenner`, `teile`, `einteilung`) şablonlarda yer tutucu da olabilir, örn.
@@ -411,6 +429,7 @@ anlamsızsa (örn. 5 parçalık bir resimde 1/2 işaretlemek) hata verir.
 | `vergleichKuerzerGroesser` | "Daha az basamak = daha büyük" (0,7 > 0,73) | vergleich |
 | `reihenfolgeNachNachkomma` | Virgülden sonraki kısım tam sayı gibi sıralanmış (0,5 < 0,12) | ordnen |
 | `stellenwertVerschoben` | Basamak kaymış, örn. 0,3 yerine 0,03 veya 3 | zahl |
+| `vergleichNachErsterZiffer` | Sadece ilk rakama bakılmış, basamak sayısı unutulmuş (9 876 > 12 345) | vergleich |
 | `antwortGleich` | Cevap belli bir değere eşit; `wert` alanı şablon yer tutucularını kullanabilir, örn. `"{a.z+b.z}/{a.n+b.n}"` | zahl |
 
 - Bir soruda `"fehler": ["nur-nenner"]` yazılırsa sadece bu hatalar aranır. Yazılmazsa

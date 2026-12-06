@@ -1,0 +1,1893 @@
+{
+  "$schema": "../../../schema/lernpaket.schema.json",
+  "status": "fertig",
+  "id": "natuerliche-zahlen-darstellen-ordnen",
+  "titel": "Natürliche Zahlen darstellen und ordnen",
+  "version": 1,
+  "kurzbeschreibung": "Du lernst große Zahlen bis zur Million lesen und schreiben, die Stellenwerttafel, den Zahlenstrahl, Zahlen vergleichen, ordnen und runden – und die römischen Zahlzeichen.",
+  "lehrplanBezug": {
+    "klasse": 1,
+    "kompetenzbereich": "Zahlen und Maße",
+    "kompetenzen": [
+      "MS1-ZM-01"
+    ],
+    "handlungsbereiche": [
+      "Darstellen und Interpretieren",
+      "Operieren",
+      "Vermuten und Begründen",
+      "Modellieren und Problemlösen"
+    ]
+  },
+  "vorwissenCheck": {
+    "einleitung": "Bevor wir starten: Löse diese kurzen Aufgaben aus der Volksschule. So sehen wir, was du schon mitbringst.",
+    "aufgaben": [
+      {
+        "id": "vw-zahl",
+        "typ": "zahl",
+        "frage": "Schreib als Zahl: **3 Hunderter, 4 Zehner, 7 Einer**",
+        "antwort": "347",
+        "kompetenz": "MS1-ZM-01",
+        "hilfen": [
+          "Hunderter zuerst, dann Zehner, dann Einer.",
+          "3 H = 300, 4 Z = 40, 7 E = 7."
+        ],
+        "loesungsweg": "300 + 40 + 7 = 347."
+      },
+      {
+        "id": "vw-null",
+        "typ": "zahl",
+        "frage": "Schreib als Zahl: **5 Hunderter, 0 Zehner, 2 Einer**",
+        "antwort": "502",
+        "kompetenz": "MS1-ZM-01",
+        "hilfen": [
+          "Die 0 Zehner musst du mitschreiben.",
+          "5 H, 0 Z, 2 E."
+        ],
+        "loesungsweg": "5 H, 0 Z, 2 E = 502."
+      },
+      {
+        "id": "vw-vergleich",
+        "typ": "vergleich",
+        "frage": "Setze das richtige Zeichen ein: <, > oder =.",
+        "links": "489",
+        "rechts": "498",
+        "kompetenz": "MS1-ZM-01",
+        "hilfen": [
+          "Beide Zahlen haben 3 Stellen. Vergleiche von links.",
+          "Bei den Hundertern steht 4 und 4, bei den Zehnern 8 und 9."
+        ],
+        "loesungsweg": "489 < 498, denn bei den Zehnern ist 8 < 9."
+      },
+      {
+        "id": "vw-nachfolger",
+        "typ": "zahl",
+        "frage": "Welche Zahl kommt nach **999**?",
+        "antwort": "1 000",
+        "kompetenz": "MS1-ZM-01",
+        "hilfen": [
+          "Rechne 999 + 1.",
+          "Es gibt einen Übertrag bis zu den Tausendern."
+        ],
+        "loesungsweg": "999 + 1 = 1 000."
+      },
+      {
+        "id": "vw-runden",
+        "typ": "zahl",
+        "frage": "Runde **74** auf Zehner.",
+        "antwort": "70",
+        "kompetenz": "MS1-ZM-01",
+        "hilfen": [
+          "Schau auf die Einerziffer.",
+          "4 ist kleiner als 5, also abrunden."
+        ],
+        "loesungsweg": "74 ≈ 70."
+      }
+    ],
+    "bestehensgrenze": 0.6,
+    "beiNichtBestehen": {
+      "text": "Kein Problem – genau diese Grundlagen wiederholst du in dieser Einheit. Lies die Erklärung in Ruhe und nimm dir bei den Tipps mehr Zeit.",
+      "empfehlung": [
+        "MS1-ZM-01"
+      ]
+    }
+  },
+  "erklaerung": {
+    "einleitung": "Österreich hat ungefähr 9 100 000 Einwohner, Wien ungefähr 2 000 000. Um mit so großen Zahlen gut umzugehen, musst du wissen, **wie unsere Zahlen aufgebaut sind**.",
+    "abschnitte": [
+      {
+        "titel": "Ziffern und Zahlen",
+        "text": "Wir schreiben alle Zahlen mit nur **zehn Ziffern**: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9.\nWie viel eine Ziffer wert ist, hängt davon ab, **wo** sie steht. In 333 bedeutet jede 3 etwas anderes: 300, 30 und 3.\nDie Zahlen 0, 1, 2, 3, … nennt man **natürliche Zahlen**."
+      },
+      {
+        "titel": "Die Stellenwerttafel",
+        "text": "Jede Stelle ist **10-mal so viel wert** wie die Stelle rechts daneben:\nE = Einer (1), Z = Zehner (10), H = Hunderter (100), T = Tausender (1 000), ZT = Zehntausender (10 000), HT = Hunderttausender (100 000), M = Million (1 000 000).\nDie Zahl 405 238 hat 4 HT, 0 ZT, 5 T, 2 H, 3 Z und 8 E.",
+        "bilder": [
+          {
+            "art": "tabelle",
+            "zeilen": [
+              {
+                "titel": "Stelle",
+                "werte": [
+                  "HT",
+                  "ZT",
+                  "T",
+                  "H",
+                  "Z",
+                  "E"
+                ]
+              },
+              {
+                "titel": "Ziffer",
+                "werte": [
+                  "4",
+                  "0",
+                  "5",
+                  "2",
+                  "3",
+                  "8"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titel": "Große Zahlen lesen und schreiben",
+        "text": "Große Zahlen teilt man **von rechts** in Dreiergruppen. Zwischen die Gruppen kommt eine kleine Lücke: 405 238.\nSo liest man leichter: „vierhundertfünftausend-zweihundertachtunddreißig“.\nEine Million: 1 000 000 (sechs Nullen).\n**Achtung:** Fehlt eine Stelle, schreibt man eine **0**: 7 T und 5 E = 7 005."
+      },
+      {
+        "titel": "Zahlen zerlegen",
+        "text": "Man kann eine Zahl in ihre Stellenwerte zerlegen:\n36 507 = 3 · 10 000 + 6 · 1 000 + 5 · 100 + 7\nDie Ziffer 6 hat hier den **Wert** 6 000. Die Ziffer 0 sagt: Es gibt keine Zehner."
+      },
+      {
+        "titel": "Vorgänger und Nachfolger",
+        "text": "Der **Nachfolger** ist um 1 größer, der **Vorgänger** um 1 kleiner.\n24 999 → Nachfolger 25 000\n60 000 → Vorgänger 59 999\nAchte auf den **Übertrag**, wenn Neuner oder Nullen im Spiel sind."
+      },
+      {
+        "titel": "Der Zahlenstrahl",
+        "text": "Auf dem Zahlenstrahl werden die Zahlen nach rechts immer größer. Wichtig: Überleg zuerst, **wie groß ein Abschnitt ist**.\nHier geht es von 0 bis 10 000 in 10 Abschnitten. Ein Abschnitt ist also 1 000.",
+        "bilder": [
+          {
+            "art": "zahlenstrahl",
+            "von": "0",
+            "bis": "10 000",
+            "einteilung": 10,
+            "punkte": [
+              {
+                "wert": "3000",
+                "beschriftung": "3 000"
+              },
+              {
+                "wert": "7000",
+                "beschriftung": "7 000"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titel": "Zahlen vergleichen und ordnen",
+        "text": "1. Zähle die **Stellen**. Mehr Stellen = größere Zahl: 9 876 < 12 345.\n2. Bei gleich vielen Stellen vergleichst du **von links**, Stelle für Stelle: 45 312 > 45 299, weil bei den Hundertern 3 > 2.\nDas Zeichen < heißt „kleiner als“, > heißt „größer als“. Die Spitze zeigt immer auf die kleinere Zahl."
+      },
+      {
+        "titel": "Runden",
+        "text": "Beim Runden schaust du auf die Ziffer **rechts neben** der Rundungsstelle:\n0, 1, 2, 3, 4 → **abrunden**\n5, 6, 7, 8, 9 → **aufrunden**\nAuf Hunderter: 4 738 ≈ 4 700 (Zehnerziffer 3) und 4 768 ≈ 4 800 (Zehnerziffer 6).\nAuf Tausender: 29 600 ≈ 30 000 (Übertrag!).\nDas Zeichen ≈ heißt „ungefähr gleich“.",
+        "alltag": "In der Zeitung steht: „Rund 45 000 Fans im Stadion.“ Gezählt wurden vielleicht 44 812."
+      },
+      {
+        "titel": "Römische Zahlzeichen",
+        "text": "Die Römer schrieben Zahlen mit Buchstaben: I = 1, V = 5, X = 10, L = 50, C = 100, D = 500, M = 1000.\nDie Werte werden **addiert**: XVI = 10 + 5 + 1 = 16.\nSteht ein kleineres Zeichen **vor** einem größeren, wird es **abgezogen**: IV = 4, IX = 9, XL = 40, XC = 90, CD = 400, CM = 900.\nBeispiel: MMXXIV = 1000 + 1000 + 10 + 10 + 4 = 2024.",
+        "alltag": "Römische Zahlen findest du auf alten Gebäuden, auf Uhren und bei Jahreszahlen im Abspann von Filmen."
+      }
+    ]
+  },
+  "musterbeispiele": [
+    {
+      "titel": "Eine Zahl in die Stellenwerttafel eintragen",
+      "aufgabe": "Trage 70 305 in die Stellenwerttafel ein. Welchen Wert hat die Ziffer 3?",
+      "bilder": [
+        {
+          "art": "tabelle",
+          "zeilen": [
+            {
+              "titel": "Stelle",
+              "werte": [
+                "ZT",
+                "T",
+                "H",
+                "Z",
+                "E"
+              ]
+            },
+            {
+              "titel": "Ziffer",
+              "werte": [
+                "7",
+                "0",
+                "3",
+                "0",
+                "5"
+              ]
+            }
+          ]
+        }
+      ],
+      "schritte": [
+        {
+          "schritt": "Von rechts eintragen: E = 5, Z = 0, H = 3, T = 0, ZT = 7",
+          "begruendung": "Man beginnt immer bei den Einern ganz rechts."
+        },
+        {
+          "schritt": "Die 3 steht an der Hunderterstelle.",
+          "begruendung": "Dritte Stelle von rechts."
+        },
+        {
+          "schritt": "Wert: 3 · 100 = 300",
+          "begruendung": "Eine Ziffer ist so viel wert wie ihre Stelle mal die Ziffer."
+        }
+      ],
+      "ergebnis": "Die Ziffer 3 hat den Wert 300."
+    },
+    {
+      "titel": "Zahlen ordnen",
+      "aufgabe": "Ordne der Größe nach: 8 950, 12 004, 980, 12 040",
+      "schritte": [
+        {
+          "schritt": "Stellen zählen: 980 (3), 8 950 (4), 12 004 (5), 12 040 (5)",
+          "begruendung": "Weniger Stellen = kleinere Zahl."
+        },
+        {
+          "schritt": "12 004 und 12 040 vergleichen: Bei den Zehnern steht 0 und 4.",
+          "begruendung": "Gleich viele Stellen: von links vergleichen."
+        },
+        {
+          "schritt": "980 < 8 950 < 12 004 < 12 040",
+          "begruendung": "Jetzt ist die Reihenfolge klar."
+        }
+      ],
+      "ergebnis": "980 < 8 950 < 12 004 < 12 040"
+    },
+    {
+      "titel": "Runden mit Übertrag",
+      "aufgabe": "Runde 59 712 auf Tausender.",
+      "schritte": [
+        {
+          "schritt": "Tausenderziffer: 9. Rechts daneben (Hunderter): 7",
+          "begruendung": "Auf die Ziffer rechts neben der Rundungsstelle kommt es an."
+        },
+        {
+          "schritt": "7 ≥ 5, also aufrunden: 59 Tausender werden zu 60 Tausendern.",
+          "begruendung": "Aus 9 + 1 = 10 Tausendern wird 1 Zehntausender mehr."
+        },
+        {
+          "schritt": "Alle Stellen rechts davon werden 0.",
+          "begruendung": "So entsteht eine „runde“ Zahl."
+        }
+      ],
+      "ergebnis": "59 712 ≈ 60 000"
+    }
+  ],
+  "ueben": {
+    "grundlagen": [
+      {
+        "vorlage": "ziffer-stelle",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "zahl-aus-tafel",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "nachfolger",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "vergleich-gleich-lang",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "zahlenstrahl-tausender",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "runden-ab",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "runden-auf",
+        "anzahl": 1
+      },
+      {
+        "id": "g-lesen",
+        "typ": "auswahl",
+        "frage": "Wie schreibt man **„zwölftausendvierzig“**?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "12 040"
+          },
+          {
+            "id": "b",
+            "text": "12 400"
+          },
+          {
+            "id": "c",
+            "text": "1 240"
+          },
+          {
+            "id": "d",
+            "text": "120 040"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS1-ZM-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Zwölftausend = 12 000. Dazu kommen 40.",
+          "Es gibt keine Hunderter – dort steht eine 0."
+        ],
+        "loesungsweg": "12 000 + 40 = 12 040."
+      }
+    ],
+    "standard": [
+      {
+        "vorlage": "wert-ziffer",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "zahl-aus-teilen",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "vorgaenger",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "vergleich-laenge",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "ordnen",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "zahlenstrahl-ablesen",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "runden-auf",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "runden-ab",
+        "anzahl": 1
+      },
+      {
+        "id": "s-million",
+        "typ": "zahl",
+        "frage": "Wie viele Nullen hat **eine Million**, wenn man sie als Zahl schreibt?",
+        "antwort": "6",
+        "kompetenz": "MS1-ZM-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "1 000 = tausend, 1 000 000 = …",
+          "Eine Million sind tausend Tausender."
+        ],
+        "loesungsweg": "1 000 000 hat 6 Nullen."
+      }
+    ],
+    "standardAHS": [
+      {
+        "vorlage": "zahlenstrahl-ausschnitt",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "runden-tausender-uebertrag",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "roemisch-lesen",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "roemisch-schreiben",
+        "anzahl": 2
+      },
+      {
+        "id": "a-groesste",
+        "typ": "zahl",
+        "frage": "Bilde aus den Ziffern **3, 0, 8, 5, 1** die **größte** fünfstellige Zahl. Jede Ziffer darf nur einmal vorkommen.",
+        "antwort": "85 310",
+        "kompetenz": "MS1-ZM-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Die größte Ziffer muss ganz nach links.",
+          "Ordne die Ziffern absteigend."
+        ],
+        "loesungsweg": "Ziffern absteigend: 8, 5, 3, 1, 0 → 85 310."
+      },
+      {
+        "id": "a-kleinste",
+        "typ": "zahl",
+        "frage": "Bilde aus den Ziffern **3, 0, 8, 5, 1** die **kleinste** fünfstellige Zahl. Jede Ziffer darf nur einmal vorkommen.",
+        "antwort": "10 358",
+        "kompetenz": "MS1-ZM-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Eine Zahl darf nicht mit 0 beginnen – sonst wäre sie nur vierstellig.",
+          "Nimm vorne die kleinste Ziffer außer 0, dann die 0, dann aufsteigend."
+        ],
+        "loesungsweg": "1 vorne, dann 0, 3, 5, 8 → 10 358."
+      },
+      {
+        "id": "a-runden-bereich",
+        "typ": "auswahl",
+        "frage": "Eine Zahl wurde auf Hunderter gerundet und ergibt **3 500**. Welche Zahl kann es **nicht** gewesen sein?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "3 450"
+          },
+          {
+            "id": "b",
+            "text": "3 549"
+          },
+          {
+            "id": "c",
+            "text": "3 550"
+          },
+          {
+            "id": "d",
+            "text": "3 499"
+          }
+        ],
+        "richtig": [
+          "c"
+        ],
+        "kompetenz": "MS1-ZM-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Welche Zahlen werden auf 3 500 gerundet? Die kleinste und die größte?",
+          "Ab 3 450 wird auf 3 500 aufgerundet, bis 3 549 abgerundet."
+        ],
+        "loesungsweg": "Auf 3 500 werden die Zahlen von 3 450 bis 3 549 gerundet. 3 550 wird schon auf 3 600 gerundet."
+      }
+    ]
+  },
+  "vorlagen": [
+    {
+      "id": "ziffer-stelle",
+      "beschreibung": "Ziffer an der Tausenderstelle einer fünfstelligen Zahl nennen.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        },
+        "b": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        },
+        "c": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        },
+        "d": {
+          "art": "ganz",
+          "min": 0,
+          "max": 9
+        },
+        "e": {
+          "art": "ganz",
+          "min": 0,
+          "max": 9
+        }
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "a",
+            "b",
+            "c"
+          ]
+        }
+      ],
+      "aufgabe": {
+        "id": "ziffer-stelle-aufgabe",
+        "typ": "zahl",
+        "frage": "Welche Ziffer steht in der Zahl **{tsd: 10000*a+1000*b+100*c+10*d+e}** an der **Tausenderstelle (T)**?",
+        "antwort": "{b}",
+        "kompetenz": "MS1-ZM-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "fehler": [
+          "stelle-hunderter",
+          "stelle-von-links"
+        ],
+        "hilfen": [
+          "Trage die Zahl von rechts in eine Stellenwerttafel ein: E, Z, H, T, ZT.",
+          "Die Tausenderstelle ist die **vierte** Stelle von rechts."
+        ],
+        "loesungsweg": "{tsd: 10000*a+1000*b+100*c+10*d+e}: ZT = {a}, T = {b}, H = {c}, Z = {d}, E = {e}. An der Tausenderstelle steht {b}."
+      }
+    },
+    {
+      "id": "wert-ziffer",
+      "beschreibung": "Den Stellenwert einer Ziffer angeben (Ziffer ↔ Wert).",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        },
+        "b": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        },
+        "c": {
+          "art": "ganz",
+          "min": 0,
+          "max": 9
+        },
+        "d": {
+          "art": "ganz",
+          "min": 0,
+          "max": 9
+        },
+        "e": {
+          "art": "ganz",
+          "min": 0,
+          "max": 9
+        }
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e"
+          ]
+        }
+      ],
+      "aufgabe": {
+        "id": "wert-ziffer-aufgabe",
+        "typ": "zahl",
+        "frage": "Welchen **Wert** hat die Ziffer **{b}** in der Zahl **{tsd: 10000*a+1000*b+100*c+10*d+e}**?",
+        "antwort": "{tsd: 1000*b}",
+        "kompetenz": "MS1-ZM-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "fehler": [
+          "ziffer-statt-wert",
+          "stellenwert"
+        ],
+        "hilfen": [
+          "An welcher Stelle steht die {b}? Zähle von rechts: E, Z, H, T, …",
+          "Steht die {b} an der Tausenderstelle, ist sie {b} Tausender wert."
+        ],
+        "loesungsweg": "Die {b} steht an der Tausenderstelle. Ihr Wert ist {b} · 1000 = {tsd: 1000*b}."
+      }
+    },
+    {
+      "id": "zahl-aus-tafel",
+      "beschreibung": "Zahl aus einer Stellenwerttafel mit einer Null-Stelle schreiben.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        },
+        "c": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        },
+        "d": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        },
+        "e": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        }
+      },
+      "aufgabe": {
+        "id": "zahl-aus-tafel-aufgabe",
+        "typ": "zahl",
+        "frage": "Welche Zahl steht in der Stellenwerttafel?",
+        "bilder": [
+          {
+            "art": "tabelle",
+            "zeilen": [
+              {
+                "titel": "Stelle",
+                "werte": [
+                  "ZT",
+                  "T",
+                  "H",
+                  "Z",
+                  "E"
+                ]
+              },
+              {
+                "titel": "Ziffer",
+                "werte": [
+                  "{a}",
+                  "0",
+                  "{c}",
+                  "{d}",
+                  "{e}"
+                ]
+              }
+            ]
+          }
+        ],
+        "antwort": "{tsd: 10000*a+100*c+10*d+e}",
+        "kompetenz": "MS1-ZM-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "fehler": [
+          "null-vergessen"
+        ],
+        "hilfen": [
+          "Schreib die Ziffern der Reihe nach von links nach rechts auf.",
+          "Auch die **0** ist eine Ziffer und muss mitgeschrieben werden!"
+        ],
+        "loesungsweg": "{a} ZT, 0 T, {c} H, {d} Z, {e} E ergibt {tsd: 10000*a+100*c+10*d+e}."
+      }
+    },
+    {
+      "id": "zahl-aus-teilen",
+      "beschreibung": "Eine Zahl aus Tausendern, Hundertern, Zehnern und Einern zusammensetzen (ungeordnet, mit Lücke).",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        },
+        "c": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        },
+        "e": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        }
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "a",
+            "c",
+            "e"
+          ]
+        }
+      ],
+      "aufgabe": {
+        "id": "zahl-aus-teilen-aufgabe",
+        "typ": "zahl",
+        "frage": "Schreib als Zahl: **{e} E + {a} T + {c} Z**",
+        "bilder": [
+          {
+            "art": "tabelle",
+            "zeilen": [
+              {
+                "titel": "Stelle",
+                "werte": [
+                  "T",
+                  "H",
+                  "Z",
+                  "E"
+                ]
+              },
+              {
+                "titel": "Ziffer",
+                "werte": [
+                  "☐",
+                  "☐",
+                  "☐",
+                  "☐"
+                ]
+              }
+            ]
+          }
+        ],
+        "antwort": "{tsd: 1000*a+10*c+e}",
+        "kompetenz": "MS1-ZM-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "fehler": [
+          "teile-hintereinander",
+          "null-vergessen-teile"
+        ],
+        "hilfen": [
+          "Ordne zuerst: Tausender, Hunderter, Zehner, Einer.",
+          "Es gibt **keine** Hunderter. Dort steht eine 0."
+        ],
+        "loesungsweg": "{a} T, 0 H, {c} Z, {e} E ergibt {tsd: 1000*a+10*c+e}."
+      }
+    },
+    {
+      "id": "nachfolger",
+      "beschreibung": "Nachfolger einer Zahl mit vielen Neunern (Übergang).",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 1,
+          "max": 8
+        },
+        "b": {
+          "art": "ganz",
+          "min": 0,
+          "max": 8
+        }
+      },
+      "aufgabe": {
+        "id": "nachfolger-aufgabe",
+        "typ": "zahl",
+        "frage": "Wie heißt der **Nachfolger** von **{tsd: 10000*a+1000*b+999}**?",
+        "antwort": "{tsd: 10000*a+1000*b+1000}",
+        "kompetenz": "MS1-ZM-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "vorgaenger-statt-nachfolger"
+        ],
+        "hilfen": [
+          "Der Nachfolger ist um **1 größer**.",
+          "999 + 1 = 1000: Bei den Einern, Zehnern und Hundertern gibt es einen Übertrag."
+        ],
+        "loesungsweg": "{tsd: 10000*a+1000*b+999} + 1 = {tsd: 10000*a+1000*b+1000}."
+      }
+    },
+    {
+      "id": "vorgaenger",
+      "beschreibung": "Vorgänger einer runden Zahl.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        },
+        "b": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        }
+      },
+      "aufgabe": {
+        "id": "vorgaenger-aufgabe",
+        "typ": "zahl",
+        "frage": "Wie heißt der **Vorgänger** von **{tsd: 10000*a+1000*b}**?",
+        "antwort": "{tsd: 10000*a+1000*b-1}",
+        "kompetenz": "MS1-ZM-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "nachfolger-statt-vorgaenger",
+          "nur-tausender-kleiner"
+        ],
+        "hilfen": [
+          "Der Vorgänger ist um **1 kleiner**.",
+          "Rechne {tsd: 10000*a+1000*b} − 1. Bei den Einern, Zehnern und Hundertern wird aus 0 eine 9."
+        ],
+        "loesungsweg": "{tsd: 10000*a+1000*b} − 1 = {tsd: 10000*a+1000*b-1}."
+      }
+    },
+    {
+      "id": "vergleich-laenge",
+      "beschreibung": "Zahlen mit verschieden vielen Stellen vergleichen (erste Ziffer der kürzeren ist größer).",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 6000,
+          "max": 9999
+        },
+        "b": {
+          "art": "ganz",
+          "min": 10000,
+          "max": 59999
+        },
+        "x": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "l": 1,
+              "r": 0
+            },
+            {
+              "l": 0,
+              "r": 1
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "vergleich-laenge-aufgabe",
+        "typ": "vergleich",
+        "frage": "Setze das richtige Zeichen ein: <, > oder =.",
+        "links": "{tsd: a*x.l+b*x.r}",
+        "rechts": "{tsd: a*x.r+b*x.l}",
+        "kompetenz": "MS1-ZM-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "fehler": [
+          "erste-ziffer"
+        ],
+        "hilfen": [
+          "Zähle zuerst, wie viele **Stellen** jede Zahl hat.",
+          "Die Zahl mit mehr Stellen ist größer – egal, wie die erste Ziffer heißt."
+        ],
+        "loesungsweg": "{tsd: a} hat 4 Stellen, {tsd: b} hat 5 Stellen. Die Zahl mit mehr Stellen ist größer."
+      }
+    },
+    {
+      "id": "vergleich-gleich-lang",
+      "beschreibung": "Gleich lange Zahlen Stelle für Stelle vergleichen.",
+      "parameter": {
+        "p": {
+          "art": "ganz",
+          "min": 10,
+          "max": 99
+        },
+        "q": {
+          "art": "ganz",
+          "min": 0,
+          "max": 9
+        },
+        "s": {
+          "art": "ganz",
+          "min": 0,
+          "max": 9
+        },
+        "r": {
+          "art": "ganz",
+          "min": 0,
+          "max": 99
+        },
+        "t": {
+          "art": "ganz",
+          "min": 0,
+          "max": 99
+        }
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "q",
+            "s"
+          ]
+        },
+        {
+          "art": "verschieden",
+          "parameter": [
+            "r",
+            "t"
+          ]
+        }
+      ],
+      "aufgabe": {
+        "id": "vergleich-gleich-lang-aufgabe",
+        "typ": "vergleich",
+        "frage": "Setze das richtige Zeichen ein: <, > oder =.",
+        "links": "{tsd: 1000*p+100*q+r}",
+        "rechts": "{tsd: 1000*p+100*s+t}",
+        "kompetenz": "MS1-ZM-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Beide Zahlen haben gleich viele Stellen. Vergleiche **von links**, Stelle für Stelle.",
+          "Die erste Stelle, an der sich die Ziffern unterscheiden, entscheidet."
+        ],
+        "loesungsweg": "Zehntausender und Tausender sind gleich. Bei den Hundertern steht {q} und {s} – das entscheidet."
+      }
+    },
+    {
+      "id": "ordnen",
+      "beschreibung": "Vier Zahlen mit verschieden vielen Stellen der Größe nach ordnen.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 9000,
+          "max": 9999
+        },
+        "b": {
+          "art": "ganz",
+          "min": 10000,
+          "max": 19999
+        },
+        "c": {
+          "art": "ganz",
+          "min": 900,
+          "max": 999
+        },
+        "d": {
+          "art": "ganz",
+          "min": 20000,
+          "max": 99999
+        }
+      },
+      "aufgabe": {
+        "id": "ordnen-aufgabe",
+        "typ": "ordnen",
+        "frage": "Ordne die Zahlen. Beginne mit der **kleinsten**.",
+        "zahlen": [
+          "{tsd: a}",
+          "{tsd: b}",
+          "{tsd: c}",
+          "{tsd: d}"
+        ],
+        "richtung": "aufsteigend",
+        "kompetenz": "MS1-ZM-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "fehler": [
+          "umgekehrt"
+        ],
+        "hilfen": [
+          "Zähle bei jeder Zahl die Stellen. Weniger Stellen = kleinere Zahl.",
+          "Bei gleich vielen Stellen vergleichst du von links."
+        ],
+        "loesungsweg": "{tsd: c} < {tsd: a} < {tsd: b} < {tsd: d}."
+      }
+    },
+    {
+      "id": "zahlenstrahl-ablesen",
+      "beschreibung": "Zahl am Zahlenstrahl ablesen; ein Abschnitt ist 20, 50, 100 oder 500.",
+      "parameter": {
+        "k": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        },
+        "e": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "s": 20
+            },
+            {
+              "s": 50
+            },
+            {
+              "s": 100
+            },
+            {
+              "s": 500
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "zahlenstrahl-ablesen-aufgabe",
+        "typ": "zahl",
+        "frage": "Welche Zahl gehört zum Punkt mit dem Fragezeichen?",
+        "bilder": [
+          {
+            "art": "zahlenstrahl",
+            "von": "0",
+            "bis": "{tsd: 10*e.s}",
+            "einteilung": 10,
+            "punkte": [
+              {
+                "wert": "{tsd: k*e.s}",
+                "beschriftung": "?"
+              }
+            ]
+          }
+        ],
+        "antwort": "{tsd: k*e.s}",
+        "kompetenz": "MS1-ZM-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "fehler": [
+          "abschnitt-zehn"
+        ],
+        "hilfen": [
+          "Von 0 bis {tsd: 10*e.s} sind es 10 gleich lange Abschnitte. Wie lang ist **ein** Abschnitt?",
+          "{tsd: 10*e.s} : 10 = {e.s}. Zähle in {e.s}er-Schritten."
+        ],
+        "loesungsweg": "Ein Abschnitt ist {tsd: 10*e.s} : 10 = {e.s}. Der Punkt liegt {k} Abschnitte rechts von 0: {k} · {e.s} = {tsd: k*e.s}."
+      }
+    },
+    {
+      "id": "zahlenstrahl-tausender",
+      "beschreibung": "Große Zahl auf dem Zahlenstrahl einzeichnen (bis 10 000, 100 000 oder 1 000 000).",
+      "parameter": {
+        "k": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        },
+        "e": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "s": 1000
+            },
+            {
+              "s": 10000
+            },
+            {
+              "s": 100000
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "zahlenstrahl-tausender-aufgabe",
+        "typ": "zahlenstrahl",
+        "frage": "Setze einen Punkt bei **{tsd: k*e.s}**.",
+        "ziel": "{tsd: k*e.s}",
+        "von": "0",
+        "bis": "{tsd: 10*e.s}",
+        "einteilung": 10,
+        "kompetenz": "MS1-ZM-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Von 0 bis {tsd: 10*e.s} sind es 10 Abschnitte. Ein Abschnitt ist {tsd: e.s}.",
+          "Geh von 0 aus {k} Abschnitte nach rechts."
+        ],
+        "loesungsweg": "{tsd: k*e.s} = {k} · {tsd: e.s}, also {k} Abschnitte rechts von 0."
+      }
+    },
+    {
+      "id": "zahlenstrahl-ausschnitt",
+      "beschreibung": "Zahl auf einem Ausschnitt des Zahlenstrahls (z. B. 3 000 bis 4 000) einzeichnen.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 1,
+          "max": 8
+        },
+        "k": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        }
+      },
+      "aufgabe": {
+        "id": "zahlenstrahl-ausschnitt-aufgabe",
+        "typ": "zahlenstrahl",
+        "frage": "Hier siehst du nur das Stück von {tsd: 1000*a} bis {tsd: 1000*a+1000}. Setze einen Punkt bei **{tsd: 1000*a+100*k}**.",
+        "ziel": "{tsd: 1000*a+100*k}",
+        "von": "{tsd: 1000*a}",
+        "bis": "{tsd: 1000*a+1000}",
+        "einteilung": 10,
+        "kompetenz": "MS1-ZM-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Von {tsd: 1000*a} bis {tsd: 1000*a+1000} sind es 1 000. Das ist in 10 Abschnitte geteilt.",
+          "Ein Abschnitt ist also 100. Geh {k} Abschnitte nach rechts."
+        ],
+        "loesungsweg": "{tsd: 1000*a+100*k} = {tsd: 1000*a} + {100*k}. Das sind {k} Abschnitte zu je 100."
+      }
+    },
+    {
+      "id": "runden-ab",
+      "beschreibung": "Auf Hunderter runden (abrunden).",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 1,
+          "max": 99
+        },
+        "h": {
+          "art": "ganz",
+          "min": 0,
+          "max": 9
+        },
+        "z": {
+          "art": "ganz",
+          "min": 1,
+          "max": 4
+        },
+        "u": {
+          "art": "ganz",
+          "min": 1,
+          "max": 4
+        }
+      },
+      "aufgabe": {
+        "id": "runden-ab-aufgabe",
+        "typ": "zahl",
+        "frage": "Runde **{tsd: 1000*a+100*h+10*z+u}** auf **Hunderter**.",
+        "antwort": "{tsd: 1000*a+100*h}",
+        "kompetenz": "MS1-ZM-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "falsch-aufgerundet",
+          "auf-zehner"
+        ],
+        "hilfen": [
+          "Schau auf die Ziffer **rechts neben** der Hunderterstelle – das ist die Zehnerstelle.",
+          "0, 1, 2, 3, 4 → abrunden; 5, 6, 7, 8, 9 → aufrunden."
+        ],
+        "loesungsweg": "Die Zehnerziffer ist kleiner als 5, also abrunden: {tsd: 1000*a+100*h+10*z+u} ≈ {tsd: 1000*a+100*h}."
+      }
+    },
+    {
+      "id": "runden-auf",
+      "beschreibung": "Auf Hunderter runden (aufrunden).",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 1,
+          "max": 99
+        },
+        "h": {
+          "art": "ganz",
+          "min": 0,
+          "max": 8
+        },
+        "z": {
+          "art": "ganz",
+          "min": 5,
+          "max": 9
+        },
+        "u": {
+          "art": "ganz",
+          "min": 1,
+          "max": 4
+        }
+      },
+      "aufgabe": {
+        "id": "runden-auf-aufgabe",
+        "typ": "zahl",
+        "frage": "Runde **{tsd: 1000*a+100*h+10*z+u}** auf **Hunderter**.",
+        "antwort": "{tsd: 1000*a+100*h+100}",
+        "kompetenz": "MS1-ZM-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "abgeschnitten",
+          "auf-zehner-auf"
+        ],
+        "hilfen": [
+          "Schau auf die Ziffer **rechts neben** der Hunderterstelle – das ist die Zehnerstelle.",
+          "0, 1, 2, 3, 4 → abrunden; 5, 6, 7, 8, 9 → aufrunden."
+        ],
+        "loesungsweg": "Die Zehnerziffer ist 5 oder größer, also aufrunden: {tsd: 1000*a+100*h+10*z+u} ≈ {tsd: 1000*a+100*h+100}."
+      }
+    },
+    {
+      "id": "runden-tausender-uebertrag",
+      "beschreibung": "Auf Tausender runden mit Übertrag (39 600 ≈ 40 000). (Standard AHS)",
+      "parameter": {
+        "q": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        },
+        "h": {
+          "art": "ganz",
+          "min": 5,
+          "max": 9
+        },
+        "r": {
+          "art": "ganz",
+          "min": 0,
+          "max": 99
+        }
+      },
+      "aufgabe": {
+        "id": "runden-tausender-uebertrag-aufgabe",
+        "typ": "zahl",
+        "frage": "Runde **{tsd: 10000*q+9000+100*h+r}** auf **Tausender**.",
+        "antwort": "{tsd: 10000*q+10000}",
+        "kompetenz": "MS1-ZM-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "abgeschnitten-tausender",
+          "uebertrag-vergessen"
+        ],
+        "hilfen": [
+          "Die Ziffer rechts neben der Tausenderstelle ist die Hunderterziffer: {h}.",
+          "Aufrunden: Aus 9 Tausendern werden 10 Tausender – das gibt einen Übertrag zu den Zehntausendern."
+        ],
+        "loesungsweg": "Hunderterziffer {h} ≥ 5, also aufrunden. {tsd: 10000*q+9000} + 1 000 = {tsd: 10000*q+10000}."
+      }
+    },
+    {
+      "id": "roemisch-lesen",
+      "beschreibung": "Römische Zahl mit Subtraktionsregel lesen. (Standard AHS)",
+      "parameter": {
+        "e": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "r": "XIV",
+              "z": 14,
+              "f": 16,
+              "s": "XVI",
+              "t": "XXIV"
+            },
+            {
+              "r": "XIX",
+              "z": 19,
+              "f": 21,
+              "s": "XXI",
+              "t": "XXIX"
+            },
+            {
+              "r": "XXIV",
+              "z": 24,
+              "f": 26,
+              "s": "XXVI",
+              "t": "XIV"
+            },
+            {
+              "r": "XXIX",
+              "z": 29,
+              "f": 31,
+              "s": "XXXI",
+              "t": "XIX"
+            },
+            {
+              "r": "XL",
+              "z": 40,
+              "f": 60,
+              "s": "LX",
+              "t": "XC"
+            },
+            {
+              "r": "XLIV",
+              "z": 44,
+              "f": 66,
+              "s": "LXVI",
+              "t": "XLVI"
+            },
+            {
+              "r": "XLIX",
+              "z": 49,
+              "f": 71,
+              "s": "LXXI",
+              "t": "LIX"
+            },
+            {
+              "r": "XC",
+              "z": 90,
+              "f": 110,
+              "s": "CX",
+              "t": "XL"
+            },
+            {
+              "r": "XCIX",
+              "z": 99,
+              "f": 121,
+              "s": "CXXI",
+              "t": "CIX"
+            },
+            {
+              "r": "CD",
+              "z": 400,
+              "f": 600,
+              "s": "DC",
+              "t": "CM"
+            },
+            {
+              "r": "CM",
+              "z": 900,
+              "f": 1100,
+              "s": "MC",
+              "t": "CD"
+            },
+            {
+              "r": "MCMXC",
+              "z": 1990,
+              "f": 2210,
+              "s": "MMCCX",
+              "t": "MCMX"
+            },
+            {
+              "r": "MMXXIV",
+              "z": 2024,
+              "f": 2026,
+              "s": "MMXXVI",
+              "t": "MMXIV"
+            },
+            {
+              "r": "XXXIV",
+              "z": 34,
+              "f": 36,
+              "s": "XXXVI",
+              "t": "XLIV"
+            },
+            {
+              "r": "XLV",
+              "z": 45,
+              "f": 65,
+              "s": "LXV",
+              "t": "LV"
+            },
+            {
+              "r": "LIX",
+              "z": 59,
+              "f": 61,
+              "s": "LXI",
+              "t": "XLIX"
+            },
+            {
+              "r": "LXIV",
+              "z": 64,
+              "f": 66,
+              "s": "LXVI",
+              "t": "LIV"
+            },
+            {
+              "r": "XCIV",
+              "z": 94,
+              "f": 116,
+              "s": "CXVI",
+              "t": "XCVI"
+            },
+            {
+              "r": "CXL",
+              "z": 140,
+              "f": 160,
+              "s": "CLX",
+              "t": "CXC"
+            },
+            {
+              "r": "CDXLIV",
+              "z": 444,
+              "f": 666,
+              "s": "DCLXVI",
+              "t": "CDXLVI"
+            },
+            {
+              "r": "MCDXCII",
+              "z": 1492,
+              "f": 1712,
+              "s": "MDCCXII",
+              "t": "MCDXII"
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "roemisch-lesen-aufgabe",
+        "typ": "zahl",
+        "frage": "Welche Zahl ist das? **{e.r}**",
+        "antwort": "{e.z}",
+        "kompetenz": "MS1-ZM-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "fehler": [
+          "roemisch-addiert"
+        ],
+        "hilfen": [
+          "I = 1, V = 5, X = 10, L = 50, C = 100, D = 500, M = 1000.",
+          "Steht ein kleineres Zeichen **vor** einem größeren, wird es **abgezogen**: IV = 4, IX = 9, XL = 40."
+        ],
+        "loesungsweg": "{e.r} = {e.z}."
+      }
+    },
+    {
+      "id": "roemisch-schreiben",
+      "beschreibung": "Zahl in römischer Schreibweise erkennen. (Standard AHS)",
+      "parameter": {
+        "e": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "r": "XIV",
+              "z": 14,
+              "f": 16,
+              "s": "XVI",
+              "t": "XXIV"
+            },
+            {
+              "r": "XIX",
+              "z": 19,
+              "f": 21,
+              "s": "XXI",
+              "t": "XXIX"
+            },
+            {
+              "r": "XXIV",
+              "z": 24,
+              "f": 26,
+              "s": "XXVI",
+              "t": "XIV"
+            },
+            {
+              "r": "XXIX",
+              "z": 29,
+              "f": 31,
+              "s": "XXXI",
+              "t": "XIX"
+            },
+            {
+              "r": "XL",
+              "z": 40,
+              "f": 60,
+              "s": "LX",
+              "t": "XC"
+            },
+            {
+              "r": "XLIV",
+              "z": 44,
+              "f": 66,
+              "s": "LXVI",
+              "t": "XLVI"
+            },
+            {
+              "r": "XLIX",
+              "z": 49,
+              "f": 71,
+              "s": "LXXI",
+              "t": "LIX"
+            },
+            {
+              "r": "XC",
+              "z": 90,
+              "f": 110,
+              "s": "CX",
+              "t": "XL"
+            },
+            {
+              "r": "XCIX",
+              "z": 99,
+              "f": 121,
+              "s": "CXXI",
+              "t": "CIX"
+            },
+            {
+              "r": "CD",
+              "z": 400,
+              "f": 600,
+              "s": "DC",
+              "t": "CM"
+            },
+            {
+              "r": "CM",
+              "z": 900,
+              "f": 1100,
+              "s": "MC",
+              "t": "CD"
+            },
+            {
+              "r": "MCMXC",
+              "z": 1990,
+              "f": 2210,
+              "s": "MMCCX",
+              "t": "MCMX"
+            },
+            {
+              "r": "MMXXIV",
+              "z": 2024,
+              "f": 2026,
+              "s": "MMXXVI",
+              "t": "MMXIV"
+            },
+            {
+              "r": "XXXIV",
+              "z": 34,
+              "f": 36,
+              "s": "XXXVI",
+              "t": "XLIV"
+            },
+            {
+              "r": "XLV",
+              "z": 45,
+              "f": 65,
+              "s": "LXV",
+              "t": "LV"
+            },
+            {
+              "r": "LIX",
+              "z": 59,
+              "f": 61,
+              "s": "LXI",
+              "t": "XLIX"
+            },
+            {
+              "r": "LXIV",
+              "z": 64,
+              "f": 66,
+              "s": "LXVI",
+              "t": "LIV"
+            },
+            {
+              "r": "XCIV",
+              "z": 94,
+              "f": 116,
+              "s": "CXVI",
+              "t": "XCVI"
+            },
+            {
+              "r": "CXL",
+              "z": 140,
+              "f": 160,
+              "s": "CLX",
+              "t": "CXC"
+            },
+            {
+              "r": "CDXLIV",
+              "z": 444,
+              "f": 666,
+              "s": "DCLXVI",
+              "t": "CDXLVI"
+            },
+            {
+              "r": "MCDXCII",
+              "z": 1492,
+              "f": 1712,
+              "s": "MDCCXII",
+              "t": "MCDXII"
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "roemisch-schreiben-aufgabe",
+        "typ": "auswahl",
+        "frage": "Wie schreibt man **{e.z}** mit römischen Zahlzeichen?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "{e.r}"
+          },
+          {
+            "id": "b",
+            "text": "{e.s}"
+          },
+          {
+            "id": "c",
+            "text": "{e.t}"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS1-ZM-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Zerlege die Zahl: Tausender, Hunderter, Zehner, Einer – und schreib jeden Teil einzeln.",
+          "4 = IV, 9 = IX, 40 = XL, 90 = XC, 400 = CD, 900 = CM."
+        ],
+        "loesungsweg": "{e.z} = {e.r}. {e.s} wäre {e.f}."
+      }
+    }
+  ],
+  "fehlerkatalog": [
+    {
+      "id": "stelle-hunderter",
+      "beschreibung": "Hunderter- statt Tausenderstelle genommen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{c}"
+      },
+      "rueckmeldung": "Das ist die Ziffer an der **Hunderterstelle**. Zähle von rechts: E, Z, H, **T** – die Tausenderstelle ist die vierte Stelle."
+    },
+    {
+      "id": "stelle-von-links",
+      "beschreibung": "Von links statt von rechts gezählt (ZT-Stelle genommen).",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a}"
+      },
+      "rueckmeldung": "Das ist die erste Ziffer von links – die **Zehntausender**. Stellen zählt man **von rechts**: E, Z, H, T."
+    },
+    {
+      "id": "ziffer-statt-wert",
+      "beschreibung": "Nur die Ziffer statt ihres Werts angegeben.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{b}"
+      },
+      "rueckmeldung": "{b} ist die **Ziffer**. Gefragt ist ihr **Wert**: An welcher Stelle steht sie und wie viel ist sie dort wert?"
+    },
+    {
+      "id": "stellenwert",
+      "beschreibung": "Falsche Stelle: Wert 10-mal zu groß oder zu klein.",
+      "erkennung": {
+        "art": "stellenwertVerschoben"
+      },
+      "rueckmeldung": "Fast! Du hast dich um eine Stelle vertan. Zähle noch einmal von rechts: Einer, Zehner, Hunderter, Tausender."
+    },
+    {
+      "id": "null-vergessen",
+      "beschreibung": "Die 0 an der leeren Stelle weggelassen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{1000*a+100*c+10*d+e}"
+      },
+      "rueckmeldung": "Du hast die **0** weggelassen. Auch eine leere Stelle bekommt eine Ziffer: die 0. Sonst rutschen alle Ziffern eine Stelle nach rechts."
+    },
+    {
+      "id": "teile-hintereinander",
+      "beschreibung": "Ziffern in der Reihenfolge der Aufgabe hingeschrieben (E, T, Z).",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{100*e+10*a+c}"
+      },
+      "rueckmeldung": "Du hast die Ziffern einfach hintereinander geschrieben. Ordne sie zuerst: **Tausender** zuerst, dann Hunderter, Zehner, Einer."
+    },
+    {
+      "id": "null-vergessen-teile",
+      "beschreibung": "Die fehlenden Hunderter nicht mit 0 aufgefüllt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{100*a+10*c+e}"
+      },
+      "rueckmeldung": "Es gibt **keine** Hunderter – trotzdem braucht die Stelle eine Ziffer: die **0**."
+    },
+    {
+      "id": "vorgaenger-statt-nachfolger",
+      "beschreibung": "Vorgänger statt Nachfolger genannt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{10000*a+1000*b+998}"
+      },
+      "rueckmeldung": "Das ist der **Vorgänger** (1 kleiner). Der **Nachfolger** ist um 1 **größer**."
+    },
+    {
+      "id": "nachfolger-statt-vorgaenger",
+      "beschreibung": "Nachfolger statt Vorgänger genannt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{10000*a+1000*b+1}"
+      },
+      "rueckmeldung": "Das ist der **Nachfolger** (1 größer). Der **Vorgänger** ist um 1 **kleiner**."
+    },
+    {
+      "id": "nur-tausender-kleiner",
+      "beschreibung": "Nur die Tausenderziffer um 1 verkleinert, Neuner vergessen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{10000*a+1000*b-1000}"
+      },
+      "rueckmeldung": "Du hast 1 000 abgezogen, nicht 1. Der Vorgänger ist nur um **1** kleiner – an den Einern, Zehnern und Hundertern entstehen Neuner."
+    },
+    {
+      "id": "erste-ziffer",
+      "beschreibung": "Nur die erste Ziffer verglichen, ohne auf die Anzahl der Stellen zu achten.",
+      "erkennung": {
+        "art": "vergleichNachErsterZiffer"
+      },
+      "rueckmeldung": "Du hast nur die **erste Ziffer** angeschaut. Zähle zuerst die **Stellen**: Eine Zahl mit mehr Stellen ist immer größer."
+    },
+    {
+      "id": "umgekehrt",
+      "beschreibung": "Richtig geordnet, aber in der falschen Richtung.",
+      "erkennung": {
+        "art": "reihenfolgeUmgekehrt"
+      },
+      "rueckmeldung": "Die Reihenfolge stimmt, aber andersherum! Beginne mit der **kleinsten** Zahl."
+    },
+    {
+      "id": "abschnitt-zehn",
+      "beschreibung": "Jeden Abschnitt als 10 gezählt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{10*k}"
+      },
+      "rueckmeldung": "Du hast jeden Abschnitt als 10 gezählt. Rechne zuerst aus, wie groß **ein** Abschnitt hier ist: 500 : 10."
+    },
+    {
+      "id": "falsch-aufgerundet",
+      "beschreibung": "Aufgerundet, obwohl abgerundet werden muss.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{1000*a+100*h+100}"
+      },
+      "rueckmeldung": "Hier wird **abgerundet**: Die Zehnerziffer ist kleiner als 5."
+    },
+    {
+      "id": "auf-zehner",
+      "beschreibung": "Auf Zehner statt auf Hunderter gerundet (abrunden).",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{1000*a+100*h+10*z}"
+      },
+      "rueckmeldung": "Du hast auf **Zehner** gerundet. Gefragt sind **Hunderter**: Am Ende stehen dann zwei Nullen."
+    },
+    {
+      "id": "abgeschnitten",
+      "beschreibung": "Einfach abgeschnitten statt aufgerundet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{1000*a+100*h}"
+      },
+      "rueckmeldung": "Du hast nur die hinteren Ziffern weggelassen. Die Zehnerziffer ist aber 5 oder größer – also **aufrunden**."
+    },
+    {
+      "id": "auf-zehner-auf",
+      "beschreibung": "Auf Zehner statt auf Hunderter gerundet (aufrunden).",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{1000*a+100*h+10*z}"
+      },
+      "rueckmeldung": "Du hast auf **Zehner** gerundet. Gefragt sind **Hunderter**: Am Ende stehen dann zwei Nullen."
+    },
+    {
+      "id": "abgeschnitten-tausender",
+      "beschreibung": "Auf Tausender abgeschnitten statt aufgerundet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{10000*q+9000}"
+      },
+      "rueckmeldung": "Die Hunderterziffer ist {h} – das ist 5 oder mehr. Also **aufrunden**!"
+    },
+    {
+      "id": "uebertrag-vergessen",
+      "beschreibung": "Beim Aufrunden 9 → 10 den Übertrag nicht weitergegeben.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{100000*q+10000}"
+      },
+      "rueckmeldung": "Aus 9 Tausendern + 1 Tausender werden 10 Tausender = 1 Zehntausender. Schreib nicht „10“ in eine Stelle – gib den **Übertrag** weiter."
+    },
+    {
+      "id": "roemisch-addiert",
+      "beschreibung": "Bei römischen Zahlen alles addiert (IV als 6 gelesen).",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{e.f}"
+      },
+      "rueckmeldung": "Du hast alle Zeichen addiert. Achtung: Steht ein **kleineres** Zeichen **vor** einem größeren, wird es **abgezogen** (IV = 4, XL = 40)."
+    }
+  ],
+  "hausuebung": {
+    "einleitung": "Deine Hausübung: Achte besonders auf die Nullen und zähle bei großen Zahlen immer zuerst die Stellen.",
+    "aufgaben": [
+      {
+        "vorlage": "zahl-aus-tafel",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "vergleich-laenge",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "ordnen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "runden-auf",
+        "anzahl": 1
+      },
+      {
+        "id": "h-einwohner",
+        "typ": "zahl",
+        "frage": "Eine Stadt hat **298 479** Einwohnerinnen und Einwohner. Runde auf **Tausender**.",
+        "antwort": "298 000",
+        "textaufgabe": true,
+        "kompetenz": "MS1-ZM-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Die Tausenderziffer ist 8. Schau auf die Ziffer rechts daneben.",
+          "Die Hunderterziffer ist 4 – abrunden oder aufrunden?"
+        ],
+        "loesungsweg": "Hunderterziffer 4 < 5, also abrunden: 298 479 ≈ 298 000."
+      },
+      {
+        "id": "h-berge",
+        "typ": "zahl",
+        "frage": "Der Großglockner ist **3 798 m** hoch, die Wildspitze **3 768 m**. Um wie viele Meter ist der Großglockner höher?",
+        "antwort": "30",
+        "einheit": "m",
+        "textaufgabe": true,
+        "kompetenz": "MS1-ZM-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Vergleiche die Zahlen Stelle für Stelle: Wo unterscheiden sie sich?",
+          "Rechne 3 798 − 3 768."
+        ],
+        "loesungsweg": "3 798 − 3 768 = 30. Der Großglockner ist 30 m höher."
+      },
+      {
+        "id": "h-uhr",
+        "typ": "zahl",
+        "frage": "Auf einem alten Gebäude in Salzburg steht die Jahreszahl **MDCCLVI** – das Geburtsjahr von Mozart. Welche Jahreszahl ist das?",
+        "antwort": "1756",
+        "textaufgabe": true,
+        "kompetenz": "MS1-ZM-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "M = 1000, D = 500, C = 100, L = 50, V = 5, I = 1.",
+          "Hier steht kein kleineres Zeichen vor einem größeren – alles addieren."
+        ],
+        "loesungsweg": "1000 + 500 + 100 + 100 + 50 + 5 + 1 = 1756."
+      }
+    ]
+  },
+  "wiederholung": {
+    "abstaendeTage": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "aufgaben": [
+      {
+        "vorlage": "wert-ziffer",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "zahl-aus-teilen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "vergleich-laenge",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "vorgaenger",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "runden-ab",
+        "anzahl": 1
+      }
+    ]
+  },
+  "lernzielkontrolle": {
+    "einleitung": "Jetzt kannst du zeigen, was du gelernt hast – wie bei einer kleinen Schularbeit. Es gibt keine Tipps und du hast pro Aufgabe einen Versuch. Am Ende siehst du, was du schon sicher kannst und was du noch üben solltest.",
+    "aufgaben": [
+      {
+        "vorlage": "ziffer-stelle",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "zahl-aus-tafel",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "vergleich-gleich-lang",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "runden-auf",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "wert-ziffer",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "vorgaenger",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "vergleich-laenge",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "ordnen",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "zahlenstrahl-ablesen",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "runden-tausender-uebertrag",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "roemisch-lesen",
+        "niveau": "standardAHS"
+      },
+      {
+        "id": "t-kleinste",
+        "typ": "zahl",
+        "frage": "Bilde aus den Ziffern **6, 0, 2, 9** die **kleinste** vierstellige Zahl. Jede Ziffer darf nur einmal vorkommen.",
+        "antwort": "2 069",
+        "niveau": "standardAHS",
+        "kompetenz": "MS1-ZM-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Eine Zahl darf nicht mit 0 beginnen.",
+          "Kleinste Ziffer außer 0 nach vorne, dann aufsteigend."
+        ],
+        "loesungsweg": "2 vorne, dann 0, 6, 9 → 2 069."
+      }
+    ]
+  }
+}

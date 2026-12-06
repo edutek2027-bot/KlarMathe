@@ -284,6 +284,7 @@ export const FEHLER_ERKENNUNG = [
   "vergleichKuerzerGroesser", // decimals: "the shorter number is bigger" (0,3 > 0,35)
   "reihenfolgeNachNachkomma", // decimals ordered by the digits after the comma as whole numbers
   "stellenwertVerschoben", // answer is 10, 100 or 1000 times too big or too small
+  "vergleichNachErsterZiffer", // whole numbers: compared digit by digit from the left, ignoring how many digits (9 876 > 12 345)
 ] as const;
 
 export const fehlerEintrag = z.strictObject({

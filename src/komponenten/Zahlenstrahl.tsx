@@ -23,7 +23,6 @@ interface Props {
 }
 
 const BREITE = 600;
-const RAND = 30;
 
 function wert(text: string): number {
   const e = leseEingabe(text);
@@ -38,6 +37,8 @@ export function teilstrichWert(von: string, bis: string, einteilung: number, i: 
 export function Zahlenstrahl({ von, bis, einteilung, punkte = [], auswahl = null, onAuswahl }: Props) {
   const interaktiv = !!onAuswahl;
   const flaeche = useRef<HTMLDivElement>(null);
+  // long labels (e.g. 100 000) need more room at the ends so that they are not cut off
+  const RAND = Math.max(30, Math.ceil(Math.max(von.length, bis.length) * 10.5));
   const [a, b] = [wert(von), wert(bis)];
   const prozent = (x: number) => ((RAND + ((x - a) / (b - a)) * (BREITE - 2 * RAND)) / BREITE) * 100;
   const teilstrichProzent = (i: number) => ((RAND + (i / einteilung) * (BREITE - 2 * RAND)) / BREITE) * 100;

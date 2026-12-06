@@ -42,6 +42,12 @@ function dezimalGeschrieben(text: string): { ganze: number; nach: string } | nul
   return m ? { ganze: Number(m[1] || "0"), nach: m[2] } : null;
 }
 
+/** the digits of a whole number as written ("12 345" -> "12345"); null for other numbers */
+function ziffernGanz(text: string): string | null {
+  const t = text.replace(/\s/g, "");
+  return /^\d+$/.test(t) ? t : null;
+}
+
 /** both sides are decimals with the same whole part, but different numbers of decimal places */
 function dezimalPaar(a: KonkreteAufgabe) {
   if (a.typ !== "vergleich") return null;
@@ -124,6 +130,15 @@ const ERKENNER: Record<FehlerEintrag["erkennung"]["art"], Erkenner> = {
     if (!p || antwort.typ !== "vergleich" || !antwort.zeichen) return false;
     // digits after the comma compared like whole numbers: 25 > 3, 50 > 5
     return antwort.zeichen === zeichenFuer(Number(p.l.nach), Number(p.r.nach));
+  },
+
+  vergleichNachErsterZiffer(a, antwort) {
+    if (a.typ !== "vergleich" || antwort.typ !== "vergleich" || !antwort.zeichen) return false;
+    const [l, r] = [ziffernGanz(a.links), ziffernGanz(a.rechts)];
+    if (!l || !r || l.length === r.length) return false;
+    // read like words in a dictionary: the first different digit decides
+    const lexikon = l < r ? "<" : l > r ? ">" : "=";
+    return lexikon !== zeichenFuer(Number(l), Number(r)) && antwort.zeichen === lexikon;
   },
 
   vergleichKuerzerGroesser(a, antwort) {
