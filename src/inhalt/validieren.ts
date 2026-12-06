@@ -259,6 +259,9 @@ function zahlFelder(a: Aufgabe): [string, string][] {
 }
 
 function bildZahlen(b: Bild, pfad: string): [string, string][] {
+  if (b.art === "rechnung") {
+    return [...b.zahlen.map((z, i): [string, string] => [`${pfad}.zahlen[${i}]`, z]), ...(b.ergebnis ? [[`${pfad}.ergebnis`, b.ergebnis] as [string, string]] : [])];
+  }
   if (b.art !== "zahlenstrahl") return [];
   return [[`${pfad}.von`, b.von], [`${pfad}.bis`, b.bis], ...b.punkte.map((p, i): [string, string] => [`${pfad}.punkte[${i}].wert`, p.wert])];
 }
@@ -284,6 +287,19 @@ export function pruefeLernpaket(daten: unknown, lehrplan?: Lehrplan): Pruefergeb
 
   const fehler = (pfad: string, text: string) => ergebnis.fehler.push({ pfad, text });
   const hinweis = (pfad: string, text: string) => ergebnis.hinweise.push({ pfad, text });
+
+  /** written calculation: numbers readable, shown result correct */
+  const pruefeRechnung = (b: Extract<Bild, { art: "rechnung" }>, pfad: string) => {
+    if ([...b.zahlen, b.ergebnis ?? ""].some((z) => z.includes("{"))) return; // template, checked after generation
+    const zahlen = b.zahlen.map(lies);
+    zahlen.forEach((z, i) => z || fehler(`${pfad}.zahlen[${i}]`, `„${b.zahlen[i]}“ ist keine lesbare Zahl.`));
+    const ergebnis = b.ergebnis ? lies(b.ergebnis) : null;
+    if (b.ergebnis && !ergebnis) fehler(`${pfad}.ergebnis`, `„${b.ergebnis}“ ist keine lesbare Zahl.`);
+    if (ergebnis && zahlen.every((z) => z)) {
+      const soll = zahlen.slice(1).reduce<Bruch>((s, z) => (b.rechenzeichen === "+" ? s.plus(z!) : s.minus(z!)), zahlen[0]!);
+      if (!soll.gleich(ergebnis)) fehler(`${pfad}.ergebnis`, `Das Ergebnis der Rechnung stimmt nicht: richtig wäre ${soll.toString()}.`);
+    }
+  };
 
   // --- Status -------------------------------------------------------------
   if (lp.status !== "geprüft") hinweis("status", `Status: ${lp.status}. Die Inhalte sind noch nicht von einer Lehrkraft freigegeben.`);
@@ -365,11 +381,15 @@ export function pruefeLernpaket(daten: unknown, lehrplan?: Lehrplan): Pruefergeb
     ];
     if (modus === "normal") {
       for (const [feld, b] of alleBilder) {
-        const werte = b.art === "zahlenstrahl" ? [b.einteilung] : [b.teile, b.gefaerbt];
+        const werte = b.art === "zahlenstrahl" ? [b.einteilung] : b.art === "rechnung" ? [] : [b.teile, b.gefaerbt];
         if (werte.some((w) => typeof w === "string")) fehler(`${ort}.${feld}`, "Platzhalter wie „{a.n}“ sind nur in Vorlagen erlaubt. Hier gehört eine Zahl hin.");
       }
     }
     for (const [feld, b] of alleBilder) {
+      if (b.art === "rechnung") {
+        pruefeRechnung(b, `${ort}.${feld}`);
+        continue;
+      }
       if (b.art === "zahlenstrahl") continue;
       const teile = Number(b.teile);
       if (Number.isFinite(teile) && typeof b.gefaerbt === "number" && b.gefaerbt > teile) {
@@ -449,7 +469,7 @@ export function pruefeLernpaket(daten: unknown, lehrplan?: Lehrplan): Pruefergeb
     const pfad = `vorlagen[${i}] (bei ID „${v.id}“)`;
     const fehlerVorher = ergebnis.fehler.length;
     for (const [name, p] of Object.entries(v.parameter)) {
-      if (p.art === "ganz" && p.min > p.max) fehler(`${pfad}.parameter.${name}`, "„min“ ist größer als „max“.");
+      if (p.art === "ganz" && p.min! > p.max!) fehler(`${pfad}.parameter.${name}`, "„min“ ist größer als „max“.");
       if (p.art === "bruch") {
         if (!Array.isArray(p.nenner) && (p.nenner.min > p.nenner.max || p.nenner.min < 1)) {
           fehler(`${pfad}.parameter.${name}.nenner`, "Der Nenner-Bereich ist ungültig (min ≥ 1 und min ≤ max).");
@@ -498,6 +518,14 @@ export function pruefeLernpaket(daten: unknown, lehrplan?: Lehrplan): Pruefergeb
       }
     }
   });
+
+  // --- pictures in explanations and worked examples --------------------------
+  lp.erklaerung.abschnitte.forEach((ab, i) =>
+    ab.bilder?.forEach((b, j) => b.art === "rechnung" && pruefeRechnung(b, `erklaerung.abschnitte[${i}].bilder[${j}]`)),
+  );
+  lp.musterbeispiele.forEach((m, i) =>
+    m.bilder?.forEach((b, j) => b.art === "rechnung" && pruefeRechnung(b, `musterbeispiele[${i}].bilder[${j}]`)),
+  );
 
   // --- all task lists ------------------------------------------------------
   lp.vorwissenCheck.aufgaben.forEach((a, i) => pruefeAufgabe(a, `vorwissenCheck.aufgaben[${i}]`, "normal"));

@@ -387,3 +387,16 @@ a.knopf { display: inline-flex; align-items: center; justify-content: center; te
   .tabelle { font-size: 0.85rem; }
 }
 [tabindex="-1"]:focus { outline: none; }
+
+/* written calculation, "Komma unter Komma" */
+.rechnung { margin: 0; display: inline-flex; flex-direction: column; align-items: center; gap: 0.4rem; }
+.rechnung table { border-collapse: collapse; font-size: 1.35rem; font-variant-numeric: tabular-nums; font-weight: 600; }
+.rechnung td { padding: 0.05rem 0; line-height: 1.5; }
+.rechnung-zeichen { padding-right: 0.6rem !important; color: var(--farbe-primaer); }
+.rechnung-vor { text-align: right; }
+.rechnung-komma { color: var(--farbe-primaer); }
+.rechnung-nach { text-align: left; }
+.rechnung-null { color: var(--farbe-gedaempft); font-weight: 400; }
+.rechnung-strich td { border-top: 2px solid currentColor; padding: 0; height: 0; }
+.rechnung figcaption { font-size: 0.9rem; }
+.vorschau-reset { margin-left: 0.6rem; }

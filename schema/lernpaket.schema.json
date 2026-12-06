@@ -210,6 +210,44 @@
                             "einteilung"
                           ],
                           "additionalProperties": false
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "art": {
+                              "type": "string",
+                              "const": "rechnung"
+                            },
+                            "zahlen": {
+                              "minItems": 2,
+                              "maxItems": 4,
+                              "type": "array",
+                              "items": {
+                                "type": "string",
+                                "minLength": 1
+                              }
+                            },
+                            "rechenzeichen": {
+                              "type": "string",
+                              "enum": [
+                                "+",
+                                "−"
+                              ]
+                            },
+                            "ergebnis": {
+                              "type": "string",
+                              "minLength": 1
+                            },
+                            "beschriftung": {
+                              "type": "string"
+                            }
+                          },
+                          "required": [
+                            "art",
+                            "zahlen",
+                            "rechenzeichen"
+                          ],
+                          "additionalProperties": false
                         }
                       ]
                     }
@@ -424,6 +462,44 @@
                             "einteilung"
                           ],
                           "additionalProperties": false
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "art": {
+                              "type": "string",
+                              "const": "rechnung"
+                            },
+                            "zahlen": {
+                              "minItems": 2,
+                              "maxItems": 4,
+                              "type": "array",
+                              "items": {
+                                "type": "string",
+                                "minLength": 1
+                              }
+                            },
+                            "rechenzeichen": {
+                              "type": "string",
+                              "enum": [
+                                "+",
+                                "−"
+                              ]
+                            },
+                            "ergebnis": {
+                              "type": "string",
+                              "minLength": 1
+                            },
+                            "beschriftung": {
+                              "type": "string"
+                            }
+                          },
+                          "required": [
+                            "art",
+                            "zahlen",
+                            "rechenzeichen"
+                          ],
+                          "additionalProperties": false
                         }
                       ]
                     }
@@ -616,6 +692,44 @@
                             "einteilung"
                           ],
                           "additionalProperties": false
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "art": {
+                              "type": "string",
+                              "const": "rechnung"
+                            },
+                            "zahlen": {
+                              "minItems": 2,
+                              "maxItems": 4,
+                              "type": "array",
+                              "items": {
+                                "type": "string",
+                                "minLength": 1
+                              }
+                            },
+                            "rechenzeichen": {
+                              "type": "string",
+                              "enum": [
+                                "+",
+                                "−"
+                              ]
+                            },
+                            "ergebnis": {
+                              "type": "string",
+                              "minLength": 1
+                            },
+                            "beschriftung": {
+                              "type": "string"
+                            }
+                          },
+                          "required": [
+                            "art",
+                            "zahlen",
+                            "rechenzeichen"
+                          ],
+                          "additionalProperties": false
                         }
                       ]
                     }
@@ -789,6 +903,44 @@
                                 "einteilung"
                               ],
                               "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "rechnung"
+                                },
+                                "zahlen": {
+                                  "minItems": 2,
+                                  "maxItems": 4,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  }
+                                },
+                                "rechenzeichen": {
+                                  "type": "string",
+                                  "enum": [
+                                    "+",
+                                    "−"
+                                  ]
+                                },
+                                "ergebnis": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zahlen",
+                                "rechenzeichen"
+                              ],
+                              "additionalProperties": false
                             }
                           ]
                         }
@@ -941,6 +1093,44 @@
                           "required": [
                             "art",
                             "einteilung"
+                          ],
+                          "additionalProperties": false
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "art": {
+                              "type": "string",
+                              "const": "rechnung"
+                            },
+                            "zahlen": {
+                              "minItems": 2,
+                              "maxItems": 4,
+                              "type": "array",
+                              "items": {
+                                "type": "string",
+                                "minLength": 1
+                              }
+                            },
+                            "rechenzeichen": {
+                              "type": "string",
+                              "enum": [
+                                "+",
+                                "−"
+                              ]
+                            },
+                            "ergebnis": {
+                              "type": "string",
+                              "minLength": 1
+                            },
+                            "beschriftung": {
+                              "type": "string"
+                            }
+                          },
+                          "required": [
+                            "art",
+                            "zahlen",
+                            "rechenzeichen"
                           ],
                           "additionalProperties": false
                         }
@@ -1141,6 +1331,44 @@
                           "required": [
                             "art",
                             "einteilung"
+                          ],
+                          "additionalProperties": false
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "art": {
+                              "type": "string",
+                              "const": "rechnung"
+                            },
+                            "zahlen": {
+                              "minItems": 2,
+                              "maxItems": 4,
+                              "type": "array",
+                              "items": {
+                                "type": "string",
+                                "minLength": 1
+                              }
+                            },
+                            "rechenzeichen": {
+                              "type": "string",
+                              "enum": [
+                                "+",
+                                "−"
+                              ]
+                            },
+                            "ergebnis": {
+                              "type": "string",
+                              "minLength": 1
+                            },
+                            "beschriftung": {
+                              "type": "string"
+                            }
+                          },
+                          "required": [
+                            "art",
+                            "zahlen",
+                            "rechenzeichen"
                           ],
                           "additionalProperties": false
                         }
@@ -1352,6 +1580,44 @@
                           "required": [
                             "art",
                             "einteilung"
+                          ],
+                          "additionalProperties": false
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "art": {
+                              "type": "string",
+                              "const": "rechnung"
+                            },
+                            "zahlen": {
+                              "minItems": 2,
+                              "maxItems": 4,
+                              "type": "array",
+                              "items": {
+                                "type": "string",
+                                "minLength": 1
+                              }
+                            },
+                            "rechenzeichen": {
+                              "type": "string",
+                              "enum": [
+                                "+",
+                                "−"
+                              ]
+                            },
+                            "ergebnis": {
+                              "type": "string",
+                              "minLength": 1
+                            },
+                            "beschriftung": {
+                              "type": "string"
+                            }
+                          },
+                          "required": [
+                            "art",
+                            "zahlen",
+                            "rechenzeichen"
                           ],
                           "additionalProperties": false
                         }
@@ -1613,6 +1879,44 @@
                         "einteilung"
                       ],
                       "additionalProperties": false
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "art": {
+                          "type": "string",
+                          "const": "rechnung"
+                        },
+                        "zahlen": {
+                          "minItems": 2,
+                          "maxItems": 4,
+                          "type": "array",
+                          "items": {
+                            "type": "string",
+                            "minLength": 1
+                          }
+                        },
+                        "rechenzeichen": {
+                          "type": "string",
+                          "enum": [
+                            "+",
+                            "−"
+                          ]
+                        },
+                        "ergebnis": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "beschriftung": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "art",
+                        "zahlen",
+                        "rechenzeichen"
+                      ],
+                      "additionalProperties": false
                     }
                   ]
                 }
@@ -1757,6 +2061,44 @@
                   "required": [
                     "art",
                     "einteilung"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "art": {
+                      "type": "string",
+                      "const": "rechnung"
+                    },
+                    "zahlen": {
+                      "minItems": 2,
+                      "maxItems": 4,
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    },
+                    "rechenzeichen": {
+                      "type": "string",
+                      "enum": [
+                        "+",
+                        "−"
+                      ]
+                    },
+                    "ergebnis": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "beschriftung": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "art",
+                    "zahlen",
+                    "rechenzeichen"
                   ],
                   "additionalProperties": false
                 }
@@ -1954,6 +2296,44 @@
                               "required": [
                                 "art",
                                 "einteilung"
+                              ],
+                              "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "rechnung"
+                                },
+                                "zahlen": {
+                                  "minItems": 2,
+                                  "maxItems": 4,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  }
+                                },
+                                "rechenzeichen": {
+                                  "type": "string",
+                                  "enum": [
+                                    "+",
+                                    "−"
+                                  ]
+                                },
+                                "ergebnis": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zahlen",
+                                "rechenzeichen"
                               ],
                               "additionalProperties": false
                             }
@@ -2170,6 +2550,44 @@
                                 "einteilung"
                               ],
                               "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "rechnung"
+                                },
+                                "zahlen": {
+                                  "minItems": 2,
+                                  "maxItems": 4,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  }
+                                },
+                                "rechenzeichen": {
+                                  "type": "string",
+                                  "enum": [
+                                    "+",
+                                    "−"
+                                  ]
+                                },
+                                "ergebnis": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zahlen",
+                                "rechenzeichen"
+                              ],
+                              "additionalProperties": false
                             }
                           ]
                         }
@@ -2362,6 +2780,44 @@
                                 "einteilung"
                               ],
                               "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "rechnung"
+                                },
+                                "zahlen": {
+                                  "minItems": 2,
+                                  "maxItems": 4,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  }
+                                },
+                                "rechenzeichen": {
+                                  "type": "string",
+                                  "enum": [
+                                    "+",
+                                    "−"
+                                  ]
+                                },
+                                "ergebnis": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zahlen",
+                                "rechenzeichen"
+                              ],
+                              "additionalProperties": false
                             }
                           ]
                         }
@@ -2535,6 +2991,44 @@
                                     "einteilung"
                                   ],
                                   "additionalProperties": false
+                                },
+                                {
+                                  "type": "object",
+                                  "properties": {
+                                    "art": {
+                                      "type": "string",
+                                      "const": "rechnung"
+                                    },
+                                    "zahlen": {
+                                      "minItems": 2,
+                                      "maxItems": 4,
+                                      "type": "array",
+                                      "items": {
+                                        "type": "string",
+                                        "minLength": 1
+                                      }
+                                    },
+                                    "rechenzeichen": {
+                                      "type": "string",
+                                      "enum": [
+                                        "+",
+                                        "−"
+                                      ]
+                                    },
+                                    "ergebnis": {
+                                      "type": "string",
+                                      "minLength": 1
+                                    },
+                                    "beschriftung": {
+                                      "type": "string"
+                                    }
+                                  },
+                                  "required": [
+                                    "art",
+                                    "zahlen",
+                                    "rechenzeichen"
+                                  ],
+                                  "additionalProperties": false
                                 }
                               ]
                             }
@@ -2687,6 +3181,44 @@
                               "required": [
                                 "art",
                                 "einteilung"
+                              ],
+                              "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "rechnung"
+                                },
+                                "zahlen": {
+                                  "minItems": 2,
+                                  "maxItems": 4,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  }
+                                },
+                                "rechenzeichen": {
+                                  "type": "string",
+                                  "enum": [
+                                    "+",
+                                    "−"
+                                  ]
+                                },
+                                "ergebnis": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zahlen",
+                                "rechenzeichen"
                               ],
                               "additionalProperties": false
                             }
@@ -2887,6 +3419,44 @@
                               "required": [
                                 "art",
                                 "einteilung"
+                              ],
+                              "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "rechnung"
+                                },
+                                "zahlen": {
+                                  "minItems": 2,
+                                  "maxItems": 4,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  }
+                                },
+                                "rechenzeichen": {
+                                  "type": "string",
+                                  "enum": [
+                                    "+",
+                                    "−"
+                                  ]
+                                },
+                                "ergebnis": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zahlen",
+                                "rechenzeichen"
                               ],
                               "additionalProperties": false
                             }
@@ -3098,6 +3668,44 @@
                               "required": [
                                 "art",
                                 "einteilung"
+                              ],
+                              "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "rechnung"
+                                },
+                                "zahlen": {
+                                  "minItems": 2,
+                                  "maxItems": 4,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  }
+                                },
+                                "rechenzeichen": {
+                                  "type": "string",
+                                  "enum": [
+                                    "+",
+                                    "−"
+                                  ]
+                                },
+                                "ergebnis": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zahlen",
+                                "rechenzeichen"
                               ],
                               "additionalProperties": false
                             }
@@ -3349,6 +3957,44 @@
                                 "einteilung"
                               ],
                               "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "rechnung"
+                                },
+                                "zahlen": {
+                                  "minItems": 2,
+                                  "maxItems": 4,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  }
+                                },
+                                "rechenzeichen": {
+                                  "type": "string",
+                                  "enum": [
+                                    "+",
+                                    "−"
+                                  ]
+                                },
+                                "ergebnis": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zahlen",
+                                "rechenzeichen"
+                              ],
+                              "additionalProperties": false
                             }
                           ]
                         }
@@ -3563,6 +4209,44 @@
                                 "einteilung"
                               ],
                               "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "rechnung"
+                                },
+                                "zahlen": {
+                                  "minItems": 2,
+                                  "maxItems": 4,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  }
+                                },
+                                "rechenzeichen": {
+                                  "type": "string",
+                                  "enum": [
+                                    "+",
+                                    "−"
+                                  ]
+                                },
+                                "ergebnis": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zahlen",
+                                "rechenzeichen"
+                              ],
+                              "additionalProperties": false
                             }
                           ]
                         }
@@ -3755,6 +4439,44 @@
                                 "einteilung"
                               ],
                               "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "rechnung"
+                                },
+                                "zahlen": {
+                                  "minItems": 2,
+                                  "maxItems": 4,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  }
+                                },
+                                "rechenzeichen": {
+                                  "type": "string",
+                                  "enum": [
+                                    "+",
+                                    "−"
+                                  ]
+                                },
+                                "ergebnis": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zahlen",
+                                "rechenzeichen"
+                              ],
+                              "additionalProperties": false
                             }
                           ]
                         }
@@ -3928,6 +4650,44 @@
                                     "einteilung"
                                   ],
                                   "additionalProperties": false
+                                },
+                                {
+                                  "type": "object",
+                                  "properties": {
+                                    "art": {
+                                      "type": "string",
+                                      "const": "rechnung"
+                                    },
+                                    "zahlen": {
+                                      "minItems": 2,
+                                      "maxItems": 4,
+                                      "type": "array",
+                                      "items": {
+                                        "type": "string",
+                                        "minLength": 1
+                                      }
+                                    },
+                                    "rechenzeichen": {
+                                      "type": "string",
+                                      "enum": [
+                                        "+",
+                                        "−"
+                                      ]
+                                    },
+                                    "ergebnis": {
+                                      "type": "string",
+                                      "minLength": 1
+                                    },
+                                    "beschriftung": {
+                                      "type": "string"
+                                    }
+                                  },
+                                  "required": [
+                                    "art",
+                                    "zahlen",
+                                    "rechenzeichen"
+                                  ],
+                                  "additionalProperties": false
                                 }
                               ]
                             }
@@ -4080,6 +4840,44 @@
                               "required": [
                                 "art",
                                 "einteilung"
+                              ],
+                              "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "rechnung"
+                                },
+                                "zahlen": {
+                                  "minItems": 2,
+                                  "maxItems": 4,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  }
+                                },
+                                "rechenzeichen": {
+                                  "type": "string",
+                                  "enum": [
+                                    "+",
+                                    "−"
+                                  ]
+                                },
+                                "ergebnis": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zahlen",
+                                "rechenzeichen"
                               ],
                               "additionalProperties": false
                             }
@@ -4280,6 +5078,44 @@
                               "required": [
                                 "art",
                                 "einteilung"
+                              ],
+                              "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "rechnung"
+                                },
+                                "zahlen": {
+                                  "minItems": 2,
+                                  "maxItems": 4,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  }
+                                },
+                                "rechenzeichen": {
+                                  "type": "string",
+                                  "enum": [
+                                    "+",
+                                    "−"
+                                  ]
+                                },
+                                "ergebnis": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zahlen",
+                                "rechenzeichen"
                               ],
                               "additionalProperties": false
                             }
@@ -4491,6 +5327,44 @@
                               "required": [
                                 "art",
                                 "einteilung"
+                              ],
+                              "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "rechnung"
+                                },
+                                "zahlen": {
+                                  "minItems": 2,
+                                  "maxItems": 4,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  }
+                                },
+                                "rechenzeichen": {
+                                  "type": "string",
+                                  "enum": [
+                                    "+",
+                                    "−"
+                                  ]
+                                },
+                                "ergebnis": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zahlen",
+                                "rechenzeichen"
                               ],
                               "additionalProperties": false
                             }
@@ -4742,6 +5616,44 @@
                                 "einteilung"
                               ],
                               "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "rechnung"
+                                },
+                                "zahlen": {
+                                  "minItems": 2,
+                                  "maxItems": 4,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  }
+                                },
+                                "rechenzeichen": {
+                                  "type": "string",
+                                  "enum": [
+                                    "+",
+                                    "−"
+                                  ]
+                                },
+                                "ergebnis": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zahlen",
+                                "rechenzeichen"
+                              ],
+                              "additionalProperties": false
                             }
                           ]
                         }
@@ -4956,6 +5868,44 @@
                                 "einteilung"
                               ],
                               "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "rechnung"
+                                },
+                                "zahlen": {
+                                  "minItems": 2,
+                                  "maxItems": 4,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  }
+                                },
+                                "rechenzeichen": {
+                                  "type": "string",
+                                  "enum": [
+                                    "+",
+                                    "−"
+                                  ]
+                                },
+                                "ergebnis": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zahlen",
+                                "rechenzeichen"
+                              ],
+                              "additionalProperties": false
                             }
                           ]
                         }
@@ -5148,6 +6098,44 @@
                                 "einteilung"
                               ],
                               "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "rechnung"
+                                },
+                                "zahlen": {
+                                  "minItems": 2,
+                                  "maxItems": 4,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  }
+                                },
+                                "rechenzeichen": {
+                                  "type": "string",
+                                  "enum": [
+                                    "+",
+                                    "−"
+                                  ]
+                                },
+                                "ergebnis": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zahlen",
+                                "rechenzeichen"
+                              ],
+                              "additionalProperties": false
                             }
                           ]
                         }
@@ -5321,6 +6309,44 @@
                                     "einteilung"
                                   ],
                                   "additionalProperties": false
+                                },
+                                {
+                                  "type": "object",
+                                  "properties": {
+                                    "art": {
+                                      "type": "string",
+                                      "const": "rechnung"
+                                    },
+                                    "zahlen": {
+                                      "minItems": 2,
+                                      "maxItems": 4,
+                                      "type": "array",
+                                      "items": {
+                                        "type": "string",
+                                        "minLength": 1
+                                      }
+                                    },
+                                    "rechenzeichen": {
+                                      "type": "string",
+                                      "enum": [
+                                        "+",
+                                        "−"
+                                      ]
+                                    },
+                                    "ergebnis": {
+                                      "type": "string",
+                                      "minLength": 1
+                                    },
+                                    "beschriftung": {
+                                      "type": "string"
+                                    }
+                                  },
+                                  "required": [
+                                    "art",
+                                    "zahlen",
+                                    "rechenzeichen"
+                                  ],
+                                  "additionalProperties": false
                                 }
                               ]
                             }
@@ -5473,6 +6499,44 @@
                               "required": [
                                 "art",
                                 "einteilung"
+                              ],
+                              "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "rechnung"
+                                },
+                                "zahlen": {
+                                  "minItems": 2,
+                                  "maxItems": 4,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  }
+                                },
+                                "rechenzeichen": {
+                                  "type": "string",
+                                  "enum": [
+                                    "+",
+                                    "−"
+                                  ]
+                                },
+                                "ergebnis": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zahlen",
+                                "rechenzeichen"
                               ],
                               "additionalProperties": false
                             }
@@ -5673,6 +6737,44 @@
                               "required": [
                                 "art",
                                 "einteilung"
+                              ],
+                              "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "rechnung"
+                                },
+                                "zahlen": {
+                                  "minItems": 2,
+                                  "maxItems": 4,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  }
+                                },
+                                "rechenzeichen": {
+                                  "type": "string",
+                                  "enum": [
+                                    "+",
+                                    "−"
+                                  ]
+                                },
+                                "ergebnis": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zahlen",
+                                "rechenzeichen"
                               ],
                               "additionalProperties": false
                             }
@@ -5884,6 +6986,44 @@
                               "required": [
                                 "art",
                                 "einteilung"
+                              ],
+                              "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "rechnung"
+                                },
+                                "zahlen": {
+                                  "minItems": 2,
+                                  "maxItems": 4,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  }
+                                },
+                                "rechenzeichen": {
+                                  "type": "string",
+                                  "enum": [
+                                    "+",
+                                    "−"
+                                  ]
+                                },
+                                "ergebnis": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zahlen",
+                                "rechenzeichen"
                               ],
                               "additionalProperties": false
                             }
@@ -6100,12 +7240,19 @@
                       "type": "integer",
                       "minimum": -9007199254740991,
                       "maximum": 9007199254740991
+                    },
+                    "werte": {
+                      "minItems": 1,
+                      "type": "array",
+                      "items": {
+                        "type": "integer",
+                        "minimum": -9007199254740991,
+                        "maximum": 9007199254740991
+                      }
                     }
                   },
                   "required": [
-                    "art",
-                    "min",
-                    "max"
+                    "art"
                   ],
                   "additionalProperties": false
                 },
@@ -6328,6 +7475,44 @@
                             "einteilung"
                           ],
                           "additionalProperties": false
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "art": {
+                              "type": "string",
+                              "const": "rechnung"
+                            },
+                            "zahlen": {
+                              "minItems": 2,
+                              "maxItems": 4,
+                              "type": "array",
+                              "items": {
+                                "type": "string",
+                                "minLength": 1
+                              }
+                            },
+                            "rechenzeichen": {
+                              "type": "string",
+                              "enum": [
+                                "+",
+                                "−"
+                              ]
+                            },
+                            "ergebnis": {
+                              "type": "string",
+                              "minLength": 1
+                            },
+                            "beschriftung": {
+                              "type": "string"
+                            }
+                          },
+                          "required": [
+                            "art",
+                            "zahlen",
+                            "rechenzeichen"
+                          ],
+                          "additionalProperties": false
                         }
                       ]
                     }
@@ -6542,6 +7727,44 @@
                             "einteilung"
                           ],
                           "additionalProperties": false
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "art": {
+                              "type": "string",
+                              "const": "rechnung"
+                            },
+                            "zahlen": {
+                              "minItems": 2,
+                              "maxItems": 4,
+                              "type": "array",
+                              "items": {
+                                "type": "string",
+                                "minLength": 1
+                              }
+                            },
+                            "rechenzeichen": {
+                              "type": "string",
+                              "enum": [
+                                "+",
+                                "−"
+                              ]
+                            },
+                            "ergebnis": {
+                              "type": "string",
+                              "minLength": 1
+                            },
+                            "beschriftung": {
+                              "type": "string"
+                            }
+                          },
+                          "required": [
+                            "art",
+                            "zahlen",
+                            "rechenzeichen"
+                          ],
+                          "additionalProperties": false
                         }
                       ]
                     }
@@ -6734,6 +7957,44 @@
                             "einteilung"
                           ],
                           "additionalProperties": false
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "art": {
+                              "type": "string",
+                              "const": "rechnung"
+                            },
+                            "zahlen": {
+                              "minItems": 2,
+                              "maxItems": 4,
+                              "type": "array",
+                              "items": {
+                                "type": "string",
+                                "minLength": 1
+                              }
+                            },
+                            "rechenzeichen": {
+                              "type": "string",
+                              "enum": [
+                                "+",
+                                "−"
+                              ]
+                            },
+                            "ergebnis": {
+                              "type": "string",
+                              "minLength": 1
+                            },
+                            "beschriftung": {
+                              "type": "string"
+                            }
+                          },
+                          "required": [
+                            "art",
+                            "zahlen",
+                            "rechenzeichen"
+                          ],
+                          "additionalProperties": false
                         }
                       ]
                     }
@@ -6907,6 +8168,44 @@
                                 "einteilung"
                               ],
                               "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "rechnung"
+                                },
+                                "zahlen": {
+                                  "minItems": 2,
+                                  "maxItems": 4,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  }
+                                },
+                                "rechenzeichen": {
+                                  "type": "string",
+                                  "enum": [
+                                    "+",
+                                    "−"
+                                  ]
+                                },
+                                "ergebnis": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zahlen",
+                                "rechenzeichen"
+                              ],
+                              "additionalProperties": false
                             }
                           ]
                         }
@@ -7059,6 +8358,44 @@
                           "required": [
                             "art",
                             "einteilung"
+                          ],
+                          "additionalProperties": false
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "art": {
+                              "type": "string",
+                              "const": "rechnung"
+                            },
+                            "zahlen": {
+                              "minItems": 2,
+                              "maxItems": 4,
+                              "type": "array",
+                              "items": {
+                                "type": "string",
+                                "minLength": 1
+                              }
+                            },
+                            "rechenzeichen": {
+                              "type": "string",
+                              "enum": [
+                                "+",
+                                "−"
+                              ]
+                            },
+                            "ergebnis": {
+                              "type": "string",
+                              "minLength": 1
+                            },
+                            "beschriftung": {
+                              "type": "string"
+                            }
+                          },
+                          "required": [
+                            "art",
+                            "zahlen",
+                            "rechenzeichen"
                           ],
                           "additionalProperties": false
                         }
@@ -7259,6 +8596,44 @@
                           "required": [
                             "art",
                             "einteilung"
+                          ],
+                          "additionalProperties": false
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "art": {
+                              "type": "string",
+                              "const": "rechnung"
+                            },
+                            "zahlen": {
+                              "minItems": 2,
+                              "maxItems": 4,
+                              "type": "array",
+                              "items": {
+                                "type": "string",
+                                "minLength": 1
+                              }
+                            },
+                            "rechenzeichen": {
+                              "type": "string",
+                              "enum": [
+                                "+",
+                                "−"
+                              ]
+                            },
+                            "ergebnis": {
+                              "type": "string",
+                              "minLength": 1
+                            },
+                            "beschriftung": {
+                              "type": "string"
+                            }
+                          },
+                          "required": [
+                            "art",
+                            "zahlen",
+                            "rechenzeichen"
                           ],
                           "additionalProperties": false
                         }
@@ -7470,6 +8845,44 @@
                           "required": [
                             "art",
                             "einteilung"
+                          ],
+                          "additionalProperties": false
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "art": {
+                              "type": "string",
+                              "const": "rechnung"
+                            },
+                            "zahlen": {
+                              "minItems": 2,
+                              "maxItems": 4,
+                              "type": "array",
+                              "items": {
+                                "type": "string",
+                                "minLength": 1
+                              }
+                            },
+                            "rechenzeichen": {
+                              "type": "string",
+                              "enum": [
+                                "+",
+                                "−"
+                              ]
+                            },
+                            "ergebnis": {
+                              "type": "string",
+                              "minLength": 1
+                            },
+                            "beschriftung": {
+                              "type": "string"
+                            }
+                          },
+                          "required": [
+                            "art",
+                            "zahlen",
+                            "rechenzeichen"
                           ],
                           "additionalProperties": false
                         }
@@ -7792,6 +9205,44 @@
                                 "einteilung"
                               ],
                               "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "rechnung"
+                                },
+                                "zahlen": {
+                                  "minItems": 2,
+                                  "maxItems": 4,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  }
+                                },
+                                "rechenzeichen": {
+                                  "type": "string",
+                                  "enum": [
+                                    "+",
+                                    "−"
+                                  ]
+                                },
+                                "ergebnis": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zahlen",
+                                "rechenzeichen"
+                              ],
+                              "additionalProperties": false
                             }
                           ]
                         }
@@ -8006,6 +9457,44 @@
                                 "einteilung"
                               ],
                               "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "rechnung"
+                                },
+                                "zahlen": {
+                                  "minItems": 2,
+                                  "maxItems": 4,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  }
+                                },
+                                "rechenzeichen": {
+                                  "type": "string",
+                                  "enum": [
+                                    "+",
+                                    "−"
+                                  ]
+                                },
+                                "ergebnis": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zahlen",
+                                "rechenzeichen"
+                              ],
+                              "additionalProperties": false
                             }
                           ]
                         }
@@ -8198,6 +9687,44 @@
                                 "einteilung"
                               ],
                               "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "rechnung"
+                                },
+                                "zahlen": {
+                                  "minItems": 2,
+                                  "maxItems": 4,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  }
+                                },
+                                "rechenzeichen": {
+                                  "type": "string",
+                                  "enum": [
+                                    "+",
+                                    "−"
+                                  ]
+                                },
+                                "ergebnis": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zahlen",
+                                "rechenzeichen"
+                              ],
+                              "additionalProperties": false
                             }
                           ]
                         }
@@ -8371,6 +9898,44 @@
                                     "einteilung"
                                   ],
                                   "additionalProperties": false
+                                },
+                                {
+                                  "type": "object",
+                                  "properties": {
+                                    "art": {
+                                      "type": "string",
+                                      "const": "rechnung"
+                                    },
+                                    "zahlen": {
+                                      "minItems": 2,
+                                      "maxItems": 4,
+                                      "type": "array",
+                                      "items": {
+                                        "type": "string",
+                                        "minLength": 1
+                                      }
+                                    },
+                                    "rechenzeichen": {
+                                      "type": "string",
+                                      "enum": [
+                                        "+",
+                                        "−"
+                                      ]
+                                    },
+                                    "ergebnis": {
+                                      "type": "string",
+                                      "minLength": 1
+                                    },
+                                    "beschriftung": {
+                                      "type": "string"
+                                    }
+                                  },
+                                  "required": [
+                                    "art",
+                                    "zahlen",
+                                    "rechenzeichen"
+                                  ],
+                                  "additionalProperties": false
                                 }
                               ]
                             }
@@ -8523,6 +10088,44 @@
                               "required": [
                                 "art",
                                 "einteilung"
+                              ],
+                              "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "rechnung"
+                                },
+                                "zahlen": {
+                                  "minItems": 2,
+                                  "maxItems": 4,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  }
+                                },
+                                "rechenzeichen": {
+                                  "type": "string",
+                                  "enum": [
+                                    "+",
+                                    "−"
+                                  ]
+                                },
+                                "ergebnis": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zahlen",
+                                "rechenzeichen"
                               ],
                               "additionalProperties": false
                             }
@@ -8723,6 +10326,44 @@
                               "required": [
                                 "art",
                                 "einteilung"
+                              ],
+                              "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "rechnung"
+                                },
+                                "zahlen": {
+                                  "minItems": 2,
+                                  "maxItems": 4,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  }
+                                },
+                                "rechenzeichen": {
+                                  "type": "string",
+                                  "enum": [
+                                    "+",
+                                    "−"
+                                  ]
+                                },
+                                "ergebnis": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zahlen",
+                                "rechenzeichen"
                               ],
                               "additionalProperties": false
                             }
@@ -8934,6 +10575,44 @@
                               "required": [
                                 "art",
                                 "einteilung"
+                              ],
+                              "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "rechnung"
+                                },
+                                "zahlen": {
+                                  "minItems": 2,
+                                  "maxItems": 4,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  }
+                                },
+                                "rechenzeichen": {
+                                  "type": "string",
+                                  "enum": [
+                                    "+",
+                                    "−"
+                                  ]
+                                },
+                                "ergebnis": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zahlen",
+                                "rechenzeichen"
                               ],
                               "additionalProperties": false
                             }
@@ -9204,6 +10883,44 @@
                                 "einteilung"
                               ],
                               "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "rechnung"
+                                },
+                                "zahlen": {
+                                  "minItems": 2,
+                                  "maxItems": 4,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  }
+                                },
+                                "rechenzeichen": {
+                                  "type": "string",
+                                  "enum": [
+                                    "+",
+                                    "−"
+                                  ]
+                                },
+                                "ergebnis": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zahlen",
+                                "rechenzeichen"
+                              ],
+                              "additionalProperties": false
                             }
                           ]
                         }
@@ -9418,6 +11135,44 @@
                                 "einteilung"
                               ],
                               "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "rechnung"
+                                },
+                                "zahlen": {
+                                  "minItems": 2,
+                                  "maxItems": 4,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  }
+                                },
+                                "rechenzeichen": {
+                                  "type": "string",
+                                  "enum": [
+                                    "+",
+                                    "−"
+                                  ]
+                                },
+                                "ergebnis": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zahlen",
+                                "rechenzeichen"
+                              ],
+                              "additionalProperties": false
                             }
                           ]
                         }
@@ -9610,6 +11365,44 @@
                                 "einteilung"
                               ],
                               "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "rechnung"
+                                },
+                                "zahlen": {
+                                  "minItems": 2,
+                                  "maxItems": 4,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  }
+                                },
+                                "rechenzeichen": {
+                                  "type": "string",
+                                  "enum": [
+                                    "+",
+                                    "−"
+                                  ]
+                                },
+                                "ergebnis": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zahlen",
+                                "rechenzeichen"
+                              ],
+                              "additionalProperties": false
                             }
                           ]
                         }
@@ -9783,6 +11576,44 @@
                                     "einteilung"
                                   ],
                                   "additionalProperties": false
+                                },
+                                {
+                                  "type": "object",
+                                  "properties": {
+                                    "art": {
+                                      "type": "string",
+                                      "const": "rechnung"
+                                    },
+                                    "zahlen": {
+                                      "minItems": 2,
+                                      "maxItems": 4,
+                                      "type": "array",
+                                      "items": {
+                                        "type": "string",
+                                        "minLength": 1
+                                      }
+                                    },
+                                    "rechenzeichen": {
+                                      "type": "string",
+                                      "enum": [
+                                        "+",
+                                        "−"
+                                      ]
+                                    },
+                                    "ergebnis": {
+                                      "type": "string",
+                                      "minLength": 1
+                                    },
+                                    "beschriftung": {
+                                      "type": "string"
+                                    }
+                                  },
+                                  "required": [
+                                    "art",
+                                    "zahlen",
+                                    "rechenzeichen"
+                                  ],
+                                  "additionalProperties": false
                                 }
                               ]
                             }
@@ -9935,6 +11766,44 @@
                               "required": [
                                 "art",
                                 "einteilung"
+                              ],
+                              "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "rechnung"
+                                },
+                                "zahlen": {
+                                  "minItems": 2,
+                                  "maxItems": 4,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  }
+                                },
+                                "rechenzeichen": {
+                                  "type": "string",
+                                  "enum": [
+                                    "+",
+                                    "−"
+                                  ]
+                                },
+                                "ergebnis": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zahlen",
+                                "rechenzeichen"
                               ],
                               "additionalProperties": false
                             }
@@ -10135,6 +12004,44 @@
                               "required": [
                                 "art",
                                 "einteilung"
+                              ],
+                              "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "rechnung"
+                                },
+                                "zahlen": {
+                                  "minItems": 2,
+                                  "maxItems": 4,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  }
+                                },
+                                "rechenzeichen": {
+                                  "type": "string",
+                                  "enum": [
+                                    "+",
+                                    "−"
+                                  ]
+                                },
+                                "ergebnis": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zahlen",
+                                "rechenzeichen"
                               ],
                               "additionalProperties": false
                             }
@@ -10346,6 +12253,44 @@
                               "required": [
                                 "art",
                                 "einteilung"
+                              ],
+                              "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "rechnung"
+                                },
+                                "zahlen": {
+                                  "minItems": 2,
+                                  "maxItems": 4,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  }
+                                },
+                                "rechenzeichen": {
+                                  "type": "string",
+                                  "enum": [
+                                    "+",
+                                    "−"
+                                  ]
+                                },
+                                "ergebnis": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zahlen",
+                                "rechenzeichen"
                               ],
                               "additionalProperties": false
                             }
@@ -10612,6 +12557,44 @@
                                 "einteilung"
                               ],
                               "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "rechnung"
+                                },
+                                "zahlen": {
+                                  "minItems": 2,
+                                  "maxItems": 4,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  }
+                                },
+                                "rechenzeichen": {
+                                  "type": "string",
+                                  "enum": [
+                                    "+",
+                                    "−"
+                                  ]
+                                },
+                                "ergebnis": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zahlen",
+                                "rechenzeichen"
+                              ],
+                              "additionalProperties": false
                             }
                           ]
                         }
@@ -10826,6 +12809,44 @@
                                 "einteilung"
                               ],
                               "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "rechnung"
+                                },
+                                "zahlen": {
+                                  "minItems": 2,
+                                  "maxItems": 4,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  }
+                                },
+                                "rechenzeichen": {
+                                  "type": "string",
+                                  "enum": [
+                                    "+",
+                                    "−"
+                                  ]
+                                },
+                                "ergebnis": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zahlen",
+                                "rechenzeichen"
+                              ],
+                              "additionalProperties": false
                             }
                           ]
                         }
@@ -11018,6 +13039,44 @@
                                 "einteilung"
                               ],
                               "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "rechnung"
+                                },
+                                "zahlen": {
+                                  "minItems": 2,
+                                  "maxItems": 4,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  }
+                                },
+                                "rechenzeichen": {
+                                  "type": "string",
+                                  "enum": [
+                                    "+",
+                                    "−"
+                                  ]
+                                },
+                                "ergebnis": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zahlen",
+                                "rechenzeichen"
+                              ],
+                              "additionalProperties": false
                             }
                           ]
                         }
@@ -11191,6 +13250,44 @@
                                     "einteilung"
                                   ],
                                   "additionalProperties": false
+                                },
+                                {
+                                  "type": "object",
+                                  "properties": {
+                                    "art": {
+                                      "type": "string",
+                                      "const": "rechnung"
+                                    },
+                                    "zahlen": {
+                                      "minItems": 2,
+                                      "maxItems": 4,
+                                      "type": "array",
+                                      "items": {
+                                        "type": "string",
+                                        "minLength": 1
+                                      }
+                                    },
+                                    "rechenzeichen": {
+                                      "type": "string",
+                                      "enum": [
+                                        "+",
+                                        "−"
+                                      ]
+                                    },
+                                    "ergebnis": {
+                                      "type": "string",
+                                      "minLength": 1
+                                    },
+                                    "beschriftung": {
+                                      "type": "string"
+                                    }
+                                  },
+                                  "required": [
+                                    "art",
+                                    "zahlen",
+                                    "rechenzeichen"
+                                  ],
+                                  "additionalProperties": false
                                 }
                               ]
                             }
@@ -11343,6 +13440,44 @@
                               "required": [
                                 "art",
                                 "einteilung"
+                              ],
+                              "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "rechnung"
+                                },
+                                "zahlen": {
+                                  "minItems": 2,
+                                  "maxItems": 4,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  }
+                                },
+                                "rechenzeichen": {
+                                  "type": "string",
+                                  "enum": [
+                                    "+",
+                                    "−"
+                                  ]
+                                },
+                                "ergebnis": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zahlen",
+                                "rechenzeichen"
                               ],
                               "additionalProperties": false
                             }
@@ -11543,6 +13678,44 @@
                               "required": [
                                 "art",
                                 "einteilung"
+                              ],
+                              "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "rechnung"
+                                },
+                                "zahlen": {
+                                  "minItems": 2,
+                                  "maxItems": 4,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  }
+                                },
+                                "rechenzeichen": {
+                                  "type": "string",
+                                  "enum": [
+                                    "+",
+                                    "−"
+                                  ]
+                                },
+                                "ergebnis": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zahlen",
+                                "rechenzeichen"
                               ],
                               "additionalProperties": false
                             }
@@ -11754,6 +13927,44 @@
                               "required": [
                                 "art",
                                 "einteilung"
+                              ],
+                              "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "rechnung"
+                                },
+                                "zahlen": {
+                                  "minItems": 2,
+                                  "maxItems": 4,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  }
+                                },
+                                "rechenzeichen": {
+                                  "type": "string",
+                                  "enum": [
+                                    "+",
+                                    "−"
+                                  ]
+                                },
+                                "ergebnis": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zahlen",
+                                "rechenzeichen"
                               ],
                               "additionalProperties": false
                             }

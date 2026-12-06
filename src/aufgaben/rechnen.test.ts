@@ -1,0 +1,45 @@
+// Code parts added for the unit "Mit Dezimalzahlen rechnen":
+// whole-number parameters from a list and the written-calculation picture.
+import { describe, expect, it } from "vitest";
+import { bild, vorlage } from "../inhalt/schema";
+import { rechnungBeschreibung } from "../komponenten/Rechnung";
+import { erzeugeParameter } from "./erzeugen";
+import { Zufall } from "./zufall";
+
+describe("ganze Zahl aus einer Liste („werte“)", () => {
+  const v = vorlage.parse({
+    id: "stufe",
+    parameter: { f: { art: "ganz", werte: [10, 100, 1000] } },
+    aufgabe: { id: "stufe-a", typ: "zahl", frage: "{f}", antwort: "{f}", hilfen: ["a", "b"], loesungsweg: "c" },
+  });
+  it("nimmt nur Werte aus der Liste, alle kommen vor", () => {
+    const gesehen = new Set<number>();
+    for (let s = 0; s < 200; s++) {
+      const p = erzeugeParameter(v, new Zufall(s)).f as { wert: number };
+      expect([10, 100, 1000]).toContain(p.wert);
+      gesehen.add(p.wert);
+    }
+    expect(gesehen.size).toBe(3);
+  });
+  it("entweder min/max oder werte", () => {
+    const p = (x: object) => vorlage.safeParse({ ...v, parameter: { f: { art: "ganz", ...x } } }).success;
+    expect(p({ min: 1, max: 3 })).toBe(true);
+    expect(p({ werte: [2, 4] })).toBe(true);
+    expect(p({})).toBe(false);
+    expect(p({ min: 1 })).toBe(false);
+    expect(p({ min: 1, max: 3, werte: [2] })).toBe(false);
+  });
+});
+
+describe("Bild „rechnung“", () => {
+  it("wird im Schema angenommen", () => {
+    expect(bild.safeParse({ art: "rechnung", zahlen: ["3,5", "1,25"], rechenzeichen: "+", ergebnis: "4,75" }).success).toBe(true);
+    expect(bild.safeParse({ art: "rechnung", zahlen: ["3,5"], rechenzeichen: "+" }).success).toBe(false);
+    expect(bild.safeParse({ art: "rechnung", zahlen: ["3,5", "1"], rechenzeichen: "·" }).success).toBe(false);
+  });
+  it("Beschreibung für Screenreader", () => {
+    expect(rechnungBeschreibung({ zahlen: ["5", "2,35"], rechenzeichen: "−", ergebnis: "2,65" })).toBe(
+      "Schriftliche Rechnung, Komma unter Komma: 5 minus 2,35 gleich 2,65",
+    );
+  });
+});

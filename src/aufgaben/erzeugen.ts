@@ -106,7 +106,7 @@ export function erzeugeParameter(vorlage: Vorlage, zufall: Zufall): Kontext {
     for (const [name, p] of Object.entries(vorlage.parameter)) {
       const w =
         p.art === "ganz"
-          ? ({ art: "ganz", wert: zufall.ganz(p.min, p.max) } as const)
+          ? ({ art: "ganz", wert: p.werte ? zufall.waehle(p.werte) : zufall.ganz(p.min!, p.max!) } as const)
           : p.art === "dezimal"
             ? erzeugeDezimal(p, zufall)
             : erzeugeBruch(p, zufall);
@@ -152,7 +152,7 @@ export function erzeugeAusVorlage(vorlage: Vorlage, seed: number): KonkreteAufga
   const bilder = [...(aufgabe.bilder ?? []), ...(aufgabe.typ === "auswahl" ? aufgabe.optionen.flatMap((o) => (o.bild ? [o.bild] : [])) : [])];
   for (const b of bilder) {
     if (b.art === "zahlenstrahl") b.einteilung = alsGanzzahl(b.einteilung, "einteilung", vorlage.id);
-    else {
+    else if (b.art !== "rechnung") {
       b.teile = alsGanzzahl(b.teile, "teile", vorlage.id);
       b.gefaerbt = alsGanzzahl(b.gefaerbt, "gefaerbt", vorlage.id, 0);
     }

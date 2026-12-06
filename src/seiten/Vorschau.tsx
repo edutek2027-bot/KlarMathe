@@ -171,7 +171,7 @@ function VorschauAufgabe({ nr, aufgabe, paket }: { nr: number; aufgabe: Konkrete
     <div className="vorschau-aufgabe">
       <div className="vorschau-info">
         <strong>Aufgabe {nr}</strong> · {info.join(" · ")}
-        <button type="button" className="link-knopf" onClick={() => setRunde(runde + 1)}>Zurücksetzen</button>
+        <button type="button" className="link-knopf vorschau-reset" onClick={() => setRunde(runde + 1)}>Zurücksetzen</button>
       </div>
       <AufgabeKarte key={runde} aufgabe={aufgabe} fehlerkatalog={paket.fehlerkatalog} />
       <details className="vorschau-loesung">

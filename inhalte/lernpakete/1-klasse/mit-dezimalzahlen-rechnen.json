@@ -1,0 +1,1469 @@
+{
+  "$schema": "../../../schema/lernpaket.schema.json",
+  "status": "zu prüfen (Lehrkraft)",
+  "id": "mit-dezimalzahlen-rechnen",
+  "titel": "Mit Dezimalzahlen rechnen",
+  "version": 1,
+  "kurzbeschreibung": "Du lernst, Dezimalzahlen zu addieren und zu subtrahieren (Komma unter Komma), mit 10, 100, 1000 zu multiplizieren und zu dividieren, Dezimalzahlen mit natürlichen Zahlen zu multiplizieren und zu dividieren und Ergebnisse mit einem Überschlag zu kontrollieren.",
+  "lehrplanBezug": {
+    "klasse": 1,
+    "kompetenzbereich": "Zahlen und Maße",
+    "kompetenzen": [
+      "MS1-ZM-06"
+    ],
+    "handlungsbereiche": [
+      "Darstellen und Interpretieren",
+      "Operieren",
+      "Vermuten und Begründen",
+      "Modellieren und Problemlösen"
+    ]
+  },
+  "vorwissenCheck": {
+    "einleitung": "Bevor wir starten: Löse diese kurzen Aufgaben. So sehen wir, ob du alles mitbringst, was du zum Rechnen mit Dezimalzahlen brauchst.",
+    "aufgaben": [
+      {
+        "id": "vw-addieren",
+        "typ": "zahl",
+        "frage": "Rechne schriftlich: **346 + 278**",
+        "antwort": "624",
+        "kompetenz": "MS1-ZM-02",
+        "hilfen": [
+          "Schreib Einer unter Einer, Zehner unter Zehner, Hunderter unter Hunderter.",
+          "Rechne von rechts nach links und vergiss den Übertrag nicht."
+        ],
+        "loesungsweg": "6 + 8 = 14, schreibe 4, Übertrag 1. 4 + 7 + 1 = 12, schreibe 2, Übertrag 1. 3 + 2 + 1 = 6. Ergebnis: 624."
+      },
+      {
+        "id": "vw-mal-hundert",
+        "typ": "zahl",
+        "frage": "Rechne: **36 · 100**",
+        "antwort": "3600",
+        "kompetenz": "MS1-ZM-02",
+        "hilfen": [
+          "Beim Multiplizieren mit 100 wird jede Ziffer 100-mal so viel wert.",
+          "Bei natürlichen Zahlen hängst du so viele Nullen an, wie 100 hat."
+        ],
+        "loesungsweg": "36 · 100 = 3600."
+      },
+      {
+        "id": "vw-dividieren",
+        "typ": "zahl",
+        "frage": "Rechne: **96 : 4**",
+        "antwort": "24",
+        "kompetenz": "MS1-ZM-02",
+        "hilfen": [
+          "Dividiere Stelle für Stelle von links.",
+          "9 : 4 = 2 Rest 1. Dann 16 : 4."
+        ],
+        "loesungsweg": "9 : 4 = 2 Rest 1, 16 : 4 = 4. Ergebnis: 24. Probe: 24 · 4 = 96."
+      },
+      {
+        "id": "vw-vergleich",
+        "typ": "vergleich",
+        "frage": "Setze das richtige Zeichen ein: <, = oder >.",
+        "links": "0,4",
+        "rechts": "0,35",
+        "kompetenz": "MS1-ZM-05",
+        "hilfen": [
+          "Gib beiden Zahlen gleich viele Stellen nach dem Komma.",
+          "Vergleiche Stelle für Stelle von links."
+        ],
+        "loesungsweg": "0,4 = 0,40 und 0,40 > 0,35."
+      },
+      {
+        "id": "vw-zehnerbruch",
+        "typ": "zahl",
+        "frage": "Schreib [[7/100]] als **Dezimalzahl**.",
+        "antwort": "0,07",
+        "format": "dezimal",
+        "kompetenz": "MS1-ZM-05",
+        "hilfen": [
+          "Der Nenner 100 bedeutet Hundertstel.",
+          "Hundertstel stehen an der zweiten Stelle nach dem Komma."
+        ],
+        "loesungsweg": "[[7/100]] = 7 Hundertstel = 0,07."
+      }
+    ],
+    "bestehensgrenze": 0.6,
+    "beiNichtBestehen": {
+      "text": "Einige Grundlagen sitzen noch nicht ganz. Wiederhole zuerst **Dezimalzahlen darstellen und vergleichen** und das **schriftliche Rechnen** mit natürlichen Zahlen. Du kannst aber auch gleich weitermachen – nimm dir dann bei den Tipps ruhig mehr Zeit.",
+      "empfehlung": [
+        "MS1-ZM-05",
+        "MS1-ZM-02"
+      ]
+    }
+  },
+  "erklaerung": {
+    "einleitung": "Mit Dezimalzahlen rechnest du fast so wie mit natürlichen Zahlen. Du musst nur gut auf das **Komma** aufpassen. Das brauchst du jeden Tag: beim Einkaufen, beim Messen und beim Sport.",
+    "abschnitte": [
+      {
+        "titel": "Addieren: Komma unter Komma",
+        "text": "Beim schriftlichen Addieren schreibst du die Zahlen so untereinander, dass **Komma unter Komma** steht. Dann stehen Einer unter Einern, Zehntel unter Zehnteln und Hundertstel unter Hundertsteln.\nFehlende Stellen füllst du mit **Nullen** auf: 3,5 = 3,50.\nDann rechnest du wie gewohnt von rechts nach links. Das Komma im Ergebnis steht unter den anderen Kommas.",
+        "bilder": [
+          {
+            "art": "rechnung",
+            "zahlen": [
+              "3,5",
+              "1,25"
+            ],
+            "rechenzeichen": "+",
+            "ergebnis": "4,75",
+            "beschriftung": "3,5 + 1,25 = 4,75"
+          }
+        ],
+        "alltag": "An der Kassa: Ein Heft um 1,85 € und ein Stift um 0,9 € kosten zusammen 2,75 €."
+      },
+      {
+        "titel": "Subtrahieren",
+        "text": "Auch beim Subtrahieren gilt: **Komma unter Komma**.\nIst die obere Zahl eine natürliche Zahl, schreibst du sie mit Komma und Nullen: 5 = 5,00.\nDann rechnest du von rechts nach links und borgst, wenn eine Ziffer oben zu klein ist.",
+        "bilder": [
+          {
+            "art": "rechnung",
+            "zahlen": [
+              "5",
+              "2,35"
+            ],
+            "rechenzeichen": "−",
+            "ergebnis": "2,65",
+            "beschriftung": "5 − 2,35 = 2,65"
+          }
+        ],
+        "alltag": "Du zahlst mit einem 5-€-Schein und kaufst um 2,35 €. Du bekommst 2,65 € zurück."
+      },
+      {
+        "titel": "Im Kopf: Zehntel bündeln",
+        "text": "0,7 + 0,5: Das sind 7 Zehntel + 5 Zehntel = **12 Zehntel**.\n10 Zehntel sind 1 Ganzes. Also sind 12 Zehntel = 1 Ganzes und 2 Zehntel = **1,2**.\n**Achtung:** 0,7 + 0,5 ist nicht 0,12!",
+        "bilder": [
+          {
+            "art": "streifen",
+            "teile": 10,
+            "gefaerbt": 10,
+            "beschriftung": "10 Zehntel = 1"
+          },
+          {
+            "art": "streifen",
+            "teile": 10,
+            "gefaerbt": 2,
+            "beschriftung": "2 Zehntel = 0,2"
+          }
+        ]
+      },
+      {
+        "titel": "Mal 10, 100, 1000",
+        "text": "Beim Multiplizieren mit 10 wird jede Ziffer 10-mal so viel wert. In der Stellenwerttafel rückt sie **eine Stelle nach links**. Einfach gesagt: Das **Komma wandert nach rechts**.\n· 10 → 1 Stelle · 100 → 2 Stellen · 1000 → 3 Stellen\nBeispiele: 3,47 · 10 = 34,7 · 3,47 · 100 = 347 · 3,47 · 1000 = 3470\nFehlen Stellen, füllst du mit Nullen auf.\n**Achtung:** 2,5 · 10 ist nicht 2,50 – eine Null am Ende nach dem Komma ändert nichts."
+      },
+      {
+        "titel": "Durch 10, 100, 1000",
+        "text": "Beim Dividieren durch 10 wird jede Ziffer 10-mal weniger wert. Sie rückt **eine Stelle nach rechts**. Das **Komma wandert nach links**.\n: 10 → 1 Stelle · : 100 → 2 Stellen · : 1000 → 3 Stellen\nBeispiele: 52,8 : 10 = 5,28 · 52,8 : 100 = 0,528 · 4,2 : 100 = 0,042\nVor der Zahl füllst du fehlende Stellen mit Nullen auf.",
+        "alltag": "1 m = 100 cm. 35 cm sind 35 : 100 = 0,35 m."
+      },
+      {
+        "titel": "Dezimalzahl mal natürliche Zahl",
+        "text": "Beispiel: 2,35 · 3\n1. Rechne **ohne Komma**: 235 · 3 = 705.\n2. 2,35 hat **zwei** Stellen nach dem Komma. Also hat auch das Ergebnis zwei Stellen: **7,05**.\n3. Überschlag zur Kontrolle: 2 · 3 = 6. Das passt zu 7,05."
+      },
+      {
+        "titel": "Dezimalzahl durch natürliche Zahl",
+        "text": "Beispiel: 9,6 : 4\n1. Dividiere wie gewohnt: 9 : 4 = 2, Rest 1.\n2. Jetzt kommst du über das Komma: Setze im Ergebnis das **Komma**.\n3. Der Rest 1 und die 6 Zehntel sind 16 Zehntel. 16 : 4 = 4.\nErgebnis: 9,6 : 4 = **2,4**. Probe: 2,4 · 4 = 9,6.",
+        "alltag": "4 Freundinnen teilen sich 9,60 € gerecht auf: Jede bekommt 2,40 €."
+      },
+      {
+        "titel": "Überschlag: Stimmt mein Ergebnis ungefähr?",
+        "text": "Beim **Überschlag** rundest du die Zahlen so, dass du leicht im Kopf rechnen kannst. Das Ergebnis ist ungefähr richtig.\nBeispiel: 4,8 · 6 ≈ 5 · 6 = 30. Das genaue Ergebnis 28,8 liegt in der Nähe – gut!\nHast du 2,88 oder 288 herausbekommen, weißt du sofort: Das Komma steht falsch."
+      },
+      {
+        "titel": "Für Profis: Dezimalzahl mal Dezimalzahl",
+        "text": "Beispiel: 0,3 · 0,4\n1. Rechne ohne Komma: 3 · 4 = 12.\n2. Zähle die Stellen nach dem Komma in **beiden** Faktoren zusammen: 1 + 1 = 2.\n3. Das Ergebnis hat zwei Stellen nach dem Komma: **0,12**.\nDas Ergebnis ist hier kleiner als beide Faktoren. Das ist richtig: Ein Zehntel von 0,4 ist nur wenig."
+      }
+    ]
+  },
+  "musterbeispiele": [
+    {
+      "titel": "Einkauf und Wechselgeld",
+      "aufgabe": "Mia kauft ein Heft um 1,85 € und einen Radiergummi um 0,6 €. Sie zahlt mit 5 €. Wie viel bekommt sie zurück?",
+      "bilder": [
+        {
+          "art": "rechnung",
+          "zahlen": [
+            "1,85",
+            "0,6"
+          ],
+          "rechenzeichen": "+",
+          "ergebnis": "2,45"
+        },
+        {
+          "art": "rechnung",
+          "zahlen": [
+            "5",
+            "2,45"
+          ],
+          "rechenzeichen": "−",
+          "ergebnis": "2,55"
+        }
+      ],
+      "schritte": [
+        {
+          "schritt": "Zuerst den Preis addieren: 1,85 + 0,60 = 2,45 €",
+          "begruendung": "Komma unter Komma. 0,6 = 0,60, damit beide Zahlen zwei Stellen haben."
+        },
+        {
+          "schritt": "Dann vom bezahlten Betrag abziehen: 5,00 − 2,45 = 2,55 €",
+          "begruendung": "5 € schreibt man als 5,00, dann steht Komma unter Komma."
+        },
+        {
+          "schritt": "Kontrolle: 2,45 + 2,55 = 5,00",
+          "begruendung": "Preis und Wechselgeld zusammen müssen wieder 5 € ergeben."
+        }
+      ],
+      "ergebnis": "Mia bekommt 2,55 € zurück."
+    },
+    {
+      "titel": "Dezimalzahl mal natürliche Zahl",
+      "aufgabe": "Ein Liter Milch kostet 1,29 €. Wie viel kosten 4 Liter?",
+      "schritte": [
+        {
+          "schritt": "Überschlag: 1,29 ≈ 1 und 1 · 4 = 4",
+          "begruendung": "So weiß ich vorher: Das Ergebnis ist etwas mehr als 4 €."
+        },
+        {
+          "schritt": "Ohne Komma rechnen: 129 · 4 = 516",
+          "begruendung": "Zuerst rechnet man wie mit natürlichen Zahlen."
+        },
+        {
+          "schritt": "Komma setzen: 5,16",
+          "begruendung": "1,29 hat zwei Stellen nach dem Komma, also auch das Ergebnis."
+        },
+        {
+          "schritt": "Vergleich mit dem Überschlag: 5,16 ist etwas mehr als 4. Das passt.",
+          "begruendung": "Mit 51,6 oder 0,516 wäre das Komma falsch."
+        }
+      ],
+      "ergebnis": "4 Liter Milch kosten 5,16 €."
+    },
+    {
+      "titel": "Dezimalzahl durch natürliche Zahl",
+      "aufgabe": "Ein 7,5 m langes Seil wird in 3 gleich lange Stücke geschnitten. Wie lang ist ein Stück?",
+      "schritte": [
+        {
+          "schritt": "7 : 3 = 2, Rest 1",
+          "begruendung": "Man dividiert Stelle für Stelle von links."
+        },
+        {
+          "schritt": "Komma im Ergebnis setzen: 2,…",
+          "begruendung": "Jetzt kommen die Zehntel dran, also geht man über das Komma."
+        },
+        {
+          "schritt": "Rest 1 und 5 Zehntel = 15 Zehntel. 15 : 3 = 5",
+          "begruendung": "1 Ganzes sind 10 Zehntel."
+        },
+        {
+          "schritt": "Probe: 2,5 · 3 = 7,5",
+          "begruendung": "Mit der Umkehrrechnung kontrolliert man das Ergebnis."
+        }
+      ],
+      "ergebnis": "Ein Stück ist 2,5 m lang."
+    }
+  ],
+  "ueben": {
+    "grundlagen": [
+      {
+        "id": "g-komma-regel",
+        "typ": "auswahl",
+        "frage": "Was ist beim schriftlichen Addieren von Dezimalzahlen am wichtigsten?",
+        "optionen": [
+          {
+            "id": "komma",
+            "text": "Komma unter Komma schreiben"
+          },
+          {
+            "id": "rechts",
+            "text": "Die letzten Ziffern untereinander schreiben"
+          },
+          {
+            "id": "links",
+            "text": "Die ersten Ziffern untereinander schreiben"
+          }
+        ],
+        "richtig": [
+          "komma"
+        ],
+        "kompetenz": "MS1-ZM-06",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Denk daran: Zehntel darf man nur zu Zehnteln addieren.",
+          "Was muss untereinander stehen, damit Zehntel unter Zehnteln stehen?"
+        ],
+        "loesungsweg": "Komma unter Komma: Dann stehen Einer unter Einern, Zehntel unter Zehnteln, Hundertstel unter Hundertsteln."
+      },
+      {
+        "vorlage": "add-gleich",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "sub-gleich",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "add-zehntel",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "mal-stufenzahl",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "durch-stufenzahl",
+        "anzahl": 2
+      }
+    ],
+    "standard": [
+      {
+        "vorlage": "add-verschieden",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "sub-verschieden",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "sub-von-ganz",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "mal-natuerlich",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "mal-natuerlich-h",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "durch-natuerlich",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "durch-natuerlich-h",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "ueberschlag-ab",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "ueberschlag-auf",
+        "anzahl": 1
+      }
+    ],
+    "standardAHS": [
+      {
+        "vorlage": "mal-dezimal",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "luecke",
+        "anzahl": 2
+      },
+      {
+        "id": "a-komma-setzen",
+        "typ": "auswahl",
+        "frage": "Bei **2,4 · 3,15** hat Jonas ohne Komma gerechnet und **7560** bekommen. Wo gehört das Komma hin?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "7,560"
+          },
+          {
+            "id": "b",
+            "text": "75,60"
+          },
+          {
+            "id": "c",
+            "text": "756,0"
+          },
+          {
+            "id": "d",
+            "text": "0,7560"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS1-ZM-06",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Mach einen Überschlag: 2 · 3 = ?",
+          "Oder zähle die Stellen nach dem Komma in beiden Faktoren zusammen."
+        ],
+        "loesungsweg": "Überschlag: 2 · 3 = 6, das Ergebnis ist also ungefähr 6 bis 8. Stellen nach dem Komma: 1 + 2 = 3. Also 7,560 = 7,56."
+      },
+      {
+        "id": "a-mal-kleiner",
+        "typ": "auswahl",
+        "frage": "Paul sagt: „Beim Multiplizieren wird das Ergebnis **immer** größer.“ Stimmt das?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Ja, das stimmt immer."
+          },
+          {
+            "id": "b",
+            "text": "Nein, z. B. 8 · 0,5 = 4 ist kleiner als 8."
+          },
+          {
+            "id": "c",
+            "text": "Nur bei Dezimalzahlen größer als 10 stimmt es nicht."
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS1-ZM-06",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Probiere es aus: Rechne 8 · 0,5.",
+          "Was bedeutet „mal 0,5“? Denk an „die Hälfte von …“."
+        ],
+        "loesungsweg": "Nein. 8 · 0,5 = 4, das ist die Hälfte von 8. Multipliziert man mit einer Zahl kleiner als 1, wird das Ergebnis kleiner."
+      },
+      {
+        "id": "a-hefte",
+        "typ": "zahl",
+        "frage": "**3 Hefte** kosten zusammen **4,05 €**. Wie viel kostet **ein** Heft?",
+        "antwort": "1,35",
+        "format": "dezimal",
+        "einheit": "€",
+        "textaufgabe": true,
+        "kompetenz": "MS1-ZM-06",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "stellenwert"
+        ],
+        "hilfen": [
+          "Ein Heft kostet den dritten Teil: Rechne 4,05 : 3.",
+          "4 : 3 = 1 Rest 1. Dann geht es mit den Zehnteln weiter."
+        ],
+        "loesungsweg": "4,05 : 3 = 1,35. Probe: 1,35 · 3 = 4,05."
+      }
+    ]
+  },
+  "vorlagen": [
+    {
+      "id": "add-gleich",
+      "beschreibung": "Zwei Dezimalzahlen mit je zwei Stellen nach dem Komma addieren (mit Rechenschema).",
+      "parameter": {
+        "a": {
+          "art": "dezimal",
+          "stellen": 2,
+          "ganze": {
+            "min": 0,
+            "max": 20
+          }
+        },
+        "b": {
+          "art": "dezimal",
+          "stellen": 2,
+          "ganze": {
+            "min": 0,
+            "max": 20
+          }
+        }
+      },
+      "aufgabe": {
+        "id": "add-gleich-aufgabe",
+        "typ": "zahl",
+        "frage": "Rechne schriftlich: **{a} + {b}**",
+        "bilder": [
+          {
+            "art": "rechnung",
+            "zahlen": [
+              "{a}",
+              "{b}"
+            ],
+            "rechenzeichen": "+"
+          }
+        ],
+        "antwort": "{dez: a+b}",
+        "format": "dezimal",
+        "kompetenz": "MS1-ZM-06",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "stellenwert"
+        ],
+        "hilfen": [
+          "Schreib die Zahlen so untereinander, dass **Komma unter Komma** steht.",
+          "Rechne dann wie bei natürlichen Zahlen von rechts nach links. Das Komma im Ergebnis steht genau unter den anderen Kommas."
+        ],
+        "loesungsweg": "Komma unter Komma, dann von rechts nach links addieren: {a} + {b} = {dez: a+b}."
+      }
+    },
+    {
+      "id": "add-zehntel",
+      "beschreibung": "Kopfrechnen: Zehntel addieren, oft mit Übergang (0,7 + 0,5 = 1,2).",
+      "parameter": {
+        "g": {
+          "art": "ganz",
+          "min": 0,
+          "max": 9
+        },
+        "h": {
+          "art": "ganz",
+          "min": 0,
+          "max": 9
+        },
+        "x": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        },
+        "y": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        }
+      },
+      "aufgabe": {
+        "id": "add-zehntel-aufgabe",
+        "typ": "zahl",
+        "frage": "Rechne im Kopf: **{g},{x} + {h},{y}**",
+        "antwort": "{dez: g+h+(x+y)/10}",
+        "format": "dezimal",
+        "kompetenz": "MS1-ZM-06",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "uebergang",
+          "stellenwert"
+        ],
+        "hilfen": [
+          "Addiere zuerst die Ganzen, dann die Zehntel.",
+          "10 Zehntel sind 1 Ganzes. Hast du 10 oder mehr Zehntel, bündelst du sie zu einem Ganzen."
+        ],
+        "loesungsweg": "Ganze: {g} + {h} = {g+h}. Zehntel: {x} + {y} = {x+y} Zehntel. Zusammen: {dez: g+h+(x+y)/10}."
+      }
+    },
+    {
+      "id": "add-verschieden",
+      "beschreibung": "Addieren, wenn die Zahlen verschieden viele Stellen nach dem Komma haben (Falle: rechtsbündig schreiben).",
+      "parameter": {
+        "a": {
+          "art": "dezimal",
+          "stellen": 1,
+          "ganze": {
+            "min": 1,
+            "max": 20
+          }
+        },
+        "b": {
+          "art": "dezimal",
+          "stellen": 2,
+          "ganze": {
+            "min": 0,
+            "max": 20
+          },
+          "nachkomma": {
+            "min": 11,
+            "max": 99
+          }
+        }
+      },
+      "aufgabe": {
+        "id": "add-verschieden-aufgabe",
+        "typ": "zahl",
+        "frage": "Rechne: **{a} + {b}**",
+        "antwort": "{dez: a+b}",
+        "format": "dezimal",
+        "kompetenz": "MS1-ZM-06",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "rechtsbuendig",
+          "stellenwert"
+        ],
+        "hilfen": [
+          "Schreib die Zahlen so untereinander, dass **Komma unter Komma** steht.",
+          "Fehlende Stellen nach dem Komma kannst du mit Nullen auffüllen.",
+          "Rechne dann wie bei natürlichen Zahlen von rechts nach links. Das Komma im Ergebnis steht genau unter den anderen Kommas."
+        ],
+        "loesungsweg": "Komma unter Komma: {a} = {a}0. Dann {a}0 + {b} = {dez: a+b}."
+      }
+    },
+    {
+      "id": "sub-gleich",
+      "beschreibung": "Zwei Dezimalzahlen mit je zwei Stellen nach dem Komma subtrahieren (mit Rechenschema).",
+      "parameter": {
+        "a": {
+          "art": "dezimal",
+          "stellen": 2,
+          "ganze": {
+            "min": 1,
+            "max": 20
+          }
+        },
+        "b": {
+          "art": "dezimal",
+          "stellen": 2,
+          "ganze": {
+            "min": 0,
+            "max": 9
+          }
+        }
+      },
+      "bedingungen": [
+        {
+          "art": "absteigend",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        }
+      ],
+      "aufgabe": {
+        "id": "sub-gleich-aufgabe",
+        "typ": "zahl",
+        "frage": "Rechne schriftlich: **{a} − {b}**",
+        "bilder": [
+          {
+            "art": "rechnung",
+            "zahlen": [
+              "{a}",
+              "{b}"
+            ],
+            "rechenzeichen": "−"
+          }
+        ],
+        "antwort": "{dez: a-b}",
+        "format": "dezimal",
+        "kompetenz": "MS1-ZM-06",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "stellenwert"
+        ],
+        "hilfen": [
+          "Komma unter Komma – das ist hier schon erledigt.",
+          "Rechne von rechts nach links. Ist eine Ziffer oben zu klein, borgst du dir 1 von der nächsten Stelle (wie bei natürlichen Zahlen)."
+        ],
+        "loesungsweg": "Komma unter Komma, dann von rechts nach links subtrahieren: {a} − {b} = {dez: a-b}."
+      }
+    },
+    {
+      "id": "sub-verschieden",
+      "beschreibung": "Subtrahieren, wenn die Zahlen verschieden viele Stellen nach dem Komma haben.",
+      "parameter": {
+        "a": {
+          "art": "dezimal",
+          "stellen": 1,
+          "ganze": {
+            "min": 2,
+            "max": 20
+          }
+        },
+        "b": {
+          "art": "dezimal",
+          "stellen": 2,
+          "ganze": {
+            "min": 0,
+            "max": 9
+          },
+          "nachkomma": {
+            "min": 11,
+            "max": 99
+          }
+        }
+      },
+      "bedingungen": [
+        {
+          "art": "absteigend",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        }
+      ],
+      "aufgabe": {
+        "id": "sub-verschieden-aufgabe",
+        "typ": "zahl",
+        "frage": "Rechne: **{a} − {b}**",
+        "antwort": "{dez: a-b}",
+        "format": "dezimal",
+        "kompetenz": "MS1-ZM-06",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "stellenwert"
+        ],
+        "hilfen": [
+          "Schreib Komma unter Komma.",
+          "Hänge an {a} eine Null an: {a} = {a}0. Jetzt haben beide Zahlen gleich viele Stellen.",
+          "Rechne von rechts nach links wie bei natürlichen Zahlen."
+        ],
+        "loesungsweg": "{a} = {a}0. Dann {a}0 − {b} = {dez: a-b}."
+      }
+    },
+    {
+      "id": "sub-von-ganz",
+      "beschreibung": "Eine Dezimalzahl von einer natürlichen Zahl abziehen (z. B. Wechselgeld: 5 − 1,35).",
+      "parameter": {
+        "k": {
+          "art": "ganz",
+          "min": 2,
+          "max": 20
+        },
+        "g": {
+          "art": "ganz",
+          "min": 0,
+          "max": 1
+        },
+        "x": {
+          "art": "ganz",
+          "min": 0,
+          "max": 9
+        },
+        "y": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        }
+      },
+      "aufgabe": {
+        "id": "sub-von-ganz-aufgabe",
+        "typ": "zahl",
+        "frage": "Rechne: **{k} − {g},{x}{y}**",
+        "antwort": "{dez: k-g-(x*10+y)/100}",
+        "format": "dezimal",
+        "kompetenz": "MS1-ZM-06",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "ganze-abgezogen",
+          "stellenwert"
+        ],
+        "hilfen": [
+          "Schreib {k} mit Komma: {k} = {k},00.",
+          "Jetzt steht Komma unter Komma. Rechne von rechts nach links und borge, wenn nötig."
+        ],
+        "loesungsweg": "{k} = {k},00. Dann {k},00 − {g},{x}{y} = {dez: k-g-(x*10+y)/100}."
+      }
+    },
+    {
+      "id": "mal-stufenzahl",
+      "beschreibung": "Mit 10, 100 oder 1000 multiplizieren.",
+      "parameter": {
+        "a": {
+          "art": "dezimal",
+          "stellen": 3,
+          "ganze": {
+            "min": 0,
+            "max": 9
+          }
+        },
+        "f": {
+          "art": "ganz",
+          "werte": [
+            10,
+            100,
+            1000
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "mal-stufenzahl-aufgabe",
+        "typ": "zahl",
+        "frage": "Rechne: **{a} · {f}**",
+        "antwort": "{dez: a*f}",
+        "format": "dezimal",
+        "kompetenz": "MS1-ZM-06",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "null-angehaengt",
+          "richtung-mal",
+          "stellenwert"
+        ],
+        "hilfen": [
+          "Beim Multiplizieren mit 10 wird jede Ziffer 10-mal so viel wert: Sie rückt in der Stellenwerttafel um **eine Stelle nach links**.",
+          "Du kannst dir auch merken: Das Komma wandert nach **rechts** – bei 10 um eine Stelle, bei 100 um zwei, bei 1000 um drei Stellen.",
+          "Fehlen Stellen, füllst du sie mit Nullen auf."
+        ],
+        "loesungsweg": "Mal {f}: Das Komma wandert um so viele Stellen nach rechts, wie {f} Nullen hat. {a} · {f} = {dez: a*f}."
+      }
+    },
+    {
+      "id": "durch-stufenzahl",
+      "beschreibung": "Durch 10, 100 oder 1000 dividieren.",
+      "parameter": {
+        "a": {
+          "art": "dezimal",
+          "stellen": 1,
+          "ganze": {
+            "min": 1,
+            "max": 99
+          }
+        },
+        "f": {
+          "art": "ganz",
+          "werte": [
+            10,
+            100,
+            1000
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "durch-stufenzahl-aufgabe",
+        "typ": "zahl",
+        "frage": "Rechne: **{a} : {f}**",
+        "antwort": "{dez: a/f}",
+        "format": "dezimal",
+        "kompetenz": "MS1-ZM-06",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "richtung-durch",
+          "stellenwert"
+        ],
+        "hilfen": [
+          "Beim Dividieren durch 10 wird jede Ziffer 10-mal weniger wert: Sie rückt in der Stellenwerttafel um **eine Stelle nach rechts**.",
+          "Du kannst dir auch merken: Das Komma wandert nach **links** – bei 10 um eine Stelle, bei 100 um zwei, bei 1000 um drei Stellen.",
+          "Fehlen Stellen vor der Zahl, füllst du sie mit Nullen auf (z. B. 0,05)."
+        ],
+        "loesungsweg": "Durch {f}: Das Komma wandert um so viele Stellen nach links, wie {f} Nullen hat. {a} : {f} = {dez: a/f}."
+      }
+    },
+    {
+      "id": "mal-natuerlich",
+      "beschreibung": "Eine Dezimalzahl mit einer Stelle nach dem Komma mit einer einstelligen Zahl multiplizieren.",
+      "parameter": {
+        "g": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        },
+        "x": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        },
+        "k": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        }
+      },
+      "aufgabe": {
+        "id": "mal-natuerlich-aufgabe",
+        "typ": "zahl",
+        "frage": "Rechne: **{g},{x} · {k}**",
+        "antwort": "{dez: (g*10+x)*k/10}",
+        "format": "dezimal",
+        "kompetenz": "MS1-ZM-06",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "getrennt-mal",
+          "stellenwert"
+        ],
+        "hilfen": [
+          "Rechne zuerst **ohne Komma**, so als wären es natürliche Zahlen.",
+          "Zähle die Stellen nach dem Komma in der Dezimalzahl. Genau so viele Stellen nach dem Komma hat das Ergebnis.",
+          "Mach zur Kontrolle einen Überschlag: Runde die Dezimalzahl auf Ganze und rechne."
+        ],
+        "loesungsweg": "Ohne Komma: {g}{x} · {k} = {(g*10+x)*k}. {g},{x} hat eine Stelle nach dem Komma, also auch das Ergebnis: {g},{x} · {k} = {dez: (g*10+x)*k/10}."
+      }
+    },
+    {
+      "id": "mal-natuerlich-h",
+      "beschreibung": "Eine Dezimalzahl mit zwei Stellen nach dem Komma mit einer einstelligen Zahl multiplizieren.",
+      "parameter": {
+        "a": {
+          "art": "dezimal",
+          "stellen": 2,
+          "ganze": {
+            "min": 0,
+            "max": 9
+          },
+          "nachkomma": {
+            "min": 11,
+            "max": 99
+          }
+        },
+        "k": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        }
+      },
+      "aufgabe": {
+        "id": "mal-natuerlich-h-aufgabe",
+        "typ": "zahl",
+        "frage": "Rechne: **{a} · {k}**",
+        "antwort": "{dez: a*k}",
+        "format": "dezimal",
+        "kompetenz": "MS1-ZM-06",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "stellenwert"
+        ],
+        "hilfen": [
+          "Rechne zuerst **ohne Komma**, so als wären es natürliche Zahlen.",
+          "Zähle die Stellen nach dem Komma in der Dezimalzahl. Genau so viele Stellen nach dem Komma hat das Ergebnis.",
+          "Mach zur Kontrolle einen Überschlag: Runde die Dezimalzahl auf Ganze und rechne."
+        ],
+        "loesungsweg": "Ohne Komma: {a.z} · {k} = {a.z*k}. {a} hat zwei Stellen nach dem Komma, also auch das Ergebnis: {a} · {k} = {dez: a*k}."
+      }
+    },
+    {
+      "id": "durch-natuerlich",
+      "beschreibung": "Eine Dezimalzahl durch eine einstellige Zahl dividieren (geht auf, Ergebnis mit einer Stelle nach dem Komma).",
+      "parameter": {
+        "q": {
+          "art": "dezimal",
+          "stellen": 1,
+          "ganze": {
+            "min": 0,
+            "max": 9
+          }
+        },
+        "k": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        }
+      },
+      "aufgabe": {
+        "id": "durch-natuerlich-aufgabe",
+        "typ": "zahl",
+        "frage": "Rechne: **{dez: q*k} : {k}**",
+        "antwort": "{q}",
+        "format": "dezimal",
+        "kompetenz": "MS1-ZM-06",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "stellenwert"
+        ],
+        "hilfen": [
+          "Dividiere wie gewohnt, Stelle für Stelle von links.",
+          "Sobald du beim Dividieren über das Komma kommst, setzt du auch im Ergebnis das Komma.",
+          "Kontrolle: Ergebnis mal Divisor muss wieder die Ausgangszahl ergeben."
+        ],
+        "loesungsweg": "{dez: q*k} : {k} = {q}. Probe: {q} · {k} = {dez: q*k}."
+      }
+    },
+    {
+      "id": "durch-natuerlich-h",
+      "beschreibung": "Durch eine einstellige Zahl dividieren, Ergebnis mit zwei Stellen nach dem Komma.",
+      "parameter": {
+        "q": {
+          "art": "dezimal",
+          "stellen": 2,
+          "ganze": {
+            "min": 0,
+            "max": 20
+          },
+          "nachkomma": {
+            "min": 11,
+            "max": 99
+          }
+        },
+        "k": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        }
+      },
+      "aufgabe": {
+        "id": "durch-natuerlich-h-aufgabe",
+        "typ": "zahl",
+        "frage": "Rechne: **{dez: q*k} : {k}**",
+        "antwort": "{q}",
+        "format": "dezimal",
+        "kompetenz": "MS1-ZM-06",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "stellenwert"
+        ],
+        "hilfen": [
+          "Dividiere wie gewohnt, Stelle für Stelle von links.",
+          "Sobald du beim Dividieren über das Komma kommst, setzt du auch im Ergebnis das Komma.",
+          "Kontrolle: Ergebnis mal Divisor muss wieder die Ausgangszahl ergeben."
+        ],
+        "loesungsweg": "{dez: q*k} : {k} = {q}. Probe: {q} · {k} = {dez: q*k}."
+      }
+    },
+    {
+      "id": "ueberschlag-ab",
+      "beschreibung": "Überschlag: Dezimalzahl auf Ganze abrunden und multiplizieren.",
+      "parameter": {
+        "g": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        },
+        "x": {
+          "art": "ganz",
+          "min": 1,
+          "max": 4
+        },
+        "k": {
+          "art": "ganz",
+          "min": 3,
+          "max": 9
+        }
+      },
+      "aufgabe": {
+        "id": "ueberschlag-ab-aufgabe",
+        "typ": "zahl",
+        "frage": "Mach einen **Überschlag** für **{g},{x} · {k}**: Runde {g},{x} auf Ganze und rechne dann. Welches Ergebnis bekommst du ungefähr?",
+        "antwort": "{g*k}",
+        "kompetenz": "MS1-ZM-06",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "genau-gerechnet"
+        ],
+        "hilfen": [
+          "Runde die Dezimalzahl zuerst auf **Ganze**: Schau auf die Zehntelstelle.",
+          "0, 1, 2, 3, 4 → abrunden; 5, 6, 7, 8, 9 → aufrunden.",
+          "Rechne dann mit der gerundeten Zahl."
+        ],
+        "loesungsweg": "{g},{x} ≈ {g} (Zehntelstelle {x} → abrunden). Überschlag: {g} · {k} = {g*k}. Genau wäre es {dez: (g*10+x)*k/10}."
+      }
+    },
+    {
+      "id": "ueberschlag-auf",
+      "beschreibung": "Überschlag: Dezimalzahl auf Ganze aufrunden und multiplizieren.",
+      "parameter": {
+        "g": {
+          "art": "ganz",
+          "min": 1,
+          "max": 8
+        },
+        "x": {
+          "art": "ganz",
+          "min": 6,
+          "max": 9
+        },
+        "k": {
+          "art": "ganz",
+          "min": 3,
+          "max": 9
+        }
+      },
+      "aufgabe": {
+        "id": "ueberschlag-auf-aufgabe",
+        "typ": "zahl",
+        "frage": "Mach einen **Überschlag** für **{g},{x} · {k}**: Runde {g},{x} auf Ganze und rechne dann. Welches Ergebnis bekommst du ungefähr?",
+        "antwort": "{(g+1)*k}",
+        "kompetenz": "MS1-ZM-06",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "ueberschlag-abgeschnitten",
+          "genau-gerechnet"
+        ],
+        "hilfen": [
+          "Runde die Dezimalzahl zuerst auf **Ganze**: Schau auf die Zehntelstelle.",
+          "0, 1, 2, 3, 4 → abrunden; 5, 6, 7, 8, 9 → aufrunden.",
+          "Rechne dann mit der gerundeten Zahl."
+        ],
+        "loesungsweg": "{g},{x} ≈ {g+1} (Zehntelstelle {x} → aufrunden). Überschlag: {g+1} · {k} = {(g+1)*k}. Genau wäre es {dez: (g*10+x)*k/10}."
+      }
+    },
+    {
+      "id": "mal-dezimal",
+      "beschreibung": "Zwei Dezimalzahlen mit je einer Stelle nach dem Komma multiplizieren (Standard AHS).",
+      "parameter": {
+        "g": {
+          "art": "ganz",
+          "min": 0,
+          "max": 9
+        },
+        "x": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        },
+        "h": {
+          "art": "ganz",
+          "min": 0,
+          "max": 2
+        },
+        "y": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        }
+      },
+      "aufgabe": {
+        "id": "mal-dezimal-aufgabe",
+        "typ": "zahl",
+        "frage": "Rechne: **{g},{x} · {h},{y}**",
+        "antwort": "{dez: (g*10+x)*(h*10+y)/100}",
+        "format": "dezimal",
+        "kompetenz": "MS1-ZM-06",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "getrennt-dezimal",
+          "stellenwert"
+        ],
+        "hilfen": [
+          "Rechne zuerst ohne Komma: {g*10+x} · {h*10+y}.",
+          "Zähle die Stellen nach dem Komma in **beiden** Faktoren zusammen. So viele Stellen hat das Ergebnis.",
+          "Überschlag zur Kontrolle: Runde beide Zahlen und rechne."
+        ],
+        "loesungsweg": "Ohne Komma: {g*10+x} · {h*10+y} = {(g*10+x)*(h*10+y)}. Beide Faktoren haben je eine Stelle nach dem Komma, zusammen zwei. Also: {dez: (g*10+x)*(h*10+y)/100}."
+      }
+    },
+    {
+      "id": "luecke",
+      "beschreibung": "Fehlenden Summanden finden: {a} + ☐ = Summe (Standard AHS).",
+      "parameter": {
+        "a": {
+          "art": "dezimal",
+          "stellen": 2,
+          "ganze": {
+            "min": 0,
+            "max": 9
+          },
+          "nachkomma": {
+            "min": 11,
+            "max": 99
+          }
+        },
+        "b": {
+          "art": "dezimal",
+          "stellen": 1,
+          "ganze": {
+            "min": 0,
+            "max": 9
+          }
+        }
+      },
+      "aufgabe": {
+        "id": "luecke-aufgabe",
+        "typ": "zahl",
+        "frage": "Welche Zahl fehlt? **{a} + ☐ = {dez: a+b}**",
+        "antwort": "{b}",
+        "format": "dezimal",
+        "kompetenz": "MS1-ZM-06",
+        "handlungsbereich": "Vermuten und Begründen",
+        "fehler": [
+          "stellenwert"
+        ],
+        "hilfen": [
+          "Die fehlende Zahl ist der Unterschied zwischen dem Ergebnis und {a}.",
+          "Rechne also: {dez: a+b} − {a}. Achte auf Komma unter Komma."
+        ],
+        "loesungsweg": "☐ = {dez: a+b} − {a} = {b}. Probe: {a} + {b} = {dez: a+b}."
+      }
+    }
+  ],
+  "fehlerkatalog": [
+    {
+      "id": "rechtsbuendig",
+      "beschreibung": "Zahlen rechtsbündig statt Komma unter Komma geschrieben (2,5 + 1,25 = 1,50).",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{dez: (a.z+b.z)/100}"
+      },
+      "rueckmeldung": "Achtung: Du hast die letzten Ziffern untereinander geschrieben. Bei Dezimalzahlen muss **Komma unter Komma** stehen – dann stehen auch Zehntel unter Zehnteln. Fülle fehlende Stellen mit Nullen auf."
+    },
+    {
+      "id": "uebergang",
+      "beschreibung": "Zehntel addiert, aber nicht zu einem Ganzen gebündelt (0,7 + 0,5 = 0,12).",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{g+h},{x+y}"
+      },
+      "rueckmeldung": "Du hast die Zehntel richtig zusammengezählt, aber: 10 Zehntel sind **1 Ganzes**. Bündle die Zehntel und schreibe das Ganze vor das Komma."
+    },
+    {
+      "id": "ganze-abgezogen",
+      "beschreibung": "Nur die Ganzen abgezogen, die Stellen nach dem Komma einfach übernommen (5 − 1,35 = 4,35).",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{k-g},{x}{y}"
+      },
+      "rueckmeldung": "Du hast nur die Ganzen abgezogen. Schreib die natürliche Zahl mit Komma und Nullen (z. B. 5 = 5,00) und ziehe dann **alle** Stellen ab."
+    },
+    {
+      "id": "getrennt-mal",
+      "beschreibung": "Ganze und Zehntel getrennt multipliziert, ohne Übertrag (2,4 · 3 = 6,12).",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{g*k},{x*k}"
+      },
+      "rueckmeldung": "Du hast die Ganzen und die Zehntel getrennt multipliziert. Dabei geht der Übertrag verloren: 10 Zehntel sind 1 Ganzes. Rechne lieber zuerst ohne Komma und setze dann das Komma."
+    },
+    {
+      "id": "getrennt-dezimal",
+      "beschreibung": "Ganze mit Ganzen und Zehntel mit Zehnteln multipliziert (2,3 · 1,2 = 2,6).",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{g*h},{x*y}"
+      },
+      "rueckmeldung": "Man darf nicht Ganze mit Ganzen und Zehntel mit Zehnteln multiplizieren. Rechne zuerst ganz ohne Komma und zähle dann die Stellen nach dem Komma in beiden Faktoren zusammen."
+    },
+    {
+      "id": "null-angehaengt",
+      "beschreibung": "Beim Multiplizieren mit 10, 100, 1000 nur eine Null angehängt (2,5 · 10 = 2,50).",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a}"
+      },
+      "rueckmeldung": "Eine Null am Ende nach dem Komma ändert den Wert nicht. Bei Dezimalzahlen musst du das **Komma verschieben**: mal 10 → eine Stelle nach rechts."
+    },
+    {
+      "id": "richtung-mal",
+      "beschreibung": "Beim Multiplizieren mit 10, 100, 1000 das Komma in die falsche Richtung verschoben.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{dez: a/f}"
+      },
+      "rueckmeldung": "Das Komma ist in die falsche Richtung gewandert. Beim **Multiplizieren** wird die Zahl größer, das Komma wandert nach **rechts**."
+    },
+    {
+      "id": "richtung-durch",
+      "beschreibung": "Beim Dividieren durch 10, 100, 1000 das Komma in die falsche Richtung verschoben.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{dez: a*f}"
+      },
+      "rueckmeldung": "Das Komma ist in die falsche Richtung gewandert. Beim **Dividieren** wird die Zahl kleiner, das Komma wandert nach **links**."
+    },
+    {
+      "id": "genau-gerechnet",
+      "beschreibung": "Beim Überschlag genau gerechnet statt zuerst zu runden.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{dez: (g*10+x)*k/10}"
+      },
+      "rueckmeldung": "Das ist das genaue Ergebnis. Beim **Überschlag** rundest du zuerst auf Ganze und rechnest dann – das geht schneller im Kopf."
+    },
+    {
+      "id": "ueberschlag-abgeschnitten",
+      "beschreibung": "Beim Überschlag die Zehntel weggelassen statt aufzurunden.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{g*k}"
+      },
+      "rueckmeldung": "Du hast die Zehntel einfach weggelassen. Schau auf die Zehntelstelle: Ist sie 5 oder größer, wird **aufgerundet**."
+    },
+    {
+      "id": "stellenwert",
+      "beschreibung": "Die Ziffern stimmen, aber das Komma steht an der falschen Stelle (Ergebnis 10-, 100- oder 1000-mal zu groß oder zu klein).",
+      "erkennung": {
+        "art": "stellenwertVerschoben"
+      },
+      "rueckmeldung": "Die Ziffern stimmen, aber das **Komma** steht an der falschen Stelle. Mach einen Überschlag: Wie groß muss das Ergebnis ungefähr sein?"
+    }
+  ],
+  "hausuebung": {
+    "einleitung": "Deine Hausübung: Löse die Aufgaben in Ruhe. Mach bei jeder Rechnung zuerst einen kurzen Überschlag – so merkst du gleich, wenn das Komma falsch steht.",
+    "aufgaben": [
+      {
+        "vorlage": "add-verschieden",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "sub-von-ganz",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "mal-stufenzahl",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "mal-natuerlich",
+        "anzahl": 1
+      },
+      {
+        "id": "h-wechselgeld",
+        "typ": "zahl",
+        "frage": "Tim kauft eine Jause um **3,45 €** und zahlt mit einem **10-€-Schein**. Wie viel Wechselgeld bekommt er?",
+        "antwort": "6,55",
+        "format": "dezimal",
+        "einheit": "€",
+        "textaufgabe": true,
+        "kompetenz": "MS1-ZM-06",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "stellenwert"
+        ],
+        "hilfen": [
+          "Rechne 10 − 3,45. Schreib 10 als 10,00.",
+          "Komma unter Komma, dann von rechts nach links mit Borgen."
+        ],
+        "loesungsweg": "10,00 − 3,45 = 6,55. Kontrolle: 3,45 + 6,55 = 10,00."
+      },
+      {
+        "id": "h-staffel",
+        "typ": "zahl",
+        "frage": "Bei der Staffel laufen 4 Kinder je 50 m. Ihre Zeiten: **8,4 s**, **7,85 s**, **8,1 s** und **7,9 s**. Wie lange braucht die Staffel insgesamt?",
+        "bilder": [
+          {
+            "art": "rechnung",
+            "zahlen": [
+              "8,4",
+              "7,85",
+              "8,1",
+              "7,9"
+            ],
+            "rechenzeichen": "+"
+          }
+        ],
+        "antwort": "32,25",
+        "format": "dezimal",
+        "einheit": "s",
+        "textaufgabe": true,
+        "kompetenz": "MS1-ZM-06",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "stellenwert"
+        ],
+        "hilfen": [
+          "Schreib alle Zeiten Komma unter Komma untereinander.",
+          "Fülle fehlende Hundertstel mit Nullen auf: 8,4 = 8,40."
+        ],
+        "loesungsweg": "8,40 + 7,85 + 8,10 + 7,90 = 32,25 s."
+      },
+      {
+        "id": "h-pizza",
+        "typ": "zahl",
+        "frage": "4 Freunde teilen sich die Rechnung für eine große Pizza: **13,60 €**. Wie viel zahlt jeder?",
+        "antwort": "3,4",
+        "format": "dezimal",
+        "einheit": "€",
+        "textaufgabe": true,
+        "kompetenz": "MS1-ZM-06",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "stellenwert"
+        ],
+        "hilfen": [
+          "Rechne 13,60 : 4.",
+          "13 : 4 = 3 Rest 1. Dann geht es mit den Zehnteln weiter."
+        ],
+        "loesungsweg": "13,6 : 4 = 3,4. Jeder zahlt 3,40 €. Probe: 3,40 · 4 = 13,60."
+      }
+    ]
+  },
+  "wiederholung": {
+    "abstaendeTage": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "aufgaben": [
+      {
+        "vorlage": "add-verschieden",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "sub-von-ganz",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "mal-stufenzahl",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "mal-natuerlich",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "durch-natuerlich",
+        "anzahl": 1
+      }
+    ]
+  },
+  "lernzielkontrolle": {
+    "einleitung": "Jetzt kannst du zeigen, was du gelernt hast – wie bei einer kleinen Schularbeit. Es gibt keine Tipps und du hast pro Aufgabe einen Versuch. Am Ende siehst du, was du schon sicher kannst und was du noch üben solltest.",
+    "aufgaben": [
+      {
+        "vorlage": "add-gleich",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "sub-gleich",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "add-zehntel",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "mal-stufenzahl",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "add-verschieden",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "sub-von-ganz",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "durch-stufenzahl",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "mal-natuerlich-h",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "durch-natuerlich-h",
+        "niveau": "standard"
+      },
+      {
+        "id": "t-milch",
+        "typ": "zahl",
+        "frage": "Ein Liter Milch kostet **1,29 €**. Wie viel kosten **3 Liter**?",
+        "antwort": "3,87",
+        "format": "dezimal",
+        "einheit": "€",
+        "textaufgabe": true,
+        "niveau": "standard",
+        "kompetenz": "MS1-ZM-06",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "stellenwert"
+        ],
+        "hilfen": [
+          "Rechne 1,29 · 3.",
+          "Rechne ohne Komma und setze dann das Komma."
+        ],
+        "loesungsweg": "129 · 3 = 387. Zwei Stellen nach dem Komma: 3,87 €."
+      },
+      {
+        "vorlage": "mal-dezimal",
+        "niveau": "standardAHS"
+      },
+      {
+        "id": "t-komma",
+        "typ": "auswahl",
+        "frage": "Bei **1,6 · 4,5** bekommt man ohne Komma **720**. Welches Ergebnis ist richtig?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "0,72"
+          },
+          {
+            "id": "b",
+            "text": "7,2"
+          },
+          {
+            "id": "c",
+            "text": "72"
+          },
+          {
+            "id": "d",
+            "text": "720"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "niveau": "standardAHS",
+        "kompetenz": "MS1-ZM-06",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Mach einen Überschlag.",
+          "Zähle die Stellen nach dem Komma in beiden Faktoren zusammen."
+        ],
+        "loesungsweg": "Überschlag: 2 · 4 = 8. Stellen nach dem Komma: 1 + 1 = 2. Also 7,20 = 7,2."
+      }
+    ]
+  }
+}

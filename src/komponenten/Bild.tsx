@@ -1,9 +1,11 @@
 import type { Bild as BildDaten } from "../inhalt/schema";
 import { Bruchmodell, modellBeschreibung } from "./Bruchmodell";
+import { Rechnung, rechnungBeschreibung } from "./Rechnung";
 import { Zahlenstrahl } from "./Zahlenstrahl";
 
 /** Shows one picture from the content files. */
 export function Bild({ bild, groesse }: { bild: BildDaten; groesse?: "normal" | "klein" }) {
+  if (bild.art === "rechnung") return <Rechnung {...bild} />;
   if (bild.art === "zahlenstrahl") {
     return <Zahlenstrahl von={bild.von} bis={bild.bis} einteilung={Number(bild.einteilung)} punkte={bild.punkte} />;
   }
@@ -23,6 +25,7 @@ export function Bilder({ bilder }: { bilder?: BildDaten[] }) {
 
 /** short description of a picture for screen readers (e.g. for answer options that are only a picture) */
 export function bildBeschreibung(bild: BildDaten): string {
+  if (bild.art === "rechnung") return rechnungBeschreibung(bild);
   if (bild.art === "zahlenstrahl") {
     const punkte = bild.punkte.map((p) => p.beschriftung ?? p.wert).join(", ");
     return `Zahlenstrahl von ${bild.von} bis ${bild.bis} mit ${bild.einteilung} gleichen Abschnitten${punkte ? `, Punkte: ${punkte}` : ""}`;

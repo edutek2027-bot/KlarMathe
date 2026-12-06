@@ -74,7 +74,17 @@ const zahlenstrahlBild = z.strictObject({
   punkte: z.array(z.strictObject({ wert: zahlText, beschriftung: z.string().optional() })).default([]),
 });
 
-export const bild = z.discriminatedUnion("art", [bruchmodell, zahlenstrahlBild]);
+/** written addition/subtraction with the numbers aligned at the comma ("Komma unter Komma") */
+const rechnungBild = z.strictObject({
+  art: z.literal("rechnung"),
+  zahlen: z.array(zahlText).min(2, "Eine Rechnung braucht mindestens 2 Zahlen.").max(4, "Höchstens 4 Zahlen."),
+  rechenzeichen: z.enum(["+", "−"]),
+  /** result below the line; leave out to show an empty line */
+  ergebnis: zahlText.optional(),
+  beschriftung: z.string().optional(),
+});
+
+export const bild = z.discriminatedUnion("art", [bruchmodell, zahlenstrahlBild, rechnungBild]);
 
 // ---------------------------------------------------------------------------
 // Aufgaben (konkrete Aufgaben mit festen Zahlen)
@@ -187,11 +197,17 @@ const bruchParameter = z.strictObject({
   echt: z.boolean().default(true),
 });
 
-const ganzParameter = z.strictObject({
-  art: z.literal("ganz"),
-  min: z.number().int(),
-  max: z.number().int(),
-});
+/** a whole number: from a range (min, max) or from a list (werte), e.g. [10, 100, 1000] */
+const ganzParameter = z
+  .strictObject({
+    art: z.literal("ganz"),
+    min: z.number().int().optional(),
+    max: z.number().int().optional(),
+    werte: z.array(z.number().int()).min(1).optional(),
+  })
+  .refine((p) => (p.werte ? p.min === undefined && p.max === undefined : p.min !== undefined && p.max !== undefined), {
+    message: "Eine ganze Zahl braucht entweder „min“ und „max“ oder eine Liste „werte“.",
+  });
 
 /** decimal number with exactly "stellen" decimal places, e.g. 0,35 (the last digit is never 0) */
 const dezimalParameter = z.strictObject({

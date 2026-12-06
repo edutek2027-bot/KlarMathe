@@ -4,9 +4,9 @@ Avusturya'daki Mittelschule öğrencileri için, özel ders (Nachhilfe) alıyorm
 başına matematik çalışılabilecek bir web uygulaması. Uygulamanın tamamı Almanca
 (Avusturya Almancası) hazırlanır.
 
-> **Durum:** Pilot tamam (9 adım). İki ünite baştan sona çalışılabiliyor (1. Klasse):
-> "Bruchzahlen darstellen und vergleichen" ve "Dezimalzahlen darstellen und vergleichen"
-> (ikincisi öğretmen kontrolü bekliyor). Her ünitede açıklama, alıştırma, Hausübung, test,
+> **Durum:** Pilot tamam (9 adım). Üç ünite baştan sona çalışılabiliyor (1. Klasse):
+> "Bruchzahlen darstellen und vergleichen", "Dezimalzahlen darstellen und vergleichen" ve
+> "Mit Dezimalzahlen rechnen" (hepsi öğretmen kontrolü bekliyor). Her ünitede açıklama, alıştırma, Hausübung, test,
 > sonuç, aralıklı tekrar ve öğrenci/veli ilerleme sayfası var. **Yayından önce yapılması gerekenler**
 > aşağıda, "Açık işler" bölümünde.
 >
@@ -192,6 +192,27 @@ Dosya: `inhalte/lernpakete/1-klasse/dezimalzahlen-darstellen-vergleichen.json` (
 almaması, Tausendstel'in sadece AHS seviyesinde olması, Textaufgaben'deki sayılar ve
 bağlamlar. Kontrolden sonra `status` alanını `"geprüft"` yapın.
 
+### 7.0c Üçüncü ünite: Mit Dezimalzahlen rechnen (öğretmen kontrolü)
+Dosya: `inhalte/lernpakete/1-klasse/mit-dezimalzahlen-rechnen.json` (yetkinlik `MS1-ZM-06`)
+
+İçindekiler:
+- **Vorwissen-Check:** 5 soru (natürliche Zahlen ile yazılı toplama, ·100, bölme; ondalık
+  karşılaştırma, Zehnerbruch). Başarısızlıkta `MS1-ZM-05` ve `MS1-ZM-02` önerilir.
+- **Erklärung:** 9 bölüm: toplama ("Komma unter Komma"), çıkarma, onda birleri akılda toplama,
+  ·10/100/1000, :10/100/1000, doğal sayı ile çarpma ve bölme, Überschlag (tahmini hesap),
+  "Für Profis": ondalık · ondalık
+- **Musterbeispiele:** 3 (alışveriş ve para üstü, süt fiyatı, ip bölme)
+- **Üben:** 3 seviye, 16 şablon. Ondalık · ondalık ve eksik sayıyı bulma sadece Standard AHS'de.
+- **Fehlerkatalog:** 11 tipik hata, ör. sayıları sağa hizalamak (2,5 + 1,25 = 1,50),
+  0,7 + 0,5 = 0,12, 5 − 1,35 = 4,35, 2,5 · 10 = 2,50, virgülü yanlış yöne kaydırmak,
+  2,4 · 3 = 6,12, Überschlag yerine tam hesap
+- **Hausübung:** 3 Textaufgabe (para üstü, bayrak yarışı süreleri, pizza hesabını bölmek)
+- **Wiederholung:** 5 soru; **Lernzielkontrolle:** 12 soru, üç seviyeden
+
+Öğretmenin özellikle kontrol etmesi gerekenler (**PRÜFEN**): 1. Klasse Lehrplan'ında hangi
+işlemlerin istendiği (özellikle ondalık · ondalık ve ondalık : doğal sayı), sayıların büyüklüğü,
+Textaufgaben. Kontrolden sonra `status` alanını `"geprüft"` yapın.
+
 ### 7.1 Lehrplan metinlerini doldurmak
 `inhalte/lehrplan/mittelschule.json` dosyasında 1. Klasse için 14 yetkinlik var. Örneğin
 `MS1-ZM-04` = Bruchzahlen darstellen und vergleichen. Her yetkinlikte
@@ -242,6 +263,11 @@ Her soruda **2–3 `hilfen`** (ipucu) ve bir **`loesungsweg`** (çözüm yolu) z
 | `zahlenstrahl` | Sayı doğrusunda yer gösterme (nokta en yakın çizgiye oturur) | `ziel`, `von`, `bis`, `einteilung`; hedef bir çizginin üzerinde olmalı |
 | `markieren` | Kesir modelinde boyama ("Markiere 3/4") | `ziel`, `modell`: `kreis`/`streifen`/`rechteck`, `teile` |
 
+Yazılı hesap görseli ("Komma unter Komma"):
+`{"art": "rechnung", "zahlen": ["3,5", "1,25"], "rechenzeichen": "+", "ergebnis": "4,75"}`
+(`rechenzeichen`: `+` veya `−`; `ergebnis` yazılmazsa çizginin altı boş kalır; eksik basamaklar
+soluk sıfırlarla gösterilir). `npm run pruefen` gösterilen sonucun doğru olduğunu kontrol eder.
+
 Görseller (`bilder`): `{"art": "kreis", "teile": 4, "gefaerbt": 3}` (100 parçaya kadar;
 24'ten fazla parça sadece `rechteck` için, örn. 100'lük kare `{"art": "rechteck", "teile": 100, "gefaerbt": 35}`) veya
 `{"art": "zahlenstrahl", "einteilung": 4, "punkte": [{"wert": "3/4"}]}`.
@@ -275,7 +301,7 @@ Alıştırma listesinde kullanımı: `{ "vorlage": "vergleich-zufall", "anzahl":
 | Tür | Alanlar |
 |---|---|
 | `"art": "bruch"` | `nenner`: aralık `{ "min": 2, "max": 12 }` veya liste `[2, 4, 8]`; isteğe bağlı `zaehler` aralığı; `kuerzbar`: `true` (her zaman sadeleşir) / `false` (hiç sadeleşmez) / yazılmazsa ikisi de; `echt`: `true` (varsayılan, kesir < 1) / `false` |
-| `"art": "ganz"` | `min`, `max` (tam sayı, örn. genişletme çarpanı) |
+| `"art": "ganz"` | `min`, `max` (tam sayı, örn. genişletme çarpanı) **veya** bir liste: `"werte": [10, 100, 1000]` |
 | `"art": "dezimal"` | `stellen`: virgülden sonra kaç basamak (1–3); isteğe bağlı `ganze` (tam kısım aralığı, varsayılan 0) ve `nachkomma` (virgülden sonraki kısım aralığı, örn. `{ "min": 11, "max": 99 }`). Son basamak hiçbir zaman 0 olmaz (0,50 değil 0,5). |
 
 **Koşullar (`bedingungen`)**: `verschieden` (yazılışları farklı), `nichtGleichwertig`
@@ -410,7 +436,7 @@ Otomatik olarak kontrol edilenler (320 piksel telefon genişliğinde ve bilgisay
 
 ## 11. Açık işler (yayından önce)
 
-1. **Öğretmen kontrolü:** İki ünitenin içeriğini bir matematik öğretmeni kontrol etmeli (`#/vorschau`).
+1. **Öğretmen kontrolü:** Üç ünitenin içeriğini bir matematik öğretmeni kontrol etmeli (`#/vorschau`).
    Sonra ünite dosyasında `"status": "geprüft"` yazılmalı.
 2. **Lehrplan metinleri:** `inhalte/lehrplan/mittelschule.json` dosyasındaki 14 yetkinliğin
    "PRÜFEN: Text aus RIS übernehmen" metinleri RIS'teki resmi metinle değiştirilmeli.
@@ -423,7 +449,8 @@ Otomatik olarak kontrol edilenler (320 piksel telefon genişliğinde ve bilgisay
 
 ### Sonraki olası adımlar
 - Yeni üniteler: çoğu zaman yalnızca yeni bir JSON dosyası gerekir (bölüm 7.2).
-  Dezimalzahlen ünitesi için küçük kod eklemeleri yapıldı (ondalık parametre, yeni hata tanıyıcılar).
+  Dezimalzahlen ünitesi için küçük kod eklemeleri yapıldı (ondalık parametre, yeni hata tanıyıcılar),
+  "Mit Dezimalzahlen rechnen" için de liste parametresi (`werte`) ve yazılı hesap görseli (`rechnung`).
 - Yapay zekâ (LLM) desteği: cevap kontrolü `Bewerter` arayüzü üzerinden yapılıyor. Örneğin
   "Begründen" soruları için ileride bir yapay zekâ kontrolü eklenebilir. Bunun için
   veri koruma (DSGVO) açısından ayrıca karar verilmesi gerekir.
