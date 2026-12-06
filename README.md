@@ -4,8 +4,11 @@ Avusturya'daki Mittelschule öğrencileri için, özel ders (Nachhilfe) alıyorm
 başına matematik çalışılabilecek bir web uygulaması. Uygulamanın tamamı Almanca
 (Avusturya Almancası) hazırlanır.
 
-> **Durum:** Pilot, 1. adım (proje kurulumu). İlk ünite olan
+> **Durum:** Pilot, 2. adım tamam (kesir hesabı ve cevap kontrolü). İlk ünite olan
 > "Bruchzahlen darstellen und vergleichen" (1. Klasse) henüz yapım aşamasında.
+>
+> **Canlı sürüm:** https://edutek2027-bot.github.io/KlarMathe/
+> (her değişiklikten birkaç dakika sonra otomatik güncellenir)
 
 ---
 
@@ -76,6 +79,24 @@ npm test
 
 Sonuçta `Tests ... passed` yazmalı. Kırmızı `failed` yazısı bir sorun olduğunu gösterir.
 
+**Cevap kontrolünü tarayıcıda denemek:** Sayfanın en altındaki "Testseite: Antwortprüfung"
+bağlantısına tıklayın (veya adresin sonuna `#/probieren` ekleyin). Doğru çözümü, istenen
+biçimi ve öğrencinin cevabını yazıp "Prüfen"e basın. Bu sayfa geçicidir.
+
+### Cevap kontrolü neyi kabul ediyor?
+
+| Öğrencinin yazdığı | Anlamı |
+|---|---|
+| `3/4`, `3 / 4`, `3:4` | Kesir (`:` Avusturya'daki bölme işareti) |
+| `1 1/2` | Tam sayılı kesir (gemischte Zahl) |
+| `0,75`, `,75`, `0.75` | Ondalık sayı (nokta kabul edilir ama "Österreich: Komma" ipucu verilir) |
+| `2`, `-3` | Tam sayı |
+
+Değerler kesin hesaplanır: `1/2 = 2/4 = 0,5` aynı sayıdır. Görev isterse biçim de kontrol
+edilir (örn. "tamamen sadeleştirilmiş kesir"). Değer doğru ama biçim eksikse sonuç
+**"Fast richtig"** olur ve öğrenci neyi düzeltmesi gerektiğini öğrenir. Cevap hiçbir zaman
+doğrudan söylenmez.
+
 ## 5. Yayına hazır sürüm (Bildungsportal için)
 
 ```bash
@@ -98,7 +119,9 @@ npm run preview
 | `inhalte/lehrplan/` | Lehrplan yetkinlik tablosu (sonraki adımda) |
 | `inhalte/lernpakete/` | Her ünite için bir dosya (sonraki adımlarda) |
 | `src/` | Uygulamanın kodu |
-| `src/mathe/` | Sayı ve kesir hesapları, Avusturya yazımı (0,5) |
+| `src/mathe/` | Kesin kesir hesabı, öğrenci girdisini okuma, Avusturya yazımı (0,5) |
+| `src/bewertung/` | Cevap kontrolü (bütün soru tipleri) |
+| `src/seiten/` | Sayfalar |
 | `public/` | Simge gibi sabit dosyalar |
 
 ## 7. Yeni ünite eklemek
