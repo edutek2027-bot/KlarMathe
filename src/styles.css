@@ -484,3 +484,18 @@ a.knopf { display: inline-flex; align-items: center; justify-content: center; te
 .rechnung-strich td { border-top: 2px solid currentColor; padding: 0; height: 0; }
 .rechnung figcaption { font-size: 0.9rem; }
 .vorschau-reset { margin-left: 0.6rem; }
+
+/* table of values (Wertetabelle) */
+.wertetabelle-rahmen { margin: 0; max-width: 100%; min-width: 0; }
+.wertetabelle { border-collapse: collapse; font-size: 1.1rem; font-variant-numeric: tabular-nums; background: #fff; }
+.wertetabelle th, .wertetabelle td { border: 2px solid var(--farbe-primaer); padding: 0.35rem 0.6rem; text-align: center; min-width: 2.4rem; }
+.wertetabelle td { white-space: nowrap; }
+.wertetabelle th { background: #eef5f1; text-align: left; font-weight: 700; hyphens: auto; }
+@media (max-width: 30rem) {
+  .wertetabelle { font-size: 1rem; }
+  .wertetabelle th, .wertetabelle td { padding: 0.3rem 0.35rem; min-width: 1.9rem; }
+  .wertetabelle th { max-width: 6.5rem; }
+}
+.auswahl-option .wertetabelle-rahmen { flex: 1 1 auto; }
+.wertetabelle-luecke { background: var(--farbe-akzent-hell); color: #8a4510; font-weight: 700; }
+.wertetabelle-rahmen figcaption { font-size: 0.9rem; margin-top: 0.3rem; }

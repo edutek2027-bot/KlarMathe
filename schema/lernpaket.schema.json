@@ -247,6 +247,50 @@
                             "rechenzeichen"
                           ],
                           "additionalProperties": false
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "art": {
+                              "type": "string",
+                              "const": "tabelle"
+                            },
+                            "zeilen": {
+                              "minItems": 2,
+                              "maxItems": 3,
+                              "type": "array",
+                              "items": {
+                                "type": "object",
+                                "properties": {
+                                  "titel": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  },
+                                  "werte": {
+                                    "minItems": 1,
+                                    "maxItems": 8,
+                                    "type": "array",
+                                    "items": {
+                                      "type": "string"
+                                    }
+                                  }
+                                },
+                                "required": [
+                                  "titel",
+                                  "werte"
+                                ],
+                                "additionalProperties": false
+                              }
+                            },
+                            "beschriftung": {
+                              "type": "string"
+                            }
+                          },
+                          "required": [
+                            "art",
+                            "zeilen"
+                          ],
+                          "additionalProperties": false
                         }
                       ]
                     }
@@ -499,6 +543,50 @@
                             "rechenzeichen"
                           ],
                           "additionalProperties": false
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "art": {
+                              "type": "string",
+                              "const": "tabelle"
+                            },
+                            "zeilen": {
+                              "minItems": 2,
+                              "maxItems": 3,
+                              "type": "array",
+                              "items": {
+                                "type": "object",
+                                "properties": {
+                                  "titel": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  },
+                                  "werte": {
+                                    "minItems": 1,
+                                    "maxItems": 8,
+                                    "type": "array",
+                                    "items": {
+                                      "type": "string"
+                                    }
+                                  }
+                                },
+                                "required": [
+                                  "titel",
+                                  "werte"
+                                ],
+                                "additionalProperties": false
+                              }
+                            },
+                            "beschriftung": {
+                              "type": "string"
+                            }
+                          },
+                          "required": [
+                            "art",
+                            "zeilen"
+                          ],
+                          "additionalProperties": false
                         }
                       ]
                     }
@@ -729,6 +817,50 @@
                             "rechenzeichen"
                           ],
                           "additionalProperties": false
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "art": {
+                              "type": "string",
+                              "const": "tabelle"
+                            },
+                            "zeilen": {
+                              "minItems": 2,
+                              "maxItems": 3,
+                              "type": "array",
+                              "items": {
+                                "type": "object",
+                                "properties": {
+                                  "titel": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  },
+                                  "werte": {
+                                    "minItems": 1,
+                                    "maxItems": 8,
+                                    "type": "array",
+                                    "items": {
+                                      "type": "string"
+                                    }
+                                  }
+                                },
+                                "required": [
+                                  "titel",
+                                  "werte"
+                                ],
+                                "additionalProperties": false
+                              }
+                            },
+                            "beschriftung": {
+                              "type": "string"
+                            }
+                          },
+                          "required": [
+                            "art",
+                            "zeilen"
+                          ],
+                          "additionalProperties": false
                         }
                       ]
                     }
@@ -940,6 +1072,50 @@
                                 "rechenzeichen"
                               ],
                               "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "tabelle"
+                                },
+                                "zeilen": {
+                                  "minItems": 2,
+                                  "maxItems": 3,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "properties": {
+                                      "titel": {
+                                        "type": "string",
+                                        "minLength": 1
+                                      },
+                                      "werte": {
+                                        "minItems": 1,
+                                        "maxItems": 8,
+                                        "type": "array",
+                                        "items": {
+                                          "type": "string"
+                                        }
+                                      }
+                                    },
+                                    "required": [
+                                      "titel",
+                                      "werte"
+                                    ],
+                                    "additionalProperties": false
+                                  }
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zeilen"
+                              ],
+                              "additionalProperties": false
                             }
                           ]
                         }
@@ -1130,6 +1306,50 @@
                             "art",
                             "zahlen",
                             "rechenzeichen"
+                          ],
+                          "additionalProperties": false
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "art": {
+                              "type": "string",
+                              "const": "tabelle"
+                            },
+                            "zeilen": {
+                              "minItems": 2,
+                              "maxItems": 3,
+                              "type": "array",
+                              "items": {
+                                "type": "object",
+                                "properties": {
+                                  "titel": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  },
+                                  "werte": {
+                                    "minItems": 1,
+                                    "maxItems": 8,
+                                    "type": "array",
+                                    "items": {
+                                      "type": "string"
+                                    }
+                                  }
+                                },
+                                "required": [
+                                  "titel",
+                                  "werte"
+                                ],
+                                "additionalProperties": false
+                              }
+                            },
+                            "beschriftung": {
+                              "type": "string"
+                            }
+                          },
+                          "required": [
+                            "art",
+                            "zeilen"
                           ],
                           "additionalProperties": false
                         }
@@ -1368,6 +1588,50 @@
                             "art",
                             "zahlen",
                             "rechenzeichen"
+                          ],
+                          "additionalProperties": false
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "art": {
+                              "type": "string",
+                              "const": "tabelle"
+                            },
+                            "zeilen": {
+                              "minItems": 2,
+                              "maxItems": 3,
+                              "type": "array",
+                              "items": {
+                                "type": "object",
+                                "properties": {
+                                  "titel": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  },
+                                  "werte": {
+                                    "minItems": 1,
+                                    "maxItems": 8,
+                                    "type": "array",
+                                    "items": {
+                                      "type": "string"
+                                    }
+                                  }
+                                },
+                                "required": [
+                                  "titel",
+                                  "werte"
+                                ],
+                                "additionalProperties": false
+                              }
+                            },
+                            "beschriftung": {
+                              "type": "string"
+                            }
+                          },
+                          "required": [
+                            "art",
+                            "zeilen"
                           ],
                           "additionalProperties": false
                         }
@@ -1617,6 +1881,50 @@
                             "art",
                             "zahlen",
                             "rechenzeichen"
+                          ],
+                          "additionalProperties": false
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "art": {
+                              "type": "string",
+                              "const": "tabelle"
+                            },
+                            "zeilen": {
+                              "minItems": 2,
+                              "maxItems": 3,
+                              "type": "array",
+                              "items": {
+                                "type": "object",
+                                "properties": {
+                                  "titel": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  },
+                                  "werte": {
+                                    "minItems": 1,
+                                    "maxItems": 8,
+                                    "type": "array",
+                                    "items": {
+                                      "type": "string"
+                                    }
+                                  }
+                                },
+                                "required": [
+                                  "titel",
+                                  "werte"
+                                ],
+                                "additionalProperties": false
+                              }
+                            },
+                            "beschriftung": {
+                              "type": "string"
+                            }
+                          },
+                          "required": [
+                            "art",
+                            "zeilen"
                           ],
                           "additionalProperties": false
                         }
@@ -1916,6 +2224,50 @@
                         "rechenzeichen"
                       ],
                       "additionalProperties": false
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "art": {
+                          "type": "string",
+                          "const": "tabelle"
+                        },
+                        "zeilen": {
+                          "minItems": 2,
+                          "maxItems": 3,
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "titel": {
+                                "type": "string",
+                                "minLength": 1
+                              },
+                              "werte": {
+                                "minItems": 1,
+                                "maxItems": 8,
+                                "type": "array",
+                                "items": {
+                                  "type": "string"
+                                }
+                              }
+                            },
+                            "required": [
+                              "titel",
+                              "werte"
+                            ],
+                            "additionalProperties": false
+                          }
+                        },
+                        "beschriftung": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "art",
+                        "zeilen"
+                      ],
+                      "additionalProperties": false
                     }
                   ]
                 }
@@ -2098,6 +2450,50 @@
                     "art",
                     "zahlen",
                     "rechenzeichen"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "art": {
+                      "type": "string",
+                      "const": "tabelle"
+                    },
+                    "zeilen": {
+                      "minItems": 2,
+                      "maxItems": 3,
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "titel": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "werte": {
+                            "minItems": 1,
+                            "maxItems": 8,
+                            "type": "array",
+                            "items": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "required": [
+                          "titel",
+                          "werte"
+                        ],
+                        "additionalProperties": false
+                      }
+                    },
+                    "beschriftung": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "art",
+                    "zeilen"
                   ],
                   "additionalProperties": false
                 }
@@ -2333,6 +2729,50 @@
                                 "art",
                                 "zahlen",
                                 "rechenzeichen"
+                              ],
+                              "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "tabelle"
+                                },
+                                "zeilen": {
+                                  "minItems": 2,
+                                  "maxItems": 3,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "properties": {
+                                      "titel": {
+                                        "type": "string",
+                                        "minLength": 1
+                                      },
+                                      "werte": {
+                                        "minItems": 1,
+                                        "maxItems": 8,
+                                        "type": "array",
+                                        "items": {
+                                          "type": "string"
+                                        }
+                                      }
+                                    },
+                                    "required": [
+                                      "titel",
+                                      "werte"
+                                    ],
+                                    "additionalProperties": false
+                                  }
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zeilen"
                               ],
                               "additionalProperties": false
                             }
@@ -2587,6 +3027,50 @@
                                 "rechenzeichen"
                               ],
                               "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "tabelle"
+                                },
+                                "zeilen": {
+                                  "minItems": 2,
+                                  "maxItems": 3,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "properties": {
+                                      "titel": {
+                                        "type": "string",
+                                        "minLength": 1
+                                      },
+                                      "werte": {
+                                        "minItems": 1,
+                                        "maxItems": 8,
+                                        "type": "array",
+                                        "items": {
+                                          "type": "string"
+                                        }
+                                      }
+                                    },
+                                    "required": [
+                                      "titel",
+                                      "werte"
+                                    ],
+                                    "additionalProperties": false
+                                  }
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zeilen"
+                              ],
+                              "additionalProperties": false
                             }
                           ]
                         }
@@ -2817,6 +3301,50 @@
                                 "rechenzeichen"
                               ],
                               "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "tabelle"
+                                },
+                                "zeilen": {
+                                  "minItems": 2,
+                                  "maxItems": 3,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "properties": {
+                                      "titel": {
+                                        "type": "string",
+                                        "minLength": 1
+                                      },
+                                      "werte": {
+                                        "minItems": 1,
+                                        "maxItems": 8,
+                                        "type": "array",
+                                        "items": {
+                                          "type": "string"
+                                        }
+                                      }
+                                    },
+                                    "required": [
+                                      "titel",
+                                      "werte"
+                                    ],
+                                    "additionalProperties": false
+                                  }
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zeilen"
+                              ],
+                              "additionalProperties": false
                             }
                           ]
                         }
@@ -3028,6 +3556,50 @@
                                     "rechenzeichen"
                                   ],
                                   "additionalProperties": false
+                                },
+                                {
+                                  "type": "object",
+                                  "properties": {
+                                    "art": {
+                                      "type": "string",
+                                      "const": "tabelle"
+                                    },
+                                    "zeilen": {
+                                      "minItems": 2,
+                                      "maxItems": 3,
+                                      "type": "array",
+                                      "items": {
+                                        "type": "object",
+                                        "properties": {
+                                          "titel": {
+                                            "type": "string",
+                                            "minLength": 1
+                                          },
+                                          "werte": {
+                                            "minItems": 1,
+                                            "maxItems": 8,
+                                            "type": "array",
+                                            "items": {
+                                              "type": "string"
+                                            }
+                                          }
+                                        },
+                                        "required": [
+                                          "titel",
+                                          "werte"
+                                        ],
+                                        "additionalProperties": false
+                                      }
+                                    },
+                                    "beschriftung": {
+                                      "type": "string"
+                                    }
+                                  },
+                                  "required": [
+                                    "art",
+                                    "zeilen"
+                                  ],
+                                  "additionalProperties": false
                                 }
                               ]
                             }
@@ -3218,6 +3790,50 @@
                                 "art",
                                 "zahlen",
                                 "rechenzeichen"
+                              ],
+                              "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "tabelle"
+                                },
+                                "zeilen": {
+                                  "minItems": 2,
+                                  "maxItems": 3,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "properties": {
+                                      "titel": {
+                                        "type": "string",
+                                        "minLength": 1
+                                      },
+                                      "werte": {
+                                        "minItems": 1,
+                                        "maxItems": 8,
+                                        "type": "array",
+                                        "items": {
+                                          "type": "string"
+                                        }
+                                      }
+                                    },
+                                    "required": [
+                                      "titel",
+                                      "werte"
+                                    ],
+                                    "additionalProperties": false
+                                  }
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zeilen"
                               ],
                               "additionalProperties": false
                             }
@@ -3456,6 +4072,50 @@
                                 "art",
                                 "zahlen",
                                 "rechenzeichen"
+                              ],
+                              "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "tabelle"
+                                },
+                                "zeilen": {
+                                  "minItems": 2,
+                                  "maxItems": 3,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "properties": {
+                                      "titel": {
+                                        "type": "string",
+                                        "minLength": 1
+                                      },
+                                      "werte": {
+                                        "minItems": 1,
+                                        "maxItems": 8,
+                                        "type": "array",
+                                        "items": {
+                                          "type": "string"
+                                        }
+                                      }
+                                    },
+                                    "required": [
+                                      "titel",
+                                      "werte"
+                                    ],
+                                    "additionalProperties": false
+                                  }
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zeilen"
                               ],
                               "additionalProperties": false
                             }
@@ -3705,6 +4365,50 @@
                                 "art",
                                 "zahlen",
                                 "rechenzeichen"
+                              ],
+                              "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "tabelle"
+                                },
+                                "zeilen": {
+                                  "minItems": 2,
+                                  "maxItems": 3,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "properties": {
+                                      "titel": {
+                                        "type": "string",
+                                        "minLength": 1
+                                      },
+                                      "werte": {
+                                        "minItems": 1,
+                                        "maxItems": 8,
+                                        "type": "array",
+                                        "items": {
+                                          "type": "string"
+                                        }
+                                      }
+                                    },
+                                    "required": [
+                                      "titel",
+                                      "werte"
+                                    ],
+                                    "additionalProperties": false
+                                  }
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zeilen"
                               ],
                               "additionalProperties": false
                             }
@@ -3994,6 +4698,50 @@
                                 "rechenzeichen"
                               ],
                               "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "tabelle"
+                                },
+                                "zeilen": {
+                                  "minItems": 2,
+                                  "maxItems": 3,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "properties": {
+                                      "titel": {
+                                        "type": "string",
+                                        "minLength": 1
+                                      },
+                                      "werte": {
+                                        "minItems": 1,
+                                        "maxItems": 8,
+                                        "type": "array",
+                                        "items": {
+                                          "type": "string"
+                                        }
+                                      }
+                                    },
+                                    "required": [
+                                      "titel",
+                                      "werte"
+                                    ],
+                                    "additionalProperties": false
+                                  }
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zeilen"
+                              ],
+                              "additionalProperties": false
                             }
                           ]
                         }
@@ -4246,6 +4994,50 @@
                                 "rechenzeichen"
                               ],
                               "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "tabelle"
+                                },
+                                "zeilen": {
+                                  "minItems": 2,
+                                  "maxItems": 3,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "properties": {
+                                      "titel": {
+                                        "type": "string",
+                                        "minLength": 1
+                                      },
+                                      "werte": {
+                                        "minItems": 1,
+                                        "maxItems": 8,
+                                        "type": "array",
+                                        "items": {
+                                          "type": "string"
+                                        }
+                                      }
+                                    },
+                                    "required": [
+                                      "titel",
+                                      "werte"
+                                    ],
+                                    "additionalProperties": false
+                                  }
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zeilen"
+                              ],
+                              "additionalProperties": false
                             }
                           ]
                         }
@@ -4476,6 +5268,50 @@
                                 "rechenzeichen"
                               ],
                               "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "tabelle"
+                                },
+                                "zeilen": {
+                                  "minItems": 2,
+                                  "maxItems": 3,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "properties": {
+                                      "titel": {
+                                        "type": "string",
+                                        "minLength": 1
+                                      },
+                                      "werte": {
+                                        "minItems": 1,
+                                        "maxItems": 8,
+                                        "type": "array",
+                                        "items": {
+                                          "type": "string"
+                                        }
+                                      }
+                                    },
+                                    "required": [
+                                      "titel",
+                                      "werte"
+                                    ],
+                                    "additionalProperties": false
+                                  }
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zeilen"
+                              ],
+                              "additionalProperties": false
                             }
                           ]
                         }
@@ -4687,6 +5523,50 @@
                                     "rechenzeichen"
                                   ],
                                   "additionalProperties": false
+                                },
+                                {
+                                  "type": "object",
+                                  "properties": {
+                                    "art": {
+                                      "type": "string",
+                                      "const": "tabelle"
+                                    },
+                                    "zeilen": {
+                                      "minItems": 2,
+                                      "maxItems": 3,
+                                      "type": "array",
+                                      "items": {
+                                        "type": "object",
+                                        "properties": {
+                                          "titel": {
+                                            "type": "string",
+                                            "minLength": 1
+                                          },
+                                          "werte": {
+                                            "minItems": 1,
+                                            "maxItems": 8,
+                                            "type": "array",
+                                            "items": {
+                                              "type": "string"
+                                            }
+                                          }
+                                        },
+                                        "required": [
+                                          "titel",
+                                          "werte"
+                                        ],
+                                        "additionalProperties": false
+                                      }
+                                    },
+                                    "beschriftung": {
+                                      "type": "string"
+                                    }
+                                  },
+                                  "required": [
+                                    "art",
+                                    "zeilen"
+                                  ],
+                                  "additionalProperties": false
                                 }
                               ]
                             }
@@ -4877,6 +5757,50 @@
                                 "art",
                                 "zahlen",
                                 "rechenzeichen"
+                              ],
+                              "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "tabelle"
+                                },
+                                "zeilen": {
+                                  "minItems": 2,
+                                  "maxItems": 3,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "properties": {
+                                      "titel": {
+                                        "type": "string",
+                                        "minLength": 1
+                                      },
+                                      "werte": {
+                                        "minItems": 1,
+                                        "maxItems": 8,
+                                        "type": "array",
+                                        "items": {
+                                          "type": "string"
+                                        }
+                                      }
+                                    },
+                                    "required": [
+                                      "titel",
+                                      "werte"
+                                    ],
+                                    "additionalProperties": false
+                                  }
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zeilen"
                               ],
                               "additionalProperties": false
                             }
@@ -5115,6 +6039,50 @@
                                 "art",
                                 "zahlen",
                                 "rechenzeichen"
+                              ],
+                              "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "tabelle"
+                                },
+                                "zeilen": {
+                                  "minItems": 2,
+                                  "maxItems": 3,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "properties": {
+                                      "titel": {
+                                        "type": "string",
+                                        "minLength": 1
+                                      },
+                                      "werte": {
+                                        "minItems": 1,
+                                        "maxItems": 8,
+                                        "type": "array",
+                                        "items": {
+                                          "type": "string"
+                                        }
+                                      }
+                                    },
+                                    "required": [
+                                      "titel",
+                                      "werte"
+                                    ],
+                                    "additionalProperties": false
+                                  }
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zeilen"
                               ],
                               "additionalProperties": false
                             }
@@ -5364,6 +6332,50 @@
                                 "art",
                                 "zahlen",
                                 "rechenzeichen"
+                              ],
+                              "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "tabelle"
+                                },
+                                "zeilen": {
+                                  "minItems": 2,
+                                  "maxItems": 3,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "properties": {
+                                      "titel": {
+                                        "type": "string",
+                                        "minLength": 1
+                                      },
+                                      "werte": {
+                                        "minItems": 1,
+                                        "maxItems": 8,
+                                        "type": "array",
+                                        "items": {
+                                          "type": "string"
+                                        }
+                                      }
+                                    },
+                                    "required": [
+                                      "titel",
+                                      "werte"
+                                    ],
+                                    "additionalProperties": false
+                                  }
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zeilen"
                               ],
                               "additionalProperties": false
                             }
@@ -5653,6 +6665,50 @@
                                 "rechenzeichen"
                               ],
                               "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "tabelle"
+                                },
+                                "zeilen": {
+                                  "minItems": 2,
+                                  "maxItems": 3,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "properties": {
+                                      "titel": {
+                                        "type": "string",
+                                        "minLength": 1
+                                      },
+                                      "werte": {
+                                        "minItems": 1,
+                                        "maxItems": 8,
+                                        "type": "array",
+                                        "items": {
+                                          "type": "string"
+                                        }
+                                      }
+                                    },
+                                    "required": [
+                                      "titel",
+                                      "werte"
+                                    ],
+                                    "additionalProperties": false
+                                  }
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zeilen"
+                              ],
+                              "additionalProperties": false
                             }
                           ]
                         }
@@ -5905,6 +6961,50 @@
                                 "rechenzeichen"
                               ],
                               "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "tabelle"
+                                },
+                                "zeilen": {
+                                  "minItems": 2,
+                                  "maxItems": 3,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "properties": {
+                                      "titel": {
+                                        "type": "string",
+                                        "minLength": 1
+                                      },
+                                      "werte": {
+                                        "minItems": 1,
+                                        "maxItems": 8,
+                                        "type": "array",
+                                        "items": {
+                                          "type": "string"
+                                        }
+                                      }
+                                    },
+                                    "required": [
+                                      "titel",
+                                      "werte"
+                                    ],
+                                    "additionalProperties": false
+                                  }
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zeilen"
+                              ],
+                              "additionalProperties": false
                             }
                           ]
                         }
@@ -6135,6 +7235,50 @@
                                 "rechenzeichen"
                               ],
                               "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "tabelle"
+                                },
+                                "zeilen": {
+                                  "minItems": 2,
+                                  "maxItems": 3,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "properties": {
+                                      "titel": {
+                                        "type": "string",
+                                        "minLength": 1
+                                      },
+                                      "werte": {
+                                        "minItems": 1,
+                                        "maxItems": 8,
+                                        "type": "array",
+                                        "items": {
+                                          "type": "string"
+                                        }
+                                      }
+                                    },
+                                    "required": [
+                                      "titel",
+                                      "werte"
+                                    ],
+                                    "additionalProperties": false
+                                  }
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zeilen"
+                              ],
+                              "additionalProperties": false
                             }
                           ]
                         }
@@ -6346,6 +7490,50 @@
                                     "rechenzeichen"
                                   ],
                                   "additionalProperties": false
+                                },
+                                {
+                                  "type": "object",
+                                  "properties": {
+                                    "art": {
+                                      "type": "string",
+                                      "const": "tabelle"
+                                    },
+                                    "zeilen": {
+                                      "minItems": 2,
+                                      "maxItems": 3,
+                                      "type": "array",
+                                      "items": {
+                                        "type": "object",
+                                        "properties": {
+                                          "titel": {
+                                            "type": "string",
+                                            "minLength": 1
+                                          },
+                                          "werte": {
+                                            "minItems": 1,
+                                            "maxItems": 8,
+                                            "type": "array",
+                                            "items": {
+                                              "type": "string"
+                                            }
+                                          }
+                                        },
+                                        "required": [
+                                          "titel",
+                                          "werte"
+                                        ],
+                                        "additionalProperties": false
+                                      }
+                                    },
+                                    "beschriftung": {
+                                      "type": "string"
+                                    }
+                                  },
+                                  "required": [
+                                    "art",
+                                    "zeilen"
+                                  ],
+                                  "additionalProperties": false
                                 }
                               ]
                             }
@@ -6536,6 +7724,50 @@
                                 "art",
                                 "zahlen",
                                 "rechenzeichen"
+                              ],
+                              "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "tabelle"
+                                },
+                                "zeilen": {
+                                  "minItems": 2,
+                                  "maxItems": 3,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "properties": {
+                                      "titel": {
+                                        "type": "string",
+                                        "minLength": 1
+                                      },
+                                      "werte": {
+                                        "minItems": 1,
+                                        "maxItems": 8,
+                                        "type": "array",
+                                        "items": {
+                                          "type": "string"
+                                        }
+                                      }
+                                    },
+                                    "required": [
+                                      "titel",
+                                      "werte"
+                                    ],
+                                    "additionalProperties": false
+                                  }
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zeilen"
                               ],
                               "additionalProperties": false
                             }
@@ -6774,6 +8006,50 @@
                                 "art",
                                 "zahlen",
                                 "rechenzeichen"
+                              ],
+                              "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "tabelle"
+                                },
+                                "zeilen": {
+                                  "minItems": 2,
+                                  "maxItems": 3,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "properties": {
+                                      "titel": {
+                                        "type": "string",
+                                        "minLength": 1
+                                      },
+                                      "werte": {
+                                        "minItems": 1,
+                                        "maxItems": 8,
+                                        "type": "array",
+                                        "items": {
+                                          "type": "string"
+                                        }
+                                      }
+                                    },
+                                    "required": [
+                                      "titel",
+                                      "werte"
+                                    ],
+                                    "additionalProperties": false
+                                  }
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zeilen"
                               ],
                               "additionalProperties": false
                             }
@@ -7023,6 +8299,50 @@
                                 "art",
                                 "zahlen",
                                 "rechenzeichen"
+                              ],
+                              "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "tabelle"
+                                },
+                                "zeilen": {
+                                  "minItems": 2,
+                                  "maxItems": 3,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "properties": {
+                                      "titel": {
+                                        "type": "string",
+                                        "minLength": 1
+                                      },
+                                      "werte": {
+                                        "minItems": 1,
+                                        "maxItems": 8,
+                                        "type": "array",
+                                        "items": {
+                                          "type": "string"
+                                        }
+                                      }
+                                    },
+                                    "required": [
+                                      "titel",
+                                      "werte"
+                                    ],
+                                    "additionalProperties": false
+                                  }
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zeilen"
                               ],
                               "additionalProperties": false
                             }
@@ -7549,6 +8869,50 @@
                             "rechenzeichen"
                           ],
                           "additionalProperties": false
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "art": {
+                              "type": "string",
+                              "const": "tabelle"
+                            },
+                            "zeilen": {
+                              "minItems": 2,
+                              "maxItems": 3,
+                              "type": "array",
+                              "items": {
+                                "type": "object",
+                                "properties": {
+                                  "titel": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  },
+                                  "werte": {
+                                    "minItems": 1,
+                                    "maxItems": 8,
+                                    "type": "array",
+                                    "items": {
+                                      "type": "string"
+                                    }
+                                  }
+                                },
+                                "required": [
+                                  "titel",
+                                  "werte"
+                                ],
+                                "additionalProperties": false
+                              }
+                            },
+                            "beschriftung": {
+                              "type": "string"
+                            }
+                          },
+                          "required": [
+                            "art",
+                            "zeilen"
+                          ],
+                          "additionalProperties": false
                         }
                       ]
                     }
@@ -7801,6 +9165,50 @@
                             "rechenzeichen"
                           ],
                           "additionalProperties": false
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "art": {
+                              "type": "string",
+                              "const": "tabelle"
+                            },
+                            "zeilen": {
+                              "minItems": 2,
+                              "maxItems": 3,
+                              "type": "array",
+                              "items": {
+                                "type": "object",
+                                "properties": {
+                                  "titel": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  },
+                                  "werte": {
+                                    "minItems": 1,
+                                    "maxItems": 8,
+                                    "type": "array",
+                                    "items": {
+                                      "type": "string"
+                                    }
+                                  }
+                                },
+                                "required": [
+                                  "titel",
+                                  "werte"
+                                ],
+                                "additionalProperties": false
+                              }
+                            },
+                            "beschriftung": {
+                              "type": "string"
+                            }
+                          },
+                          "required": [
+                            "art",
+                            "zeilen"
+                          ],
+                          "additionalProperties": false
                         }
                       ]
                     }
@@ -8031,6 +9439,50 @@
                             "rechenzeichen"
                           ],
                           "additionalProperties": false
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "art": {
+                              "type": "string",
+                              "const": "tabelle"
+                            },
+                            "zeilen": {
+                              "minItems": 2,
+                              "maxItems": 3,
+                              "type": "array",
+                              "items": {
+                                "type": "object",
+                                "properties": {
+                                  "titel": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  },
+                                  "werte": {
+                                    "minItems": 1,
+                                    "maxItems": 8,
+                                    "type": "array",
+                                    "items": {
+                                      "type": "string"
+                                    }
+                                  }
+                                },
+                                "required": [
+                                  "titel",
+                                  "werte"
+                                ],
+                                "additionalProperties": false
+                              }
+                            },
+                            "beschriftung": {
+                              "type": "string"
+                            }
+                          },
+                          "required": [
+                            "art",
+                            "zeilen"
+                          ],
+                          "additionalProperties": false
                         }
                       ]
                     }
@@ -8242,6 +9694,50 @@
                                 "rechenzeichen"
                               ],
                               "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "tabelle"
+                                },
+                                "zeilen": {
+                                  "minItems": 2,
+                                  "maxItems": 3,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "properties": {
+                                      "titel": {
+                                        "type": "string",
+                                        "minLength": 1
+                                      },
+                                      "werte": {
+                                        "minItems": 1,
+                                        "maxItems": 8,
+                                        "type": "array",
+                                        "items": {
+                                          "type": "string"
+                                        }
+                                      }
+                                    },
+                                    "required": [
+                                      "titel",
+                                      "werte"
+                                    ],
+                                    "additionalProperties": false
+                                  }
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zeilen"
+                              ],
+                              "additionalProperties": false
                             }
                           ]
                         }
@@ -8432,6 +9928,50 @@
                             "art",
                             "zahlen",
                             "rechenzeichen"
+                          ],
+                          "additionalProperties": false
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "art": {
+                              "type": "string",
+                              "const": "tabelle"
+                            },
+                            "zeilen": {
+                              "minItems": 2,
+                              "maxItems": 3,
+                              "type": "array",
+                              "items": {
+                                "type": "object",
+                                "properties": {
+                                  "titel": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  },
+                                  "werte": {
+                                    "minItems": 1,
+                                    "maxItems": 8,
+                                    "type": "array",
+                                    "items": {
+                                      "type": "string"
+                                    }
+                                  }
+                                },
+                                "required": [
+                                  "titel",
+                                  "werte"
+                                ],
+                                "additionalProperties": false
+                              }
+                            },
+                            "beschriftung": {
+                              "type": "string"
+                            }
+                          },
+                          "required": [
+                            "art",
+                            "zeilen"
                           ],
                           "additionalProperties": false
                         }
@@ -8670,6 +10210,50 @@
                             "art",
                             "zahlen",
                             "rechenzeichen"
+                          ],
+                          "additionalProperties": false
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "art": {
+                              "type": "string",
+                              "const": "tabelle"
+                            },
+                            "zeilen": {
+                              "minItems": 2,
+                              "maxItems": 3,
+                              "type": "array",
+                              "items": {
+                                "type": "object",
+                                "properties": {
+                                  "titel": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  },
+                                  "werte": {
+                                    "minItems": 1,
+                                    "maxItems": 8,
+                                    "type": "array",
+                                    "items": {
+                                      "type": "string"
+                                    }
+                                  }
+                                },
+                                "required": [
+                                  "titel",
+                                  "werte"
+                                ],
+                                "additionalProperties": false
+                              }
+                            },
+                            "beschriftung": {
+                              "type": "string"
+                            }
+                          },
+                          "required": [
+                            "art",
+                            "zeilen"
                           ],
                           "additionalProperties": false
                         }
@@ -8919,6 +10503,50 @@
                             "art",
                             "zahlen",
                             "rechenzeichen"
+                          ],
+                          "additionalProperties": false
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "art": {
+                              "type": "string",
+                              "const": "tabelle"
+                            },
+                            "zeilen": {
+                              "minItems": 2,
+                              "maxItems": 3,
+                              "type": "array",
+                              "items": {
+                                "type": "object",
+                                "properties": {
+                                  "titel": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  },
+                                  "werte": {
+                                    "minItems": 1,
+                                    "maxItems": 8,
+                                    "type": "array",
+                                    "items": {
+                                      "type": "string"
+                                    }
+                                  }
+                                },
+                                "required": [
+                                  "titel",
+                                  "werte"
+                                ],
+                                "additionalProperties": false
+                              }
+                            },
+                            "beschriftung": {
+                              "type": "string"
+                            }
+                          },
+                          "required": [
+                            "art",
+                            "zeilen"
                           ],
                           "additionalProperties": false
                         }
@@ -9279,6 +10907,50 @@
                                 "rechenzeichen"
                               ],
                               "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "tabelle"
+                                },
+                                "zeilen": {
+                                  "minItems": 2,
+                                  "maxItems": 3,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "properties": {
+                                      "titel": {
+                                        "type": "string",
+                                        "minLength": 1
+                                      },
+                                      "werte": {
+                                        "minItems": 1,
+                                        "maxItems": 8,
+                                        "type": "array",
+                                        "items": {
+                                          "type": "string"
+                                        }
+                                      }
+                                    },
+                                    "required": [
+                                      "titel",
+                                      "werte"
+                                    ],
+                                    "additionalProperties": false
+                                  }
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zeilen"
+                              ],
+                              "additionalProperties": false
                             }
                           ]
                         }
@@ -9531,6 +11203,50 @@
                                 "rechenzeichen"
                               ],
                               "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "tabelle"
+                                },
+                                "zeilen": {
+                                  "minItems": 2,
+                                  "maxItems": 3,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "properties": {
+                                      "titel": {
+                                        "type": "string",
+                                        "minLength": 1
+                                      },
+                                      "werte": {
+                                        "minItems": 1,
+                                        "maxItems": 8,
+                                        "type": "array",
+                                        "items": {
+                                          "type": "string"
+                                        }
+                                      }
+                                    },
+                                    "required": [
+                                      "titel",
+                                      "werte"
+                                    ],
+                                    "additionalProperties": false
+                                  }
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zeilen"
+                              ],
+                              "additionalProperties": false
                             }
                           ]
                         }
@@ -9761,6 +11477,50 @@
                                 "rechenzeichen"
                               ],
                               "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "tabelle"
+                                },
+                                "zeilen": {
+                                  "minItems": 2,
+                                  "maxItems": 3,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "properties": {
+                                      "titel": {
+                                        "type": "string",
+                                        "minLength": 1
+                                      },
+                                      "werte": {
+                                        "minItems": 1,
+                                        "maxItems": 8,
+                                        "type": "array",
+                                        "items": {
+                                          "type": "string"
+                                        }
+                                      }
+                                    },
+                                    "required": [
+                                      "titel",
+                                      "werte"
+                                    ],
+                                    "additionalProperties": false
+                                  }
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zeilen"
+                              ],
+                              "additionalProperties": false
                             }
                           ]
                         }
@@ -9972,6 +11732,50 @@
                                     "rechenzeichen"
                                   ],
                                   "additionalProperties": false
+                                },
+                                {
+                                  "type": "object",
+                                  "properties": {
+                                    "art": {
+                                      "type": "string",
+                                      "const": "tabelle"
+                                    },
+                                    "zeilen": {
+                                      "minItems": 2,
+                                      "maxItems": 3,
+                                      "type": "array",
+                                      "items": {
+                                        "type": "object",
+                                        "properties": {
+                                          "titel": {
+                                            "type": "string",
+                                            "minLength": 1
+                                          },
+                                          "werte": {
+                                            "minItems": 1,
+                                            "maxItems": 8,
+                                            "type": "array",
+                                            "items": {
+                                              "type": "string"
+                                            }
+                                          }
+                                        },
+                                        "required": [
+                                          "titel",
+                                          "werte"
+                                        ],
+                                        "additionalProperties": false
+                                      }
+                                    },
+                                    "beschriftung": {
+                                      "type": "string"
+                                    }
+                                  },
+                                  "required": [
+                                    "art",
+                                    "zeilen"
+                                  ],
+                                  "additionalProperties": false
                                 }
                               ]
                             }
@@ -10162,6 +11966,50 @@
                                 "art",
                                 "zahlen",
                                 "rechenzeichen"
+                              ],
+                              "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "tabelle"
+                                },
+                                "zeilen": {
+                                  "minItems": 2,
+                                  "maxItems": 3,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "properties": {
+                                      "titel": {
+                                        "type": "string",
+                                        "minLength": 1
+                                      },
+                                      "werte": {
+                                        "minItems": 1,
+                                        "maxItems": 8,
+                                        "type": "array",
+                                        "items": {
+                                          "type": "string"
+                                        }
+                                      }
+                                    },
+                                    "required": [
+                                      "titel",
+                                      "werte"
+                                    ],
+                                    "additionalProperties": false
+                                  }
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zeilen"
                               ],
                               "additionalProperties": false
                             }
@@ -10400,6 +12248,50 @@
                                 "art",
                                 "zahlen",
                                 "rechenzeichen"
+                              ],
+                              "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "tabelle"
+                                },
+                                "zeilen": {
+                                  "minItems": 2,
+                                  "maxItems": 3,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "properties": {
+                                      "titel": {
+                                        "type": "string",
+                                        "minLength": 1
+                                      },
+                                      "werte": {
+                                        "minItems": 1,
+                                        "maxItems": 8,
+                                        "type": "array",
+                                        "items": {
+                                          "type": "string"
+                                        }
+                                      }
+                                    },
+                                    "required": [
+                                      "titel",
+                                      "werte"
+                                    ],
+                                    "additionalProperties": false
+                                  }
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zeilen"
                               ],
                               "additionalProperties": false
                             }
@@ -10649,6 +12541,50 @@
                                 "art",
                                 "zahlen",
                                 "rechenzeichen"
+                              ],
+                              "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "tabelle"
+                                },
+                                "zeilen": {
+                                  "minItems": 2,
+                                  "maxItems": 3,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "properties": {
+                                      "titel": {
+                                        "type": "string",
+                                        "minLength": 1
+                                      },
+                                      "werte": {
+                                        "minItems": 1,
+                                        "maxItems": 8,
+                                        "type": "array",
+                                        "items": {
+                                          "type": "string"
+                                        }
+                                      }
+                                    },
+                                    "required": [
+                                      "titel",
+                                      "werte"
+                                    ],
+                                    "additionalProperties": false
+                                  }
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zeilen"
                               ],
                               "additionalProperties": false
                             }
@@ -10957,6 +12893,50 @@
                                 "rechenzeichen"
                               ],
                               "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "tabelle"
+                                },
+                                "zeilen": {
+                                  "minItems": 2,
+                                  "maxItems": 3,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "properties": {
+                                      "titel": {
+                                        "type": "string",
+                                        "minLength": 1
+                                      },
+                                      "werte": {
+                                        "minItems": 1,
+                                        "maxItems": 8,
+                                        "type": "array",
+                                        "items": {
+                                          "type": "string"
+                                        }
+                                      }
+                                    },
+                                    "required": [
+                                      "titel",
+                                      "werte"
+                                    ],
+                                    "additionalProperties": false
+                                  }
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zeilen"
+                              ],
+                              "additionalProperties": false
                             }
                           ]
                         }
@@ -11209,6 +13189,50 @@
                                 "rechenzeichen"
                               ],
                               "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "tabelle"
+                                },
+                                "zeilen": {
+                                  "minItems": 2,
+                                  "maxItems": 3,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "properties": {
+                                      "titel": {
+                                        "type": "string",
+                                        "minLength": 1
+                                      },
+                                      "werte": {
+                                        "minItems": 1,
+                                        "maxItems": 8,
+                                        "type": "array",
+                                        "items": {
+                                          "type": "string"
+                                        }
+                                      }
+                                    },
+                                    "required": [
+                                      "titel",
+                                      "werte"
+                                    ],
+                                    "additionalProperties": false
+                                  }
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zeilen"
+                              ],
+                              "additionalProperties": false
                             }
                           ]
                         }
@@ -11439,6 +13463,50 @@
                                 "rechenzeichen"
                               ],
                               "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "tabelle"
+                                },
+                                "zeilen": {
+                                  "minItems": 2,
+                                  "maxItems": 3,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "properties": {
+                                      "titel": {
+                                        "type": "string",
+                                        "minLength": 1
+                                      },
+                                      "werte": {
+                                        "minItems": 1,
+                                        "maxItems": 8,
+                                        "type": "array",
+                                        "items": {
+                                          "type": "string"
+                                        }
+                                      }
+                                    },
+                                    "required": [
+                                      "titel",
+                                      "werte"
+                                    ],
+                                    "additionalProperties": false
+                                  }
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zeilen"
+                              ],
+                              "additionalProperties": false
                             }
                           ]
                         }
@@ -11650,6 +13718,50 @@
                                     "rechenzeichen"
                                   ],
                                   "additionalProperties": false
+                                },
+                                {
+                                  "type": "object",
+                                  "properties": {
+                                    "art": {
+                                      "type": "string",
+                                      "const": "tabelle"
+                                    },
+                                    "zeilen": {
+                                      "minItems": 2,
+                                      "maxItems": 3,
+                                      "type": "array",
+                                      "items": {
+                                        "type": "object",
+                                        "properties": {
+                                          "titel": {
+                                            "type": "string",
+                                            "minLength": 1
+                                          },
+                                          "werte": {
+                                            "minItems": 1,
+                                            "maxItems": 8,
+                                            "type": "array",
+                                            "items": {
+                                              "type": "string"
+                                            }
+                                          }
+                                        },
+                                        "required": [
+                                          "titel",
+                                          "werte"
+                                        ],
+                                        "additionalProperties": false
+                                      }
+                                    },
+                                    "beschriftung": {
+                                      "type": "string"
+                                    }
+                                  },
+                                  "required": [
+                                    "art",
+                                    "zeilen"
+                                  ],
+                                  "additionalProperties": false
                                 }
                               ]
                             }
@@ -11840,6 +13952,50 @@
                                 "art",
                                 "zahlen",
                                 "rechenzeichen"
+                              ],
+                              "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "tabelle"
+                                },
+                                "zeilen": {
+                                  "minItems": 2,
+                                  "maxItems": 3,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "properties": {
+                                      "titel": {
+                                        "type": "string",
+                                        "minLength": 1
+                                      },
+                                      "werte": {
+                                        "minItems": 1,
+                                        "maxItems": 8,
+                                        "type": "array",
+                                        "items": {
+                                          "type": "string"
+                                        }
+                                      }
+                                    },
+                                    "required": [
+                                      "titel",
+                                      "werte"
+                                    ],
+                                    "additionalProperties": false
+                                  }
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zeilen"
                               ],
                               "additionalProperties": false
                             }
@@ -12078,6 +14234,50 @@
                                 "art",
                                 "zahlen",
                                 "rechenzeichen"
+                              ],
+                              "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "tabelle"
+                                },
+                                "zeilen": {
+                                  "minItems": 2,
+                                  "maxItems": 3,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "properties": {
+                                      "titel": {
+                                        "type": "string",
+                                        "minLength": 1
+                                      },
+                                      "werte": {
+                                        "minItems": 1,
+                                        "maxItems": 8,
+                                        "type": "array",
+                                        "items": {
+                                          "type": "string"
+                                        }
+                                      }
+                                    },
+                                    "required": [
+                                      "titel",
+                                      "werte"
+                                    ],
+                                    "additionalProperties": false
+                                  }
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zeilen"
                               ],
                               "additionalProperties": false
                             }
@@ -12327,6 +14527,50 @@
                                 "art",
                                 "zahlen",
                                 "rechenzeichen"
+                              ],
+                              "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "tabelle"
+                                },
+                                "zeilen": {
+                                  "minItems": 2,
+                                  "maxItems": 3,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "properties": {
+                                      "titel": {
+                                        "type": "string",
+                                        "minLength": 1
+                                      },
+                                      "werte": {
+                                        "minItems": 1,
+                                        "maxItems": 8,
+                                        "type": "array",
+                                        "items": {
+                                          "type": "string"
+                                        }
+                                      }
+                                    },
+                                    "required": [
+                                      "titel",
+                                      "werte"
+                                    ],
+                                    "additionalProperties": false
+                                  }
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zeilen"
                               ],
                               "additionalProperties": false
                             }
@@ -12631,6 +14875,50 @@
                                 "rechenzeichen"
                               ],
                               "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "tabelle"
+                                },
+                                "zeilen": {
+                                  "minItems": 2,
+                                  "maxItems": 3,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "properties": {
+                                      "titel": {
+                                        "type": "string",
+                                        "minLength": 1
+                                      },
+                                      "werte": {
+                                        "minItems": 1,
+                                        "maxItems": 8,
+                                        "type": "array",
+                                        "items": {
+                                          "type": "string"
+                                        }
+                                      }
+                                    },
+                                    "required": [
+                                      "titel",
+                                      "werte"
+                                    ],
+                                    "additionalProperties": false
+                                  }
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zeilen"
+                              ],
+                              "additionalProperties": false
                             }
                           ]
                         }
@@ -12883,6 +15171,50 @@
                                 "rechenzeichen"
                               ],
                               "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "tabelle"
+                                },
+                                "zeilen": {
+                                  "minItems": 2,
+                                  "maxItems": 3,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "properties": {
+                                      "titel": {
+                                        "type": "string",
+                                        "minLength": 1
+                                      },
+                                      "werte": {
+                                        "minItems": 1,
+                                        "maxItems": 8,
+                                        "type": "array",
+                                        "items": {
+                                          "type": "string"
+                                        }
+                                      }
+                                    },
+                                    "required": [
+                                      "titel",
+                                      "werte"
+                                    ],
+                                    "additionalProperties": false
+                                  }
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zeilen"
+                              ],
+                              "additionalProperties": false
                             }
                           ]
                         }
@@ -13113,6 +15445,50 @@
                                 "rechenzeichen"
                               ],
                               "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "tabelle"
+                                },
+                                "zeilen": {
+                                  "minItems": 2,
+                                  "maxItems": 3,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "properties": {
+                                      "titel": {
+                                        "type": "string",
+                                        "minLength": 1
+                                      },
+                                      "werte": {
+                                        "minItems": 1,
+                                        "maxItems": 8,
+                                        "type": "array",
+                                        "items": {
+                                          "type": "string"
+                                        }
+                                      }
+                                    },
+                                    "required": [
+                                      "titel",
+                                      "werte"
+                                    ],
+                                    "additionalProperties": false
+                                  }
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zeilen"
+                              ],
+                              "additionalProperties": false
                             }
                           ]
                         }
@@ -13324,6 +15700,50 @@
                                     "rechenzeichen"
                                   ],
                                   "additionalProperties": false
+                                },
+                                {
+                                  "type": "object",
+                                  "properties": {
+                                    "art": {
+                                      "type": "string",
+                                      "const": "tabelle"
+                                    },
+                                    "zeilen": {
+                                      "minItems": 2,
+                                      "maxItems": 3,
+                                      "type": "array",
+                                      "items": {
+                                        "type": "object",
+                                        "properties": {
+                                          "titel": {
+                                            "type": "string",
+                                            "minLength": 1
+                                          },
+                                          "werte": {
+                                            "minItems": 1,
+                                            "maxItems": 8,
+                                            "type": "array",
+                                            "items": {
+                                              "type": "string"
+                                            }
+                                          }
+                                        },
+                                        "required": [
+                                          "titel",
+                                          "werte"
+                                        ],
+                                        "additionalProperties": false
+                                      }
+                                    },
+                                    "beschriftung": {
+                                      "type": "string"
+                                    }
+                                  },
+                                  "required": [
+                                    "art",
+                                    "zeilen"
+                                  ],
+                                  "additionalProperties": false
                                 }
                               ]
                             }
@@ -13514,6 +15934,50 @@
                                 "art",
                                 "zahlen",
                                 "rechenzeichen"
+                              ],
+                              "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "tabelle"
+                                },
+                                "zeilen": {
+                                  "minItems": 2,
+                                  "maxItems": 3,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "properties": {
+                                      "titel": {
+                                        "type": "string",
+                                        "minLength": 1
+                                      },
+                                      "werte": {
+                                        "minItems": 1,
+                                        "maxItems": 8,
+                                        "type": "array",
+                                        "items": {
+                                          "type": "string"
+                                        }
+                                      }
+                                    },
+                                    "required": [
+                                      "titel",
+                                      "werte"
+                                    ],
+                                    "additionalProperties": false
+                                  }
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zeilen"
                               ],
                               "additionalProperties": false
                             }
@@ -13752,6 +16216,50 @@
                                 "art",
                                 "zahlen",
                                 "rechenzeichen"
+                              ],
+                              "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "tabelle"
+                                },
+                                "zeilen": {
+                                  "minItems": 2,
+                                  "maxItems": 3,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "properties": {
+                                      "titel": {
+                                        "type": "string",
+                                        "minLength": 1
+                                      },
+                                      "werte": {
+                                        "minItems": 1,
+                                        "maxItems": 8,
+                                        "type": "array",
+                                        "items": {
+                                          "type": "string"
+                                        }
+                                      }
+                                    },
+                                    "required": [
+                                      "titel",
+                                      "werte"
+                                    ],
+                                    "additionalProperties": false
+                                  }
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zeilen"
                               ],
                               "additionalProperties": false
                             }
@@ -14001,6 +16509,50 @@
                                 "art",
                                 "zahlen",
                                 "rechenzeichen"
+                              ],
+                              "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "art": {
+                                  "type": "string",
+                                  "const": "tabelle"
+                                },
+                                "zeilen": {
+                                  "minItems": 2,
+                                  "maxItems": 3,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "properties": {
+                                      "titel": {
+                                        "type": "string",
+                                        "minLength": 1
+                                      },
+                                      "werte": {
+                                        "minItems": 1,
+                                        "maxItems": 8,
+                                        "type": "array",
+                                        "items": {
+                                          "type": "string"
+                                        }
+                                      }
+                                    },
+                                    "required": [
+                                      "titel",
+                                      "werte"
+                                    ],
+                                    "additionalProperties": false
+                                  }
+                                },
+                                "beschriftung": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "art",
+                                "zeilen"
                               ],
                               "additionalProperties": false
                             }

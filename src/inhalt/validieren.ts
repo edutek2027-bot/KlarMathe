@@ -288,6 +288,14 @@ export function pruefeLernpaket(daten: unknown, lehrplan?: Lehrplan): Pruefergeb
   const fehler = (pfad: string, text: string) => ergebnis.fehler.push({ pfad, text });
   const hinweis = (pfad: string, text: string) => ergebnis.hinweise.push({ pfad, text });
 
+  /** table of values: all rows have the same number of values */
+  const pruefeTabelle = (b: Extract<Bild, { art: "tabelle" }>, pfad: string) => {
+    const n = b.zeilen[0].werte.length;
+    b.zeilen.forEach((z, i) => {
+      if (z.werte.length !== n) fehler(`${pfad}.zeilen[${i}]`, `Alle Zeilen der Tabelle brauchen gleich viele Werte (die erste hat ${n}).`);
+    });
+  };
+
   /** written calculation: numbers readable, shown result correct */
   const pruefeRechnung = (b: Extract<Bild, { art: "rechnung" }>, pfad: string) => {
     if ([...b.zahlen, b.ergebnis ?? ""].some((z) => z.includes("{"))) return; // template, checked after generation
@@ -381,13 +389,17 @@ export function pruefeLernpaket(daten: unknown, lehrplan?: Lehrplan): Pruefergeb
     ];
     if (modus === "normal") {
       for (const [feld, b] of alleBilder) {
-        const werte = b.art === "zahlenstrahl" ? [b.einteilung] : b.art === "rechnung" ? [] : [b.teile, b.gefaerbt];
+        const werte = b.art === "zahlenstrahl" ? [b.einteilung] : b.art === "rechnung" || b.art === "tabelle" ? [] : [b.teile, b.gefaerbt];
         if (werte.some((w) => typeof w === "string")) fehler(`${ort}.${feld}`, "Platzhalter wie „{a.n}“ sind nur in Vorlagen erlaubt. Hier gehört eine Zahl hin.");
       }
     }
     for (const [feld, b] of alleBilder) {
       if (b.art === "rechnung") {
         pruefeRechnung(b, `${ort}.${feld}`);
+        continue;
+      }
+      if (b.art === "tabelle") {
+        pruefeTabelle(b, `${ort}.${feld}`);
         continue;
       }
       if (b.art === "zahlenstrahl") continue;
@@ -529,10 +541,16 @@ export function pruefeLernpaket(daten: unknown, lehrplan?: Lehrplan): Pruefergeb
 
   // --- pictures in explanations and worked examples --------------------------
   lp.erklaerung.abschnitte.forEach((ab, i) =>
-    ab.bilder?.forEach((b, j) => b.art === "rechnung" && pruefeRechnung(b, `erklaerung.abschnitte[${i}].bilder[${j}]`)),
+    ab.bilder?.forEach((b, j) => {
+      if (b.art === "rechnung") pruefeRechnung(b, `erklaerung.abschnitte[${i}].bilder[${j}]`);
+      if (b.art === "tabelle") pruefeTabelle(b, `erklaerung.abschnitte[${i}].bilder[${j}]`);
+    }),
   );
   lp.musterbeispiele.forEach((m, i) =>
-    m.bilder?.forEach((b, j) => b.art === "rechnung" && pruefeRechnung(b, `musterbeispiele[${i}].bilder[${j}]`)),
+    m.bilder?.forEach((b, j) => {
+      if (b.art === "rechnung") pruefeRechnung(b, `musterbeispiele[${i}].bilder[${j}]`);
+      if (b.art === "tabelle") pruefeTabelle(b, `musterbeispiele[${i}].bilder[${j}]`);
+    }),
   );
 
   // --- all task lists ------------------------------------------------------

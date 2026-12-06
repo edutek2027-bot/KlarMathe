@@ -84,7 +84,17 @@ const rechnungBild = z.strictObject({
   beschriftung: z.string().optional(),
 });
 
-export const bild = z.discriminatedUnion("art", [bruchmodell, zahlenstrahlBild, rechnungBild]);
+/** a table of values (Wertetabelle), one row per quantity, e.g. "Anzahl" and "Preis in €"; "☐" marks a gap */
+const tabelleBild = z.strictObject({
+  art: z.literal("tabelle"),
+  zeilen: z
+    .array(z.strictObject({ titel: text, werte: z.array(z.string().trim()).min(1).max(8, "Höchstens 8 Werte pro Zeile.") }))
+    .min(2, "Eine Tabelle braucht mindestens 2 Zeilen.")
+    .max(3, "Höchstens 3 Zeilen."),
+  beschriftung: z.string().optional(),
+});
+
+export const bild = z.discriminatedUnion("art", [bruchmodell, zahlenstrahlBild, rechnungBild, tabelleBild]);
 
 // ---------------------------------------------------------------------------
 // Aufgaben (konkrete Aufgaben mit festen Zahlen)

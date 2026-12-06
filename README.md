@@ -4,9 +4,10 @@ Avusturya'daki Mittelschule öğrencileri için, özel ders (Nachhilfe) alıyorm
 başına matematik çalışılabilecek bir web uygulaması. Uygulamanın tamamı Almanca
 (Avusturya Almancası) hazırlanır.
 
-> **Durum:** Pilot tamam (9 adım). Beş ünite baştan sona çalışılabiliyor (1. Klasse):
+> **Durum:** Pilot tamam (9 adım). Altı ünite baştan sona çalışılabiliyor (1. Klasse):
 > "Bruchzahlen darstellen und vergleichen", "Dezimalzahlen darstellen und vergleichen",
-> "Mit Dezimalzahlen rechnen", "Größen und Maßeinheiten" ve "Variablen als Platzhalter verwenden". Her ünitede açıklama, alıştırma, Hausübung, test,
+> "Mit Dezimalzahlen rechnen", "Größen und Maßeinheiten" "Variablen als Platzhalter verwenden" ve
+> "Zuordnungen in Tabellen darstellen". Her ünitede açıklama, alıştırma, Hausübung, test,
 > sonuç, aralıklı tekrar ve öğrenci/veli ilerleme sayfası var. Uygulama, öğrencinin kendi başına
 > (gerekirse Claude gibi bir yapay zekâ yardımıyla) çalışması için tasarlandı.
 >
@@ -244,6 +245,24 @@ Dosya: `inhalte/lernpakete/1-klasse/variablen-als-platzhalter.json` (yetkinlik `
 - **Hausübung:** 3 Textaufgabe (koleksiyon kartları, sinema biletleri, bisiklet kiralama)
 - **Wiederholung:** 5 soru; **Lernzielkontrolle:** 12 soru, üç seviyeden
 
+### 7.0f Altıncı ünite: Zuordnungen in Tabellen darstellen
+Dosya: `inhalte/lernpakete/1-klasse/zuordnungen-in-tabellen.json` (yetkinlik `MS1-VF-02`)
+
+İçindekiler:
+- **Vorwissen-Check:** 5 soru (çarpma, bölme, sayı dizisi, terimde yerine koyma, basit denklem).
+  Başarısızlıkta `MS1-ZM-02` ve `MS1-VF-01` önerilir.
+- **Erklärung:** 8 bölüm: eşleme (Zuordnung) nedir, değer tablosu, tablodan değer okuma,
+  düzenli eşleme ("iki katı → iki katı"), birime indirgeme (önce 1 tanesi), kural bulma
+  (y = 3 · x, y = x + 5, y = 2 · x + 1), sık yapılan tuzak (çarpmak yerine eklemek)
+- **Musterbeispiele:** 3 (tablo tamamlama, birime indirgeme, kural bulma)
+- **Üben:** 3 seviye, 8 şablon (tablo tamamlama, birim fiyat, kuruşlu fiyatlar, kural bulma,
+  kural uygulama, zaman–yol, "a tane … € ise b tane kaç €?" sadece Standard AHS'de)
+- **Fehlerkatalog:** 10 tipik hata, ör. sadece bir sonraki sütunu yazmak, çarpmak yerine
+  toplamak, birim fiyat yerine fark almak, kuralı sadece ilk sütunda denemek,
+  "2 defter fazla → 2 € fazla" hatası, virgülü yanlış koymak
+- **Hausübung:** 3 Textaufgabe (dondurma, musluk, yürüyüş)
+- **Wiederholung:** 5 soru; **Lernzielkontrolle:** 12 soru, üç seviyeden
+
 ### 7.1 Lehrplan metinlerini doldurmak
 `inhalte/lehrplan/mittelschule.json` dosyasında 1. Klasse için 14 yetkinlik var. Örneğin
 `MS1-ZM-04` = Bruchzahlen darstellen und vergleichen. Her yetkinlikte
@@ -298,6 +317,11 @@ Yazılı hesap görseli ("Komma unter Komma"):
 `{"art": "rechnung", "zahlen": ["3,5", "1,25"], "rechenzeichen": "+", "ergebnis": "4,75"}`
 (`rechenzeichen`: `+` veya `−`; `ergebnis` yazılmazsa çizginin altı boş kalır; eksik basamaklar
 soluk sıfırlarla gösterilir). `npm run pruefen` gösterilen sonucun doğru olduğunu kontrol eder.
+
+Değer tablosu görseli:
+`{"art": "tabelle", "zeilen": [{"titel": "Anzahl Hefte", "werte": ["1", "2", "3"]}, {"titel": "Preis in €", "werte": ["2", "4", "☐"]}]}`
+(2 veya 3 satır, her satırda 1–8 değer; tüm satırlarda değer sayısı aynı olmalı. `☐` turuncu
+bir "?" boşluk olarak gösterilir. Şablonlarda `{n*p}` gibi yer tutucular kullanılabilir.)
 
 Görseller (`bilder`): `{"art": "kreis", "teile": 4, "gefaerbt": 3}` (100 parçaya kadar;
 24'ten fazla parça sadece `rechteck` için, örn. 100'lük kare `{"art": "rechteck", "teile": 100, "gefaerbt": 35}`) veya

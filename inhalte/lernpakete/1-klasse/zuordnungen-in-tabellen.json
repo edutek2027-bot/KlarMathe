@@ -1,0 +1,1666 @@
+{
+  "$schema": "../../../schema/lernpaket.schema.json",
+  "status": "fertig",
+  "id": "zuordnungen-in-tabellen",
+  "titel": "Zuordnungen in Tabellen darstellen",
+  "version": 1,
+  "kurzbeschreibung": "Du lernst, was eine Zuordnung ist, liest Werte aus Tabellen ab, ergänzt Tabellen, schließt auf die Einheit und erkennst und verwendest Regeln wie y = 3 · x.",
+  "lehrplanBezug": {
+    "klasse": 1,
+    "kompetenzbereich": "Variablen und Funktionen",
+    "kompetenzen": [
+      "MS1-VF-02"
+    ],
+    "handlungsbereiche": [
+      "Darstellen und Interpretieren",
+      "Operieren",
+      "Vermuten und Begründen",
+      "Modellieren und Problemlösen"
+    ]
+  },
+  "vorwissenCheck": {
+    "einleitung": "Bevor wir starten: Löse diese kurzen Aufgaben. So sehen wir, ob du alles mitbringst, was du für Zuordnungen brauchst.",
+    "aufgaben": [
+      {
+        "id": "vw-mal",
+        "typ": "zahl",
+        "frage": "Rechne: **7 · 8**",
+        "antwort": "56",
+        "kompetenz": "MS1-ZM-02",
+        "hilfen": [
+          "Denk an das Einmaleins.",
+          "7 · 8 = 7 · 10 − 7 · 2."
+        ],
+        "loesungsweg": "7 · 8 = 56."
+      },
+      {
+        "id": "vw-durch",
+        "typ": "zahl",
+        "frage": "Rechne: **63 : 9**",
+        "antwort": "7",
+        "kompetenz": "MS1-ZM-02",
+        "hilfen": [
+          "Welche Zahl mal 9 ergibt 63?",
+          "Denk an die Neunerreihe."
+        ],
+        "loesungsweg": "63 : 9 = 7, denn 7 · 9 = 63."
+      },
+      {
+        "id": "vw-folge",
+        "typ": "zahl",
+        "frage": "Wie geht es weiter? **4, 8, 12, 16, ☐**",
+        "antwort": "20",
+        "kompetenz": "MS1-ZM-02",
+        "hilfen": [
+          "Um wie viel wird die Zahl jedes Mal größer?",
+          "Es kommt immer 4 dazu."
+        ],
+        "loesungsweg": "Es kommt immer 4 dazu: 16 + 4 = 20."
+      },
+      {
+        "id": "vw-term",
+        "typ": "zahl",
+        "frage": "Berechne **3 · a + 2** für **a = 4**.",
+        "antwort": "14",
+        "kompetenz": "MS1-VF-01",
+        "hilfen": [
+          "Setze 4 für a ein.",
+          "Punkt vor Strich: zuerst 3 · 4."
+        ],
+        "loesungsweg": "3 · 4 + 2 = 12 + 2 = 14."
+      },
+      {
+        "id": "vw-gleichung",
+        "typ": "zahl",
+        "frage": "Löse die Gleichung **5 · x = 35**. x = ?",
+        "antwort": "7",
+        "kompetenz": "MS1-VF-01",
+        "hilfen": [
+          "Die Umkehrrechnung von · 5 ist : 5.",
+          "Rechne 35 : 5."
+        ],
+        "loesungsweg": "x = 35 : 5 = 7. Probe: 5 · 7 = 35."
+      }
+    ],
+    "bestehensgrenze": 0.6,
+    "beiNichtBestehen": {
+      "text": "Einige Grundlagen sitzen noch nicht ganz. Wiederhole zuerst das **Einmaleins** und **Variablen als Platzhalter**. Du kannst aber auch gleich weitermachen – nimm dir dann bei den Tipps ruhig mehr Zeit.",
+      "empfehlung": [
+        "MS1-ZM-02",
+        "MS1-VF-01"
+      ]
+    }
+  },
+  "erklaerung": {
+    "einleitung": "Wie viel kosten 5 Kinokarten? Wie weit kommt ein Radfahrer in 3 Stunden? Bei solchen Fragen gehören immer zwei Größen zusammen. Man nennt das eine **Zuordnung** und schreibt sie übersichtlich in eine **Tabelle**.",
+    "abschnitte": [
+      {
+        "titel": "Was ist eine Zuordnung?",
+        "text": "Bei einer **Zuordnung** gehört zu jedem Wert der einen Größe ein Wert der anderen Größe.\nBeispiel: Ein Heft kostet 2 €.\n1 Heft → 2 €\n2 Hefte → 4 €\n3 Hefte → 6 €\nDer Pfeil → bedeutet „gehört zu“ oder „kostet“."
+      },
+      {
+        "titel": "Die Wertetabelle",
+        "text": "Übersichtlicher ist eine **Tabelle**. In der ersten Zeile steht die eine Größe, in der zweiten Zeile die andere. Was untereinander steht, gehört zusammen.",
+        "bilder": [
+          {
+            "art": "tabelle",
+            "zeilen": [
+              {
+                "titel": "Anzahl Hefte",
+                "werte": [
+                  "1",
+                  "2",
+                  "3",
+                  "4"
+                ]
+              },
+              {
+                "titel": "Preis in €",
+                "werte": [
+                  "2",
+                  "4",
+                  "6",
+                  "8"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titel": "Werte aus einer Tabelle ablesen",
+        "text": "Die Tabelle zeigt die Temperatur an einem Frühlingstag.\nUm 12 Uhr war es **19 °C** warm.\nVon 8 Uhr bis 12 Uhr ist es um 19 − 12 = **7 °C** wärmer geworden.\nAm wärmsten war es um 12 Uhr.",
+        "bilder": [
+          {
+            "art": "tabelle",
+            "zeilen": [
+              {
+                "titel": "Uhrzeit",
+                "werte": [
+                  "8 Uhr",
+                  "10 Uhr",
+                  "12 Uhr",
+                  "14 Uhr"
+                ]
+              },
+              {
+                "titel": "Temperatur in °C",
+                "werte": [
+                  "12",
+                  "15",
+                  "19",
+                  "18"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titel": "Gleichmäßige Zuordnungen",
+        "text": "Beim Einkaufen gilt oft: **Doppelt so viele** Stück kosten **doppelt so viel**, dreimal so viele kosten dreimal so viel.\n2 Hefte → 4 €, also 6 Hefte (3-mal so viele) → 12 € (3-mal so viel).\nSo eine Zuordnung nennt man **gleichmäßig** (in höheren Klassen: direkt proportional).\n**Achtung:** Nicht jede Zuordnung ist gleichmäßig. Ein Kind mit 10 Jahren ist nicht doppelt so groß wie mit 5 Jahren!",
+        "alltag": "Beim Bäcker kostet eine Semmel 0,45 €. 4 Semmeln kosten 4 · 0,45 € = 1,80 €."
+      },
+      {
+        "titel": "Auf die Einheit schließen",
+        "text": "3 Hefte kosten 6 €. Wie viel kosten 5 Hefte?\n1. Zuerst **ein** Stück: 6 € : 3 = 2 €.\n2. Dann die gesuchte Anzahl: 5 · 2 € = 10 €.\nIn der Tabelle schreibt man die Zwischenzeile für 1 Stück dazu.",
+        "bilder": [
+          {
+            "art": "tabelle",
+            "zeilen": [
+              {
+                "titel": "Anzahl Hefte",
+                "werte": [
+                  "3",
+                  "1",
+                  "5"
+                ]
+              },
+              {
+                "titel": "Preis in €",
+                "werte": [
+                  "6",
+                  "2",
+                  "10"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titel": "Eine Regel erkennen",
+        "text": "Manchmal kann man aus einer Tabelle eine **Regel** ablesen.\nIn dieser Tabelle ist y immer **3-mal so groß** wie x: y = 3 · x.\n**Wichtig:** Prüfe die Regel in **jeder** Spalte!",
+        "bilder": [
+          {
+            "art": "tabelle",
+            "zeilen": [
+              {
+                "titel": "x",
+                "werte": [
+                  "1",
+                  "2",
+                  "4",
+                  "5"
+                ]
+              },
+              {
+                "titel": "y",
+                "werte": [
+                  "3",
+                  "6",
+                  "12",
+                  "15"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titel": "Andere Regeln",
+        "text": "Hier ist y immer um **5 größer** als x: y = x + 5.\nRegeln können auch zwei Rechenschritte haben, zum Beispiel y = 2 · x + 1:\nfür x = 4: y = 2 · 4 + 1 = 9.",
+        "bilder": [
+          {
+            "art": "tabelle",
+            "zeilen": [
+              {
+                "titel": "x",
+                "werte": [
+                  "1",
+                  "2",
+                  "3",
+                  "10"
+                ]
+              },
+              {
+                "titel": "y",
+                "werte": [
+                  "6",
+                  "7",
+                  "8",
+                  "15"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titel": "Vorsicht, Falle!",
+        "text": "2 Hefte kosten 6 €. Wie viel kosten 4 Hefte?\n**Falsch:** „2 Hefte mehr, also 2 € mehr: 8 €.“\n**Richtig:** Ein Heft kostet 6 € : 2 = 3 €. 4 Hefte kosten 4 · 3 € = **12 €**.\nBei gleichmäßigen Zuordnungen wird **multipliziert**, nicht einfach dazugezählt."
+      }
+    ]
+  },
+  "musterbeispiele": [
+    {
+      "titel": "Eine Tabelle ergänzen",
+      "aufgabe": "Eine Kinokarte kostet 8 €. Ergänze die Tabelle für 1, 2, 3 und 6 Karten.",
+      "bilder": [
+        {
+          "art": "tabelle",
+          "zeilen": [
+            {
+              "titel": "Anzahl Karten",
+              "werte": [
+                "1",
+                "2",
+                "3",
+                "6"
+              ]
+            },
+            {
+              "titel": "Preis in €",
+              "werte": [
+                "8",
+                "☐",
+                "☐",
+                "☐"
+              ]
+            }
+          ]
+        }
+      ],
+      "schritte": [
+        {
+          "schritt": "2 Karten: 2 · 8 € = 16 €",
+          "begruendung": "Doppelt so viele Karten kosten doppelt so viel."
+        },
+        {
+          "schritt": "3 Karten: 3 · 8 € = 24 €",
+          "begruendung": "Dreimal so viele Karten kosten dreimal so viel."
+        },
+        {
+          "schritt": "6 Karten: 6 · 8 € = 48 €",
+          "begruendung": "Oder: doppelt so viele wie 3 Karten, also 2 · 24 € = 48 €."
+        }
+      ],
+      "ergebnis": "Preise: 8 €, 16 €, 24 €, 48 €."
+    },
+    {
+      "titel": "Auf die Einheit schließen",
+      "aufgabe": "4 T-Shirts kosten 28 €. Wie viel kosten 7 T-Shirts?",
+      "bilder": [
+        {
+          "art": "tabelle",
+          "zeilen": [
+            {
+              "titel": "Anzahl T-Shirts",
+              "werte": [
+                "4",
+                "1",
+                "7"
+              ]
+            },
+            {
+              "titel": "Preis in €",
+              "werte": [
+                "28",
+                "7",
+                "49"
+              ]
+            }
+          ]
+        }
+      ],
+      "schritte": [
+        {
+          "schritt": "1 T-Shirt: 28 € : 4 = 7 €",
+          "begruendung": "Zuerst rechnet man den Preis für ein Stück aus."
+        },
+        {
+          "schritt": "7 T-Shirts: 7 · 7 € = 49 €",
+          "begruendung": "Dann multipliziert man mit der gesuchten Anzahl."
+        }
+      ],
+      "ergebnis": "7 T-Shirts kosten 49 €."
+    },
+    {
+      "titel": "Eine Regel finden",
+      "aufgabe": "Finde die Regel und ergänze die Lücke.",
+      "bilder": [
+        {
+          "art": "tabelle",
+          "zeilen": [
+            {
+              "titel": "x",
+              "werte": [
+                "1",
+                "2",
+                "3",
+                "8"
+              ]
+            },
+            {
+              "titel": "y",
+              "werte": [
+                "4",
+                "7",
+                "10",
+                "☐"
+              ]
+            }
+          ]
+        }
+      ],
+      "schritte": [
+        {
+          "schritt": "y wird von Spalte zu Spalte um 3 größer.",
+          "begruendung": "Das deutet auf „3 · x“ hin."
+        },
+        {
+          "schritt": "Prüfen: 3 · 1 = 3, aber y = 4. Es fehlt noch 1.",
+          "begruendung": "Eine Regel muss in jeder Spalte stimmen."
+        },
+        {
+          "schritt": "Regel: y = 3 · x + 1. Probe: 3 · 2 + 1 = 7 ✓, 3 · 3 + 1 = 10 ✓",
+          "begruendung": "Jetzt passt die Regel überall."
+        },
+        {
+          "schritt": "Für x = 8: y = 3 · 8 + 1 = 25",
+          "begruendung": "Die Regel anwenden."
+        }
+      ],
+      "ergebnis": "y = 3 · x + 1, die Lücke ist 25."
+    }
+  ],
+  "ueben": {
+    "grundlagen": [
+      {
+        "id": "g-ablesen",
+        "typ": "zahl",
+        "frage": "Die Tabelle zeigt, wie viele Kinder in den letzten Tagen mit dem Rad zur Schule gekommen sind. Wie viele waren es am **Mittwoch**?",
+        "bilder": [
+          {
+            "art": "tabelle",
+            "zeilen": [
+              {
+                "titel": "Tag",
+                "werte": [
+                  "Mo",
+                  "Di",
+                  "Mi",
+                  "Do",
+                  "Fr"
+                ]
+              },
+              {
+                "titel": "Kinder mit Rad",
+                "werte": [
+                  "18",
+                  "25",
+                  "23",
+                  "30",
+                  "21"
+                ]
+              }
+            ]
+          }
+        ],
+        "antwort": "23",
+        "kompetenz": "MS1-VF-02",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Suche in der ersten Zeile den Mittwoch.",
+          "Darunter steht die passende Anzahl."
+        ],
+        "loesungsweg": "Unter „Mi“ steht 23. Am Mittwoch kamen 23 Kinder mit dem Rad."
+      },
+      {
+        "vorlage": "tabelle-ergaenzen",
+        "anzahl": 3
+      },
+      {
+        "id": "g-unterschied",
+        "typ": "zahl",
+        "frage": "Wie viele Kinder kamen am **Donnerstag** mehr mit dem Rad als am **Montag**?",
+        "bilder": [
+          {
+            "art": "tabelle",
+            "zeilen": [
+              {
+                "titel": "Tag",
+                "werte": [
+                  "Mo",
+                  "Di",
+                  "Mi",
+                  "Do",
+                  "Fr"
+                ]
+              },
+              {
+                "titel": "Kinder mit Rad",
+                "werte": [
+                  "18",
+                  "25",
+                  "23",
+                  "30",
+                  "21"
+                ]
+              }
+            ]
+          }
+        ],
+        "antwort": "12",
+        "kompetenz": "MS1-VF-02",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Lies beide Werte ab: Montag und Donnerstag.",
+          "Rechne den Unterschied: größere Zahl minus kleinere Zahl."
+        ],
+        "loesungsweg": "Donnerstag 30, Montag 18. 30 − 18 = 12 Kinder mehr."
+      },
+      {
+        "vorlage": "regel-plus",
+        "anzahl": 2
+      },
+      {
+        "id": "g-gleichmaessig",
+        "typ": "auswahl",
+        "frage": "Bei welcher Zuordnung gilt: **doppelt so viel → doppelt so viel**?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Anzahl Semmeln → Preis"
+          },
+          {
+            "id": "b",
+            "text": "Alter eines Kindes → Körpergröße"
+          },
+          {
+            "id": "c",
+            "text": "Uhrzeit → Temperatur"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS1-VF-02",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Stell dir vor, du verdoppelst die erste Größe. Verdoppelt sich die zweite auch immer?",
+          "Ist ein Kind mit 10 Jahren doppelt so groß wie mit 5 Jahren?"
+        ],
+        "loesungsweg": "Doppelt so viele Semmeln kosten doppelt so viel. Körpergröße und Temperatur verdoppeln sich nicht einfach."
+      }
+    ],
+    "standard": [
+      {
+        "vorlage": "tabelle-einzelpreis",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "dezimal-preis",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "regel-mal",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "regel-anwenden",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "zeit-weg",
+        "anzahl": 2
+      }
+    ],
+    "standardAHS": [
+      {
+        "vorlage": "dreisatz",
+        "anzahl": 3
+      },
+      {
+        "id": "a-tabelle-erkennen",
+        "typ": "auswahl",
+        "frage": "Welche Tabelle zeigt eine **gleichmäßige** Zuordnung (doppelt so viel → doppelt so viel)?",
+        "optionen": [
+          {
+            "id": "a",
+            "bild": {
+              "art": "tabelle",
+              "zeilen": [
+                {
+                  "titel": "x",
+                  "werte": [
+                    "1",
+                    "2",
+                    "4"
+                  ]
+                },
+                {
+                  "titel": "y",
+                  "werte": [
+                    "4",
+                    "5",
+                    "7"
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "id": "b",
+            "bild": {
+              "art": "tabelle",
+              "zeilen": [
+                {
+                  "titel": "x",
+                  "werte": [
+                    "1",
+                    "2",
+                    "4"
+                  ]
+                },
+                {
+                  "titel": "y",
+                  "werte": [
+                    "5",
+                    "10",
+                    "20"
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "id": "c",
+            "bild": {
+              "art": "tabelle",
+              "zeilen": [
+                {
+                  "titel": "x",
+                  "werte": [
+                    "1",
+                    "2",
+                    "4"
+                  ]
+                },
+                {
+                  "titel": "y",
+                  "werte": [
+                    "12",
+                    "6",
+                    "3"
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS1-VF-02",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Prüfe: Wenn x doppelt so groß wird, wird dann auch y doppelt so groß?",
+          "Vergleiche zum Beispiel x = 2 und x = 4."
+        ],
+        "loesungsweg": "Nur in Tabelle B ist y immer 5-mal so groß wie x: 2 → 10, 4 → 20. In A ist y = x + 3 (2 → 5, aber 4 → 7, nicht 10). In C wird y kleiner."
+      },
+      {
+        "id": "a-falle",
+        "typ": "auswahl",
+        "frage": "Mia sagt: „2 Hefte kosten 6 €. Also kosten 4 Hefte 8 €, weil es 2 Hefte mehr sind.“ Was stimmt?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Mia hat recht."
+          },
+          {
+            "id": "b",
+            "text": "4 Hefte kosten 12 €."
+          },
+          {
+            "id": "c",
+            "text": "4 Hefte kosten 10 €."
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS1-VF-02",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Wie viel kostet **ein** Heft?",
+          "4 Hefte sind doppelt so viele wie 2 Hefte."
+        ],
+        "loesungsweg": "Ein Heft kostet 3 €. 4 Hefte kosten 4 · 3 € = 12 € – doppelt so viel wie 2 Hefte."
+      }
+    ]
+  },
+  "vorlagen": [
+    {
+      "id": "tabelle-ergaenzen",
+      "beschreibung": "Gleichmäßige Zuordnung Anzahl → Preis: fehlenden Preis ergänzen.",
+      "parameter": {
+        "e": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "ding": "Hefte"
+            },
+            {
+              "ding": "Kinokarten"
+            },
+            {
+              "ding": "Bücher"
+            },
+            {
+              "ding": "Badetickets"
+            },
+            {
+              "ding": "Pizzas"
+            },
+            {
+              "ding": "T-Shirts"
+            }
+          ]
+        },
+        "p": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        },
+        "n": {
+          "art": "ganz",
+          "min": 5,
+          "max": 10
+        }
+      },
+      "aufgabe": {
+        "id": "tabelle-ergaenzen-aufgabe",
+        "typ": "zahl",
+        "frage": "Alle {e.ding} kosten gleich viel. Welcher Preis gehört in die Lücke?",
+        "bilder": [
+          {
+            "art": "tabelle",
+            "zeilen": [
+              {
+                "titel": "Anzahl {e.ding}",
+                "werte": [
+                  "1",
+                  "2",
+                  "3",
+                  "{n}"
+                ]
+              },
+              {
+                "titel": "Preis in €",
+                "werte": [
+                  "{p}",
+                  "{2*p}",
+                  "{3*p}",
+                  "☐"
+                ]
+              }
+            ]
+          }
+        ],
+        "antwort": "{n*p}",
+        "einheit": "€",
+        "kompetenz": "MS1-VF-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "naechste-spalte",
+          "addiert"
+        ],
+        "hilfen": [
+          "Wie viel kostet **ein** Stück? Schau in die erste Spalte.",
+          "{n} Stück kosten {n}-mal so viel wie ein Stück."
+        ],
+        "loesungsweg": "1 Stück kostet {p} €. {n} Stück kosten {n} · {p} € = {n*p} €."
+      }
+    },
+    {
+      "id": "tabelle-einzelpreis",
+      "beschreibung": "Auf die Einheit schließen: Preis für 1 Stück aus der Tabelle finden.",
+      "parameter": {
+        "e": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "ding": "Hefte"
+            },
+            {
+              "ding": "Kinokarten"
+            },
+            {
+              "ding": "Bücher"
+            },
+            {
+              "ding": "Badetickets"
+            },
+            {
+              "ding": "Pizzas"
+            },
+            {
+              "ding": "T-Shirts"
+            }
+          ]
+        },
+        "p": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        },
+        "n": {
+          "art": "ganz",
+          "min": 3,
+          "max": 5
+        },
+        "m": {
+          "art": "ganz",
+          "min": 7,
+          "max": 10
+        }
+      },
+      "aufgabe": {
+        "id": "tabelle-einzelpreis-aufgabe",
+        "typ": "zahl",
+        "frage": "Alle {e.ding} kosten gleich viel. Wie viel kostet **ein** Stück?",
+        "bilder": [
+          {
+            "art": "tabelle",
+            "zeilen": [
+              {
+                "titel": "Anzahl {e.ding}",
+                "werte": [
+                  "1",
+                  "{n}",
+                  "{m}"
+                ]
+              },
+              {
+                "titel": "Preis in €",
+                "werte": [
+                  "☐",
+                  "{n*p}",
+                  "{m*p}"
+                ]
+              }
+            ]
+          }
+        ],
+        "antwort": "{p}",
+        "einheit": "€",
+        "kompetenz": "MS1-VF-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "differenz",
+          "abgeschrieben"
+        ],
+        "hilfen": [
+          "Schau dir eine Spalte an: {n} Stück kosten {n*p} €.",
+          "Ein Stück kostet den {n}. Teil davon: Rechne {n*p} : {n}."
+        ],
+        "loesungsweg": "{n*p} € : {n} = {p} €. Kontrolle mit der anderen Spalte: {m} · {p} € = {m*p} €. ✓"
+      }
+    },
+    {
+      "id": "dezimal-preis",
+      "beschreibung": "Gleichmäßige Zuordnung mit Preisen in Euro und Cent.",
+      "parameter": {
+        "e": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "ding": "Kugeln Eis"
+            },
+            {
+              "ding": "Semmeln"
+            },
+            {
+              "ding": "Fahrscheine"
+            },
+            {
+              "ding": "Hefte"
+            }
+          ]
+        },
+        "p": {
+          "art": "dezimal",
+          "stellen": 2,
+          "ganze": {
+            "min": 0,
+            "max": 3
+          },
+          "nachkomma": {
+            "min": 15,
+            "max": 95
+          }
+        },
+        "n": {
+          "art": "ganz",
+          "min": 3,
+          "max": 9
+        }
+      },
+      "aufgabe": {
+        "id": "dezimal-preis-aufgabe",
+        "typ": "zahl",
+        "frage": "Alle {e.ding} kosten gleich viel. Welcher Preis gehört in die Lücke?",
+        "bilder": [
+          {
+            "art": "tabelle",
+            "zeilen": [
+              {
+                "titel": "Anzahl {e.ding}",
+                "werte": [
+                  "1",
+                  "{n}"
+                ]
+              },
+              {
+                "titel": "Preis in €",
+                "werte": [
+                  "{p}",
+                  "☐"
+                ]
+              }
+            ]
+          }
+        ],
+        "antwort": "{dez: p*n}",
+        "einheit": "€",
+        "format": "dezimal",
+        "kompetenz": "MS1-VF-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "komma"
+        ],
+        "hilfen": [
+          "{n} Stück kosten {n}-mal so viel wie 1 Stück.",
+          "Rechne {p} · {n}: zuerst ohne Komma, dann das Komma setzen."
+        ],
+        "loesungsweg": "{p} € · {n} = {dez: p*n} €."
+      }
+    },
+    {
+      "id": "regel-mal",
+      "beschreibung": "Regel y = k · x aus einer Tabelle erkennen.",
+      "parameter": {
+        "k": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        },
+        "s": {
+          "art": "ganz",
+          "min": 6,
+          "max": 12
+        }
+      },
+      "aufgabe": {
+        "id": "regel-mal-aufgabe",
+        "typ": "zahl",
+        "frage": "In jeder Spalte gilt dieselbe Regel: **y = ☐ · x**. Welche Zahl gehört in das Kästchen?",
+        "bilder": [
+          {
+            "art": "tabelle",
+            "zeilen": [
+              {
+                "titel": "x",
+                "werte": [
+                  "2",
+                  "4",
+                  "5",
+                  "{s}"
+                ]
+              },
+              {
+                "titel": "y",
+                "werte": [
+                  "{2*k}",
+                  "{4*k}",
+                  "{5*k}",
+                  "{s*k}"
+                ]
+              }
+            ]
+          }
+        ],
+        "antwort": "{k}",
+        "kompetenz": "MS1-VF-02",
+        "handlungsbereich": "Vermuten und Begründen",
+        "fehler": [
+          "erste-zahl"
+        ],
+        "hilfen": [
+          "Schau dir eine Spalte an: x = 2 und y = {2*k}. Mit welcher Zahl musst du 2 multiplizieren?",
+          "Prüfe deine Zahl auch in den anderen Spalten."
+        ],
+        "loesungsweg": "2 · {k} = {2*k}, 4 · {k} = {4*k}, 5 · {k} = {5*k}, {s} · {k} = {s*k}. Die Regel ist y = {k} · x."
+      }
+    },
+    {
+      "id": "regel-plus",
+      "beschreibung": "Regel y = x + c erkennen und anwenden.",
+      "parameter": {
+        "c": {
+          "art": "ganz",
+          "min": 3,
+          "max": 20
+        },
+        "a": {
+          "art": "ganz",
+          "min": 6,
+          "max": 15
+        }
+      },
+      "aufgabe": {
+        "id": "regel-plus-aufgabe",
+        "typ": "zahl",
+        "frage": "Erkenne die Regel und ergänze die Lücke.",
+        "bilder": [
+          {
+            "art": "tabelle",
+            "zeilen": [
+              {
+                "titel": "x",
+                "werte": [
+                  "1",
+                  "2",
+                  "3",
+                  "{a}"
+                ]
+              },
+              {
+                "titel": "y",
+                "werte": [
+                  "{1+c}",
+                  "{2+c}",
+                  "{3+c}",
+                  "☐"
+                ]
+              }
+            ]
+          }
+        ],
+        "antwort": "{a+c}",
+        "kompetenz": "MS1-VF-02",
+        "handlungsbereich": "Vermuten und Begründen",
+        "fehler": [
+          "mal-statt-plus"
+        ],
+        "hilfen": [
+          "Vergleiche in jeder Spalte x und y: Um wie viel ist y größer?",
+          "Der Unterschied ist in jeder Spalte gleich."
+        ],
+        "loesungsweg": "In jeder Spalte gilt y = x + {c}. Für x = {a}: y = {a} + {c} = {a+c}."
+      }
+    },
+    {
+      "id": "regel-anwenden",
+      "beschreibung": "Mit einer gegebenen Regel y = m · x + c die Tabelle ergänzen.",
+      "parameter": {
+        "m": {
+          "art": "ganz",
+          "min": 2,
+          "max": 6
+        },
+        "c": {
+          "art": "ganz",
+          "min": 1,
+          "max": 10
+        },
+        "a": {
+          "art": "ganz",
+          "min": 6,
+          "max": 12
+        }
+      },
+      "aufgabe": {
+        "id": "regel-anwenden-aufgabe",
+        "typ": "zahl",
+        "frage": "Die Regel lautet **y = {m} · x + {c}**. Welche Zahl gehört in die Lücke?",
+        "bilder": [
+          {
+            "art": "tabelle",
+            "zeilen": [
+              {
+                "titel": "x",
+                "werte": [
+                  "1",
+                  "2",
+                  "3",
+                  "{a}"
+                ]
+              },
+              {
+                "titel": "y",
+                "werte": [
+                  "{m+c}",
+                  "{2*m+c}",
+                  "{3*m+c}",
+                  "☐"
+                ]
+              }
+            ]
+          }
+        ],
+        "antwort": "{m*a+c}",
+        "kompetenz": "MS1-VF-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "punkt-vor-strich"
+        ],
+        "hilfen": [
+          "Setze x = {a} in die Regel ein.",
+          "Punkt vor Strich: zuerst {m} · {a}, dann + {c}."
+        ],
+        "loesungsweg": "y = {m} · {a} + {c} = {m*a} + {c} = {m*a+c}."
+      }
+    },
+    {
+      "id": "zeit-weg",
+      "beschreibung": "Gleichmäßige Zuordnung Zeit → Weg: gesuchte Zeit finden.",
+      "parameter": {
+        "e": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "wer": "Ein Radfahrer",
+              "v": 15
+            },
+            {
+              "wer": "Eine Wanderin",
+              "v": 4
+            },
+            {
+              "wer": "Ein Schiff",
+              "v": 20
+            },
+            {
+              "wer": "Ein Läufer",
+              "v": 10
+            }
+          ]
+        },
+        "t": {
+          "art": "ganz",
+          "min": 3,
+          "max": 8
+        }
+      },
+      "aufgabe": {
+        "id": "zeit-weg-aufgabe",
+        "typ": "zahl",
+        "frage": "{e.wer} legt in jeder Stunde gleich viele Kilometer zurück. Wie viele Stunden braucht er oder sie für **{t*e.v} km**?",
+        "bilder": [
+          {
+            "art": "tabelle",
+            "zeilen": [
+              {
+                "titel": "Zeit in h",
+                "werte": [
+                  "1",
+                  "2",
+                  "☐"
+                ]
+              },
+              {
+                "titel": "Weg in km",
+                "werte": [
+                  "{e.v}",
+                  "{2*e.v}",
+                  "{t*e.v}"
+                ]
+              }
+            ]
+          }
+        ],
+        "antwort": "{t}",
+        "einheit": "h",
+        "kompetenz": "MS1-VF-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "abgeschrieben-weg"
+        ],
+        "hilfen": [
+          "In 1 Stunde schafft er oder sie {e.v} km.",
+          "Wie oft passt {e.v} in {t*e.v}? Rechne {t*e.v} : {e.v}."
+        ],
+        "loesungsweg": "{t*e.v} km : {e.v} km = {t}. Es dauert {t} Stunden."
+      }
+    },
+    {
+      "id": "dreisatz",
+      "beschreibung": "Schluss über die Einheit: a Stück kosten …, wie viel kosten b Stück? (Standard AHS)",
+      "parameter": {
+        "e": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "ding": "Hefte"
+            },
+            {
+              "ding": "Kinokarten"
+            },
+            {
+              "ding": "Bücher"
+            },
+            {
+              "ding": "Badetickets"
+            },
+            {
+              "ding": "Pizzas"
+            },
+            {
+              "ding": "T-Shirts"
+            }
+          ]
+        },
+        "p": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        },
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 6
+        },
+        "b": {
+          "art": "ganz",
+          "min": 3,
+          "max": 12
+        }
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        }
+      ],
+      "aufgabe": {
+        "id": "dreisatz-aufgabe",
+        "typ": "zahl",
+        "frage": "**{a} {e.ding}** kosten zusammen **{a*p} €**. Wie viel kosten **{b} {e.ding}**?",
+        "bilder": [
+          {
+            "art": "tabelle",
+            "zeilen": [
+              {
+                "titel": "Anzahl {e.ding}",
+                "werte": [
+                  "{a}",
+                  "1",
+                  "{b}"
+                ]
+              },
+              {
+                "titel": "Preis in €",
+                "werte": [
+                  "{a*p}",
+                  "☐",
+                  "☐"
+                ]
+              }
+            ]
+          }
+        ],
+        "antwort": "{b*p}",
+        "einheit": "€",
+        "textaufgabe": true,
+        "kompetenz": "MS1-VF-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "gleicher-unterschied"
+        ],
+        "hilfen": [
+          "Rechne zuerst aus, wie viel **ein** Stück kostet.",
+          "1 Stück: {a*p} € : {a}. Dann mal {b}."
+        ],
+        "loesungsweg": "1 Stück: {a*p} € : {a} = {p} €. {b} Stück: {b} · {p} € = {b*p} €."
+      }
+    }
+  ],
+  "fehlerkatalog": [
+    {
+      "id": "naechste-spalte",
+      "beschreibung": "Nur die nächste Spalte fortgesetzt, ohne auf die Anzahl zu achten.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{4*p}"
+      },
+      "rueckmeldung": "Das wäre der Preis für 4 Stück. Schau genau: In der Lücke geht es um {n} Stück."
+    },
+    {
+      "id": "addiert",
+      "beschreibung": "Anzahl und Preis addiert statt multipliziert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{n+p}"
+      },
+      "rueckmeldung": "Du hast addiert. Doppelt so viele Stück kosten aber **doppelt so viel** – hier musst du multiplizieren."
+    },
+    {
+      "id": "differenz",
+      "beschreibung": "Den Unterschied zweier Preise genommen, ohne durch die Anzahl zu teilen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{(m-n)*p}"
+      },
+      "rueckmeldung": "Das ist der Preis für {m-n} Stück (der Unterschied der Spalten). Gesucht ist der Preis für **ein** Stück: Teile durch die Anzahl."
+    },
+    {
+      "id": "abgeschrieben",
+      "beschreibung": "Einen Preis aus der Tabelle abgeschrieben statt den Preis für 1 Stück zu berechnen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{n*p}"
+      },
+      "rueckmeldung": "Das ist der Preis für {n} Stück. Für **ein** Stück musst du durch {n} dividieren."
+    },
+    {
+      "id": "erste-zahl",
+      "beschreibung": "Bei der Regel y = k · x den ersten y-Wert statt des Faktors genommen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{2*k}"
+      },
+      "rueckmeldung": "Das ist der y-Wert für x = 2. Gesucht ist die Zahl, mit der man x **multipliziert**: Welche Zahl mal 2 ergibt {2*k}?"
+    },
+    {
+      "id": "mal-statt-plus",
+      "beschreibung": "Bei einer Plus-Regel multipliziert (nur die erste Spalte angeschaut).",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{(1+c)*a}"
+      },
+      "rueckmeldung": "Prüfe deine Regel in **allen** Spalten! Bei x = 2 müsste dann y = {2*(1+c)} sein – in der Tabelle steht aber {2+c}. Schau, um wie viel y größer ist als x."
+    },
+    {
+      "id": "punkt-vor-strich",
+      "beschreibung": "Punkt vor Strich nicht beachtet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{m*(a+c)}"
+      },
+      "rueckmeldung": "Achtung: **Punkt vor Strich**! Zuerst {m} · {a}, dann + {c}."
+    },
+    {
+      "id": "abgeschrieben-weg",
+      "beschreibung": "Den Weg statt der Zeit angegeben.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{t*e.v}"
+      },
+      "rueckmeldung": "Das ist der Weg in km. Gesucht ist die **Zeit**: Wie viele Stunden braucht man für {t*e.v} km?"
+    },
+    {
+      "id": "gleicher-unterschied",
+      "beschreibung": "Den Unterschied der Anzahl einfach zum Preis gezählt (2 Hefte 6 € → 4 Hefte 8 €).",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a*p+b-a}"
+      },
+      "rueckmeldung": "Du hast zum Preis gleich viel dazugezählt wie zur Anzahl. Aber jedes Stück kostet {p} €, nicht 1 €! Rechne zuerst den Preis für **ein** Stück aus."
+    },
+    {
+      "id": "komma",
+      "beschreibung": "Komma an der falschen Stelle (Ergebnis 10- oder 100-mal zu groß oder zu klein).",
+      "erkennung": {
+        "art": "stellenwertVerschoben"
+      },
+      "rueckmeldung": "Die Ziffern stimmen, aber das **Komma** steht falsch. Mach einen Überschlag: Wie viel kosten die Stücke ungefähr?"
+    }
+  ],
+  "hausuebung": {
+    "einleitung": "Deine Hausübung: Löse die Aufgaben in Ruhe. Bei Preisaufgaben hilft oft die Frage: Wie viel kostet **ein** Stück?",
+    "aufgaben": [
+      {
+        "vorlage": "tabelle-ergaenzen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "tabelle-einzelpreis",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "regel-mal",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "regel-anwenden",
+        "anzahl": 1
+      },
+      {
+        "id": "h-eis",
+        "typ": "zahl",
+        "frage": "Eine Kugel Eis kostet **1,80 €**. Wie viel kosten **3 Kugeln**?",
+        "bilder": [
+          {
+            "art": "tabelle",
+            "zeilen": [
+              {
+                "titel": "Anzahl Kugeln",
+                "werte": [
+                  "1",
+                  "3"
+                ]
+              },
+              {
+                "titel": "Preis in €",
+                "werte": [
+                  "1,80",
+                  "☐"
+                ]
+              }
+            ]
+          }
+        ],
+        "antwort": "5,4",
+        "einheit": "€",
+        "format": "dezimal",
+        "textaufgabe": true,
+        "kompetenz": "MS1-VF-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "komma"
+        ],
+        "hilfen": [
+          "3 Kugeln kosten 3-mal so viel wie 1 Kugel.",
+          "Rechne 1,80 · 3."
+        ],
+        "loesungsweg": "1,80 € · 3 = 5,40 €."
+      },
+      {
+        "id": "h-wasser",
+        "typ": "zahl",
+        "frage": "Aus einem Wasserhahn fließen in jeder Minute **12 Liter**. Wie viele Liter sind es in **5 Minuten**?",
+        "bilder": [
+          {
+            "art": "tabelle",
+            "zeilen": [
+              {
+                "titel": "Zeit in min",
+                "werte": [
+                  "1",
+                  "2",
+                  "5"
+                ]
+              },
+              {
+                "titel": "Wasser in l",
+                "werte": [
+                  "12",
+                  "24",
+                  "☐"
+                ]
+              }
+            ]
+          }
+        ],
+        "antwort": "60",
+        "einheit": "l",
+        "textaufgabe": true,
+        "kompetenz": "MS1-VF-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "In jeder Minute kommt gleich viel Wasser dazu.",
+          "5 Minuten: 5-mal so viel wie in 1 Minute."
+        ],
+        "loesungsweg": "5 · 12 l = 60 l."
+      },
+      {
+        "id": "h-wandern",
+        "typ": "zahl",
+        "frage": "Familie Huber wandert in jeder Stunde **4 km**. Wie viele Stunden braucht sie für **14 km**?",
+        "bilder": [
+          {
+            "art": "tabelle",
+            "zeilen": [
+              {
+                "titel": "Zeit in h",
+                "werte": [
+                  "1",
+                  "2",
+                  "3",
+                  "☐"
+                ]
+              },
+              {
+                "titel": "Weg in km",
+                "werte": [
+                  "4",
+                  "8",
+                  "12",
+                  "14"
+                ]
+              }
+            ]
+          }
+        ],
+        "antwort": "3,5",
+        "einheit": "h",
+        "format": "dezimal",
+        "textaufgabe": true,
+        "kompetenz": "MS1-VF-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Wie oft passen 4 km in 14 km?",
+          "Rechne 14 : 4. Es bleibt ein Rest – denk an halbe Stunden."
+        ],
+        "loesungsweg": "14 : 4 = 3,5. Familie Huber braucht 3,5 Stunden (3 h 30 min)."
+      }
+    ]
+  },
+  "wiederholung": {
+    "abstaendeTage": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "aufgaben": [
+      {
+        "vorlage": "tabelle-ergaenzen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "tabelle-einzelpreis",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "regel-mal",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "regel-anwenden",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "dreisatz",
+        "anzahl": 1
+      }
+    ]
+  },
+  "lernzielkontrolle": {
+    "einleitung": "Jetzt kannst du zeigen, was du gelernt hast – wie bei einer kleinen Schularbeit. Es gibt keine Tipps und du hast pro Aufgabe einen Versuch. Am Ende siehst du, was du schon sicher kannst und was du noch üben solltest.",
+    "aufgaben": [
+      {
+        "id": "t-ablesen",
+        "typ": "zahl",
+        "frage": "Die Tabelle zeigt die Besucher eines Freibads. An welchem Tag waren **am meisten** Besucher da? Gib die Anzahl der Besucher an.",
+        "bilder": [
+          {
+            "art": "tabelle",
+            "zeilen": [
+              {
+                "titel": "Tag",
+                "werte": [
+                  "Do",
+                  "Fr",
+                  "Sa",
+                  "So"
+                ]
+              },
+              {
+                "titel": "Besucher",
+                "werte": [
+                  "310",
+                  "455",
+                  "640",
+                  "590"
+                ]
+              }
+            ]
+          }
+        ],
+        "antwort": "640",
+        "niveau": "grundlagen",
+        "kompetenz": "MS1-VF-02",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Suche die größte Zahl in der zweiten Zeile.",
+          "Vergleiche alle Werte."
+        ],
+        "loesungsweg": "Die größte Zahl ist 640 (am Samstag)."
+      },
+      {
+        "id": "t-unterschied",
+        "typ": "zahl",
+        "frage": "Um wie viele Besucher waren es am **Sonntag** mehr als am **Freitag**?",
+        "bilder": [
+          {
+            "art": "tabelle",
+            "zeilen": [
+              {
+                "titel": "Tag",
+                "werte": [
+                  "Do",
+                  "Fr",
+                  "Sa",
+                  "So"
+                ]
+              },
+              {
+                "titel": "Besucher",
+                "werte": [
+                  "310",
+                  "455",
+                  "640",
+                  "590"
+                ]
+              }
+            ]
+          }
+        ],
+        "antwort": "135",
+        "niveau": "grundlagen",
+        "kompetenz": "MS1-VF-02",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Lies beide Werte ab.",
+          "Rechne den Unterschied."
+        ],
+        "loesungsweg": "590 − 455 = 135."
+      },
+      {
+        "vorlage": "tabelle-ergaenzen",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "regel-plus",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "tabelle-einzelpreis",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "dezimal-preis",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "regel-mal",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "regel-anwenden",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "zeit-weg",
+        "niveau": "standard"
+      },
+      {
+        "id": "t-gleichmaessig",
+        "typ": "auswahl",
+        "frage": "Bei welcher Zuordnung gilt **nicht**: doppelt so viel → doppelt so viel?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Anzahl Kinokarten → Preis"
+          },
+          {
+            "id": "b",
+            "text": "Liter Benzin → Preis"
+          },
+          {
+            "id": "c",
+            "text": "Alter → Schuhgröße"
+          }
+        ],
+        "richtig": [
+          "c"
+        ],
+        "niveau": "standard",
+        "kompetenz": "MS1-VF-02",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Verdoppelt sich die Schuhgröße, wenn man doppelt so alt wird?",
+          "Bei Preisen gilt meist: doppelt so viel kostet doppelt so viel."
+        ],
+        "loesungsweg": "Mit 12 Jahren hat man nicht die doppelte Schuhgröße wie mit 6 Jahren. Bei Kinokarten und Benzin verdoppelt sich der Preis."
+      },
+      {
+        "vorlage": "dreisatz",
+        "niveau": "standardAHS"
+      },
+      {
+        "id": "t-dreisatz",
+        "typ": "zahl",
+        "frage": "**5 Badetickets** kosten **35 €**. Wie viel kosten **8 Badetickets**?",
+        "antwort": "56",
+        "einheit": "€",
+        "textaufgabe": true,
+        "niveau": "standardAHS",
+        "kompetenz": "MS1-VF-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Wie viel kostet ein Ticket?",
+          "Dann mal 8."
+        ],
+        "loesungsweg": "1 Ticket: 35 € : 5 = 7 €. 8 Tickets: 8 · 7 € = 56 €."
+      }
+    ]
+  }
+}

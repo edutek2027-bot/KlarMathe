@@ -156,7 +156,7 @@ export function erzeugeAusVorlage(vorlage: Vorlage, seed: number): KonkreteAufga
   const bilder = [...(aufgabe.bilder ?? []), ...(aufgabe.typ === "auswahl" ? aufgabe.optionen.flatMap((o) => (o.bild ? [o.bild] : [])) : [])];
   for (const b of bilder) {
     if (b.art === "zahlenstrahl") b.einteilung = alsGanzzahl(b.einteilung, "einteilung", vorlage.id);
-    else if (b.art !== "rechnung") {
+    else if (b.art !== "rechnung" && b.art !== "tabelle") {
       b.teile = alsGanzzahl(b.teile, "teile", vorlage.id);
       b.gefaerbt = alsGanzzahl(b.gefaerbt, "gefaerbt", vorlage.id, 0);
     }
