@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "schulart": {
+      "type": "string",
+      "minLength": 1
+    },
+    "quelle": {
+      "type": "string",
+      "minLength": 1
+    },
+    "hinweis": {
+      "type": "string"
+    },
+    "kompetenzen": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "code": {
+            "type": "string",
+            "pattern": "^(MS|VS)\\d-(ZM|VF|FK|DZ)-\\d{2}$"
+          },
+          "klasse": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 4
+          },
+          "kompetenzbereich": {
+            "type": "string",
+            "enum": [
+              "Zahlen und Maße",
+              "Variablen und Funktionen",
+              "Figuren und Körper",
+              "Daten und Zufall"
+            ]
+          },
+          "arbeitstitel": {
+            "type": "string",
+            "minLength": 1
+          },
+          "lehrplantext": {
+            "type": "string",
+            "minLength": 1
+          },
+          "voraussetzungen": {
+            "default": [],
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^(MS|VS)\\d-(ZM|VF|FK|DZ)-\\d{2}$"
+            }
+          }
+        },
+        "required": [
+          "code",
+          "klasse",
+          "kompetenzbereich",
+          "arbeitstitel",
+          "lehrplantext"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schulart",
+    "quelle",
+    "kompetenzen"
+  ],
+  "additionalProperties": false
+}

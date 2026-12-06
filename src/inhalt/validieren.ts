@@ -1,0 +1,460 @@
+// Validates content files and produces clear German error messages.
+// Two levels:
+//   1. structure (schema.ts): are all fields there, with the right type?
+//   2. content checks: do references exist, can numbers be read, are ids unique …
+// "fehler" make the file unusable; "hinweise" are reminders (e.g. "PRÜFEN" texts).
+
+import { z } from "zod";
+import { Bruch } from "../mathe/bruch";
+import { leseEingabe } from "../mathe/eingabe";
+import {
+  einstellungen as einstellungenSchema,
+  lehrplan as lehrplanSchema,
+  lernpaket as lernpaketSchema,
+  type Aufgabe,
+  type AufgabenEintrag,
+  type Bild,
+  type Einstellungen,
+  type Lehrplan,
+  type Lernpaket,
+  type Vorlage,
+} from "./schema";
+
+z.config(z.locales.de());
+
+export interface Meldung {
+  /** where in the file, e.g. "ueben.standard[2].hilfen" */
+  pfad: string;
+  text: string;
+}
+
+export interface Pruefergebnis<T> {
+  daten?: T;
+  fehler: Meldung[];
+  hinweise: Meldung[];
+}
+
+// ---------------------------------------------------------------------------
+// Formatting of schema errors
+// ---------------------------------------------------------------------------
+
+type Pfad = readonly PropertyKey[];
+
+export function pfadText(pfad: Pfad): string {
+  let s = "";
+  for (const teil of pfad) {
+    if (typeof teil === "number") s += `[${teil}]`;
+    else s += (s ? "." : "") + String(teil);
+  }
+  return s || "(ganze Datei)";
+}
+
+function wertBei(daten: unknown, pfad: Pfad): unknown {
+  let aktuell = daten;
+  for (const teil of pfad) {
+    if (aktuell === null || typeof aktuell !== "object") return undefined;
+    aktuell = (aktuell as Record<PropertyKey, unknown>)[teil as string];
+  }
+  return aktuell;
+}
+
+/** Adds the id of the nearest task/entry, so teachers find the place quickly. */
+function mitId(daten: unknown, pfad: Pfad): string {
+  for (let i = pfad.length; i > 0; i--) {
+    const w = wertBei(daten, pfad.slice(0, i));
+    if (w && typeof w === "object" && !Array.isArray(w) && typeof (w as { id?: unknown }).id === "string") {
+      return `${pfadText(pfad)} (bei ID „${(w as { id: string }).id}“)`;
+    }
+  }
+  return pfadText(pfad);
+}
+
+const TYPNAMEN: Record<string, string> = {
+  string: "Text in Anführungszeichen",
+  number: "Zahl",
+  int: "ganze Zahl",
+  boolean: "true oder false",
+  array: "Liste [ … ]",
+  object: "Objekt { … }",
+};
+
+function uebersetze(issue: z.core.$ZodIssue, daten: unknown, basis: Pfad, ausgabe: Meldung[]): void {
+  const pfad = [...basis, ...issue.path];
+  const ort = mitId(daten, pfad);
+
+  switch (issue.code) {
+    case "invalid_type": {
+      const vorhanden = wertBei(daten, pfad);
+      if (vorhanden === undefined) {
+        const feld = String(pfad[pfad.length - 1] ?? "");
+        ausgabe.push({ pfad: ort, text: `Pflichtfeld „${feld}“ fehlt.` });
+      } else {
+        ausgabe.push({ pfad: ort, text: `Falscher Typ: erwartet ${TYPNAMEN[issue.expected] ?? issue.expected}.` });
+      }
+      return;
+    }
+    case "unrecognized_keys":
+      ausgabe.push({
+        pfad: ort,
+        text: `Unbekanntes Feld ${issue.keys.map((k) => `„${k}“`).join(", ")}. Vielleicht ein Tippfehler?`,
+      });
+      return;
+    case "invalid_union": {
+      const u = issue as z.core.$ZodIssueInvalidUnion & { note?: string; discriminator?: string; options?: unknown[] };
+      if (u.note === "No matching discriminator") {
+        ausgabe.push({
+          pfad: mitId(daten, pfad.slice(0, -1)),
+          text: `„${u.discriminator}“ fehlt oder ist unbekannt. Erlaubt: ${(u.options ?? []).join(", ")}.`,
+        });
+        return;
+      }
+      // task list entries: either a template reference ({"vorlage": …}) or a task
+      const wert = wertBei(daten, pfad);
+      const istVerweis = !!wert && typeof wert === "object" && "vorlage" in (wert as object);
+      const zweig = u.errors.length === 2 ? u.errors[istVerweis ? 0 : 1] : u.errors[0];
+      if (zweig && zweig.length > 0) {
+        for (const unter of zweig) uebersetze(unter, daten, pfad, ausgabe);
+      } else {
+        ausgabe.push({ pfad: ort, text: "Ungültiger Eintrag." });
+      }
+      return;
+    }
+    default:
+      ausgabe.push({ pfad: ort, text: issue.message });
+  }
+}
+
+function strukturPruefen<T>(schema: z.ZodType<T>, daten: unknown): Pruefergebnis<T> {
+  const r = schema.safeParse(daten);
+  if (r.success) return { daten: r.data, fehler: [], hinweise: [] };
+  const fehler: Meldung[] = [];
+  for (const issue of r.error.issues) uebersetze(issue, daten, [], fehler);
+  return { fehler, hinweise: [] };
+}
+
+// ---------------------------------------------------------------------------
+// JSON reading with line numbers
+// ---------------------------------------------------------------------------
+
+export function leseJson(inhalt: string): { daten?: unknown; fehler?: Meldung } {
+  try {
+    return { daten: JSON.parse(inhalt) };
+  } catch (e) {
+    const msg = e instanceof Error ? e.message : String(e);
+    const zeile = msg.match(/line (\d+) column (\d+)/);
+    const ort = zeile ? `Zeile ${zeile[1]}, Spalte ${zeile[2]}` : "(Datei)";
+    return {
+      fehler: {
+        pfad: ort,
+        text:
+          "Die Datei ist kein gültiges JSON. Häufige Ursachen: ein Komma zu viel vor } oder ], " +
+          "ein fehlendes Komma zwischen zwei Einträgen, oder fehlende Anführungszeichen. " +
+          `(Technische Meldung: ${msg})`,
+      },
+    };
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Lehrplan
+// ---------------------------------------------------------------------------
+
+export function pruefeLehrplan(daten: unknown): Pruefergebnis<Lehrplan> {
+  const ergebnis = strukturPruefen(lehrplanSchema, daten);
+  const lp = ergebnis.daten;
+  if (!lp) return ergebnis;
+
+  const codes = new Set<string>();
+  let offen = 0;
+  lp.kompetenzen.forEach((k, i) => {
+    const pfad = `kompetenzen[${i}] (${k.code})`;
+    if (codes.has(k.code)) ergebnis.fehler.push({ pfad, text: `Der Code ${k.code} kommt doppelt vor.` });
+    codes.add(k.code);
+    if (!k.code.startsWith(`MS${k.klasse}-`) && !k.code.startsWith("VS")) {
+      ergebnis.fehler.push({ pfad, text: `Code ${k.code} passt nicht zur Klasse ${k.klasse}.` });
+    }
+    if (k.lehrplantext.startsWith("PRÜFEN")) offen++;
+  });
+  lp.kompetenzen.forEach((k, i) => {
+    for (const v of k.voraussetzungen) {
+      if (!codes.has(v)) {
+        ergebnis.fehler.push({ pfad: `kompetenzen[${i}] (${k.code})`, text: `Voraussetzung ${v} gibt es in der Tabelle nicht.` });
+      }
+      if (v === k.code) {
+        ergebnis.fehler.push({ pfad: `kompetenzen[${i}] (${k.code})`, text: "Eine Kompetenz kann nicht ihre eigene Voraussetzung sein." });
+      }
+    }
+  });
+  if (offen > 0) {
+    ergebnis.hinweise.push({
+      pfad: "kompetenzen",
+      text: `Bei ${offen} von ${lp.kompetenzen.length} Kompetenzen fehlt noch der offizielle Lehrplantext aus dem RIS („PRÜFEN“).`,
+    });
+  }
+  if (ergebnis.fehler.length) delete ergebnis.daten;
+  return ergebnis;
+}
+
+// ---------------------------------------------------------------------------
+// Einstellungen
+// ---------------------------------------------------------------------------
+
+export function pruefeEinstellungen(daten: unknown): Pruefergebnis<Einstellungen> {
+  const ergebnis = strukturPruefen(einstellungenSchema, daten);
+  const e = ergebnis.daten;
+  if (!e) return ergebnis;
+  const n = e.notenschluessel;
+  if (!(n["1"] > n["2"] && n["2"] > n["3"] && n["3"] > n["4"])) {
+    ergebnis.fehler.push({
+      pfad: "notenschluessel",
+      text: "Die Grenzen müssen von Note 1 bis Note 4 kleiner werden (z. B. 0,89 > 0,76 > 0,63 > 0,5).",
+    });
+  }
+  if (ergebnis.fehler.length) delete ergebnis.daten;
+  return ergebnis;
+}
+
+// ---------------------------------------------------------------------------
+// Lernpaket
+// ---------------------------------------------------------------------------
+
+const PLATZHALTER = /\{([^{}]*)\}/g;
+
+function istVerweis(e: AufgabenEintrag): e is Extract<AufgabenEintrag, { vorlage: string }> {
+  return "vorlage" in e;
+}
+
+/** All number fields of a task, with their path, for the "can this be read" check. */
+function zahlFelder(a: Aufgabe): [string, string][] {
+  const felder: [string, string][] = [];
+  switch (a.typ) {
+    case "zahl":
+      felder.push(["antwort", a.antwort]);
+      break;
+    case "vergleich":
+      felder.push(["links", a.links], ["rechts", a.rechts]);
+      break;
+    case "ordnen":
+      a.zahlen.forEach((z, i) => felder.push([`zahlen[${i}]`, z]));
+      break;
+    case "zahlenstrahl":
+      felder.push(["ziel", a.ziel], ["von", a.von], ["bis", a.bis]);
+      break;
+    case "markieren":
+      felder.push(["ziel", a.ziel]);
+      break;
+    case "auswahl":
+      break;
+  }
+  (a.bilder ?? []).forEach((b, i) => felder.push(...bildZahlen(b, `bilder[${i}]`)));
+  if (a.typ === "auswahl") a.optionen.forEach((o, i) => o.bild && felder.push(...bildZahlen(o.bild, `optionen[${i}].bild`)));
+  return felder;
+}
+
+function bildZahlen(b: Bild, pfad: string): [string, string][] {
+  if (b.art !== "zahlenstrahl") return [];
+  return [[`${pfad}.von`, b.von], [`${pfad}.bis`, b.bis], ...b.punkte.map((p, i): [string, string] => [`${pfad}.punkte[${i}].wert`, p.wert])];
+}
+
+function alleTexte(wert: unknown, pfad: string, aus: [string, string][] = []): [string, string][] {
+  if (typeof wert === "string") aus.push([pfad, wert]);
+  else if (Array.isArray(wert)) wert.forEach((w, i) => alleTexte(w, `${pfad}[${i}]`, aus));
+  else if (wert && typeof wert === "object") {
+    for (const [k, w] of Object.entries(wert)) alleTexte(w, pfad ? `${pfad}.${k}` : k, aus);
+  }
+  return aus;
+}
+
+function lies(text: string): Bruch | null {
+  const e = leseEingabe(text);
+  return e.ok ? e.wert : null;
+}
+
+export function pruefeLernpaket(daten: unknown, lehrplan?: Lehrplan): Pruefergebnis<Lernpaket> {
+  const ergebnis = strukturPruefen(lernpaketSchema, daten);
+  const lp = ergebnis.daten;
+  if (!lp) return ergebnis;
+
+  const fehler = (pfad: string, text: string) => ergebnis.fehler.push({ pfad, text });
+  const hinweis = (pfad: string, text: string) => ergebnis.hinweise.push({ pfad, text });
+
+  // --- Status -------------------------------------------------------------
+  if (lp.status !== "geprüft") hinweis("status", `Status: ${lp.status}. Die Inhalte sind noch nicht von einer Lehrkraft freigegeben.`);
+
+  // --- Lehrplan references -------------------------------------------------
+  const lehrplanCodes = new Map(lehrplan?.kompetenzen.map((k) => [k.code, k]) ?? []);
+  const pruefeCode = (pfad: string, code: string) => {
+    if (lehrplan && !lehrplanCodes.has(code)) fehler(pfad, `Kompetenz ${code} gibt es in der Lehrplan-Tabelle nicht.`);
+  };
+  lp.lehrplanBezug.kompetenzen.forEach((c, i) => {
+    pruefeCode(`lehrplanBezug.kompetenzen[${i}]`, c);
+    const k = lehrplanCodes.get(c);
+    if (k && k.klasse !== lp.lehrplanBezug.klasse) {
+      fehler(`lehrplanBezug.kompetenzen[${i}]`, `Kompetenz ${c} gehört zur ${k.klasse}. Klasse, das Lernpaket zur ${lp.lehrplanBezug.klasse}. Klasse.`);
+    }
+    if (k && k.kompetenzbereich !== lp.lehrplanBezug.kompetenzbereich) {
+      fehler(`lehrplanBezug.kompetenzen[${i}]`, `Kompetenz ${c} gehört zum Bereich „${k.kompetenzbereich}“, nicht zu „${lp.lehrplanBezug.kompetenzbereich}“.`);
+    }
+  });
+  lp.vorwissenCheck.beiNichtBestehen.empfehlung.forEach((c, i) => pruefeCode(`vorwissenCheck.beiNichtBestehen.empfehlung[${i}]`, c));
+
+  // --- ids -----------------------------------------------------------------
+  const vorlagen = new Map<string, Vorlage>();
+  lp.vorlagen.forEach((v, i) => {
+    if (vorlagen.has(v.id)) fehler(`vorlagen[${i}]`, `Die Vorlagen-ID „${v.id}“ kommt doppelt vor.`);
+    vorlagen.set(v.id, v);
+  });
+  const fehlerIds = new Set<string>();
+  lp.fehlerkatalog.forEach((f, i) => {
+    if (fehlerIds.has(f.id)) fehler(`fehlerkatalog[${i}]`, `Die Fehler-ID „${f.id}“ kommt doppelt vor.`);
+    fehlerIds.add(f.id);
+    if (f.erkennung.art === "antwortGleich" && !f.erkennung.wert) {
+      fehler(`fehlerkatalog[${i}].erkennung`, "Bei „antwortGleich“ muss ein „wert“ angegeben werden.");
+    }
+  });
+
+  const aufgabenIds = new Map<string, string>();
+  const pruefeAufgabe = (a: Aufgabe, pfad: string, inVorlage: boolean) => {
+    const ort = `${pfad} (bei ID „${a.id}“)`;
+    if (aufgabenIds.has(a.id)) fehler(ort, `Die Aufgaben-ID „${a.id}“ kommt doppelt vor (auch in ${aufgabenIds.get(a.id)}).`);
+    aufgabenIds.set(a.id, pfad);
+
+    if (a.kompetenz) pruefeCode(`${ort}.kompetenz`, a.kompetenz);
+    (a.fehler ?? []).forEach((f, i) => {
+      if (!fehlerIds.has(f)) fehler(`${ort}.fehler[${i}]`, `Den Fehler „${f}“ gibt es im Fehlerkatalog nicht.`);
+    });
+
+    // numbers must be readable (in templates only if they contain no placeholder)
+    const zahlen = new Map<string, Bruch>();
+    for (const [feld, wert] of zahlFelder(a)) {
+      if (inVorlage && wert.includes("{")) continue;
+      const b = lies(wert);
+      if (!b) fehler(`${ort}.${feld}`, `„${wert}“ ist keine lesbare Zahl. Schreib z. B. 3/4, 0,5 oder 2.`);
+      else zahlen.set(feld, b);
+    }
+
+    for (const [i, b] of (a.bilder ?? []).entries()) {
+      if (b.art !== "zahlenstrahl" && b.gefaerbt > b.teile) {
+        fehler(`${ort}.bilder[${i}]`, `Es können nicht ${b.gefaerbt} von ${b.teile} Teilen gefärbt sein.`);
+      }
+    }
+
+    switch (a.typ) {
+      case "auswahl": {
+        const optIds = new Set<string>();
+        a.optionen.forEach((o, i) => {
+          if (optIds.has(o.id)) fehler(`${ort}.optionen[${i}]`, `Die Antwort-ID „${o.id}“ kommt doppelt vor.`);
+          optIds.add(o.id);
+          if (!o.text && !o.bild) fehler(`${ort}.optionen[${i}]`, "Eine Antwortmöglichkeit braucht einen Text oder ein Bild.");
+        });
+        a.richtig.forEach((r, i) => {
+          if (!optIds.has(r)) fehler(`${ort}.richtig[${i}]`, `„${r}“ ist keine der Antwortmöglichkeiten.`);
+        });
+        if (!a.mehrfach && a.richtig.length > 1) {
+          fehler(`${ort}.richtig`, "Mehrere richtige Antworten sind nur mit „mehrfach“: true erlaubt.");
+        }
+        break;
+      }
+      case "markieren": {
+        const ziel = zahlen.get("ziel");
+        if (ziel && (ziel.vergleiche(Bruch.ganz(1)) > 0 || ziel.zaehler < 0)) {
+          fehler(`${ort}.ziel`, "Man kann höchstens das ganze Bild markieren (Ziel zwischen 0 und 1).");
+        } else if (ziel && (a.teile * ziel.zaehler) % ziel.nenner !== 0) {
+          fehler(`${ort}.teile`, `${a.ziel} kann man in einem Bild mit ${a.teile} Teilen nicht genau markieren.`);
+        }
+        break;
+      }
+      case "zahlenstrahl": {
+        const [ziel, von, bis] = [zahlen.get("ziel"), zahlen.get("von"), zahlen.get("bis")];
+        if (von && bis && von.vergleiche(bis) >= 0) fehler(`${ort}.bis`, "„bis“ muss größer als „von“ sein.");
+        else if (ziel && von && bis && (ziel.vergleiche(von) < 0 || ziel.vergleiche(bis) > 0)) {
+          fehler(`${ort}.ziel`, `${a.ziel} liegt nicht zwischen ${a.von} und ${a.bis}.`);
+        }
+        break;
+      }
+      case "zahl": {
+        const antwort = zahlen.get("antwort");
+        if (antwort && a.nenner !== undefined && !antwort.mitNenner(a.nenner)) {
+          fehler(`${ort}.nenner`, `${a.antwort} lässt sich nicht mit dem Nenner ${a.nenner} schreiben.`);
+        }
+        if (antwort && a.format === "dezimal" && !antwort.hatEndlicheDezimaldarstellung()) {
+          fehler(`${ort}.format`, `${a.antwort} hat keine endliche Dezimaldarstellung.`);
+        }
+        break;
+      }
+      default:
+        break;
+    }
+  };
+
+  const pruefeEintrag = (e: AufgabenEintrag, pfad: string) => {
+    if (istVerweis(e)) {
+      if (!vorlagen.has(e.vorlage)) fehler(`${pfad}.vorlage`, `Die Vorlage „${e.vorlage}“ gibt es nicht (siehe „vorlagen“).`);
+    } else {
+      pruefeAufgabe(e, pfad, false);
+    }
+  };
+
+  // --- templates -----------------------------------------------------------
+  lp.vorlagen.forEach((v, i) => {
+    const pfad = `vorlagen[${i}] (bei ID „${v.id}“)`;
+    for (const [name, p] of Object.entries(v.parameter)) {
+      if (p.art === "ganz" && p.min > p.max) fehler(`${pfad}.parameter.${name}`, "„min“ ist größer als „max“.");
+      if (p.art === "bruch") {
+        if (!Array.isArray(p.nenner) && (p.nenner.min > p.nenner.max || p.nenner.min < 1)) {
+          fehler(`${pfad}.parameter.${name}.nenner`, "Der Nenner-Bereich ist ungültig (min ≥ 1 und min ≤ max).");
+        }
+        if (p.zaehler && p.zaehler.min > p.zaehler.max) fehler(`${pfad}.parameter.${name}.zaehler`, "„min“ ist größer als „max“.");
+      }
+    }
+    v.bedingungen.forEach((b, j) => {
+      b.parameter.forEach((name) => {
+        if (!(name in v.parameter)) fehler(`${pfad}.bedingungen[${j}]`, `Parameter „${name}“ ist nicht definiert.`);
+      });
+    });
+    for (const [ort, t] of alleTexte(v.aufgabe, "aufgabe")) {
+      for (const m of t.matchAll(PLATZHALTER)) {
+        const namen = m[1].match(/(?<![.\w])[a-z](?![\w])/g) ?? [];
+        if (namen.length === 0) fehler(`${pfad}.${ort}`, `Platzhalter „{${m[1]}}“ ist ungültig.`);
+        for (const n of namen) {
+          if (!(n in v.parameter)) fehler(`${pfad}.${ort}`, `Platzhalter „{${m[1]}}“: Parameter „${n}“ ist nicht definiert.`);
+        }
+      }
+    }
+    pruefeAufgabe(v.aufgabe, `${pfad}.aufgabe`, true);
+  });
+
+  // --- all task lists ------------------------------------------------------
+  lp.vorwissenCheck.aufgaben.forEach((a, i) => pruefeAufgabe(a, `vorwissenCheck.aufgaben[${i}]`, false));
+  for (const stufe of ["grundlagen", "standard", "standardAHS"] as const) {
+    lp.ueben[stufe].forEach((e, i) => pruefeEintrag(e, `ueben.${stufe}[${i}]`));
+  }
+  lp.hausuebung.aufgaben.forEach((e, i) => pruefeEintrag(e, `hausuebung.aufgaben[${i}]`));
+  lp.wiederholung.aufgaben.forEach((e, i) => pruefeEintrag(e, `wiederholung.aufgaben[${i}]`));
+  lp.lernzielkontrolle.aufgaben.forEach((e, i) => pruefeEintrag(e, `lernzielkontrolle.aufgaben[${i}]`));
+
+  const aufgabeVon = (e: AufgabenEintrag): Aufgabe | undefined => (istVerweis(e) ? vorlagen.get(e.vorlage)?.aufgabe : e);
+
+  // Hausübung: at least one word problem
+  if (!lp.hausuebung.aufgaben.some((e) => aufgabeVon(e)?.textaufgabe)) {
+    fehler("hausuebung.aufgaben", "Die Hausübung braucht mindestens 1 Textaufgabe („textaufgabe“: true).");
+  }
+
+  // Lernzielkontrolle: each task needs a level and a competence for the evaluation
+  const einzigeKompetenz = lp.lehrplanBezug.kompetenzen.length === 1;
+  let ahs = 0;
+  lp.lernzielkontrolle.aufgaben.forEach((e, i) => {
+    const a = aufgabeVon(e);
+    if (!a) return;
+    const niveau = (istVerweis(e) ? e.niveau : undefined) ?? a.niveau;
+    if (!niveau) fehler(`lernzielkontrolle.aufgaben[${i}]`, "In der Lernzielkontrolle braucht jede Aufgabe ein „niveau“ (grundlagen, standard oder standardAHS).");
+    if (niveau === "standardAHS") ahs++;
+    if (!a.kompetenz && !einzigeKompetenz) {
+      fehler(`lernzielkontrolle.aufgaben[${i}]`, "Das Lernpaket hat mehrere Kompetenzen: Gib bei jeder Testaufgabe die „kompetenz“ an.");
+    }
+  });
+  if (ahs === 0) hinweis("lernzielkontrolle", "Es gibt keine Aufgabe auf Niveau „standardAHS“. Dann kann dieses Niveau im Test nicht erreicht werden.");
+
+  if (ergebnis.fehler.length) delete ergebnis.daten;
+  return ergebnis;
+}

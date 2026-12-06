@@ -1,0 +1,16 @@
+{
+  "$schema": "../schema/einstellungen.schema.json",
+  "hinweis": "Vorschlag – bitte prüfen. Alle Werte sind Anteile: 0.89 bedeutet 89 %. Die Note ist nur ein Richtwert.",
+  "notenschluessel": {
+    "1": 0.89,
+    "2": 0.76,
+    "3": 0.63,
+    "4": 0.5
+  },
+  "lernstand": {
+    "gefestigtAb": 0.7,
+    "sicherAb": 0.85,
+    "sicherBrauchtWiederholung": true
+  },
+  "standardAhsAb": 0.6
+}

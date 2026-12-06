@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { BruchAnimation } from "./komponenten/BruchAnimation";
 import { Logo } from "./komponenten/Logo";
+import { inhalte } from "./inhalt/laden";
 import { formatiereDezimal } from "./mathe/format";
 import { Probierseite } from "./seiten/Probierseite";
 
@@ -50,17 +51,35 @@ function Startseite() {
         <BruchAnimation />
       </section>
 
+      {inhalte.fehler.length > 0 && <InhaltsfehlerAnzeige />}
+
       <section className="karte einblenden verzoegert-1" aria-labelledby="einheiten-titel">
         <h2 id="einheiten-titel">Deine Lerneinheiten</h2>
-        <div className="einheit">
-          <div>
-            <div className="einheit-klasse">1. Klasse · Zahlen und Maße</div>
-            <div className="einheit-titel">Bruchzahlen darstellen und vergleichen</div>
+        {inhalte.lernpakete.length === 0 ? (
+          <div className="einheit">
+            <div>
+              <div className="einheit-klasse">1. Klasse · Zahlen und Maße</div>
+              <div className="einheit-titel">Bruchzahlen darstellen und vergleichen</div>
+            </div>
+            <button type="button" className="knopf" disabled>
+              Bald verfügbar
+            </button>
           </div>
-          <button type="button" className="knopf" disabled>
-            Bald verfügbar
-          </button>
-        </div>
+        ) : (
+          inhalte.lernpakete.map((lp) => (
+            <div className="einheit" key={lp.id}>
+              <div>
+                <div className="einheit-klasse">
+                  {lp.lehrplanBezug.klasse}. Klasse · {lp.lehrplanBezug.kompetenzbereich}
+                </div>
+                <div className="einheit-titel">{lp.titel}</div>
+              </div>
+              <button type="button" className="knopf" disabled>
+                Bald verfügbar
+              </button>
+            </div>
+          ))
+        )}
       </section>
 
       <p className="hinweis einblenden verzoegert-2">
@@ -68,5 +87,27 @@ function Startseite() {
         <strong>{formatiereDezimal(0.5)}</strong>.
       </p>
     </main>
+  );
+}
+
+// Shown only if a content file has errors – helps authors find the problem.
+function InhaltsfehlerAnzeige() {
+  return (
+    <section className="karte meldung meldung-falsch" role="alert">
+      <h2>Fehler in den Inhaltsdateien</h2>
+      <p>Diese Dateien konnten nicht verwendet werden. Mit „npm run pruefen“ siehst du alle Details.</p>
+      {inhalte.fehler.map((f) => (
+        <details key={f.datei}>
+          <summary>{f.datei} ({f.meldungen.length} Fehler)</summary>
+          <ul>
+            {f.meldungen.map((m, i) => (
+              <li key={i}>
+                <code>{m.pfad}</code>: {m.text}
+              </li>
+            ))}
+          </ul>
+        </details>
+      ))}
+    </section>
   );
 }

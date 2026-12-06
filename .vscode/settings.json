@@ -1,0 +1,7 @@
+{
+  "json.schemas": [
+    { "fileMatch": ["inhalte/lernpakete/**/*.json"], "url": "./schema/lernpaket.schema.json" },
+    { "fileMatch": ["inhalte/lehrplan/*.json"], "url": "./schema/lehrplan.schema.json" },
+    { "fileMatch": ["inhalte/einstellungen.json"], "url": "./schema/einstellungen.schema.json" }
+  ]
+}

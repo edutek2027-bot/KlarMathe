@@ -1,0 +1,148 @@
+{
+  "$schema": "../../schema/lehrplan.schema.json",
+  "schulart": "Mittelschule",
+  "quelle": "PRÜFEN: Fundstelle im RIS eintragen (Lehrplan der Mittelschule, Unterrichtsgegenstand Mathematik)",
+  "hinweis": "Die Arbeitstitel und die Einteilung der 1. Klasse sind ein Vorschlag von KlarMathe und keine offiziellen Formulierungen. Die offiziellen Texte bitte aus dem RIS in das Feld „lehrplantext“ kopieren und die Einteilung dabei überprüfen.",
+  "kompetenzen": [
+    {
+      "code": "MS1-ZM-01",
+      "klasse": 1,
+      "kompetenzbereich": "Zahlen und Maße",
+      "arbeitstitel": "Natürliche Zahlen darstellen und ordnen",
+      "lehrplantext": "PRÜFEN: Text aus RIS übernehmen",
+      "voraussetzungen": []
+    },
+    {
+      "code": "MS1-ZM-02",
+      "klasse": 1,
+      "kompetenzbereich": "Zahlen und Maße",
+      "arbeitstitel": "Mit natürlichen Zahlen rechnen",
+      "lehrplantext": "PRÜFEN: Text aus RIS übernehmen",
+      "voraussetzungen": [
+        "MS1-ZM-01"
+      ]
+    },
+    {
+      "code": "MS1-ZM-03",
+      "klasse": 1,
+      "kompetenzbereich": "Zahlen und Maße",
+      "arbeitstitel": "Teiler und Vielfache",
+      "lehrplantext": "PRÜFEN: Text aus RIS übernehmen",
+      "voraussetzungen": [
+        "MS1-ZM-02"
+      ]
+    },
+    {
+      "code": "MS1-ZM-04",
+      "klasse": 1,
+      "kompetenzbereich": "Zahlen und Maße",
+      "arbeitstitel": "Bruchzahlen darstellen und vergleichen",
+      "lehrplantext": "PRÜFEN: Text aus RIS übernehmen",
+      "voraussetzungen": [
+        "MS1-ZM-01",
+        "MS1-ZM-03"
+      ]
+    },
+    {
+      "code": "MS1-ZM-05",
+      "klasse": 1,
+      "kompetenzbereich": "Zahlen und Maße",
+      "arbeitstitel": "Dezimalzahlen darstellen und vergleichen",
+      "lehrplantext": "PRÜFEN: Text aus RIS übernehmen",
+      "voraussetzungen": [
+        "MS1-ZM-01",
+        "MS1-ZM-04"
+      ]
+    },
+    {
+      "code": "MS1-ZM-06",
+      "klasse": 1,
+      "kompetenzbereich": "Zahlen und Maße",
+      "arbeitstitel": "Mit Dezimalzahlen rechnen",
+      "lehrplantext": "PRÜFEN: Text aus RIS übernehmen",
+      "voraussetzungen": [
+        "MS1-ZM-02",
+        "MS1-ZM-05"
+      ]
+    },
+    {
+      "code": "MS1-ZM-07",
+      "klasse": 1,
+      "kompetenzbereich": "Zahlen und Maße",
+      "arbeitstitel": "Größen und Maßeinheiten",
+      "lehrplantext": "PRÜFEN: Text aus RIS übernehmen",
+      "voraussetzungen": [
+        "MS1-ZM-05"
+      ]
+    },
+    {
+      "code": "MS1-VF-01",
+      "klasse": 1,
+      "kompetenzbereich": "Variablen und Funktionen",
+      "arbeitstitel": "Variablen als Platzhalter verwenden",
+      "lehrplantext": "PRÜFEN: Text aus RIS übernehmen",
+      "voraussetzungen": [
+        "MS1-ZM-02"
+      ]
+    },
+    {
+      "code": "MS1-VF-02",
+      "klasse": 1,
+      "kompetenzbereich": "Variablen und Funktionen",
+      "arbeitstitel": "Zuordnungen in Tabellen darstellen",
+      "lehrplantext": "PRÜFEN: Text aus RIS übernehmen",
+      "voraussetzungen": [
+        "MS1-ZM-02"
+      ]
+    },
+    {
+      "code": "MS1-FK-01",
+      "klasse": 1,
+      "kompetenzbereich": "Figuren und Körper",
+      "arbeitstitel": "Geometrische Grundbegriffe (Punkt, Strecke, Gerade)",
+      "lehrplantext": "PRÜFEN: Text aus RIS übernehmen",
+      "voraussetzungen": []
+    },
+    {
+      "code": "MS1-FK-02",
+      "klasse": 1,
+      "kompetenzbereich": "Figuren und Körper",
+      "arbeitstitel": "Winkel",
+      "lehrplantext": "PRÜFEN: Text aus RIS übernehmen",
+      "voraussetzungen": [
+        "MS1-FK-01"
+      ]
+    },
+    {
+      "code": "MS1-FK-03",
+      "klasse": 1,
+      "kompetenzbereich": "Figuren und Körper",
+      "arbeitstitel": "Rechteck und Quadrat: Umfang und Flächeninhalt",
+      "lehrplantext": "PRÜFEN: Text aus RIS übernehmen",
+      "voraussetzungen": [
+        "MS1-FK-01",
+        "MS1-ZM-07"
+      ]
+    },
+    {
+      "code": "MS1-FK-04",
+      "klasse": 1,
+      "kompetenzbereich": "Figuren und Körper",
+      "arbeitstitel": "Quader und Würfel",
+      "lehrplantext": "PRÜFEN: Text aus RIS übernehmen",
+      "voraussetzungen": [
+        "MS1-FK-03"
+      ]
+    },
+    {
+      "code": "MS1-DZ-01",
+      "klasse": 1,
+      "kompetenzbereich": "Daten und Zufall",
+      "arbeitstitel": "Daten erheben und darstellen",
+      "lehrplantext": "PRÜFEN: Text aus RIS übernehmen",
+      "voraussetzungen": [
+        "MS1-ZM-01"
+      ]
+    }
+  ]
+}

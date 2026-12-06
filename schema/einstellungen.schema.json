@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "hinweis": {
+      "type": "string"
+    },
+    "notenschluessel": {
+      "type": "object",
+      "properties": {
+        "1": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "2": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "3": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "4": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "required": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "additionalProperties": false
+    },
+    "lernstand": {
+      "type": "object",
+      "properties": {
+        "gefestigtAb": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "sicherAb": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "sicherBrauchtWiederholung": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "gefestigtAb",
+        "sicherAb",
+        "sicherBrauchtWiederholung"
+      ],
+      "additionalProperties": false
+    },
+    "standardAhsAb": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    }
+  },
+  "required": [
+    "notenschluessel",
+    "lernstand",
+    "standardAhsAb"
+  ],
+  "additionalProperties": false
+}
