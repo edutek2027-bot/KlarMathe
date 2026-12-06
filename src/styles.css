@@ -35,33 +35,112 @@ h1 { font-size: 1.6rem; line-height: 1.25; margin: 0.4rem 0 0.8rem; }
 h2 { font-size: 1.2rem; margin: 0 0 0.8rem; }
 .einleitung { color: var(--farbe-gedaempft); margin: 0; }
 
-/* Hero: text + fraction animation */
+/* Hero: text + showcase of the topics */
 .held { display: flex; flex-direction: column; gap: 1.4rem; }
-.bruch-animation {
-  display: flex; align-items: center; justify-content: center; gap: 1.4rem;
-  padding: 1.2rem; border-radius: var(--radius);
+.themen-animation {
+  padding: 1rem 1rem 0.3rem; border-radius: var(--radius);
   background: linear-gradient(135deg, #eef5f1, #fdf1e6);
   border: 1px solid var(--farbe-rand);
 }
-.bruch-kreis { width: min(7.5rem, 30vw); height: min(7.5rem, 30vw); flex: none; }
-.bruch-rechts { display: flex; flex-direction: column; align-items: center; gap: 0.8rem; }
-.bruch-streifen { width: min(10rem, 38vw); height: auto; }
-.teil {
-  fill: #fff; stroke: var(--farbe-primaer); stroke-width: 2.5;
-  transition: fill 0.45s ease;
+.szene { height: 10.5rem; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.szene-wechsel {
+  display: flex; flex-direction: column; align-items: center; gap: 0.5rem;
+  animation: szene-rein 0.55s cubic-bezier(0.2, 0.8, 0.2, 1) both;
 }
-.teil-voll { fill: var(--farbe-akzent); }
+@keyframes szene-rein {
+  from { opacity: 0; transform: translateX(24px) scale(0.97); }
+  to   { opacity: 1; transform: none; }
+}
+.szene-inhalt { display: flex; align-items: center; justify-content: center; gap: 1.2rem; min-height: 7.5rem; }
+.szene-spalte { flex-direction: column; gap: 0.6rem; }
+.szene-titel {
+  font-size: 0.95rem; font-weight: 700; color: var(--farbe-primaer);
+  background: #fff; border-radius: 999px; padding: 0.1rem 0.8rem; border: 1px solid var(--farbe-rand);
+}
+.szene-bild { display: block; flex: none; }
+.szene-kreis, .szene-raster { width: 7rem; height: 7rem; }
+.szene-teil, .szene-kaestchen { fill: #fff; stroke: var(--farbe-primaer); }
+.szene-teil { stroke-width: 2.5; }
+.szene-kaestchen { stroke-width: 0.6; }
+.szene-teil-fuellen { animation: fuellen 0.35s ease forwards; }
+@keyframes fuellen { to { fill: var(--farbe-akzent); } }
 
-.bruch-anzeige {
+.szene-erscheinen { opacity: 0; animation: erscheinen 0.45s cubic-bezier(0.3, 1.5, 0.5, 1) forwards; }
+@keyframes erscheinen {
+  from { opacity: 0; transform: translateY(0.4em) scale(0.85); }
+  to   { opacity: 1; transform: none; }
+}
+.szene-wachsen { transform-origin: left center; transform: scaleX(0); animation: wachsen 0.9s ease forwards; }
+@keyframes wachsen { to { transform: scaleX(1); } }
+
+.szene-bruch {
   display: inline-flex; flex-direction: column; align-items: center;
-  font-size: 2rem; font-weight: 700; line-height: 1.1; color: var(--farbe-primaer);
+  font-size: 2.2rem; font-weight: 700; line-height: 1.05; color: var(--farbe-primaer);
 }
-.bruch-linie { width: 1.6em; height: 3px; background: currentColor; margin: 0.15em 0; border-radius: 2px; }
-.bruch-zaehler { display: inline-block; animation: aufploppen 0.4s ease; }
+.szene-bruchlinie { width: 1.4em; height: 3px; background: currentColor; margin: 0.12em 0; border-radius: 2px; }
+.szene-zahl { font-size: 2rem; font-weight: 700; color: var(--farbe-primaer); font-variant-numeric: tabular-nums; }
+.szene-rechnung {
+  display: inline-flex; flex-direction: column; align-items: flex-end;
+  font-size: 1.7rem; font-weight: 700; line-height: 1.3; font-variant-numeric: tabular-nums;
+}
+.szene-rechnung b { color: var(--farbe-primaer); margin-right: 0.3rem; }
+.szene-strich { display: block; width: 100%; height: 3px; background: var(--farbe-text); border-radius: 2px; margin: 0.15rem 0; }
+.szene-ergebnis { color: var(--farbe-primaer); }
+.szene-lineal { width: min(15rem, 70vw); height: auto; }
+.szene-lineal-grund { fill: #fff; stroke: var(--farbe-primaer); stroke-width: 2; }
+.szene-lineal-fuellung { fill: var(--farbe-akzent); transform-box: fill-box; }
+.szene-strichmarke { stroke: var(--farbe-primaer); stroke-width: 1.5; }
+.szene-gleichung { font-size: 2rem; font-weight: 700; }
+.szene-x { color: var(--farbe-akzent); font-style: italic; filter: brightness(0.8); }
+.szene-haken { color: var(--farbe-primaer); margin-left: 0.3rem; }
 
-@keyframes aufploppen {
-  from { transform: translateY(-0.3em) scale(0.8); opacity: 0; }
-  to   { transform: none; opacity: 1; }
+.szene-steuerung { display: flex; justify-content: center; align-items: center; }
+.szene-punkt, .szene-pause {
+  min-width: 44px; min-height: 44px; border: 0; background: none; cursor: pointer;
+  display: inline-flex; align-items: center; justify-content: center; padding: 0; color: var(--farbe-primaer);
+}
+.punkt { width: 10px; height: 10px; border-radius: 50%; background: #c9d6cf; transition: transform 0.3s, background 0.3s; }
+.punkt-aktiv { background: var(--farbe-primaer); transform: scale(1.35); }
+.szene-pause { font-size: 0.9rem; font-weight: 700; }
+.szene-punkt:focus-visible, .szene-pause:focus-visible { outline: var(--fokus); outline-offset: -4px; border-radius: 10px; }
+
+/* Welcome animation when the app opens */
+.begruessung {
+  position: fixed; inset: 0; z-index: 100; overflow: hidden; cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  background: radial-gradient(circle at 50% 40%, #3a8571, var(--farbe-primaer) 55%, var(--farbe-primaer-dunkel));
+  color: #fff; transition: opacity 0.5s ease, transform 0.5s ease;
+}
+.begruessung-aus { opacity: 0; transform: scale(1.04); pointer-events: none; }
+.begruessung-mitte { display: flex; flex-direction: column; align-items: center; gap: 0.8rem; }
+.begruessung-logo {
+  width: 7.5rem; height: 7.5rem; border-radius: 28px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.25);
+  animation: logo-rein 0.8s cubic-bezier(0.3, 1.6, 0.5, 1) both;
+}
+@keyframes logo-rein {
+  from { opacity: 0; transform: scale(0.4) rotate(-20deg); }
+  to   { opacity: 1; transform: none; }
+}
+.begruessung-linse { transform-box: fill-box; transform-origin: right center; animation: linse 0.6s ease 0.5s both; }
+@keyframes linse { from { transform: scaleX(0); } to { transform: none; } }
+.begruessung-griff { stroke-dasharray: 16; stroke-dashoffset: 16; animation: griff 0.4s ease 0.35s forwards; }
+@keyframes griff { to { stroke-dashoffset: 0; } }
+.begruessung-name { font-size: 2.4rem; font-weight: 800; letter-spacing: 0.02em; }
+.begruessung-name span { display: inline-block; opacity: 0; animation: buchstabe 0.4s cubic-bezier(0.3, 1.5, 0.5, 1) forwards; }
+@keyframes buchstabe {
+  from { opacity: 0; transform: translateY(0.6em); }
+  to   { opacity: 1; transform: none; }
+}
+.begruessung-zeile { font-size: 1.05rem; opacity: 0; animation: erscheinen 0.5s ease 1.25s forwards; }
+.begruessung-symbol {
+  position: absolute; font-size: 1.6rem; font-weight: 700; color: rgba(255, 255, 255, 0.18);
+  animation: schweben 2.6s ease-in-out both;
+}
+@keyframes schweben {
+  0%   { opacity: 0; transform: translateY(30px) scale(0.8); }
+  30%  { opacity: 1; }
+  100% { opacity: 1; transform: translateY(-40px) scale(1.1) rotate(8deg); }
 }
 
 /* Gentle entrance of page sections */
@@ -105,11 +184,16 @@ h2 { font-size: 1.2rem; margin: 0 0 0.8rem; }
   h1 { font-size: 2rem; }
   .held { flex-direction: row; align-items: center; }
   .held-text { flex: 1; }
+  .themen-animation { flex: none; width: 19rem; }
 }
 
 /* Respect the system setting "reduce motion" */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
+  /* show the end state of the showcase pictures right away */
+  .szene-erscheinen, .begruessung-name span, .begruessung-zeile { opacity: 1; }
+  .szene-wachsen { transform: none; }
+  .szene-teil-fuellen { fill: var(--farbe-akzent); }
 }
 
 /* Forms and feedback */
@@ -383,7 +467,7 @@ a.knopf { display: inline-flex; align-items: center; justify-content: center; te
 .vorschau select { font: inherit; padding: 0.4rem; min-height: 44px; }
 .tabelle-rahmen { overflow-x: auto; }
 @media (max-width: 24rem) {
-  .bruch-animation { gap: 0.8rem; padding: 0.8rem; }
+  .themen-animation { padding: 0.8rem 0.6rem 0.2rem; }
   .tabelle { font-size: 0.85rem; }
 }
 [tabindex="-1"]:focus { outline: none; }

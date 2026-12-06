@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
-import { BruchAnimation } from "./komponenten/BruchAnimation";
+import { Begruessung } from "./komponenten/Begruessung";
+import { ThemenAnimation } from "./komponenten/ThemenAnimation";
 import { Logo } from "./komponenten/Logo";
 import { inhalte } from "./inhalt/laden";
 import { ladeFortschritt } from "./lernen/fortschritt";
@@ -30,6 +31,7 @@ export function App() {
   }, [hash]);
   return (
     <div className="seite">
+      <Begruessung />
       <header className="kopf">
         <Logo />
         <a href="#/" className="name">KlarMathe</a>
@@ -68,7 +70,7 @@ function Startseite() {
             kurzen Test.
           </p>
         </div>
-        <BruchAnimation />
+        <ThemenAnimation />
       </section>
 
       {inhalte.fehler.length > 0 && <InhaltsfehlerAnzeige />}

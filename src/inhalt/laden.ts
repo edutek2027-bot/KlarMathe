@@ -44,7 +44,12 @@ function ladeAlles(): Inhalte {
     if (e.fehler.length) fehler.push({ datei, meldungen: e.fehler });
     return e.daten ? [e.daten] : [];
   });
-  lernpakete.sort((a, b) => a.lehrplanBezug.klasse - b.lehrplanBezug.klasse || a.titel.localeCompare(b.titel, "de"));
+  // order of the Lehrplan table (first competence of each unit); unknown codes at the end, then by title
+  const reihenfolge = new Map(lehrplan?.kompetenzen.map((k, i) => [k.code, i]) ?? []);
+  const platz = (p: Lernpaket) => reihenfolge.get(p.lehrplanBezug.kompetenzen[0]) ?? Number.MAX_SAFE_INTEGER;
+  lernpakete.sort(
+    (a, b) => a.lehrplanBezug.klasse - b.lehrplanBezug.klasse || platz(a) - platz(b) || a.titel.localeCompare(b.titel, "de"),
+  );
 
   return { lehrplan, einstellungen, lernpakete, fehler };
 }
