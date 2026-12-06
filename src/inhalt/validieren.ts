@@ -359,8 +359,18 @@ export function pruefeLernpaket(daten: unknown, lehrplan?: Lehrplan): Pruefergeb
       else zahlen.set(feld, b);
     }
 
+    const alleBilder: [string, Bild][] = [
+      ...(a.bilder ?? []).map((b, i): [string, Bild] => [`bilder[${i}]`, b]),
+      ...(a.typ === "auswahl" ? a.optionen.flatMap((o, i): [string, Bild][] => (o.bild ? [[`optionen[${i}].bild`, o.bild]] : [])) : []),
+    ];
+    if (modus === "normal") {
+      for (const [feld, b] of alleBilder) {
+        const werte = b.art === "zahlenstrahl" ? [b.einteilung] : [b.teile, b.gefaerbt];
+        if (werte.some((w) => typeof w === "string")) fehler(`${ort}.${feld}`, "Platzhalter wie „{a.n}“ sind nur in Vorlagen erlaubt. Hier gehört eine Zahl hin.");
+      }
+    }
     for (const [i, b] of (a.bilder ?? []).entries()) {
-      if (b.art !== "zahlenstrahl" && b.gefaerbt > b.teile) {
+      if (b.art !== "zahlenstrahl" && typeof b.gefaerbt === "number" && typeof b.teile === "number" && b.gefaerbt > b.teile) {
         fehler(`${ort}.bilder[${i}]`, `Es können nicht ${b.gefaerbt} von ${b.teile} Teilen gefärbt sein.`);
       }
     }

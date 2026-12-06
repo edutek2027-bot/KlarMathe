@@ -1,0 +1,1673 @@
+{
+  "$schema": "../../../schema/lernpaket.schema.json",
+  "status": "zu prüfen (Lehrkraft)",
+  "id": "bruchzahlen-darstellen-vergleichen",
+  "titel": "Bruchzahlen darstellen und vergleichen",
+  "version": 1,
+  "kurzbeschreibung": "Du lernst, was ein Bruch bedeutet, wie man Brüche zeichnet und auf dem Zahlenstrahl findet, und wie man herausfindet, welcher Bruch größer ist.",
+  "lehrplanBezug": {
+    "klasse": 1,
+    "kompetenzbereich": "Zahlen und Maße",
+    "kompetenzen": [
+      "MS1-ZM-04"
+    ],
+    "handlungsbereiche": [
+      "Darstellen und Interpretieren",
+      "Operieren",
+      "Vermuten und Begründen",
+      "Modellieren und Problemlösen"
+    ]
+  },
+  "vorwissenCheck": {
+    "einleitung": "Bevor wir starten: Löse diese kurzen Aufgaben. So sehen wir, ob du alles mitbringst, was du für Brüche brauchst.",
+    "aufgaben": [
+      {
+        "id": "vw-haelfte",
+        "typ": "markieren",
+        "frage": "Färbe die **Hälfte** des Rechtecks.",
+        "ziel": "1/2",
+        "modell": "rechteck",
+        "teile": 4,
+        "hilfen": [
+          "Die Hälfte bedeutet: Das Ganze wird in 2 gleich große Teile geteilt.",
+          "Das Rechteck hat 4 Teile. Wie viele davon sind die Hälfte?"
+        ],
+        "loesungsweg": "4 Teile : 2 = 2 Teile. Du färbst 2 von 4 Teilen."
+      },
+      {
+        "id": "vw-viertel",
+        "typ": "auswahl",
+        "frage": "Welches Bild zeigt **ein Viertel**?",
+        "optionen": [
+          {
+            "id": "a",
+            "bild": {
+              "art": "kreis",
+              "teile": 4,
+              "gefaerbt": 1
+            }
+          },
+          {
+            "id": "b",
+            "bild": {
+              "art": "kreis",
+              "teile": 3,
+              "gefaerbt": 1
+            }
+          },
+          {
+            "id": "c",
+            "bild": {
+              "art": "kreis",
+              "teile": 4,
+              "gefaerbt": 3
+            }
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "hilfen": [
+          "Ein Viertel: Das Ganze ist in 4 gleich große Teile geteilt.",
+          "Davon ist genau 1 Teil gefärbt."
+        ],
+        "loesungsweg": "Beim richtigen Bild ist der Kreis in 4 gleiche Teile geteilt und 1 Teil ist gefärbt."
+      },
+      {
+        "id": "vw-dividieren",
+        "typ": "zahl",
+        "frage": "Rechne: 24 : 6 =",
+        "antwort": "4",
+        "hilfen": [
+          "Wie oft passt 6 in 24?",
+          "Denk an das Einmaleins mit 6."
+        ],
+        "loesungsweg": "6 · 4 = 24, also ist 24 : 6 = 4."
+      },
+      {
+        "id": "vw-ggt",
+        "typ": "zahl",
+        "frage": "Welche Zahl ist der **größte gemeinsame Teiler** (ggT) von 12 und 18?",
+        "antwort": "6",
+        "hilfen": [
+          "Schreib alle Teiler von 12 auf: 1, 2, 3, …",
+          "Schreib alle Teiler von 18 auf und suche die größte Zahl, die in beiden Listen vorkommt."
+        ],
+        "loesungsweg": "Teiler von 12: 1, 2, 3, 4, 6, 12. Teiler von 18: 1, 2, 3, 6, 9, 18. Der größte gemeinsame Teiler ist 6."
+      },
+      {
+        "id": "vw-kgv",
+        "typ": "zahl",
+        "frage": "Welche Zahl ist das **kleinste gemeinsame Vielfache** (kgV) von 4 und 6?",
+        "antwort": "12",
+        "hilfen": [
+          "Schreib die Vielfachen von 4 auf: 4, 8, 12, …",
+          "Schreib die Vielfachen von 6 auf und suche die kleinste Zahl, die in beiden Listen vorkommt."
+        ],
+        "loesungsweg": "Vielfache von 4: 4, 8, 12, 16, … Vielfache von 6: 6, 12, 18, … Das kleinste gemeinsame Vielfache ist 12."
+      }
+    ],
+    "bestehensgrenze": 0.6,
+    "beiNichtBestehen": {
+      "text": "Einige Grundlagen sitzen noch nicht ganz. Wiederhole zuerst **Teiler und Vielfache** (ggT und kgV). Du kannst aber auch gleich mit den Brüchen weitermachen – nimm dir dann bei den Tipps ruhig mehr Zeit.",
+      "empfehlung": [
+        "MS1-ZM-03"
+      ]
+    }
+  },
+  "erklaerung": {
+    "einleitung": "Brüche begegnen dir überall: eine halbe Stunde, ein Viertel Liter Milch, drei Viertel einer Pizza. In dieser Einheit lernst du, Brüche zu zeichnen, zu lesen und zu vergleichen.",
+    "abschnitte": [
+      {
+        "titel": "Was ist ein Bruch?",
+        "text": "Ein Bruch beschreibt einen **Teil von einem Ganzen**. Dazu wird das Ganze in **gleich große** Teile geteilt.\n[[3/4]] liest man „drei Viertel“.\nDie Zahl **unter** dem Bruchstrich heißt **Nenner**. Sie sagt, in wie viele gleich große Teile das Ganze geteilt ist.\nDie Zahl **über** dem Bruchstrich heißt **Zähler**. Sie zählt, wie viele dieser Teile gemeint sind.",
+        "bilder": [
+          {
+            "art": "kreis",
+            "teile": 4,
+            "gefaerbt": 3,
+            "beschriftung": "3 von 4 gleich großen Teilen: [[3/4]]"
+          }
+        ],
+        "alltag": "Eine Pizza wird in 4 gleich große Stücke geschnitten. Du isst 3 Stücke. Dann hast du [[3/4]] der Pizza gegessen."
+      },
+      {
+        "titel": "Brüche darstellen",
+        "text": "Du kannst einen Bruch auf verschiedene Arten zeichnen: als Kreis, als Rechteck oder als Bruchstreifen. Wichtig ist immer: Alle Teile müssen **gleich groß** sein.\nAlle drei Bilder zeigen [[2/5]]: Das Ganze hat 5 Teile, 2 davon sind gefärbt.",
+        "bilder": [
+          {
+            "art": "kreis",
+            "teile": 5,
+            "gefaerbt": 2
+          },
+          {
+            "art": "rechteck",
+            "teile": 5,
+            "gefaerbt": 2
+          },
+          {
+            "art": "streifen",
+            "teile": 5,
+            "gefaerbt": 2
+          }
+        ]
+      },
+      {
+        "titel": "Brüche auf dem Zahlenstrahl",
+        "text": "Auf dem Zahlenstrahl ist die Strecke von 0 bis 1 das Ganze. Für Viertel teilst du sie in 4 gleich lange Abschnitte. Jeder Abschnitt ist [[1/4]] lang.\n[[3/4]] findest du, wenn du von 0 aus 3 Abschnitte nach rechts gehst.",
+        "bilder": [
+          {
+            "art": "zahlenstrahl",
+            "von": "0",
+            "bis": "1",
+            "einteilung": 4,
+            "punkte": [
+              {
+                "wert": "1/4"
+              },
+              {
+                "wert": "2/4"
+              },
+              {
+                "wert": "3/4"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titel": "Bruchteile von Mengen",
+        "text": "Brüche kann man auch von Mengen nehmen. [[1/4]] von 12 bedeutet: Teile 12 in 4 gleich große Gruppen. Eine Gruppe ist [[1/4]].\n12 : 4 = 3, also ist [[1/4]] von 12 gleich 3. Und [[3/4]] von 12 sind 3 · 3 = 9.",
+        "bilder": [
+          {
+            "art": "rechteck",
+            "teile": 12,
+            "gefaerbt": 3,
+            "beschriftung": "[[1/4]] von 12 Stück = 3 Stück"
+          }
+        ],
+        "alltag": "Eine Tafel Schokolade hat 12 Stück. Du schenkst deiner Freundin ein Viertel davon: Das sind 3 Stück."
+      },
+      {
+        "titel": "Gleichwertige Brüche: Erweitern und Kürzen",
+        "text": "[[1/2]], [[2/4]] und [[4/8]] sehen verschieden aus, haben aber **denselben Wert**. Schau dir die Bruchstreifen an: Es ist immer gleich viel gefärbt.\n**Erweitern:** Zähler und Nenner mit derselben Zahl **multiplizieren**. Die Teile werden feiner, der Wert bleibt gleich: [[1/2]] = [[2/4]] (mit 2 erweitert).\n**Kürzen:** Zähler und Nenner durch dieselbe Zahl **dividieren**: [[4/8]] = [[1/2]] (durch 4 gekürzt).\n**Achtung:** Zähler und Nenner dürfen nicht addiert werden! [[1/2]] ist **nicht** gleich [[2/3]].",
+        "bilder": [
+          {
+            "art": "streifen",
+            "teile": 2,
+            "gefaerbt": 1,
+            "beschriftung": "[[1/2]]"
+          },
+          {
+            "art": "streifen",
+            "teile": 4,
+            "gefaerbt": 2,
+            "beschriftung": "[[2/4]]"
+          },
+          {
+            "art": "streifen",
+            "teile": 8,
+            "gefaerbt": 4,
+            "beschriftung": "[[4/8]]"
+          }
+        ]
+      },
+      {
+        "titel": "Vergleichen bei gleichem Nenner",
+        "text": "Haben zwei Brüche denselben Nenner, sind die Teile gleich groß. Dann ist der Bruch mit dem **größeren Zähler** größer.\n[[3/8]] < [[5/8]], denn 3 Achtel sind weniger als 5 Achtel.",
+        "bilder": [
+          {
+            "art": "streifen",
+            "teile": 8,
+            "gefaerbt": 3,
+            "beschriftung": "[[3/8]]"
+          },
+          {
+            "art": "streifen",
+            "teile": 8,
+            "gefaerbt": 5,
+            "beschriftung": "[[5/8]]"
+          }
+        ]
+      },
+      {
+        "titel": "Vergleichen bei gleichem Zähler",
+        "text": "Haben zwei Brüche denselben Zähler, hast du gleich viele Teile. Jetzt kommt es auf die **Größe der Teile** an.\nJe **größer der Nenner**, desto **kleiner** ist jedes Teil. Darum gilt: [[1/3]] > [[1/5]].\nDas ist ein häufiger Fehler: 5 ist zwar größer als 3, aber ein Fünftel ist kleiner als ein Drittel!",
+        "bilder": [
+          {
+            "art": "streifen",
+            "teile": 3,
+            "gefaerbt": 1,
+            "beschriftung": "[[1/3]]"
+          },
+          {
+            "art": "streifen",
+            "teile": 5,
+            "gefaerbt": 1,
+            "beschriftung": "[[1/5]]"
+          }
+        ],
+        "alltag": "Wenn eine Torte unter 3 Kinder aufgeteilt wird, bekommt jedes Kind ein größeres Stück, als wenn sie unter 5 Kinder aufgeteilt wird."
+      },
+      {
+        "titel": "Vergleichen bei verschiedenen Nennern",
+        "text": "Sind Zähler und Nenner verschieden, machst du die Brüche zuerst **gleichnamig**: Du erweiterst beide auf denselben Nenner. Am besten nimmst du das kleinste gemeinsame Vielfache (kgV) der Nenner.\nBeispiel: [[2/3]] und [[3/4]]. Das kgV von 3 und 4 ist 12.\n[[2/3]] = [[8/12]] und [[3/4]] = [[9/12]]. Weil 8 < 9 ist, gilt [[2/3]] < [[3/4]]."
+      },
+      {
+        "titel": "Brüche, die größer als 1 sind",
+        "text": "Ist der Zähler größer als der Nenner, ist der Bruch größer als ein Ganzes. [[5/4]] sind 5 Viertel – also ein Ganzes (4 Viertel) und noch ein Viertel. Man kann auch [[1 1/4]] schreiben.\nAuf dem Zahlenstrahl liegt [[5/4]] rechts von 1.",
+        "bilder": [
+          {
+            "art": "zahlenstrahl",
+            "von": "0",
+            "bis": "2",
+            "einteilung": 8,
+            "punkte": [
+              {
+                "wert": "1",
+                "beschriftung": "1"
+              },
+              {
+                "wert": "5/4"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "musterbeispiele": [
+    {
+      "titel": "Einen Bruch aus einem Bild ablesen und kürzen",
+      "aufgabe": "Welcher Bruchteil des Rechtecks ist gefärbt? Gib den Bruch vollständig gekürzt an.",
+      "bilder": [
+        {
+          "art": "rechteck",
+          "teile": 12,
+          "gefaerbt": 8
+        }
+      ],
+      "schritte": [
+        {
+          "schritt": "Teile zählen: Das Rechteck hat 12 gleich große Teile.",
+          "begruendung": "Die Anzahl aller gleich großen Teile ist der Nenner."
+        },
+        {
+          "schritt": "Gefärbte Teile zählen: 8 Teile sind gefärbt.",
+          "begruendung": "Die Anzahl der gemeinten Teile ist der Zähler."
+        },
+        {
+          "schritt": "Bruch aufschreiben: [[8/12]]",
+          "begruendung": "Zähler oben, Nenner unten."
+        },
+        {
+          "schritt": "Kürzen: Der ggT von 8 und 12 ist 4. 8 : 4 = 2 und 12 : 4 = 3.",
+          "begruendung": "Beim Kürzen werden Zähler und Nenner durch dieselbe Zahl dividiert. Der Wert bleibt gleich."
+        }
+      ],
+      "ergebnis": "[[2/3]] des Rechtecks sind gefärbt."
+    },
+    {
+      "titel": "Zwei Brüche mit verschiedenen Nennern vergleichen",
+      "aufgabe": "Was ist größer: [[3/4]] oder [[5/6]]?",
+      "schritte": [
+        {
+          "schritt": "Gemeinsamen Nenner suchen: Das kgV von 4 und 6 ist 12.",
+          "begruendung": "Nur wenn die Teile gleich groß sind, kann man die Zähler vergleichen."
+        },
+        {
+          "schritt": "Erweitern: [[3/4]] = [[9/12]] (mit 3 erweitert), [[5/6]] = [[10/12]] (mit 2 erweitert).",
+          "begruendung": "Zähler und Nenner werden mit derselben Zahl multipliziert, damit der Wert gleich bleibt."
+        },
+        {
+          "schritt": "Zähler vergleichen: 9 < 10.",
+          "begruendung": "Bei gleichem Nenner ist der Bruch mit dem größeren Zähler größer."
+        }
+      ],
+      "ergebnis": "[[3/4]] < [[5/6]], also ist [[5/6]] größer."
+    },
+    {
+      "titel": "Brüche ordnen",
+      "aufgabe": "Ordne [[1/2]], [[2/5]] und [[3/10]] der Größe nach. Beginne mit dem kleinsten.",
+      "schritte": [
+        {
+          "schritt": "Gemeinsamen Nenner wählen: 10.",
+          "begruendung": "2 und 5 sind Teiler von 10. Alle Brüche lassen sich auf Zehntel erweitern."
+        },
+        {
+          "schritt": "Erweitern: [[1/2]] = [[5/10]], [[2/5]] = [[4/10]], [[3/10]] bleibt.",
+          "begruendung": "Jetzt sind alle Teile gleich groß."
+        },
+        {
+          "schritt": "Nach den Zählern ordnen: 3 < 4 < 5.",
+          "begruendung": "Bei gleichem Nenner entscheidet der Zähler."
+        }
+      ],
+      "ergebnis": "[[3/10]] < [[2/5]] < [[1/2]]"
+    }
+  ],
+  "ueben": {
+    "grundlagen": [
+      {
+        "id": "g-nenner-name",
+        "typ": "auswahl",
+        "frage": "Wie heißt die Zahl **unter** dem Bruchstrich?",
+        "optionen": [
+          {
+            "id": "nenner",
+            "text": "Nenner"
+          },
+          {
+            "id": "zaehler",
+            "text": "Zähler"
+          },
+          {
+            "id": "teiler",
+            "text": "Teiler"
+          }
+        ],
+        "richtig": [
+          "nenner"
+        ],
+        "kompetenz": "MS1-ZM-04",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Sie „nennt“, in wie viele Teile das Ganze geteilt ist.",
+          "Die Zahl über dem Bruchstrich „zählt“ die Teile."
+        ],
+        "loesungsweg": "Die Zahl unter dem Bruchstrich heißt Nenner, die Zahl darüber Zähler."
+      },
+      {
+        "vorlage": "anteil-ablesen",
+        "anzahl": 3
+      },
+      {
+        "vorlage": "markieren-kreis",
+        "anzahl": 2
+      },
+      {
+        "id": "g-bilder-viertel",
+        "typ": "auswahl",
+        "frage": "Welche Bilder zeigen [[1/4]]? Es können mehrere richtig sein.",
+        "mehrfach": true,
+        "optionen": [
+          {
+            "id": "kreis",
+            "bild": {
+              "art": "kreis",
+              "teile": 4,
+              "gefaerbt": 1
+            }
+          },
+          {
+            "id": "streifen",
+            "bild": {
+              "art": "streifen",
+              "teile": 5,
+              "gefaerbt": 1
+            }
+          },
+          {
+            "id": "rechteck",
+            "bild": {
+              "art": "rechteck",
+              "teile": 8,
+              "gefaerbt": 2
+            }
+          },
+          {
+            "id": "kreis-drei",
+            "bild": {
+              "art": "kreis",
+              "teile": 4,
+              "gefaerbt": 3
+            }
+          }
+        ],
+        "richtig": [
+          "kreis",
+          "rechteck"
+        ],
+        "kompetenz": "MS1-ZM-04",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Bei [[1/4]] ist genau ein Viertel des Ganzen gefärbt.",
+          "Ein Viertel kann auch aus mehreren kleinen Teilen bestehen. [[2/8]] = [[1/4]]."
+        ],
+        "loesungsweg": "Das Kreisbild zeigt 1 von 4 Teilen, das Rechteck 2 von 8 Teilen. Beides ist [[1/4]]."
+      },
+      {
+        "vorlage": "zahlenstrahl-einfach",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "vergleich-gleicher-nenner",
+        "anzahl": 3
+      }
+    ],
+    "standard": [
+      {
+        "vorlage": "nicht-gefaerbt",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "vergleich-gleicher-zaehler",
+        "anzahl": 3
+      },
+      {
+        "vorlage": "erweitern",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "kuerzen",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "markieren-verfeinert",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "gleichwertig-finden",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "stammbrueche-ordnen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "vergleich-gleichnamig-machen",
+        "anzahl": 3
+      },
+      {
+        "id": "s-schokolade",
+        "typ": "zahl",
+        "frage": "Eine Tafel Schokolade hat 12 Stück. Lena isst [[1/4]] der Tafel. Wie viele Stück isst sie?",
+        "antwort": "3",
+        "einheit": "Stück",
+        "textaufgabe": true,
+        "kompetenz": "MS1-ZM-04",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Teile die 12 Stück in 4 gleich große Gruppen.",
+          "Wie viele Stück sind in einer Gruppe? Rechne 12 : 4."
+        ],
+        "loesungsweg": "[[1/4]] von 12: 12 : 4 = 3. Lena isst 3 Stück."
+      }
+    ],
+    "standardAHS": [
+      {
+        "vorlage": "vergleich-schwierig",
+        "anzahl": 3
+      },
+      {
+        "vorlage": "brueche-ordnen",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "zahlenstrahl-verfeinert",
+        "anzahl": 2
+      },
+      {
+        "id": "a-zwischen",
+        "typ": "auswahl",
+        "frage": "Welche Brüche liegen **zwischen** [[1/3]] und [[1/2]]? Es können mehrere richtig sein.",
+        "mehrfach": true,
+        "optionen": [
+          {
+            "id": "zwei-fuenftel",
+            "text": "[[2/5]]"
+          },
+          {
+            "id": "fuenf-zwoelftel",
+            "text": "[[5/12]]"
+          },
+          {
+            "id": "ein-viertel",
+            "text": "[[1/4]]"
+          },
+          {
+            "id": "drei-fuenftel",
+            "text": "[[3/5]]"
+          }
+        ],
+        "richtig": [
+          "zwei-fuenftel",
+          "fuenf-zwoelftel"
+        ],
+        "kompetenz": "MS1-ZM-04",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Mach [[1/3]] und [[1/2]] gleichnamig, zum Beispiel mit dem Nenner 12 oder 60.",
+          "[[1/3]] = [[4/12]] und [[1/2]] = [[6/12]]. Welcher Bruch liegt dazwischen? Prüfe auch die anderen, indem du sie erweiterst."
+        ],
+        "loesungsweg": "[[1/3]] = [[20/60]] und [[1/2]] = [[30/60]]. [[2/5]] = [[24/60]] und [[5/12]] = [[25/60]] liegen dazwischen. [[1/4]] = [[15/60]] ist zu klein, [[3/5]] = [[36/60]] zu groß."
+      },
+      {
+        "id": "a-begruenden",
+        "typ": "auswahl",
+        "frage": "Tim sagt: „[[1/5]] ist größer als [[1/4]], weil 5 größer als 4 ist.“ Welche Antwort stimmt?",
+        "optionen": [
+          {
+            "id": "falsch-teile",
+            "text": "Tim hat nicht recht: Bei 5 Teilen ist jedes Teil kleiner als bei 4 Teilen."
+          },
+          {
+            "id": "recht",
+            "text": "Tim hat recht: Der größere Nenner macht den Bruch größer."
+          },
+          {
+            "id": "gleich",
+            "text": "Beide Brüche sind gleich groß, weil der Zähler gleich ist."
+          }
+        ],
+        "richtig": [
+          "falsch-teile"
+        ],
+        "kompetenz": "MS1-ZM-04",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Zeichne zwei gleich lange Bruchstreifen: einen in 4 Teile, einen in 5 Teile geteilt.",
+          "Welches Teil ist länger: ein Viertel oder ein Fünftel?"
+        ],
+        "loesungsweg": "Tim hat nicht recht. Wird das Ganze in 5 Teile geteilt, ist jedes Teil kleiner als bei 4 Teilen. Also ist [[1/5]] < [[1/4]]."
+      },
+      {
+        "id": "a-groesser-eins",
+        "typ": "zahlenstrahl",
+        "frage": "Setze einen Punkt bei [[5/4]].",
+        "ziel": "5/4",
+        "von": "0",
+        "bis": "2",
+        "einteilung": 8,
+        "kompetenz": "MS1-ZM-04",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "fehler": [
+          "zahlenstrahl-einteilung"
+        ],
+        "hilfen": [
+          "[[5/4]] ist größer als 1, denn 4 Viertel sind schon ein Ganzes.",
+          "Die Strecke von 0 bis 2 hat 8 Abschnitte. Wie lang ist ein Abschnitt?",
+          "Ein Abschnitt ist [[1/4]] lang. Zähle 5 Abschnitte von 0 aus."
+        ],
+        "loesungsweg": "Von 0 bis 2 gibt es 8 Abschnitte, jeder ist [[1/4]] lang. [[5/4]] liegt 5 Abschnitte rechts von 0 – das ist ein Abschnitt rechts von 1."
+      },
+      {
+        "id": "a-saft",
+        "typ": "vergleich",
+        "frage": "Familie Huber kauft im Jänner zwei gleich große Saftflaschen. Aus der ersten Flasche trinken sie [[5/8]], aus der zweiten [[2/3]]. Aus welcher Flasche haben sie mehr getrunken? Setze das richtige Zeichen ein.",
+        "links": "5/8",
+        "rechts": "2/3",
+        "textaufgabe": true,
+        "kompetenz": "MS1-ZM-04",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "nur-nenner",
+          "nur-zaehler"
+        ],
+        "hilfen": [
+          "Die Nenner sind verschieden. So kannst du die Brüche noch nicht direkt vergleichen.",
+          "Mach die Brüche **gleichnamig**: Erweitere beide auf denselben Nenner.",
+          "Wenn die Nenner gleich sind, vergleichst du nur noch die Zähler."
+        ],
+        "loesungsweg": "Das kgV von 8 und 3 ist 24. [[5/8]] = [[15/24]] und [[2/3]] = [[16/24]]. Weil 15 < 16, gilt [[5/8]] < [[2/3]]. Aus der zweiten Flasche haben sie mehr getrunken."
+      }
+    ]
+  },
+  "vorlagen": [
+    {
+      "id": "anteil-ablesen",
+      "beschreibung": "Bruchteil eines Rechtecks ablesen (Nenner 2–12).",
+      "parameter": {
+        "a": {
+          "art": "bruch",
+          "nenner": {
+            "min": 2,
+            "max": 12
+          }
+        }
+      },
+      "aufgabe": {
+        "id": "anteil-ablesen-aufgabe",
+        "typ": "zahl",
+        "frage": "Welcher Bruchteil des Rechtecks ist gefärbt?",
+        "bilder": [
+          {
+            "art": "rechteck",
+            "teile": "{a.n}",
+            "gefaerbt": "{a.z}"
+          }
+        ],
+        "antwort": "{a}",
+        "kompetenz": "MS1-ZM-04",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "fehler": [
+          "kehrwert",
+          "teil-zu-teil",
+          "gefaerbt-statt-ungefaerbt"
+        ],
+        "hilfen": [
+          "Zähle zuerst, in wie viele **gleich große Teile** das Ganze geteilt ist. Diese Zahl ist der Nenner.",
+          "Zähle dann die gefärbten Teile. Diese Zahl ist der Zähler.",
+          "Schreib den Bruch so: Zähler oben, Nenner unten."
+        ],
+        "loesungsweg": "Das Rechteck hat {a.n} gleich große Teile, {a.z} davon sind gefärbt. Also ist [[{a}]] gefärbt."
+      }
+    },
+    {
+      "id": "nicht-gefaerbt",
+      "beschreibung": "Den nicht gefärbten Bruchteil eines Kreises angeben.",
+      "parameter": {
+        "a": {
+          "art": "bruch",
+          "nenner": {
+            "min": 3,
+            "max": 10
+          }
+        }
+      },
+      "aufgabe": {
+        "id": "nicht-gefaerbt-aufgabe",
+        "typ": "zahl",
+        "frage": "Welcher Bruchteil des Kreises ist **nicht** gefärbt?",
+        "bilder": [
+          {
+            "art": "kreis",
+            "teile": "{a.n}",
+            "gefaerbt": "{a.z}"
+          }
+        ],
+        "antwort": "{1-a}",
+        "kompetenz": "MS1-ZM-04",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "fehler": [
+          "ungefaerbt-verwechselt",
+          "kehrwert"
+        ],
+        "hilfen": [
+          "Lies die Frage genau: Gesucht sind die **weißen** Teile.",
+          "Wie viele gleich große Teile hat der Kreis? Das ist der Nenner.",
+          "Zähle jetzt die weißen Teile. Das ist der Zähler."
+        ],
+        "loesungsweg": "Der Kreis hat {a.n} Teile, {a.z} davon sind gefärbt. Weiß sind {a.n-a.z} Teile, also [[{1-a}]]."
+      }
+    },
+    {
+      "id": "markieren-kreis",
+      "beschreibung": "Einen Bruch im Kreis färben, Teile = Nenner.",
+      "parameter": {
+        "a": {
+          "art": "bruch",
+          "nenner": {
+            "min": 2,
+            "max": 8
+          }
+        }
+      },
+      "aufgabe": {
+        "id": "markieren-kreis-aufgabe",
+        "typ": "markieren",
+        "frage": "Färbe [[{a}]] des Kreises.",
+        "ziel": "{a}",
+        "modell": "kreis",
+        "teile": "{a.n}",
+        "kompetenz": "MS1-ZM-04",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Der Nenner sagt dir, in wie viele Teile der Kreis geteilt ist.",
+          "Der Zähler sagt dir, wie viele Teile du färben sollst."
+        ],
+        "loesungsweg": "Der Kreis hat {a.n} Teile. Für [[{a}]] färbst du {a.z} davon."
+      }
+    },
+    {
+      "id": "markieren-verfeinert",
+      "beschreibung": "Einen Bruch im Rechteck färben, das feiner geteilt ist als der Nenner.",
+      "parameter": {
+        "a": {
+          "art": "bruch",
+          "nenner": {
+            "min": 2,
+            "max": 5
+          },
+          "kuerzbar": false
+        },
+        "k": {
+          "art": "ganz",
+          "min": 2,
+          "max": 3
+        }
+      },
+      "aufgabe": {
+        "id": "markieren-verfeinert-aufgabe",
+        "typ": "markieren",
+        "frage": "Färbe [[{a}]] des Rechtecks.",
+        "ziel": "{a}",
+        "modell": "rechteck",
+        "teile": "{a.n*k}",
+        "kompetenz": "MS1-ZM-04",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "fehler": [
+          "zaehler-markiert"
+        ],
+        "hilfen": [
+          "Achtung: Das Rechteck hat mehr Teile, als der Nenner angibt.",
+          "Überlege: Wie viele kleine Teile sind ein [[1/{a.n}]]?",
+          "Erweitere den Bruch so, dass der Nenner zur Anzahl der Teile passt."
+        ],
+        "loesungsweg": "Das Rechteck hat {a.n*k} Teile. [[{a}]] = [[{a.z*k}/{a.n*k}]], also färbst du {a.z*k} Teile."
+      }
+    },
+    {
+      "id": "zahlenstrahl-einfach",
+      "beschreibung": "Einen Bruch auf dem Zahlenstrahl einzeichnen, Einteilung = Nenner.",
+      "parameter": {
+        "a": {
+          "art": "bruch",
+          "nenner": {
+            "min": 2,
+            "max": 10
+          }
+        }
+      },
+      "aufgabe": {
+        "id": "zahlenstrahl-einfach-aufgabe",
+        "typ": "zahlenstrahl",
+        "frage": "Setze einen Punkt bei [[{a}]].",
+        "ziel": "{a}",
+        "von": "0",
+        "bis": "1",
+        "einteilung": "{a.n}",
+        "kompetenz": "MS1-ZM-04",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Die Strecke von 0 bis 1 ist in {a.n} gleich lange Abschnitte geteilt.",
+          "Jeder Abschnitt ist [[1/{a.n}]] lang. Geh von 0 aus {a.z} Abschnitte nach rechts."
+        ],
+        "loesungsweg": "Von 0 bis 1 gibt es {a.n} Abschnitte. [[{a}]] liegt {a.z} Abschnitte rechts von 0."
+      }
+    },
+    {
+      "id": "zahlenstrahl-verfeinert",
+      "beschreibung": "Zahlenstrahl, dessen Einteilung ein Vielfaches des Nenners ist.",
+      "parameter": {
+        "a": {
+          "art": "bruch",
+          "nenner": {
+            "min": 2,
+            "max": 6
+          },
+          "kuerzbar": false
+        },
+        "k": {
+          "art": "ganz",
+          "min": 2,
+          "max": 3
+        }
+      },
+      "aufgabe": {
+        "id": "zahlenstrahl-verfeinert-aufgabe",
+        "typ": "zahlenstrahl",
+        "frage": "Setze einen Punkt bei [[{a}]].",
+        "ziel": "{a}",
+        "von": "0",
+        "bis": "1",
+        "einteilung": "{a.n*k}",
+        "kompetenz": "MS1-ZM-04",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "fehler": [
+          "zahlenstrahl-einteilung"
+        ],
+        "hilfen": [
+          "Zähle zuerst, in wie viele Abschnitte die Strecke von 0 bis 1 geteilt ist.",
+          "Die Abschnitte sind kleiner als [[1/{a.n}]]. Wie viele Abschnitte ergeben zusammen [[1/{a.n}]]?",
+          "Erweitere [[{a}]] so, dass der Nenner zur Anzahl der Abschnitte passt."
+        ],
+        "loesungsweg": "Die Strecke hat {a.n*k} Abschnitte. [[{a}]] = [[{a.z*k}/{a.n*k}]], also {a.z*k} Abschnitte nach rechts."
+      }
+    },
+    {
+      "id": "vergleich-gleicher-nenner",
+      "beschreibung": "Zwei Brüche mit gleichem Nenner vergleichen.",
+      "parameter": {
+        "a": {
+          "art": "bruch",
+          "nenner": {
+            "min": 3,
+            "max": 12
+          }
+        },
+        "b": {
+          "art": "bruch",
+          "nenner": {
+            "min": 3,
+            "max": 12
+          }
+        }
+      },
+      "bedingungen": [
+        {
+          "art": "gleicherNenner",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        },
+        {
+          "art": "verschiedenerZaehler",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        }
+      ],
+      "aufgabe": {
+        "id": "vergleich-gleicher-nenner-aufgabe",
+        "typ": "vergleich",
+        "frage": "Setze das richtige Zeichen ein: <, = oder >.",
+        "links": "{a}",
+        "rechts": "{b}",
+        "kompetenz": "MS1-ZM-04",
+        "handlungsbereich": "Operieren",
+        "hilfen": [
+          "Beide Brüche haben denselben Nenner. Die Teile sind also gleich groß.",
+          "Dann gewinnt der Bruch mit **mehr** Teilen – also mit dem größeren Zähler."
+        ],
+        "loesungsweg": "Beide Brüche haben den Nenner {a.n}, die Teile sind gleich groß. Vergleiche nur die Zähler: {a.z} und {b.z}."
+      }
+    },
+    {
+      "id": "vergleich-gleicher-zaehler",
+      "beschreibung": "Zwei Brüche mit gleichem Zähler, aber verschiedenem Nenner vergleichen.",
+      "parameter": {
+        "a": {
+          "art": "bruch",
+          "nenner": {
+            "min": 2,
+            "max": 12
+          },
+          "zaehler": {
+            "min": 1,
+            "max": 3
+          },
+          "kuerzbar": false
+        },
+        "b": {
+          "art": "bruch",
+          "nenner": {
+            "min": 2,
+            "max": 12
+          },
+          "zaehler": {
+            "min": 1,
+            "max": 3
+          },
+          "kuerzbar": false
+        }
+      },
+      "bedingungen": [
+        {
+          "art": "gleicherZaehler",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        },
+        {
+          "art": "verschiedenerNenner",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        }
+      ],
+      "aufgabe": {
+        "id": "vergleich-gleicher-zaehler-aufgabe",
+        "typ": "vergleich",
+        "frage": "Setze das richtige Zeichen ein: <, = oder >.",
+        "links": "{a}",
+        "rechts": "{b}",
+        "kompetenz": "MS1-ZM-04",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "nur-nenner"
+        ],
+        "hilfen": [
+          "Beide Brüche haben denselben Zähler. Du hast also gleich viele Teile.",
+          "Überlege: Wenn ein Ganzes in **mehr** Teile geteilt wird, ist jedes Teil **kleiner**.",
+          "Zeichne zwei gleich lange Bruchstreifen und vergleiche die gefärbten Längen."
+        ],
+        "loesungsweg": "Beide Brüche haben {a.z} Teile. Bei [[1/{a.n}]] und [[1/{b.n}]] ist das Teil mit dem kleineren Nenner größer. Vergleiche also die Größe der Teile."
+      }
+    },
+    {
+      "id": "vergleich-gleichnamig-machen",
+      "beschreibung": "Brüche mit verschiedenen Nennern vergleichen (Nenner teilen 24).",
+      "parameter": {
+        "a": {
+          "art": "bruch",
+          "nenner": [
+            2,
+            3,
+            4,
+            6,
+            8,
+            12
+          ],
+          "kuerzbar": false
+        },
+        "b": {
+          "art": "bruch",
+          "nenner": [
+            2,
+            3,
+            4,
+            6,
+            8,
+            12
+          ],
+          "kuerzbar": false
+        }
+      },
+      "bedingungen": [
+        {
+          "art": "verschiedenerNenner",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        },
+        {
+          "art": "verschiedenerZaehler",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        }
+      ],
+      "aufgabe": {
+        "id": "vergleich-gleichnamig-machen-aufgabe",
+        "typ": "vergleich",
+        "frage": "Setze das richtige Zeichen ein: <, = oder >.",
+        "links": "{a}",
+        "rechts": "{b}",
+        "kompetenz": "MS1-ZM-04",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "nur-nenner",
+          "nur-zaehler"
+        ],
+        "hilfen": [
+          "Die Nenner sind verschieden. So kannst du die Brüche noch nicht direkt vergleichen.",
+          "Mach die Brüche **gleichnamig**: Erweitere beide auf denselben Nenner.",
+          "Wenn die Nenner gleich sind, vergleichst du nur noch die Zähler."
+        ],
+        "loesungsweg": "Ein gemeinsamer Nenner ist 24 (oft geht es auch mit einem kleineren). [[{a}]] = [[{a*24}/24]] und [[{b}]] = [[{b*24}/24]]. Jetzt vergleichst du die Zähler {a*24} und {b*24}."
+      }
+    },
+    {
+      "id": "vergleich-schwierig",
+      "beschreibung": "Brüche mit verschiedenen Nennern bis 10 vergleichen (gemeinsamer Nenner = Produkt).",
+      "parameter": {
+        "a": {
+          "art": "bruch",
+          "nenner": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "kuerzbar": false
+        },
+        "b": {
+          "art": "bruch",
+          "nenner": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "kuerzbar": false
+        }
+      },
+      "bedingungen": [
+        {
+          "art": "verschiedenerNenner",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        },
+        {
+          "art": "verschiedenerZaehler",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        },
+        {
+          "art": "nichtGleichwertig",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        }
+      ],
+      "aufgabe": {
+        "id": "vergleich-schwierig-aufgabe",
+        "typ": "vergleich",
+        "frage": "Setze das richtige Zeichen ein: <, = oder >.",
+        "links": "{a}",
+        "rechts": "{b}",
+        "kompetenz": "MS1-ZM-04",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "nur-nenner",
+          "nur-zaehler"
+        ],
+        "hilfen": [
+          "Die Nenner sind verschieden. So kannst du die Brüche noch nicht direkt vergleichen.",
+          "Mach die Brüche **gleichnamig**: Erweitere beide auf denselben Nenner.",
+          "Wenn die Nenner gleich sind, vergleichst du nur noch die Zähler."
+        ],
+        "loesungsweg": "Ein gemeinsamer Nenner ist {a.n} · {b.n} = {a.n*b.n}. [[{a}]] = [[{a.z*b.n}/{a.n*b.n}]] und [[{b}]] = [[{b.z*a.n}/{a.n*b.n}]]. Vergleiche jetzt die Zähler {a.z*b.n} und {b.z*a.n}."
+      }
+    },
+    {
+      "id": "erweitern",
+      "beschreibung": "Einen Bruch auf einen vorgegebenen Nenner erweitern.",
+      "parameter": {
+        "a": {
+          "art": "bruch",
+          "nenner": {
+            "min": 2,
+            "max": 6
+          },
+          "kuerzbar": false
+        },
+        "k": {
+          "art": "ganz",
+          "min": 2,
+          "max": 5
+        }
+      },
+      "aufgabe": {
+        "id": "erweitern-aufgabe",
+        "typ": "zahl",
+        "frage": "Erweitere [[{a}]] auf den Nenner {a.n*k}.",
+        "antwort": "{a}",
+        "nenner": "{a.n*k}",
+        "kompetenz": "MS1-ZM-04",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "nur-nenner-erweitert"
+        ],
+        "hilfen": [
+          "Überlege: Mit welcher Zahl musst du {a.n} multiplizieren, damit {a.n*k} herauskommt?",
+          "Beim Erweitern multiplizierst du Zähler **und** Nenner mit derselben Zahl.",
+          "Der Wert des Bruchs bleibt dabei gleich – nur die Teile werden feiner."
+        ],
+        "loesungsweg": "{a.n} · {k} = {a.n*k}. Also auch den Zähler mit {k} multiplizieren: [[{a}]] = [[{a.z*k}/{a.n*k}]]."
+      }
+    },
+    {
+      "id": "kuerzen",
+      "beschreibung": "Einen kürzbaren Bruch vollständig kürzen.",
+      "parameter": {
+        "a": {
+          "art": "bruch",
+          "nenner": [
+            4,
+            6,
+            8,
+            9,
+            10,
+            12,
+            14,
+            15,
+            16,
+            18,
+            20,
+            24
+          ],
+          "kuerzbar": true
+        }
+      },
+      "aufgabe": {
+        "id": "kuerzen-aufgabe",
+        "typ": "zahl",
+        "frage": "Kürze [[{a}]] so weit wie möglich.",
+        "antwort": "{a.gekuerzt}",
+        "format": "gekuerzt",
+        "kompetenz": "MS1-ZM-04",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "kehrwert"
+        ],
+        "hilfen": [
+          "Suche eine Zahl, durch die du Zähler **und** Nenner ohne Rest dividieren kannst.",
+          "Am schnellsten geht es mit dem größten gemeinsamen Teiler (ggT) von {a.z} und {a.n}.",
+          "Prüfe am Ende: Gibt es noch eine Zahl (außer 1), die beide teilt? Dann kürze weiter."
+        ],
+        "loesungsweg": "Dividiere Zähler und Nenner durch ihren größten gemeinsamen Teiler. So erhältst du [[{a.gekuerzt}]]."
+      }
+    },
+    {
+      "id": "gleichwertig-finden",
+      "beschreibung": "Einen gleichwertigen Bruch erkennen (Ablenker: addieren statt multiplizieren).",
+      "parameter": {
+        "a": {
+          "art": "bruch",
+          "nenner": {
+            "min": 2,
+            "max": 6
+          },
+          "kuerzbar": false
+        },
+        "k": {
+          "art": "ganz",
+          "min": 2,
+          "max": 4
+        }
+      },
+      "aufgabe": {
+        "id": "gleichwertig-finden-aufgabe",
+        "typ": "auswahl",
+        "frage": "Welcher Bruch hat denselben Wert wie [[{a}]]?",
+        "optionen": [
+          {
+            "id": "richtig",
+            "text": "[[{a.z*k}/{a.n*k}]]"
+          },
+          {
+            "id": "addiert",
+            "text": "[[{a.z+k}/{a.n+k}]]"
+          },
+          {
+            "id": "nur-zaehler",
+            "text": "[[{a.z*k}/{a.n}]]"
+          },
+          {
+            "id": "kehrwert",
+            "text": "[[{a.n}/{a.z}]]"
+          }
+        ],
+        "richtig": [
+          "richtig"
+        ],
+        "kompetenz": "MS1-ZM-04",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Gleichwertige Brüche entstehen durch Erweitern oder Kürzen.",
+          "Beim Erweitern werden Zähler und Nenner mit derselben Zahl **multipliziert** – nicht addiert!"
+        ],
+        "loesungsweg": "[[{a}]] = [[{a.z*k}/{a.n*k}]], weil Zähler und Nenner mit {k} multipliziert wurden."
+      }
+    },
+    {
+      "id": "stammbrueche-ordnen",
+      "beschreibung": "Drei Stammbrüche der Größe nach ordnen.",
+      "parameter": {
+        "a": {
+          "art": "bruch",
+          "nenner": {
+            "min": 2,
+            "max": 12
+          },
+          "zaehler": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "b": {
+          "art": "bruch",
+          "nenner": {
+            "min": 2,
+            "max": 12
+          },
+          "zaehler": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "c": {
+          "art": "bruch",
+          "nenner": {
+            "min": 2,
+            "max": 12
+          },
+          "zaehler": {
+            "min": 1,
+            "max": 1
+          }
+        }
+      },
+      "bedingungen": [
+        {
+          "art": "verschiedenerNenner",
+          "parameter": [
+            "a",
+            "b",
+            "c"
+          ]
+        }
+      ],
+      "aufgabe": {
+        "id": "stammbrueche-ordnen-aufgabe",
+        "typ": "ordnen",
+        "frage": "Ordne die Brüche der Größe nach. Beginne mit dem **kleinsten**.",
+        "zahlen": [
+          "{a}",
+          "{b}",
+          "{c}"
+        ],
+        "richtung": "aufsteigend",
+        "kompetenz": "MS1-ZM-04",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "ordnen-nach-nenner",
+          "ordnen-umgekehrt"
+        ],
+        "hilfen": [
+          "Alle Brüche haben den Zähler 1. Du hast also immer genau ein Teil.",
+          "Je größer der Nenner, desto kleiner ist das Teil."
+        ],
+        "loesungsweg": "Bei Stammbrüchen ist der Bruch mit dem größten Nenner am kleinsten. Ordne also nach den Nennern – vom größten zum kleinsten Nenner."
+      }
+    },
+    {
+      "id": "brueche-ordnen",
+      "beschreibung": "Drei Brüche mit Nennern, die 12 teilen, ordnen.",
+      "parameter": {
+        "a": {
+          "art": "bruch",
+          "nenner": [
+            2,
+            3,
+            4,
+            6,
+            12
+          ],
+          "kuerzbar": false
+        },
+        "b": {
+          "art": "bruch",
+          "nenner": [
+            2,
+            3,
+            4,
+            6,
+            12
+          ],
+          "kuerzbar": false
+        },
+        "c": {
+          "art": "bruch",
+          "nenner": [
+            2,
+            3,
+            4,
+            6,
+            12
+          ],
+          "kuerzbar": false
+        }
+      },
+      "bedingungen": [
+        {
+          "art": "nichtGleichwertig",
+          "parameter": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        {
+          "art": "verschiedenerNenner",
+          "parameter": [
+            "a",
+            "b",
+            "c"
+          ]
+        }
+      ],
+      "aufgabe": {
+        "id": "brueche-ordnen-aufgabe",
+        "typ": "ordnen",
+        "frage": "Ordne die Brüche der Größe nach. Beginne mit dem **kleinsten**.",
+        "zahlen": [
+          "{a}",
+          "{b}",
+          "{c}"
+        ],
+        "richtung": "aufsteigend",
+        "kompetenz": "MS1-ZM-04",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "ordnen-nach-nenner",
+          "ordnen-umgekehrt"
+        ],
+        "hilfen": [
+          "Die Nenner sind verschieden. Mach alle Brüche gleichnamig.",
+          "Alle Nenner passen in 12. Erweitere jeden Bruch auf Zwölftel.",
+          "Wenn alle Brüche Zwölftel sind, ordnest du nach den Zählern."
+        ],
+        "loesungsweg": "Auf Zwölftel erweitert: [[{a}]] = [[{a*12}/12]], [[{b}]] = [[{b*12}/12]], [[{c}]] = [[{c*12}/12]]. Jetzt ordnest du nach den Zählern."
+      }
+    }
+  ],
+  "fehlerkatalog": [
+    {
+      "id": "nur-nenner",
+      "beschreibung": "Fehlvorstellung „größerer Nenner = größerer Bruch“: Es wurden nur die Nenner verglichen.",
+      "erkennung": {
+        "art": "vergleichNachNenner"
+      },
+      "rueckmeldung": "Du hast nur die Nenner verglichen. Achtung: Je größer der Nenner, desto **kleiner** sind die Teile! Schau dir die Bruchstreifen in der Erklärung an."
+    },
+    {
+      "id": "nur-zaehler",
+      "beschreibung": "Es wurden nur die Zähler verglichen, obwohl die Nenner verschieden sind.",
+      "erkennung": {
+        "art": "vergleichNachZaehler"
+      },
+      "rueckmeldung": "Du hast nur die Zähler verglichen. Die Teile sind aber verschieden groß. Mach die Brüche zuerst gleichnamig."
+    },
+    {
+      "id": "kehrwert",
+      "beschreibung": "Zähler und Nenner vertauscht.",
+      "erkennung": {
+        "art": "kehrwert"
+      },
+      "rueckmeldung": "Hast du Zähler und Nenner vertauscht? Der **Nenner** (unten) sagt, in wie viele Teile das Ganze geteilt ist."
+    },
+    {
+      "id": "teil-zu-teil",
+      "beschreibung": "Gefärbte Teile mit ungefärbten Teilen verglichen (Teil-Teil statt Teil-Ganzes).",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a.z}/{a.n-a.z}"
+      },
+      "rueckmeldung": "Du hast die gefärbten mit den weißen Teilen verglichen. Der Nenner zählt aber **alle** Teile des Ganzen."
+    },
+    {
+      "id": "gefaerbt-statt-ungefaerbt",
+      "beschreibung": "Den weißen statt den gefärbten Anteil angegeben.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{1-a}"
+      },
+      "rueckmeldung": "Du hast die weißen Teile gezählt. Gefragt ist der **gefärbte** Teil."
+    },
+    {
+      "id": "ungefaerbt-verwechselt",
+      "beschreibung": "Den gefärbten statt den weißen Anteil angegeben.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a}"
+      },
+      "rueckmeldung": "Du hast die gefärbten Teile gezählt. Gefragt ist der Teil, der **nicht** gefärbt ist."
+    },
+    {
+      "id": "nur-nenner-erweitert",
+      "beschreibung": "Beim Erweitern nur den Nenner multipliziert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a.z}/{a.n*k}"
+      },
+      "rueckmeldung": "Du hast nur den Nenner multipliziert. Beim Erweitern musst du Zähler **und** Nenner mit derselben Zahl multiplizieren."
+    },
+    {
+      "id": "zaehler-markiert",
+      "beschreibung": "So viele Teile markiert, wie der Zähler angibt – ohne auf die Anzahl der Teile zu achten.",
+      "erkennung": {
+        "art": "markiertZaehlerStattAnteil"
+      },
+      "rueckmeldung": "Du hast so viele Teile gefärbt, wie der Zähler sagt. Das Bild hat aber mehr Teile als der Nenner. Wie viele kleine Teile sind zusammen ein großes Teil?"
+    },
+    {
+      "id": "zahlenstrahl-einteilung",
+      "beschreibung": "Teilstriche gezählt, ohne die Einteilung zu beachten.",
+      "erkennung": {
+        "art": "zahlenstrahlFalscheEinteilung"
+      },
+      "rueckmeldung": "Du hast die Teilstriche gezählt. Prüfe zuerst: In wie viele Abschnitte ist die Strecke von 0 bis 1 geteilt?"
+    },
+    {
+      "id": "ordnen-nach-nenner",
+      "beschreibung": "Nach der Größe der Nenner geordnet.",
+      "erkennung": {
+        "art": "reihenfolgeNachNenner"
+      },
+      "rueckmeldung": "Du hast nach den Nennern geordnet. Ein großer Nenner bedeutet aber **kleine** Teile. Vergleiche, wie groß die Brüche wirklich sind."
+    },
+    {
+      "id": "ordnen-umgekehrt",
+      "beschreibung": "Richtig geordnet, aber in der falschen Richtung.",
+      "erkennung": {
+        "art": "reihenfolgeUmgekehrt"
+      },
+      "rueckmeldung": "Die Reihenfolge stimmt fast – aber genau umgekehrt! Lies noch einmal: Womit sollst du beginnen?"
+    },
+    {
+      "id": "bruchstrich-komma",
+      "beschreibung": "Bruchstrich als Komma gelesen (1/4 → 1,4).",
+      "erkennung": {
+        "art": "bruchstrichAlsKomma"
+      },
+      "rueckmeldung": "Der Bruchstrich ist kein Komma. Gib den Bruch mit Zähler und Nenner ein."
+    }
+  ],
+  "hausuebung": {
+    "einleitung": "Deine Hausübung: gemischte Aufgaben zu allem, was du in dieser Einheit gelernt hast. Nimm dir Zeit und nutze die Tipps, wenn du nicht weiterkommst.",
+    "aufgaben": [
+      {
+        "vorlage": "anteil-ablesen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "kuerzen",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "vergleich-gleicher-zaehler",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "vergleich-gleichnamig-machen",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "brueche-ordnen",
+        "anzahl": 1
+      },
+      {
+        "id": "h-bus",
+        "typ": "zahl",
+        "frage": "In der 1b sind 24 Kinder. 18 davon kommen mit dem Bus in die Schule. Welcher Bruchteil der Klasse kommt mit dem Bus? Gib den Bruch **vollständig gekürzt** an.",
+        "antwort": "3/4",
+        "format": "gekuerzt",
+        "textaufgabe": true,
+        "kompetenz": "MS1-ZM-04",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "kehrwert"
+        ],
+        "hilfen": [
+          "Das Ganze ist die ganze Klasse. Wie viele Kinder sind das? Das ist der Nenner.",
+          "Wie viele Kinder kommen mit dem Bus? Das ist der Zähler.",
+          "Kürze den Bruch mit dem ggT von 18 und 24."
+        ],
+        "loesungsweg": "18 von 24 Kindern: [[18/24]]. Der ggT von 18 und 24 ist 6. [[18/24]] = [[3/4]]."
+      },
+      {
+        "id": "h-pizza",
+        "typ": "vergleich",
+        "frage": "Mia isst [[3/8]] einer Pizza, Jonas isst [[1/4]] einer gleich großen Pizza. Wer hat mehr gegessen? Setze das richtige Zeichen ein: Mia ☐ Jonas.",
+        "links": "3/8",
+        "rechts": "1/4",
+        "textaufgabe": true,
+        "kompetenz": "MS1-ZM-04",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "nur-nenner",
+          "nur-zaehler"
+        ],
+        "hilfen": [
+          "Die Nenner sind verschieden. Erweitere [[1/4]] auf Achtel.",
+          "[[1/4]] = [[2/8]]. Vergleiche jetzt die Achtel."
+        ],
+        "loesungsweg": "[[1/4]] = [[2/8]]. Mia hat [[3/8]], Jonas [[2/8]]. Weil 3 > 2, hat Mia mehr gegessen: [[3/8]] > [[1/4]]."
+      },
+      {
+        "id": "h-schokolade",
+        "typ": "zahl",
+        "frage": "Eine Tafel Schokolade hat 12 Stück. Ben isst [[1/3]] der Tafel, Lea isst [[1/4]] der Tafel. Wie viele Stück essen die beiden zusammen?",
+        "antwort": "7",
+        "einheit": "Stück",
+        "textaufgabe": true,
+        "kompetenz": "MS1-ZM-04",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Rechne zuerst aus, wie viele Stück [[1/3]] von 12 sind: 12 : 3.",
+          "Rechne dann aus, wie viele Stück [[1/4]] von 12 sind.",
+          "Zähle beide Ergebnisse zusammen."
+        ],
+        "loesungsweg": "[[1/3]] von 12 = 12 : 3 = 4 Stück. [[1/4]] von 12 = 12 : 4 = 3 Stück. Zusammen: 4 + 3 = 7 Stück."
+      }
+    ]
+  },
+  "wiederholung": {
+    "abstaendeTage": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "aufgaben": [
+      {
+        "vorlage": "anteil-ablesen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "vergleich-gleicher-zaehler",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "vergleich-gleichnamig-machen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "kuerzen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "zahlenstrahl-einfach",
+        "anzahl": 1
+      }
+    ]
+  },
+  "lernzielkontrolle": {
+    "einleitung": "Jetzt kannst du zeigen, was du gelernt hast – wie bei einer kleinen Schularbeit. Es gibt keine Tipps und du hast pro Aufgabe einen Versuch. Am Ende siehst du, was du schon sicher kannst und was du noch üben solltest.",
+    "aufgaben": [
+      {
+        "vorlage": "anteil-ablesen",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "markieren-kreis",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "vergleich-gleicher-nenner",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "zahlenstrahl-einfach",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "vergleich-gleicher-zaehler",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "erweitern",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "kuerzen",
+        "niveau": "standard"
+      },
+      {
+        "id": "t-radweg",
+        "typ": "zahl",
+        "frage": "Der Schulweg von Emil ist 1 km lang. Er hat schon [[6/10]] des Weges geschafft. Welcher Bruchteil des Weges ist das? Gib den Bruch **vollständig gekürzt** an.",
+        "antwort": "3/5",
+        "format": "gekuerzt",
+        "textaufgabe": true,
+        "niveau": "standard",
+        "kompetenz": "MS1-ZM-04",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "kehrwert"
+        ],
+        "hilfen": [
+          "Kürze [[6/10]].",
+          "Der ggT von 6 und 10 ist 2."
+        ],
+        "loesungsweg": "[[6/10]] = [[3/5]] (durch 2 gekürzt)."
+      },
+      {
+        "vorlage": "vergleich-schwierig",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "brueche-ordnen",
+        "niveau": "standardAHS"
+      },
+      {
+        "id": "t-zwischen",
+        "typ": "auswahl",
+        "frage": "Welche Brüche liegen **zwischen** [[1/4]] und [[1/2]]? Es können mehrere richtig sein.",
+        "mehrfach": true,
+        "optionen": [
+          {
+            "id": "ein-drittel",
+            "text": "[[1/3]]"
+          },
+          {
+            "id": "drei-achtel",
+            "text": "[[3/8]]"
+          },
+          {
+            "id": "ein-sechstel",
+            "text": "[[1/6]]"
+          },
+          {
+            "id": "zwei-drittel",
+            "text": "[[2/3]]"
+          }
+        ],
+        "richtig": [
+          "ein-drittel",
+          "drei-achtel"
+        ],
+        "niveau": "standardAHS",
+        "kompetenz": "MS1-ZM-04",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Mach alle Brüche gleichnamig.",
+          "Ein passender gemeinsamer Nenner ist 24."
+        ],
+        "loesungsweg": "[[1/4]] = [[6/24]], [[1/2]] = [[12/24]]. [[1/3]] = [[8/24]] und [[3/8]] = [[9/24]] liegen dazwischen. [[1/6]] = [[4/24]] ist zu klein, [[2/3]] = [[16/24]] zu groß."
+      }
+    ]
+  }
+}

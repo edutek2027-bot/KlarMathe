@@ -59,9 +59,9 @@ const zahlText = z.string().trim().min(1, "Hier fehlt eine Zahl, z. B. „3/4“
 const bruchmodell = z.strictObject({
   art: z.enum(["kreis", "streifen", "rechteck"]),
   /** in how many equal parts the model is divided */
-  teile: z.number().int().min(1).max(24),
+  teile: ganzOderPlatzhalter(1, 24),
   /** how many parts are coloured */
-  gefaerbt: z.number().int().min(0).default(0),
+  gefaerbt: ganzOderPlatzhalter(0, 24).default(0),
   beschriftung: z.string().optional(),
 });
 
@@ -70,7 +70,7 @@ const zahlenstrahlBild = z.strictObject({
   von: zahlText.default("0"),
   bis: zahlText.default("1"),
   /** number of equal steps between "von" and "bis" */
-  einteilung: z.number().int().min(1).max(24),
+  einteilung: ganzOderPlatzhalter(1, 24),
   punkte: z.array(z.strictObject({ wert: zahlText, beschriftung: z.string().optional() })).default([]),
 });
 

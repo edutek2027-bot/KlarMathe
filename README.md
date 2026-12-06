@@ -4,8 +4,9 @@ Avusturya'daki Mittelschule öğrencileri için, özel ders (Nachhilfe) alıyorm
 başına matematik çalışılabilecek bir web uygulaması. Uygulamanın tamamı Almanca
 (Avusturya Almancası) hazırlanır.
 
-> **Durum:** Pilot, 5. adım tamam (görseller ve bütün soru tiplerinin ekranları). İlk ünite olan
-> "Bruchzahlen darstellen und vergleichen" (1. Klasse) henüz yapım aşamasında.
+> **Durum:** Pilot, 6. adım tamam. İlk ünite olan "Bruchzahlen darstellen und vergleichen"
+> (1. Klasse) içerik olarak hazır, ama **bir öğretmenin kontrol etmesi gerekiyor**
+> (`Status: zu prüfen (Lehrkraft)`). Öğrencinin üniteyi baştan sona çalışacağı ekranlar 7. adımda gelecek.
 >
 > **Canlı sürüm:** https://edutek2027-bot.github.io/KlarMathe/
 > (her değişiklikten birkaç dakika sonra otomatik güncellenir)
@@ -147,6 +148,25 @@ Bütün öğretim içeriği `inhalte/` klasöründeki **JSON** dosyalarında dur
 En kolay yol, dosyaları **VS Code** ile açmaktır: VS Code alan adlarını önerir (Ctrl + Boşluk),
 hatalı yerlerin altını kırmızı çizer ve fareyi üzerine getirince açıklamayı gösterir.
 
+### 7.0 İlk ünite: Bruchzahlen darstellen und vergleichen (öğretmen kontrolü)
+Dosya: `inhalte/lernpakete/1-klasse/bruchzahlen-darstellen-vergleichen.json`
+
+İçindekiler:
+- **Vorwissen-Check:** 5 soru (bütünün eşit parçaları, sayı doğrusu, 1'den büyük/küçük)
+- **Erklärung:** 9 kısa bölüm (Zähler/Nenner, Stammbrüche, sayı doğrusu, genişletme/kısaltma,
+  aynı payda/aynı pay ile karşılaştırma, eşit paydaya getirerek karşılaştırma)
+- **Musterbeispiele:** 3 adım adım çözülmüş örnek
+- **Üben:** 3 seviye (Grundlagen / Standard / Standard AHS), 15 şablondan her seferinde yeni sayılar
+- **Fehlerkatalog:** 12 tipik hata (ör. "payda büyükse kesir de büyüktür", sadece paydayı genişletmek)
+- **Hausübung:** 3 Textaufgabe (pizza, çikolata, koşu yolu)
+- **Wiederholung:** 1, 3, 7 ve 14 gün sonra
+- **Lernzielkontrolle:** 11 soru, üç seviyeden
+
+Öğretmenin kontrol etmesi gerekenler: Lehrplan-Bezug, açıklamaların dili ve sırası, soruların
+zorluk seviyeleri, Textaufgaben ve ipuçları. Kontrolden sonra `status` alanını `"geprüft"` yapın.
+Dosyayı değiştirdikten sonra `npm run pruefen` ve `npm test` çalıştırın: testler her şablondan
+300 soru üretip hepsinin çözülebilir ve doğru kontrol edildiğini denetler.
+
 ### 7.1 Lehrplan metinlerini doldurmak
 `inhalte/lehrplan/mittelschule.json` dosyasında 1. Klasse için 14 yetkinlik var. Örneğin
 `MS1-ZM-04` = Bruchzahlen darstellen und vergleichen. Her yetkinlikte
@@ -156,7 +176,7 @@ Lütfen RIS ile karşılaştırın. Kodlar (`MS1-ZM-04`) değişirse ünite dosy
 da değiştirmeniz gerekir, `npm run pruefen` size nerede değiştirmeniz gerektiğini gösterir.
 
 ### 7.2 Yeni ünite (Lernpaket) eklemek
-1. Var olan bir ünite dosyasını kopyalayın (ilk ünite 6. adımda gelecek), örneğin
+1. Var olan bir ünite dosyasını kopyalayın (örneğin `bruchzahlen-darstellen-vergleichen.json`), yeni adı örneğin
    `inhalte/lernpakete/1-klasse/yeni-unite.json` adıyla.
 2. `id` (küçük harf ve tire, örn. `dezimalzahlen-vergleichen`), `titel`, `lehrplanBezug`
    ve içerikleri değiştirin. `status` olarak `"Entwurf"` veya `"zu prüfen (Lehrkraft)"` yazın.

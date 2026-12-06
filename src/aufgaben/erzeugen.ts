@@ -94,10 +94,10 @@ export function erzeugeParameter(vorlage: Vorlage, zufall: Zufall): Kontext {
   );
 }
 
-function alsGanzzahl(w: unknown, feld: string, vorlageId: string): number {
+function alsGanzzahl(w: unknown, feld: string, vorlageId: string, minimum = 1): number {
   const n = typeof w === "number" ? w : Number(w);
-  if (!Number.isSafeInteger(n) || n < 1) {
-    throw new VorlagenFehler(`Vorlage „${vorlageId}“: „${feld}“ ergibt „${String(w)}“ – erwartet ist eine ganze Zahl ≥ 1.`);
+  if (!Number.isSafeInteger(n) || n < minimum) {
+    throw new VorlagenFehler(`Vorlage „${vorlageId}“: „${feld}“ ergibt „${String(w)}“ – erwartet ist eine ganze Zahl ≥ ${minimum}.`);
   }
   return n;
 }
@@ -117,6 +117,16 @@ export function erzeugeAusVorlage(vorlage: Vorlage, seed: number): KonkreteAufga
   if (aufgabe.typ === "zahl" && aufgabe.nenner !== undefined) aufgabe.nenner = alsGanzzahl(aufgabe.nenner, "nenner", vorlage.id);
   if (aufgabe.typ === "markieren") aufgabe.teile = alsGanzzahl(aufgabe.teile, "teile", vorlage.id);
   if (aufgabe.typ === "zahlenstrahl") aufgabe.einteilung = alsGanzzahl(aufgabe.einteilung, "einteilung", vorlage.id);
+
+  // numbers in pictures (e.g. "teile": "{a.n}")
+  const bilder = [...(aufgabe.bilder ?? []), ...(aufgabe.typ === "auswahl" ? aufgabe.optionen.flatMap((o) => (o.bild ? [o.bild] : [])) : [])];
+  for (const b of bilder) {
+    if (b.art === "zahlenstrahl") b.einteilung = alsGanzzahl(b.einteilung, "einteilung", vorlage.id);
+    else {
+      b.teile = alsGanzzahl(b.teile, "teile", vorlage.id);
+      b.gefaerbt = alsGanzzahl(b.gefaerbt, "gefaerbt", vorlage.id, 0);
+    }
+  }
 
   aufgabe.id = `${vorlage.aufgabe.id}~${(seed >>> 0).toString(36)}`;
   aufgabe.kontext = kontext;

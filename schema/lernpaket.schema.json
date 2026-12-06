@@ -118,15 +118,31 @@
                               ]
                             },
                             "teile": {
-                              "type": "integer",
-                              "minimum": 1,
-                              "maximum": 24
+                              "anyOf": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 1,
+                                  "maximum": 24
+                                },
+                                {
+                                  "type": "string",
+                                  "pattern": "^\\{[^{}]+\\}$"
+                                }
+                              ]
                             },
                             "gefaerbt": {
                               "default": 0,
-                              "type": "integer",
-                              "minimum": 0,
-                              "maximum": 9007199254740991
+                              "anyOf": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 0,
+                                  "maximum": 24
+                                },
+                                {
+                                  "type": "string",
+                                  "pattern": "^\\{[^{}]+\\}$"
+                                }
+                              ]
                             },
                             "beschriftung": {
                               "type": "string"
@@ -156,9 +172,17 @@
                               "minLength": 1
                             },
                             "einteilung": {
-                              "type": "integer",
-                              "minimum": 1,
-                              "maximum": 24
+                              "anyOf": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 1,
+                                  "maximum": 24
+                                },
+                                {
+                                  "type": "string",
+                                  "pattern": "^\\{[^{}]+\\}$"
+                                }
+                              ]
                             },
                             "punkte": {
                               "default": [],
@@ -308,15 +332,31 @@
                               ]
                             },
                             "teile": {
-                              "type": "integer",
-                              "minimum": 1,
-                              "maximum": 24
+                              "anyOf": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 1,
+                                  "maximum": 24
+                                },
+                                {
+                                  "type": "string",
+                                  "pattern": "^\\{[^{}]+\\}$"
+                                }
+                              ]
                             },
                             "gefaerbt": {
                               "default": 0,
-                              "type": "integer",
-                              "minimum": 0,
-                              "maximum": 9007199254740991
+                              "anyOf": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 0,
+                                  "maximum": 24
+                                },
+                                {
+                                  "type": "string",
+                                  "pattern": "^\\{[^{}]+\\}$"
+                                }
+                              ]
                             },
                             "beschriftung": {
                               "type": "string"
@@ -346,9 +386,17 @@
                               "minLength": 1
                             },
                             "einteilung": {
-                              "type": "integer",
-                              "minimum": 1,
-                              "maximum": 24
+                              "anyOf": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 1,
+                                  "maximum": 24
+                                },
+                                {
+                                  "type": "string",
+                                  "pattern": "^\\{[^{}]+\\}$"
+                                }
+                              ]
                             },
                             "punkte": {
                               "default": [],
@@ -476,15 +524,31 @@
                               ]
                             },
                             "teile": {
-                              "type": "integer",
-                              "minimum": 1,
-                              "maximum": 24
+                              "anyOf": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 1,
+                                  "maximum": 24
+                                },
+                                {
+                                  "type": "string",
+                                  "pattern": "^\\{[^{}]+\\}$"
+                                }
+                              ]
                             },
                             "gefaerbt": {
                               "default": 0,
-                              "type": "integer",
-                              "minimum": 0,
-                              "maximum": 9007199254740991
+                              "anyOf": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 0,
+                                  "maximum": 24
+                                },
+                                {
+                                  "type": "string",
+                                  "pattern": "^\\{[^{}]+\\}$"
+                                }
+                              ]
                             },
                             "beschriftung": {
                               "type": "string"
@@ -514,9 +578,17 @@
                               "minLength": 1
                             },
                             "einteilung": {
-                              "type": "integer",
-                              "minimum": 1,
-                              "maximum": 24
+                              "anyOf": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 1,
+                                  "maximum": 24
+                                },
+                                {
+                                  "type": "string",
+                                  "pattern": "^\\{[^{}]+\\}$"
+                                }
+                              ]
                             },
                             "punkte": {
                               "default": [],
@@ -625,15 +697,31 @@
                                   ]
                                 },
                                 "teile": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "gefaerbt": {
                                   "default": 0,
-                                  "type": "integer",
-                                  "minimum": 0,
-                                  "maximum": 9007199254740991
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "beschriftung": {
                                   "type": "string"
@@ -663,9 +751,17 @@
                                   "minLength": 1
                                 },
                                 "einteilung": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "punkte": {
                                   "default": [],
@@ -755,15 +851,31 @@
                               ]
                             },
                             "teile": {
-                              "type": "integer",
-                              "minimum": 1,
-                              "maximum": 24
+                              "anyOf": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 1,
+                                  "maximum": 24
+                                },
+                                {
+                                  "type": "string",
+                                  "pattern": "^\\{[^{}]+\\}$"
+                                }
+                              ]
                             },
                             "gefaerbt": {
                               "default": 0,
-                              "type": "integer",
-                              "minimum": 0,
-                              "maximum": 9007199254740991
+                              "anyOf": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 0,
+                                  "maximum": 24
+                                },
+                                {
+                                  "type": "string",
+                                  "pattern": "^\\{[^{}]+\\}$"
+                                }
+                              ]
                             },
                             "beschriftung": {
                               "type": "string"
@@ -793,9 +905,17 @@
                               "minLength": 1
                             },
                             "einteilung": {
-                              "type": "integer",
-                              "minimum": 1,
-                              "maximum": 24
+                              "anyOf": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 1,
+                                  "maximum": 24
+                                },
+                                {
+                                  "type": "string",
+                                  "pattern": "^\\{[^{}]+\\}$"
+                                }
+                              ]
                             },
                             "punkte": {
                               "default": [],
@@ -931,15 +1051,31 @@
                               ]
                             },
                             "teile": {
-                              "type": "integer",
-                              "minimum": 1,
-                              "maximum": 24
+                              "anyOf": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 1,
+                                  "maximum": 24
+                                },
+                                {
+                                  "type": "string",
+                                  "pattern": "^\\{[^{}]+\\}$"
+                                }
+                              ]
                             },
                             "gefaerbt": {
                               "default": 0,
-                              "type": "integer",
-                              "minimum": 0,
-                              "maximum": 9007199254740991
+                              "anyOf": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 0,
+                                  "maximum": 24
+                                },
+                                {
+                                  "type": "string",
+                                  "pattern": "^\\{[^{}]+\\}$"
+                                }
+                              ]
                             },
                             "beschriftung": {
                               "type": "string"
@@ -969,9 +1105,17 @@
                               "minLength": 1
                             },
                             "einteilung": {
-                              "type": "integer",
-                              "minimum": 1,
-                              "maximum": 24
+                              "anyOf": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 1,
+                                  "maximum": 24
+                                },
+                                {
+                                  "type": "string",
+                                  "pattern": "^\\{[^{}]+\\}$"
+                                }
+                              ]
                             },
                             "punkte": {
                               "default": [],
@@ -1118,15 +1262,31 @@
                               ]
                             },
                             "teile": {
-                              "type": "integer",
-                              "minimum": 1,
-                              "maximum": 24
+                              "anyOf": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 1,
+                                  "maximum": 24
+                                },
+                                {
+                                  "type": "string",
+                                  "pattern": "^\\{[^{}]+\\}$"
+                                }
+                              ]
                             },
                             "gefaerbt": {
                               "default": 0,
-                              "type": "integer",
-                              "minimum": 0,
-                              "maximum": 9007199254740991
+                              "anyOf": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 0,
+                                  "maximum": 24
+                                },
+                                {
+                                  "type": "string",
+                                  "pattern": "^\\{[^{}]+\\}$"
+                                }
+                              ]
                             },
                             "beschriftung": {
                               "type": "string"
@@ -1156,9 +1316,17 @@
                               "minLength": 1
                             },
                             "einteilung": {
-                              "type": "integer",
-                              "minimum": 1,
-                              "maximum": 24
+                              "anyOf": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 1,
+                                  "maximum": 24
+                                },
+                                {
+                                  "type": "string",
+                                  "pattern": "^\\{[^{}]+\\}$"
+                                }
+                              ]
                             },
                             "punkte": {
                               "default": [],
@@ -1353,15 +1521,31 @@
                           ]
                         },
                         "teile": {
-                          "type": "integer",
-                          "minimum": 1,
-                          "maximum": 24
+                          "anyOf": [
+                            {
+                              "type": "integer",
+                              "minimum": 1,
+                              "maximum": 24
+                            },
+                            {
+                              "type": "string",
+                              "pattern": "^\\{[^{}]+\\}$"
+                            }
+                          ]
                         },
                         "gefaerbt": {
                           "default": 0,
-                          "type": "integer",
-                          "minimum": 0,
-                          "maximum": 9007199254740991
+                          "anyOf": [
+                            {
+                              "type": "integer",
+                              "minimum": 0,
+                              "maximum": 24
+                            },
+                            {
+                              "type": "string",
+                              "pattern": "^\\{[^{}]+\\}$"
+                            }
+                          ]
                         },
                         "beschriftung": {
                           "type": "string"
@@ -1391,9 +1575,17 @@
                           "minLength": 1
                         },
                         "einteilung": {
-                          "type": "integer",
-                          "minimum": 1,
-                          "maximum": 24
+                          "anyOf": [
+                            {
+                              "type": "integer",
+                              "minimum": 1,
+                              "maximum": 24
+                            },
+                            {
+                              "type": "string",
+                              "pattern": "^\\{[^{}]+\\}$"
+                            }
+                          ]
                         },
                         "punkte": {
                           "default": [],
@@ -1475,15 +1667,31 @@
                       ]
                     },
                     "teile": {
-                      "type": "integer",
-                      "minimum": 1,
-                      "maximum": 24
+                      "anyOf": [
+                        {
+                          "type": "integer",
+                          "minimum": 1,
+                          "maximum": 24
+                        },
+                        {
+                          "type": "string",
+                          "pattern": "^\\{[^{}]+\\}$"
+                        }
+                      ]
                     },
                     "gefaerbt": {
                       "default": 0,
-                      "type": "integer",
-                      "minimum": 0,
-                      "maximum": 9007199254740991
+                      "anyOf": [
+                        {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 24
+                        },
+                        {
+                          "type": "string",
+                          "pattern": "^\\{[^{}]+\\}$"
+                        }
+                      ]
                     },
                     "beschriftung": {
                       "type": "string"
@@ -1513,9 +1721,17 @@
                       "minLength": 1
                     },
                     "einteilung": {
-                      "type": "integer",
-                      "minimum": 1,
-                      "maximum": 24
+                      "anyOf": [
+                        {
+                          "type": "integer",
+                          "minimum": 1,
+                          "maximum": 24
+                        },
+                        {
+                          "type": "string",
+                          "pattern": "^\\{[^{}]+\\}$"
+                        }
+                      ]
                     },
                     "punkte": {
                       "default": [],
@@ -1648,15 +1864,31 @@
                                   ]
                                 },
                                 "teile": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "gefaerbt": {
                                   "default": 0,
-                                  "type": "integer",
-                                  "minimum": 0,
-                                  "maximum": 9007199254740991
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "beschriftung": {
                                   "type": "string"
@@ -1686,9 +1918,17 @@
                                   "minLength": 1
                                 },
                                 "einteilung": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "punkte": {
                                   "default": [],
@@ -1838,15 +2078,31 @@
                                   ]
                                 },
                                 "teile": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "gefaerbt": {
                                   "default": 0,
-                                  "type": "integer",
-                                  "minimum": 0,
-                                  "maximum": 9007199254740991
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "beschriftung": {
                                   "type": "string"
@@ -1876,9 +2132,17 @@
                                   "minLength": 1
                                 },
                                 "einteilung": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "punkte": {
                                   "default": [],
@@ -2006,15 +2270,31 @@
                                   ]
                                 },
                                 "teile": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "gefaerbt": {
                                   "default": 0,
-                                  "type": "integer",
-                                  "minimum": 0,
-                                  "maximum": 9007199254740991
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "beschriftung": {
                                   "type": "string"
@@ -2044,9 +2324,17 @@
                                   "minLength": 1
                                 },
                                 "einteilung": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "punkte": {
                                   "default": [],
@@ -2155,15 +2443,31 @@
                                       ]
                                     },
                                     "teile": {
-                                      "type": "integer",
-                                      "minimum": 1,
-                                      "maximum": 24
+                                      "anyOf": [
+                                        {
+                                          "type": "integer",
+                                          "minimum": 1,
+                                          "maximum": 24
+                                        },
+                                        {
+                                          "type": "string",
+                                          "pattern": "^\\{[^{}]+\\}$"
+                                        }
+                                      ]
                                     },
                                     "gefaerbt": {
                                       "default": 0,
-                                      "type": "integer",
-                                      "minimum": 0,
-                                      "maximum": 9007199254740991
+                                      "anyOf": [
+                                        {
+                                          "type": "integer",
+                                          "minimum": 0,
+                                          "maximum": 24
+                                        },
+                                        {
+                                          "type": "string",
+                                          "pattern": "^\\{[^{}]+\\}$"
+                                        }
+                                      ]
                                     },
                                     "beschriftung": {
                                       "type": "string"
@@ -2193,9 +2497,17 @@
                                       "minLength": 1
                                     },
                                     "einteilung": {
-                                      "type": "integer",
-                                      "minimum": 1,
-                                      "maximum": 24
+                                      "anyOf": [
+                                        {
+                                          "type": "integer",
+                                          "minimum": 1,
+                                          "maximum": 24
+                                        },
+                                        {
+                                          "type": "string",
+                                          "pattern": "^\\{[^{}]+\\}$"
+                                        }
+                                      ]
                                     },
                                     "punkte": {
                                       "default": [],
@@ -2285,15 +2597,31 @@
                                   ]
                                 },
                                 "teile": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "gefaerbt": {
                                   "default": 0,
-                                  "type": "integer",
-                                  "minimum": 0,
-                                  "maximum": 9007199254740991
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "beschriftung": {
                                   "type": "string"
@@ -2323,9 +2651,17 @@
                                   "minLength": 1
                                 },
                                 "einteilung": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "punkte": {
                                   "default": [],
@@ -2461,15 +2797,31 @@
                                   ]
                                 },
                                 "teile": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "gefaerbt": {
                                   "default": 0,
-                                  "type": "integer",
-                                  "minimum": 0,
-                                  "maximum": 9007199254740991
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "beschriftung": {
                                   "type": "string"
@@ -2499,9 +2851,17 @@
                                   "minLength": 1
                                 },
                                 "einteilung": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "punkte": {
                                   "default": [],
@@ -2648,15 +3008,31 @@
                                   ]
                                 },
                                 "teile": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "gefaerbt": {
                                   "default": 0,
-                                  "type": "integer",
-                                  "minimum": 0,
-                                  "maximum": 9007199254740991
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "beschriftung": {
                                   "type": "string"
@@ -2686,9 +3062,17 @@
                                   "minLength": 1
                                 },
                                 "einteilung": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "punkte": {
                                   "default": [],
@@ -2873,15 +3257,31 @@
                                   ]
                                 },
                                 "teile": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "gefaerbt": {
                                   "default": 0,
-                                  "type": "integer",
-                                  "minimum": 0,
-                                  "maximum": 9007199254740991
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "beschriftung": {
                                   "type": "string"
@@ -2911,9 +3311,17 @@
                                   "minLength": 1
                                 },
                                 "einteilung": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "punkte": {
                                   "default": [],
@@ -3063,15 +3471,31 @@
                                   ]
                                 },
                                 "teile": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "gefaerbt": {
                                   "default": 0,
-                                  "type": "integer",
-                                  "minimum": 0,
-                                  "maximum": 9007199254740991
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "beschriftung": {
                                   "type": "string"
@@ -3101,9 +3525,17 @@
                                   "minLength": 1
                                 },
                                 "einteilung": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "punkte": {
                                   "default": [],
@@ -3231,15 +3663,31 @@
                                   ]
                                 },
                                 "teile": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "gefaerbt": {
                                   "default": 0,
-                                  "type": "integer",
-                                  "minimum": 0,
-                                  "maximum": 9007199254740991
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "beschriftung": {
                                   "type": "string"
@@ -3269,9 +3717,17 @@
                                   "minLength": 1
                                 },
                                 "einteilung": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "punkte": {
                                   "default": [],
@@ -3380,15 +3836,31 @@
                                       ]
                                     },
                                     "teile": {
-                                      "type": "integer",
-                                      "minimum": 1,
-                                      "maximum": 24
+                                      "anyOf": [
+                                        {
+                                          "type": "integer",
+                                          "minimum": 1,
+                                          "maximum": 24
+                                        },
+                                        {
+                                          "type": "string",
+                                          "pattern": "^\\{[^{}]+\\}$"
+                                        }
+                                      ]
                                     },
                                     "gefaerbt": {
                                       "default": 0,
-                                      "type": "integer",
-                                      "minimum": 0,
-                                      "maximum": 9007199254740991
+                                      "anyOf": [
+                                        {
+                                          "type": "integer",
+                                          "minimum": 0,
+                                          "maximum": 24
+                                        },
+                                        {
+                                          "type": "string",
+                                          "pattern": "^\\{[^{}]+\\}$"
+                                        }
+                                      ]
                                     },
                                     "beschriftung": {
                                       "type": "string"
@@ -3418,9 +3890,17 @@
                                       "minLength": 1
                                     },
                                     "einteilung": {
-                                      "type": "integer",
-                                      "minimum": 1,
-                                      "maximum": 24
+                                      "anyOf": [
+                                        {
+                                          "type": "integer",
+                                          "minimum": 1,
+                                          "maximum": 24
+                                        },
+                                        {
+                                          "type": "string",
+                                          "pattern": "^\\{[^{}]+\\}$"
+                                        }
+                                      ]
                                     },
                                     "punkte": {
                                       "default": [],
@@ -3510,15 +3990,31 @@
                                   ]
                                 },
                                 "teile": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "gefaerbt": {
                                   "default": 0,
-                                  "type": "integer",
-                                  "minimum": 0,
-                                  "maximum": 9007199254740991
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "beschriftung": {
                                   "type": "string"
@@ -3548,9 +4044,17 @@
                                   "minLength": 1
                                 },
                                 "einteilung": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "punkte": {
                                   "default": [],
@@ -3686,15 +4190,31 @@
                                   ]
                                 },
                                 "teile": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "gefaerbt": {
                                   "default": 0,
-                                  "type": "integer",
-                                  "minimum": 0,
-                                  "maximum": 9007199254740991
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "beschriftung": {
                                   "type": "string"
@@ -3724,9 +4244,17 @@
                                   "minLength": 1
                                 },
                                 "einteilung": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "punkte": {
                                   "default": [],
@@ -3873,15 +4401,31 @@
                                   ]
                                 },
                                 "teile": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "gefaerbt": {
                                   "default": 0,
-                                  "type": "integer",
-                                  "minimum": 0,
-                                  "maximum": 9007199254740991
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "beschriftung": {
                                   "type": "string"
@@ -3911,9 +4455,17 @@
                                   "minLength": 1
                                 },
                                 "einteilung": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "punkte": {
                                   "default": [],
@@ -4098,15 +4650,31 @@
                                   ]
                                 },
                                 "teile": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "gefaerbt": {
                                   "default": 0,
-                                  "type": "integer",
-                                  "minimum": 0,
-                                  "maximum": 9007199254740991
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "beschriftung": {
                                   "type": "string"
@@ -4136,9 +4704,17 @@
                                   "minLength": 1
                                 },
                                 "einteilung": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "punkte": {
                                   "default": [],
@@ -4288,15 +4864,31 @@
                                   ]
                                 },
                                 "teile": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "gefaerbt": {
                                   "default": 0,
-                                  "type": "integer",
-                                  "minimum": 0,
-                                  "maximum": 9007199254740991
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "beschriftung": {
                                   "type": "string"
@@ -4326,9 +4918,17 @@
                                   "minLength": 1
                                 },
                                 "einteilung": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "punkte": {
                                   "default": [],
@@ -4456,15 +5056,31 @@
                                   ]
                                 },
                                 "teile": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "gefaerbt": {
                                   "default": 0,
-                                  "type": "integer",
-                                  "minimum": 0,
-                                  "maximum": 9007199254740991
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "beschriftung": {
                                   "type": "string"
@@ -4494,9 +5110,17 @@
                                   "minLength": 1
                                 },
                                 "einteilung": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "punkte": {
                                   "default": [],
@@ -4605,15 +5229,31 @@
                                       ]
                                     },
                                     "teile": {
-                                      "type": "integer",
-                                      "minimum": 1,
-                                      "maximum": 24
+                                      "anyOf": [
+                                        {
+                                          "type": "integer",
+                                          "minimum": 1,
+                                          "maximum": 24
+                                        },
+                                        {
+                                          "type": "string",
+                                          "pattern": "^\\{[^{}]+\\}$"
+                                        }
+                                      ]
                                     },
                                     "gefaerbt": {
                                       "default": 0,
-                                      "type": "integer",
-                                      "minimum": 0,
-                                      "maximum": 9007199254740991
+                                      "anyOf": [
+                                        {
+                                          "type": "integer",
+                                          "minimum": 0,
+                                          "maximum": 24
+                                        },
+                                        {
+                                          "type": "string",
+                                          "pattern": "^\\{[^{}]+\\}$"
+                                        }
+                                      ]
                                     },
                                     "beschriftung": {
                                       "type": "string"
@@ -4643,9 +5283,17 @@
                                       "minLength": 1
                                     },
                                     "einteilung": {
-                                      "type": "integer",
-                                      "minimum": 1,
-                                      "maximum": 24
+                                      "anyOf": [
+                                        {
+                                          "type": "integer",
+                                          "minimum": 1,
+                                          "maximum": 24
+                                        },
+                                        {
+                                          "type": "string",
+                                          "pattern": "^\\{[^{}]+\\}$"
+                                        }
+                                      ]
                                     },
                                     "punkte": {
                                       "default": [],
@@ -4735,15 +5383,31 @@
                                   ]
                                 },
                                 "teile": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "gefaerbt": {
                                   "default": 0,
-                                  "type": "integer",
-                                  "minimum": 0,
-                                  "maximum": 9007199254740991
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "beschriftung": {
                                   "type": "string"
@@ -4773,9 +5437,17 @@
                                   "minLength": 1
                                 },
                                 "einteilung": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "punkte": {
                                   "default": [],
@@ -4911,15 +5583,31 @@
                                   ]
                                 },
                                 "teile": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "gefaerbt": {
                                   "default": 0,
-                                  "type": "integer",
-                                  "minimum": 0,
-                                  "maximum": 9007199254740991
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "beschriftung": {
                                   "type": "string"
@@ -4949,9 +5637,17 @@
                                   "minLength": 1
                                 },
                                 "einteilung": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "punkte": {
                                   "default": [],
@@ -5098,15 +5794,31 @@
                                   ]
                                 },
                                 "teile": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "gefaerbt": {
                                   "default": 0,
-                                  "type": "integer",
-                                  "minimum": 0,
-                                  "maximum": 9007199254740991
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "beschriftung": {
                                   "type": "string"
@@ -5136,9 +5848,17 @@
                                   "minLength": 1
                                 },
                                 "einteilung": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "punkte": {
                                   "default": [],
@@ -5454,15 +6174,31 @@
                               ]
                             },
                             "teile": {
-                              "type": "integer",
-                              "minimum": 1,
-                              "maximum": 24
+                              "anyOf": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 1,
+                                  "maximum": 24
+                                },
+                                {
+                                  "type": "string",
+                                  "pattern": "^\\{[^{}]+\\}$"
+                                }
+                              ]
                             },
                             "gefaerbt": {
                               "default": 0,
-                              "type": "integer",
-                              "minimum": 0,
-                              "maximum": 9007199254740991
+                              "anyOf": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 0,
+                                  "maximum": 24
+                                },
+                                {
+                                  "type": "string",
+                                  "pattern": "^\\{[^{}]+\\}$"
+                                }
+                              ]
                             },
                             "beschriftung": {
                               "type": "string"
@@ -5492,9 +6228,17 @@
                               "minLength": 1
                             },
                             "einteilung": {
-                              "type": "integer",
-                              "minimum": 1,
-                              "maximum": 24
+                              "anyOf": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 1,
+                                  "maximum": 24
+                                },
+                                {
+                                  "type": "string",
+                                  "pattern": "^\\{[^{}]+\\}$"
+                                }
+                              ]
                             },
                             "punkte": {
                               "default": [],
@@ -5644,15 +6388,31 @@
                               ]
                             },
                             "teile": {
-                              "type": "integer",
-                              "minimum": 1,
-                              "maximum": 24
+                              "anyOf": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 1,
+                                  "maximum": 24
+                                },
+                                {
+                                  "type": "string",
+                                  "pattern": "^\\{[^{}]+\\}$"
+                                }
+                              ]
                             },
                             "gefaerbt": {
                               "default": 0,
-                              "type": "integer",
-                              "minimum": 0,
-                              "maximum": 9007199254740991
+                              "anyOf": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 0,
+                                  "maximum": 24
+                                },
+                                {
+                                  "type": "string",
+                                  "pattern": "^\\{[^{}]+\\}$"
+                                }
+                              ]
                             },
                             "beschriftung": {
                               "type": "string"
@@ -5682,9 +6442,17 @@
                               "minLength": 1
                             },
                             "einteilung": {
-                              "type": "integer",
-                              "minimum": 1,
-                              "maximum": 24
+                              "anyOf": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 1,
+                                  "maximum": 24
+                                },
+                                {
+                                  "type": "string",
+                                  "pattern": "^\\{[^{}]+\\}$"
+                                }
+                              ]
                             },
                             "punkte": {
                               "default": [],
@@ -5812,15 +6580,31 @@
                               ]
                             },
                             "teile": {
-                              "type": "integer",
-                              "minimum": 1,
-                              "maximum": 24
+                              "anyOf": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 1,
+                                  "maximum": 24
+                                },
+                                {
+                                  "type": "string",
+                                  "pattern": "^\\{[^{}]+\\}$"
+                                }
+                              ]
                             },
                             "gefaerbt": {
                               "default": 0,
-                              "type": "integer",
-                              "minimum": 0,
-                              "maximum": 9007199254740991
+                              "anyOf": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 0,
+                                  "maximum": 24
+                                },
+                                {
+                                  "type": "string",
+                                  "pattern": "^\\{[^{}]+\\}$"
+                                }
+                              ]
                             },
                             "beschriftung": {
                               "type": "string"
@@ -5850,9 +6634,17 @@
                               "minLength": 1
                             },
                             "einteilung": {
-                              "type": "integer",
-                              "minimum": 1,
-                              "maximum": 24
+                              "anyOf": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 1,
+                                  "maximum": 24
+                                },
+                                {
+                                  "type": "string",
+                                  "pattern": "^\\{[^{}]+\\}$"
+                                }
+                              ]
                             },
                             "punkte": {
                               "default": [],
@@ -5961,15 +6753,31 @@
                                   ]
                                 },
                                 "teile": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "gefaerbt": {
                                   "default": 0,
-                                  "type": "integer",
-                                  "minimum": 0,
-                                  "maximum": 9007199254740991
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "beschriftung": {
                                   "type": "string"
@@ -5999,9 +6807,17 @@
                                   "minLength": 1
                                 },
                                 "einteilung": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "punkte": {
                                   "default": [],
@@ -6091,15 +6907,31 @@
                               ]
                             },
                             "teile": {
-                              "type": "integer",
-                              "minimum": 1,
-                              "maximum": 24
+                              "anyOf": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 1,
+                                  "maximum": 24
+                                },
+                                {
+                                  "type": "string",
+                                  "pattern": "^\\{[^{}]+\\}$"
+                                }
+                              ]
                             },
                             "gefaerbt": {
                               "default": 0,
-                              "type": "integer",
-                              "minimum": 0,
-                              "maximum": 9007199254740991
+                              "anyOf": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 0,
+                                  "maximum": 24
+                                },
+                                {
+                                  "type": "string",
+                                  "pattern": "^\\{[^{}]+\\}$"
+                                }
+                              ]
                             },
                             "beschriftung": {
                               "type": "string"
@@ -6129,9 +6961,17 @@
                               "minLength": 1
                             },
                             "einteilung": {
-                              "type": "integer",
-                              "minimum": 1,
-                              "maximum": 24
+                              "anyOf": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 1,
+                                  "maximum": 24
+                                },
+                                {
+                                  "type": "string",
+                                  "pattern": "^\\{[^{}]+\\}$"
+                                }
+                              ]
                             },
                             "punkte": {
                               "default": [],
@@ -6267,15 +7107,31 @@
                               ]
                             },
                             "teile": {
-                              "type": "integer",
-                              "minimum": 1,
-                              "maximum": 24
+                              "anyOf": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 1,
+                                  "maximum": 24
+                                },
+                                {
+                                  "type": "string",
+                                  "pattern": "^\\{[^{}]+\\}$"
+                                }
+                              ]
                             },
                             "gefaerbt": {
                               "default": 0,
-                              "type": "integer",
-                              "minimum": 0,
-                              "maximum": 9007199254740991
+                              "anyOf": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 0,
+                                  "maximum": 24
+                                },
+                                {
+                                  "type": "string",
+                                  "pattern": "^\\{[^{}]+\\}$"
+                                }
+                              ]
                             },
                             "beschriftung": {
                               "type": "string"
@@ -6305,9 +7161,17 @@
                               "minLength": 1
                             },
                             "einteilung": {
-                              "type": "integer",
-                              "minimum": 1,
-                              "maximum": 24
+                              "anyOf": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 1,
+                                  "maximum": 24
+                                },
+                                {
+                                  "type": "string",
+                                  "pattern": "^\\{[^{}]+\\}$"
+                                }
+                              ]
                             },
                             "punkte": {
                               "default": [],
@@ -6454,15 +7318,31 @@
                               ]
                             },
                             "teile": {
-                              "type": "integer",
-                              "minimum": 1,
-                              "maximum": 24
+                              "anyOf": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 1,
+                                  "maximum": 24
+                                },
+                                {
+                                  "type": "string",
+                                  "pattern": "^\\{[^{}]+\\}$"
+                                }
+                              ]
                             },
                             "gefaerbt": {
                               "default": 0,
-                              "type": "integer",
-                              "minimum": 0,
-                              "maximum": 9007199254740991
+                              "anyOf": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 0,
+                                  "maximum": 24
+                                },
+                                {
+                                  "type": "string",
+                                  "pattern": "^\\{[^{}]+\\}$"
+                                }
+                              ]
                             },
                             "beschriftung": {
                               "type": "string"
@@ -6492,9 +7372,17 @@
                               "minLength": 1
                             },
                             "einteilung": {
-                              "type": "integer",
-                              "minimum": 1,
-                              "maximum": 24
+                              "anyOf": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 1,
+                                  "maximum": 24
+                                },
+                                {
+                                  "type": "string",
+                                  "pattern": "^\\{[^{}]+\\}$"
+                                }
+                              ]
                             },
                             "punkte": {
                               "default": [],
@@ -6746,15 +7634,31 @@
                                   ]
                                 },
                                 "teile": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "gefaerbt": {
                                   "default": 0,
-                                  "type": "integer",
-                                  "minimum": 0,
-                                  "maximum": 9007199254740991
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "beschriftung": {
                                   "type": "string"
@@ -6784,9 +7688,17 @@
                                   "minLength": 1
                                 },
                                 "einteilung": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "punkte": {
                                   "default": [],
@@ -6936,15 +7848,31 @@
                                   ]
                                 },
                                 "teile": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "gefaerbt": {
                                   "default": 0,
-                                  "type": "integer",
-                                  "minimum": 0,
-                                  "maximum": 9007199254740991
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "beschriftung": {
                                   "type": "string"
@@ -6974,9 +7902,17 @@
                                   "minLength": 1
                                 },
                                 "einteilung": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "punkte": {
                                   "default": [],
@@ -7104,15 +8040,31 @@
                                   ]
                                 },
                                 "teile": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "gefaerbt": {
                                   "default": 0,
-                                  "type": "integer",
-                                  "minimum": 0,
-                                  "maximum": 9007199254740991
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "beschriftung": {
                                   "type": "string"
@@ -7142,9 +8094,17 @@
                                   "minLength": 1
                                 },
                                 "einteilung": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "punkte": {
                                   "default": [],
@@ -7253,15 +8213,31 @@
                                       ]
                                     },
                                     "teile": {
-                                      "type": "integer",
-                                      "minimum": 1,
-                                      "maximum": 24
+                                      "anyOf": [
+                                        {
+                                          "type": "integer",
+                                          "minimum": 1,
+                                          "maximum": 24
+                                        },
+                                        {
+                                          "type": "string",
+                                          "pattern": "^\\{[^{}]+\\}$"
+                                        }
+                                      ]
                                     },
                                     "gefaerbt": {
                                       "default": 0,
-                                      "type": "integer",
-                                      "minimum": 0,
-                                      "maximum": 9007199254740991
+                                      "anyOf": [
+                                        {
+                                          "type": "integer",
+                                          "minimum": 0,
+                                          "maximum": 24
+                                        },
+                                        {
+                                          "type": "string",
+                                          "pattern": "^\\{[^{}]+\\}$"
+                                        }
+                                      ]
                                     },
                                     "beschriftung": {
                                       "type": "string"
@@ -7291,9 +8267,17 @@
                                       "minLength": 1
                                     },
                                     "einteilung": {
-                                      "type": "integer",
-                                      "minimum": 1,
-                                      "maximum": 24
+                                      "anyOf": [
+                                        {
+                                          "type": "integer",
+                                          "minimum": 1,
+                                          "maximum": 24
+                                        },
+                                        {
+                                          "type": "string",
+                                          "pattern": "^\\{[^{}]+\\}$"
+                                        }
+                                      ]
                                     },
                                     "punkte": {
                                       "default": [],
@@ -7383,15 +8367,31 @@
                                   ]
                                 },
                                 "teile": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "gefaerbt": {
                                   "default": 0,
-                                  "type": "integer",
-                                  "minimum": 0,
-                                  "maximum": 9007199254740991
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "beschriftung": {
                                   "type": "string"
@@ -7421,9 +8421,17 @@
                                   "minLength": 1
                                 },
                                 "einteilung": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "punkte": {
                                   "default": [],
@@ -7559,15 +8567,31 @@
                                   ]
                                 },
                                 "teile": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "gefaerbt": {
                                   "default": 0,
-                                  "type": "integer",
-                                  "minimum": 0,
-                                  "maximum": 9007199254740991
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "beschriftung": {
                                   "type": "string"
@@ -7597,9 +8621,17 @@
                                   "minLength": 1
                                 },
                                 "einteilung": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "punkte": {
                                   "default": [],
@@ -7746,15 +8778,31 @@
                                   ]
                                 },
                                 "teile": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "gefaerbt": {
                                   "default": 0,
-                                  "type": "integer",
-                                  "minimum": 0,
-                                  "maximum": 9007199254740991
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "beschriftung": {
                                   "type": "string"
@@ -7784,9 +8832,17 @@
                                   "minLength": 1
                                 },
                                 "einteilung": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "punkte": {
                                   "default": [],
@@ -7990,15 +9046,31 @@
                                   ]
                                 },
                                 "teile": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "gefaerbt": {
                                   "default": 0,
-                                  "type": "integer",
-                                  "minimum": 0,
-                                  "maximum": 9007199254740991
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "beschriftung": {
                                   "type": "string"
@@ -8028,9 +9100,17 @@
                                   "minLength": 1
                                 },
                                 "einteilung": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "punkte": {
                                   "default": [],
@@ -8180,15 +9260,31 @@
                                   ]
                                 },
                                 "teile": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "gefaerbt": {
                                   "default": 0,
-                                  "type": "integer",
-                                  "minimum": 0,
-                                  "maximum": 9007199254740991
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "beschriftung": {
                                   "type": "string"
@@ -8218,9 +9314,17 @@
                                   "minLength": 1
                                 },
                                 "einteilung": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "punkte": {
                                   "default": [],
@@ -8348,15 +9452,31 @@
                                   ]
                                 },
                                 "teile": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "gefaerbt": {
                                   "default": 0,
-                                  "type": "integer",
-                                  "minimum": 0,
-                                  "maximum": 9007199254740991
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "beschriftung": {
                                   "type": "string"
@@ -8386,9 +9506,17 @@
                                   "minLength": 1
                                 },
                                 "einteilung": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "punkte": {
                                   "default": [],
@@ -8497,15 +9625,31 @@
                                       ]
                                     },
                                     "teile": {
-                                      "type": "integer",
-                                      "minimum": 1,
-                                      "maximum": 24
+                                      "anyOf": [
+                                        {
+                                          "type": "integer",
+                                          "minimum": 1,
+                                          "maximum": 24
+                                        },
+                                        {
+                                          "type": "string",
+                                          "pattern": "^\\{[^{}]+\\}$"
+                                        }
+                                      ]
                                     },
                                     "gefaerbt": {
                                       "default": 0,
-                                      "type": "integer",
-                                      "minimum": 0,
-                                      "maximum": 9007199254740991
+                                      "anyOf": [
+                                        {
+                                          "type": "integer",
+                                          "minimum": 0,
+                                          "maximum": 24
+                                        },
+                                        {
+                                          "type": "string",
+                                          "pattern": "^\\{[^{}]+\\}$"
+                                        }
+                                      ]
                                     },
                                     "beschriftung": {
                                       "type": "string"
@@ -8535,9 +9679,17 @@
                                       "minLength": 1
                                     },
                                     "einteilung": {
-                                      "type": "integer",
-                                      "minimum": 1,
-                                      "maximum": 24
+                                      "anyOf": [
+                                        {
+                                          "type": "integer",
+                                          "minimum": 1,
+                                          "maximum": 24
+                                        },
+                                        {
+                                          "type": "string",
+                                          "pattern": "^\\{[^{}]+\\}$"
+                                        }
+                                      ]
                                     },
                                     "punkte": {
                                       "default": [],
@@ -8627,15 +9779,31 @@
                                   ]
                                 },
                                 "teile": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "gefaerbt": {
                                   "default": 0,
-                                  "type": "integer",
-                                  "minimum": 0,
-                                  "maximum": 9007199254740991
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "beschriftung": {
                                   "type": "string"
@@ -8665,9 +9833,17 @@
                                   "minLength": 1
                                 },
                                 "einteilung": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "punkte": {
                                   "default": [],
@@ -8803,15 +9979,31 @@
                                   ]
                                 },
                                 "teile": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "gefaerbt": {
                                   "default": 0,
-                                  "type": "integer",
-                                  "minimum": 0,
-                                  "maximum": 9007199254740991
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "beschriftung": {
                                   "type": "string"
@@ -8841,9 +10033,17 @@
                                   "minLength": 1
                                 },
                                 "einteilung": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "punkte": {
                                   "default": [],
@@ -8990,15 +10190,31 @@
                                   ]
                                 },
                                 "teile": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "gefaerbt": {
                                   "default": 0,
-                                  "type": "integer",
-                                  "minimum": 0,
-                                  "maximum": 9007199254740991
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "beschriftung": {
                                   "type": "string"
@@ -9028,9 +10244,17 @@
                                   "minLength": 1
                                 },
                                 "einteilung": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "punkte": {
                                   "default": [],
@@ -9230,15 +10454,31 @@
                                   ]
                                 },
                                 "teile": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "gefaerbt": {
                                   "default": 0,
-                                  "type": "integer",
-                                  "minimum": 0,
-                                  "maximum": 9007199254740991
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "beschriftung": {
                                   "type": "string"
@@ -9268,9 +10508,17 @@
                                   "minLength": 1
                                 },
                                 "einteilung": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "punkte": {
                                   "default": [],
@@ -9420,15 +10668,31 @@
                                   ]
                                 },
                                 "teile": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "gefaerbt": {
                                   "default": 0,
-                                  "type": "integer",
-                                  "minimum": 0,
-                                  "maximum": 9007199254740991
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "beschriftung": {
                                   "type": "string"
@@ -9458,9 +10722,17 @@
                                   "minLength": 1
                                 },
                                 "einteilung": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "punkte": {
                                   "default": [],
@@ -9588,15 +10860,31 @@
                                   ]
                                 },
                                 "teile": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "gefaerbt": {
                                   "default": 0,
-                                  "type": "integer",
-                                  "minimum": 0,
-                                  "maximum": 9007199254740991
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "beschriftung": {
                                   "type": "string"
@@ -9626,9 +10914,17 @@
                                   "minLength": 1
                                 },
                                 "einteilung": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "punkte": {
                                   "default": [],
@@ -9737,15 +11033,31 @@
                                       ]
                                     },
                                     "teile": {
-                                      "type": "integer",
-                                      "minimum": 1,
-                                      "maximum": 24
+                                      "anyOf": [
+                                        {
+                                          "type": "integer",
+                                          "minimum": 1,
+                                          "maximum": 24
+                                        },
+                                        {
+                                          "type": "string",
+                                          "pattern": "^\\{[^{}]+\\}$"
+                                        }
+                                      ]
                                     },
                                     "gefaerbt": {
                                       "default": 0,
-                                      "type": "integer",
-                                      "minimum": 0,
-                                      "maximum": 9007199254740991
+                                      "anyOf": [
+                                        {
+                                          "type": "integer",
+                                          "minimum": 0,
+                                          "maximum": 24
+                                        },
+                                        {
+                                          "type": "string",
+                                          "pattern": "^\\{[^{}]+\\}$"
+                                        }
+                                      ]
                                     },
                                     "beschriftung": {
                                       "type": "string"
@@ -9775,9 +11087,17 @@
                                       "minLength": 1
                                     },
                                     "einteilung": {
-                                      "type": "integer",
-                                      "minimum": 1,
-                                      "maximum": 24
+                                      "anyOf": [
+                                        {
+                                          "type": "integer",
+                                          "minimum": 1,
+                                          "maximum": 24
+                                        },
+                                        {
+                                          "type": "string",
+                                          "pattern": "^\\{[^{}]+\\}$"
+                                        }
+                                      ]
                                     },
                                     "punkte": {
                                       "default": [],
@@ -9867,15 +11187,31 @@
                                   ]
                                 },
                                 "teile": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "gefaerbt": {
                                   "default": 0,
-                                  "type": "integer",
-                                  "minimum": 0,
-                                  "maximum": 9007199254740991
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "beschriftung": {
                                   "type": "string"
@@ -9905,9 +11241,17 @@
                                   "minLength": 1
                                 },
                                 "einteilung": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "punkte": {
                                   "default": [],
@@ -10043,15 +11387,31 @@
                                   ]
                                 },
                                 "teile": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "gefaerbt": {
                                   "default": 0,
-                                  "type": "integer",
-                                  "minimum": 0,
-                                  "maximum": 9007199254740991
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "beschriftung": {
                                   "type": "string"
@@ -10081,9 +11441,17 @@
                                   "minLength": 1
                                 },
                                 "einteilung": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "punkte": {
                                   "default": [],
@@ -10230,15 +11598,31 @@
                                   ]
                                 },
                                 "teile": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "gefaerbt": {
                                   "default": 0,
-                                  "type": "integer",
-                                  "minimum": 0,
-                                  "maximum": 9007199254740991
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "beschriftung": {
                                   "type": "string"
@@ -10268,9 +11652,17 @@
                                   "minLength": 1
                                 },
                                 "einteilung": {
-                                  "type": "integer",
-                                  "minimum": 1,
-                                  "maximum": 24
+                                  "anyOf": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 24
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^\\{[^{}]+\\}$"
+                                    }
+                                  ]
                                 },
                                 "punkte": {
                                   "default": [],
