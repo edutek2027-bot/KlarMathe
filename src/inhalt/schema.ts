@@ -147,7 +147,30 @@ const geometrieBild = z.strictObject({
   beschriftung: z.string().optional(),
 });
 
-export const bild = z.discriminatedUnion("art", [bruchmodell, zahlenstrahlBild, rechnungBild, tabelleBild, geometrieBild]);
+/** a count in a chart: a whole number (0 … 1000) or, in templates, a placeholder like "{a}" */
+const diagrammWert = z.union([
+  z.number().int().min(0).max(1000),
+  z.string().regex(/^\{[^{}]+\}$/, "Hier gehört eine ganze Zahl hin (in Vorlagen auch ein Platzhalter wie „{a}“)."),
+]);
+
+/** data as a tally chart (Strichliste), a column chart (Säulendiagramm) or a bar chart (Balkendiagramm) */
+const diagrammBild = z.strictObject({
+  art: z.literal("diagramm"),
+  form: z.enum(["strichliste", "saeulen", "balken"]),
+  kategorien: z
+    .array(z.strictObject({ name: z.string().trim().min(1).max(14, "Höchstens 14 Zeichen pro Name."), wert: diagrammWert }))
+    .min(2, "Ein Diagramm braucht mindestens 2 Kategorien.")
+    .max(7, "Höchstens 7 Kategorien."),
+  /** distance between two grid lines of the value axis (default: chosen automatically) */
+  skala: z.number().int().min(1).max(500).optional(),
+  /** name of the value axis, e.g. "Anzahl der Kinder" */
+  achse: z.string().trim().max(30).optional(),
+  /** write the number on each column/bar (or next to each tally) */
+  werteZeigen: z.boolean().default(false),
+  beschriftung: z.string().optional(),
+});
+
+export const bild = z.discriminatedUnion("art", [bruchmodell, zahlenstrahlBild, rechnungBild, tabelleBild, geometrieBild, diagrammBild]);
 
 // ---------------------------------------------------------------------------
 // Aufgaben (konkrete Aufgaben mit festen Zahlen)

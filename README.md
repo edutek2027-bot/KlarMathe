@@ -4,8 +4,8 @@ Avusturya'daki Mittelschule öğrencileri için, özel ders (Nachhilfe) alıyorm
 başına matematik çalışılabilecek bir web uygulaması. Uygulamanın tamamı Almanca
 (Avusturya Almancası) hazırlanır.
 
-> **Durum:** Pilot tamam (9 adım). On üç ünite baştan sona çalışılabiliyor (1. Klasse):
-> "Natürliche Zahlen darstellen und ordnen", "Mit natürlichen Zahlen rechnen", "Teiler und Vielfache", "Geometrische Grundbegriffe", "Winkel", "Rechteck und Quadrat", "Quader und Würfel", "Bruchzahlen darstellen und vergleichen", "Dezimalzahlen darstellen und vergleichen",
+> **Durum:** Pilot tamam (9 adım). On dört ünite baştan sona çalışılabiliyor (1. Klasse):
+> "Natürliche Zahlen darstellen und ordnen", "Mit natürlichen Zahlen rechnen", "Teiler und Vielfache", "Geometrische Grundbegriffe", "Winkel", "Rechteck und Quadrat", "Quader und Würfel", "Daten erheben und darstellen", "Bruchzahlen darstellen und vergleichen", "Dezimalzahlen darstellen und vergleichen",
 > "Mit Dezimalzahlen rechnen", "Größen und Maßeinheiten" "Variablen als Platzhalter verwenden" ve
 > "Zuordnungen in Tabellen darstellen". Her ünitede açıklama, alıştırma, Hausübung, test,
 > sonuç, aralıklı tekrar ve öğrenci/veli ilerleme sayfası var. Uygulama, öğrencinin kendi başına
@@ -245,6 +245,21 @@ Dosya: `inhalte/lernpakete/1-klasse/variablen-als-platzhalter.json` (yetkinlik `
 - **Hausübung:** 3 Textaufgabe (koleksiyon kartları, sinema biletleri, bisiklet kiralama)
 - **Wiederholung:** 5 soru; **Lernzielkontrolle:** 12 soru, üç seviyeden
 
+### 7.0n On dördüncü ünite: Daten erheben und darstellen
+Dosya: `inhalte/lernpakete/1-klasse/daten-erheben-darstellen.json` (yetkinlik `MS1-DZ-01`)
+
+İçindekiler:
+- **Vorwissen-Check:** 5 soru (toplama, fark, beşlik sayma, büyük sayı, yarım).
+- **Erklärung:** 6 bölüm, grafikli: veri toplama (anket), çetele (Strichliste, beşli demet),
+  tablo, sütun grafiği (Säulendiagramm), çubuk grafiği (Balkendiagramm), grafik okuma (ölçeğe dikkat!)
+- **Musterbeispiele:** 2 (anketten çeteleye, sütun grafiğini yorumlama)
+- **Üben:** 3 seviye, 7 şablon (6 farklı konu: spor, hayvan, renk, meyve, okul yolu, dondurma);
+  "Hangi grafik tabloya uyuyor?" sorusunda seçenekler grafiktir
+- **Fehlerkatalog:** 7 tipik hata, ör. beşli demeti 4 saymak, "kaç fazla" sorusunda toplamak,
+  iki çizgi arasında biten sütunu alttaki/üstteki çizgiden okumak, ölçeğe bölmeyi unutmak
+- **Hausübung:** 2 Textaufgabe (hava durumu, kırmızı arabalar)
+- **Wiederholung:** 5 soru; **Lernzielkontrolle:** 10 soru, üç seviyeden
+
 ### 7.0m On üçüncü ünite: Quader und Würfel
 Dosya: `inhalte/lernpakete/1-klasse/quader-und-wuerfel.json` (yetkinlik `MS1-FK-04`)
 
@@ -440,6 +455,13 @@ Geometri görseli (kareli kâğıt veya koordinat sistemi):
   `vieleck` (`punkte`), `winkelGrad` (derece ile açı: `bei`, `grad`, `start`, `laenge`),
   `winkelmesser` (açıölçer: `bei`, `radius`). Noktaların adı için `namenSeite` (ör. `unten-links`). Koordinatlar kare cinsindendir; şablonlarda `"{a}"` gibi yer tutucular olabilir.
 - `beschreibung` **zorunludur**: ekran okuyucular için resimde ne olduğunu anlatır.
+
+Diyagram görseli (Strichliste, sütun veya çubuk grafik):
+`{"art": "diagramm", "form": "saeulen", "achse": "Anzahl der Kinder", "kategorien": [{"name": "Hund", "wert": 7}, {"name": "Katze", "wert": 12}]}`
+- `form`: `strichliste` (çetele tablosu, beşli demetler), `saeulen` (dikey sütunlar) veya `balken` (yatay çubuklar)
+- `kategorien`: 2–7 adet, her birinin `name` (en fazla 14 harf) ve `wert` (0–1000 tam sayı; şablonlarda `"{a}"`)
+- isteğe bağlı: `skala` (çizgiler arası adım; yazılmazsa otomatik), `achse` (eksen adı), `werteZeigen` (sayıları da yaz)
+- Ekran okuyucu açıklaması otomatik oluşturulur (tüm değerlerle). Cevap seçeneklerinde de (`optionen[].bild`) kullanılabilir.
 
 Değer tablosu görseli:
 `{"art": "tabelle", "zeilen": [{"titel": "Anzahl Hefte", "werte": ["1", "2", "3"]}, {"titel": "Preis in €", "werte": ["2", "4", "☐"]}]}`

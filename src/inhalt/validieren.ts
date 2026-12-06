@@ -296,6 +296,17 @@ export function pruefeLernpaket(daten: unknown, lehrplan?: Lehrplan): Pruefergeb
     });
   };
 
+  /** chart: names differ, the grid of the value axis stays readable */
+  const pruefeDiagramm = (b: Extract<Bild, { art: "diagramm" }>, pfad: string) => {
+    const namen = b.kategorien.map((k) => k.name);
+    if (new Set(namen).size !== namen.length) fehler(pfad, "Zwei Kategorien des Diagramms haben denselben Namen.");
+    const werte = b.kategorien.map((k) => k.wert).filter((w): w is number => typeof w === "number");
+    if (b.skala && werte.length && Math.max(...werte) / b.skala > 20) {
+      fehler(`${pfad}.skala`, `Bei der Skala ${b.skala} hätte das Diagramm mehr als 20 Linien. Wähle eine größere Skala.`);
+    }
+    if (b.form === "strichliste" && werte.some((w) => w > 60)) fehler(pfad, "Eine Strichliste mit mehr als 60 Strichen ist nicht mehr zählbar.");
+  };
+
   /** geometry: everything inside the drawing area, no zero-length segments or lines */
   const pruefeGeometrie = (b: Extract<Bild, { art: "geometrie" }>, pfad: string) => {
     const zahl = (v: number | string) => (typeof v === "number" ? v : null);
@@ -438,6 +449,7 @@ export function pruefeLernpaket(daten: unknown, lehrplan?: Lehrplan): Pruefergeb
           b.art === "zahlenstrahl" ? [b.einteilung]
           : b.art === "geometrie"
             ? b.elemente.flatMap((e) => [...Object.values(e).filter(Array.isArray).flat(3), ...(e.typ === "winkelGrad" ? [e.grad, e.start] : [])])
+          : b.art === "diagramm" ? b.kategorien.map((k) => k.wert)
           : b.art === "rechnung" || b.art === "tabelle" ? [] : [b.teile, b.gefaerbt];
         if (werte.some((w) => typeof w === "string")) fehler(`${ort}.${feld}`, "Platzhalter wie „{a.n}“ sind nur in Vorlagen erlaubt. Hier gehört eine Zahl hin.");
       }
@@ -453,6 +465,10 @@ export function pruefeLernpaket(daten: unknown, lehrplan?: Lehrplan): Pruefergeb
       }
       if (b.art === "geometrie") {
         pruefeGeometrie(b, `${ort}.${feld}`);
+        continue;
+      }
+      if (b.art === "diagramm") {
+        pruefeDiagramm(b, `${ort}.${feld}`);
         continue;
       }
       if (b.art === "zahlenstrahl") continue;
@@ -598,6 +614,7 @@ export function pruefeLernpaket(daten: unknown, lehrplan?: Lehrplan): Pruefergeb
       if (b.art === "rechnung") pruefeRechnung(b, `erklaerung.abschnitte[${i}].bilder[${j}]`);
       if (b.art === "tabelle") pruefeTabelle(b, `erklaerung.abschnitte[${i}].bilder[${j}]`);
       if (b.art === "geometrie") pruefeGeometrie(b, `erklaerung.abschnitte[${i}].bilder[${j}]`);
+      if (b.art === "diagramm") pruefeDiagramm(b, `erklaerung.abschnitte[${i}].bilder[${j}]`);
     }),
   );
   lp.musterbeispiele.forEach((m, i) =>
@@ -605,6 +622,7 @@ export function pruefeLernpaket(daten: unknown, lehrplan?: Lehrplan): Pruefergeb
       if (b.art === "rechnung") pruefeRechnung(b, `musterbeispiele[${i}].bilder[${j}]`);
       if (b.art === "tabelle") pruefeTabelle(b, `musterbeispiele[${i}].bilder[${j}]`);
       if (b.art === "geometrie") pruefeGeometrie(b, `musterbeispiele[${i}].bilder[${j}]`);
+      if (b.art === "diagramm") pruefeDiagramm(b, `musterbeispiele[${i}].bilder[${j}]`);
     }),
   );
 

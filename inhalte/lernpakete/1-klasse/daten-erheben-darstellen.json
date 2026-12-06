@@ -1,0 +1,1641 @@
+{
+  "$schema": "../../../schema/lernpaket.schema.json",
+  "status": "fertig",
+  "id": "daten-erheben-darstellen",
+  "titel": "Daten erheben und darstellen",
+  "version": 1,
+  "kurzbeschreibung": "Du sammelst Daten mit einer Strichliste, stellst sie in Tabellen, Säulen- und Balkendiagrammen dar und liest Diagramme richtig ab.",
+  "lehrplanBezug": {
+    "klasse": 1,
+    "kompetenzbereich": "Daten und Zufall",
+    "kompetenzen": [
+      "MS1-DZ-01"
+    ],
+    "handlungsbereiche": [
+      "Darstellen und Interpretieren",
+      "Operieren",
+      "Vermuten und Begründen",
+      "Modellieren und Problemlösen"
+    ]
+  },
+  "vorwissenCheck": {
+    "einleitung": "Bevor wir starten: ein paar kurze Aufgaben zum Zählen, Addieren und Vergleichen.",
+    "aufgaben": [
+      {
+        "id": "vw-plus",
+        "typ": "zahl",
+        "frage": "Rechne: **7 + 12 + 4 + 9**",
+        "antwort": "32",
+        "kompetenz": "MS1-ZM-02",
+        "hilfen": [
+          "Addiere Schritt für Schritt.",
+          "7 + 12 = 19, 19 + 4 = 23, 23 + 9 = …"
+        ],
+        "loesungsweg": "7 + 12 + 4 + 9 = 32."
+      },
+      {
+        "id": "vw-minus",
+        "typ": "zahl",
+        "frage": "Um wie viel ist **15** größer als **8**?",
+        "antwort": "7",
+        "kompetenz": "MS1-ZM-02",
+        "hilfen": [
+          "„Um wie viel größer“: Unterschied.",
+          "15 − 8."
+        ],
+        "loesungsweg": "15 − 8 = 7."
+      },
+      {
+        "id": "vw-fuenfer",
+        "typ": "zahl",
+        "frage": "Wie viel sind **3 Fünfer** und **2 Einer**?",
+        "antwort": "17",
+        "kompetenz": "MS1-ZM-02",
+        "hilfen": [
+          "3 · 5 = 15.",
+          "15 + 2."
+        ],
+        "loesungsweg": "3 · 5 + 2 = 17."
+      },
+      {
+        "id": "vw-groesste",
+        "typ": "auswahl",
+        "frage": "Welche Zahl ist am größten?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "38"
+          },
+          {
+            "id": "b",
+            "text": "83"
+          },
+          {
+            "id": "c",
+            "text": "53"
+          },
+          {
+            "id": "d",
+            "text": "35"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS1-ZM-01",
+        "hilfen": [
+          "Vergleiche zuerst die Zehner.",
+          "8 Zehner sind am meisten."
+        ],
+        "loesungsweg": "83 ist am größten."
+      },
+      {
+        "id": "vw-halb",
+        "typ": "zahl",
+        "frage": "Wie viel ist die **Hälfte** von **30**?",
+        "antwort": "15",
+        "kompetenz": "MS1-ZM-02",
+        "hilfen": [
+          "Teile durch 2.",
+          "30 : 2."
+        ],
+        "loesungsweg": "30 : 2 = 15."
+      }
+    ],
+    "bestehensgrenze": 0.6,
+    "beiNichtBestehen": {
+      "text": "Einige Grundlagen sitzen noch nicht ganz. Wiederhole zuerst **Mit natürlichen Zahlen rechnen**. Du kannst aber auch gleich weitermachen – nimm dir dann bei den Tipps ruhig mehr Zeit.",
+      "empfehlung": [
+        "MS1-ZM-02",
+        "MS1-ZM-01"
+      ]
+    }
+  },
+  "erklaerung": {
+    "einleitung": "Welches Haustier ist in deiner Klasse am beliebtesten? Um das herauszufinden, sammelst du **Daten** und stellst sie übersichtlich dar.",
+    "abschnitte": [
+      {
+        "titel": "Daten erheben",
+        "text": "**Daten erheben** heißt: Informationen sammeln, z. B. durch eine **Umfrage**, durch **Zählen** oder **Messen**.\nBeispiel: Jedes Kind der 1b nennt sein Lieblingstier.\nWichtig: Jedes Kind gibt **genau eine** Antwort und niemand wird doppelt gezählt."
+      },
+      {
+        "titel": "Die Strichliste",
+        "text": "Beim Zählen machst du für jede Antwort **einen Strich**.\nDen **fünften** Strich machst du **quer** über die vier anderen. So entstehen **Fünferbündel**, die man schnell zählen kann.\nDie Anzahl (wie oft etwas vorkommt) heißt **absolute Häufigkeit**.",
+        "bilder": [
+          {
+            "art": "diagramm",
+            "form": "strichliste",
+            "kategorien": [
+              {
+                "name": "Hund",
+                "wert": 7
+              },
+              {
+                "name": "Katze",
+                "wert": 12
+              },
+              {
+                "name": "Hase",
+                "wert": 4
+              },
+              {
+                "name": "Pferd",
+                "wert": 9
+              }
+            ],
+            "werteZeigen": true
+          }
+        ]
+      },
+      {
+        "titel": "Die Tabelle",
+        "text": "Aus der Strichliste wird eine **Tabelle** mit Zahlen. Sie ist kürzer und leichter zu lesen.",
+        "bilder": [
+          {
+            "art": "tabelle",
+            "zeilen": [
+              {
+                "titel": "Tier",
+                "werte": [
+                  "Hund",
+                  "Katze",
+                  "Hase",
+                  "Pferd"
+                ]
+              },
+              {
+                "titel": "Anzahl",
+                "werte": [
+                  "7",
+                  "12",
+                  "4",
+                  "9"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titel": "Das Säulendiagramm",
+        "text": "Im **Säulendiagramm** steht für jede Kategorie eine **senkrechte Säule**. Je höher die Säule, desto häufiger die Antwort.\nAn der **senkrechten Achse** stehen die Zahlen (die **Skala**). Die Abstände müssen **gleich groß** sein!\nAblesen: vom oberen Ende der Säule waagrecht zur Achse.",
+        "bilder": [
+          {
+            "art": "diagramm",
+            "form": "saeulen",
+            "kategorien": [
+              {
+                "name": "Hund",
+                "wert": 7
+              },
+              {
+                "name": "Katze",
+                "wert": 12
+              },
+              {
+                "name": "Hase",
+                "wert": 4
+              },
+              {
+                "name": "Pferd",
+                "wert": 9
+              }
+            ],
+            "achse": "Anzahl der Kinder"
+          }
+        ]
+      },
+      {
+        "titel": "Das Balkendiagramm",
+        "text": "Das **Balkendiagramm** ist ein „liegendes“ Säulendiagramm: Die Balken gehen **waagrecht**.\nEs ist praktisch, wenn die Namen der Kategorien lang sind.",
+        "bilder": [
+          {
+            "art": "diagramm",
+            "form": "balken",
+            "kategorien": [
+              {
+                "name": "Hund",
+                "wert": 7
+              },
+              {
+                "name": "Katze",
+                "wert": 12
+              },
+              {
+                "name": "Hase",
+                "wert": 4
+              },
+              {
+                "name": "Pferd",
+                "wert": 9
+              }
+            ],
+            "achse": "Anzahl der Kinder"
+          }
+        ]
+      },
+      {
+        "titel": "Diagramme lesen und auswerten",
+        "text": "Typische Fragen an ein Diagramm:\n• Was kommt **am häufigsten** / **am seltensten** vor? → höchste / niedrigste Säule\n• Wie viele **insgesamt**? → alle Werte addieren\n• Wie viele **mehr**? → Unterschied (Minus)\n**Achtung:** Schau immer zuerst auf die **Skala**. Geht sie in 1er-, 2er-, 5er- oder 10er-Schritten? Endet eine Säule zwischen zwei Linien, liegt ihr Wert dazwischen."
+      }
+    ]
+  },
+  "musterbeispiele": [
+    {
+      "titel": "Von der Umfrage zur Strichliste",
+      "aufgabe": "Zehn Kinder nennen ihren Schulweg: Bus, Rad, Bus, zu Fuß, Bus, Auto, Rad, Bus, zu Fuß, Bus. Lege eine Strichliste an.",
+      "schritte": [
+        {
+          "schritt": "Kategorien aufschreiben: zu Fuß, Rad, Bus, Auto",
+          "begruendung": "Jede Antwort, die vorkommt, bekommt eine Zeile."
+        },
+        {
+          "schritt": "Für jede Antwort einen Strich setzen",
+          "begruendung": "Der Reihe nach, dann vergisst du keine."
+        },
+        {
+          "schritt": "Bus: 5 Striche – der fünfte quer",
+          "begruendung": "Fünferbündel."
+        },
+        {
+          "schritt": "Kontrolle: 2 + 2 + 5 + 1 = 10",
+          "begruendung": "So viele Kinder wurden gefragt."
+        }
+      ],
+      "ergebnis": "zu Fuß 2, Rad 2, Bus 5, Auto 1.",
+      "bilder": [
+        {
+          "art": "diagramm",
+          "form": "strichliste",
+          "kategorien": [
+            {
+              "name": "zu Fuß",
+              "wert": 2
+            },
+            {
+              "name": "Rad",
+              "wert": 2
+            },
+            {
+              "name": "Bus",
+              "wert": 5
+            },
+            {
+              "name": "Auto",
+              "wert": 1
+            }
+          ],
+          "werteZeigen": true
+        }
+      ]
+    },
+    {
+      "titel": "Ein Säulendiagramm auswerten",
+      "aufgabe": "Lies das Säulendiagramm der Lieblingstiere aus: Welches Tier ist am beliebtesten? Wie viele Kinder mehr mögen Katzen als Hasen?",
+      "schritte": [
+        {
+          "schritt": "Höchste Säule: Katze mit 12",
+          "begruendung": "Am häufigsten gewählt."
+        },
+        {
+          "schritt": "Katze 12, Hase 4",
+          "begruendung": "Beide Werte ablesen."
+        },
+        {
+          "schritt": "12 − 4 = 8",
+          "begruendung": "„Wie viele mehr“: Unterschied."
+        }
+      ],
+      "ergebnis": "Die Katze ist am beliebtesten; 8 Kinder mehr mögen Katzen als Hasen.",
+      "bilder": [
+        {
+          "art": "diagramm",
+          "form": "saeulen",
+          "kategorien": [
+            {
+              "name": "Hund",
+              "wert": 7
+            },
+            {
+              "name": "Katze",
+              "wert": 12
+            },
+            {
+              "name": "Hase",
+              "wert": 4
+            },
+            {
+              "name": "Pferd",
+              "wert": 9
+            }
+          ],
+          "achse": "Anzahl der Kinder"
+        }
+      ]
+    }
+  ],
+  "ueben": {
+    "grundlagen": [
+      {
+        "vorlage": "strichliste-zaehlen",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "saeulen-ablesen",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "am-beliebtesten",
+        "anzahl": 1
+      },
+      {
+        "id": "g-farben",
+        "typ": "zahl",
+        "frage": "Die Kinder nennen ihre Lieblingsfarbe: Rot, Blau, Rot, Grün, Rot, Blau, Rot, Gelb, Rot, Blau, Rot. Wie viele Striche bekommt **Rot** in der Strichliste?",
+        "antwort": "6",
+        "kompetenz": "MS1-DZ-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Geh die Liste der Reihe nach durch und zähle nur „Rot“.",
+          "Rot kommt an Stelle 1, 3, 5, 7, 9 und 11 vor."
+        ],
+        "loesungsweg": "Rot kommt 6-mal vor: ein Fünferbündel und ein Strich."
+      }
+    ],
+    "standard": [
+      {
+        "vorlage": "unterschied",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "gesamt",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "strichliste-zaehlen",
+        "anzahl": 1
+      },
+      {
+        "id": "s-passend",
+        "typ": "auswahl",
+        "frage": "Rot: 4, Blau: 6, Grün: 2. Welches Diagramm passt zu diesen Daten?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Diagramm A",
+            "bild": {
+              "art": "diagramm",
+              "form": "saeulen",
+              "kategorien": [
+                {
+                  "name": "Rot",
+                  "wert": 4
+                },
+                {
+                  "name": "Blau",
+                  "wert": 6
+                },
+                {
+                  "name": "Grün",
+                  "wert": 2
+                }
+              ]
+            }
+          },
+          {
+            "id": "b",
+            "text": "Diagramm B",
+            "bild": {
+              "art": "diagramm",
+              "form": "saeulen",
+              "kategorien": [
+                {
+                  "name": "Rot",
+                  "wert": 6
+                },
+                {
+                  "name": "Blau",
+                  "wert": 4
+                },
+                {
+                  "name": "Grün",
+                  "wert": 2
+                }
+              ]
+            }
+          },
+          {
+            "id": "c",
+            "text": "Diagramm C",
+            "bild": {
+              "art": "diagramm",
+              "form": "saeulen",
+              "kategorien": [
+                {
+                  "name": "Rot",
+                  "wert": 4
+                },
+                {
+                  "name": "Blau",
+                  "wert": 2
+                },
+                {
+                  "name": "Grün",
+                  "wert": 6
+                }
+              ]
+            }
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS1-DZ-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Lies bei jedem Diagramm die Höhe der Säulen ab.",
+          "Blau muss die höchste Säule haben, Grün die niedrigste."
+        ],
+        "loesungsweg": "Nur bei Diagramm A ist Rot 4, Blau 6 und Grün 2."
+      },
+      {
+        "id": "s-skala",
+        "typ": "auswahl",
+        "frage": "Bei einem Säulendiagramm steht an der Achse: 0, 2, 4, 6, 8, 10. Was stimmt?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Die Skala geht in 2er-Schritten."
+          },
+          {
+            "id": "b",
+            "text": "Eine Linie bedeutet immer 1."
+          },
+          {
+            "id": "c",
+            "text": "Die Säulen dürfen verschieden breit sein."
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS1-DZ-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Wie groß ist der Abstand zwischen zwei Zahlen?",
+          "0 → 2 → 4 …"
+        ],
+        "loesungsweg": "Die Skala geht in 2er-Schritten: jede Linie bedeutet 2 mehr."
+      }
+    ],
+    "standardAHS": [
+      {
+        "vorlage": "zwischen-linien",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "kaestchen",
+        "anzahl": 2
+      },
+      {
+        "id": "a-aussage",
+        "typ": "auswahl",
+        "frage": "Im Balkendiagramm der Lieblingstiere (Hund 7, Katze 12, Hase 4, Pferd 9): Welche Aussage ist **richtig**?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Katzen sind dreimal so beliebt wie Hasen."
+          },
+          {
+            "id": "b",
+            "text": "Mehr als die Hälfte der Kinder mag Hunde."
+          },
+          {
+            "id": "c",
+            "text": "Pferd und Hund zusammen sind weniger beliebt als Katzen."
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "bilder": [
+          {
+            "art": "diagramm",
+            "form": "balken",
+            "kategorien": [
+              {
+                "name": "Hund",
+                "wert": 7
+              },
+              {
+                "name": "Katze",
+                "wert": 12
+              },
+              {
+                "name": "Hase",
+                "wert": 4
+              },
+              {
+                "name": "Pferd",
+                "wert": 9
+              }
+            ],
+            "achse": "Anzahl der Kinder"
+          }
+        ],
+        "kompetenz": "MS1-DZ-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Prüfe jede Aussage mit den Zahlen.",
+          "12 = 3 · 4. Insgesamt sind es 32 Kinder."
+        ],
+        "loesungsweg": "12 ist das Dreifache von 4. (7 ist nicht mehr als die Hälfte von 32, und 7 + 9 = 16 > 12.)"
+      },
+      {
+        "id": "a-fehlend",
+        "typ": "zahl",
+        "frage": "32 Kinder wurden befragt. Hund: 7, Katze: 12, Hase: 4. Die Zahl für **Pferd** ist verschmiert. Wie viele Kinder haben Pferd gewählt?",
+        "antwort": "9",
+        "kompetenz": "MS1-DZ-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Addiere die bekannten Werte.",
+          "32 − (7 + 12 + 4)."
+        ],
+        "loesungsweg": "7 + 12 + 4 = 23. 32 − 23 = 9."
+      }
+    ]
+  },
+  "vorlagen": [
+    {
+      "id": "strichliste-zaehlen",
+      "beschreibung": "Eine Strichliste auszählen (Fünferbündel).",
+      "parameter": {
+        "t": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "f": "Lieblingssport",
+              "p": "Fußball",
+              "q": "Tennis",
+              "r": "Turnen",
+              "s": "Schwimmen"
+            },
+            {
+              "f": "Lieblingstier",
+              "p": "Hund",
+              "q": "Katze",
+              "r": "Hase",
+              "s": "Pferd"
+            },
+            {
+              "f": "Lieblingsfarbe",
+              "p": "Rot",
+              "q": "Blau",
+              "r": "Grün",
+              "s": "Gelb"
+            },
+            {
+              "f": "Lieblingsobst",
+              "p": "Apfel",
+              "q": "Banane",
+              "r": "Birne",
+              "s": "Kiwi"
+            },
+            {
+              "f": "Schulweg",
+              "p": "zu Fuß",
+              "q": "Rad",
+              "r": "Bus",
+              "s": "Auto"
+            },
+            {
+              "f": "Lieblingseis",
+              "p": "Vanille",
+              "q": "Schoko",
+              "r": "Erdbeer",
+              "s": "Zitrone"
+            }
+          ]
+        },
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 12
+        },
+        "g": {
+          "art": "ganz",
+          "min": 1,
+          "max": 2
+        },
+        "r": {
+          "art": "ganz",
+          "min": 0,
+          "max": 4
+        },
+        "c": {
+          "art": "ganz",
+          "min": 2,
+          "max": 12
+        },
+        "d": {
+          "art": "ganz",
+          "min": 2,
+          "max": 12
+        }
+      },
+      "aufgabe": {
+        "id": "strichliste-zaehlen-aufgabe",
+        "typ": "zahl",
+        "frage": "Die Kinder der 1b wurden nach ihrem **{t.f}** gefragt. Wie viele Kinder haben **{t.q}** gewählt?",
+        "bilder": [
+          {
+            "art": "diagramm",
+            "form": "strichliste",
+            "kategorien": [
+              {
+                "name": "{t.p}",
+                "wert": "{a}"
+              },
+              {
+                "name": "{t.q}",
+                "wert": "{5*g+r}"
+              },
+              {
+                "name": "{t.r}",
+                "wert": "{c}"
+              },
+              {
+                "name": "{t.s}",
+                "wert": "{d}"
+              }
+            ]
+          }
+        ],
+        "antwort": "{5*g+r}",
+        "kompetenz": "MS1-DZ-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "fehler": [
+          "buendel-als-vier"
+        ],
+        "hilfen": [
+          "Ein Bündel mit Querstrich zählt **5**.",
+          "Zähle zuerst die Fünferbündel, dann die einzelnen Striche dazu."
+        ],
+        "loesungsweg": "{g} Fünferbündel = {5*g}, dazu {r} einzelne Striche: {5*g} + {r} = {5*g+r}."
+      }
+    },
+    {
+      "id": "saeulen-ablesen",
+      "beschreibung": "Einen Wert im Säulendiagramm ablesen.",
+      "parameter": {
+        "t": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "f": "Lieblingssport",
+              "p": "Fußball",
+              "q": "Tennis",
+              "r": "Turnen",
+              "s": "Schwimmen"
+            },
+            {
+              "f": "Lieblingstier",
+              "p": "Hund",
+              "q": "Katze",
+              "r": "Hase",
+              "s": "Pferd"
+            },
+            {
+              "f": "Lieblingsfarbe",
+              "p": "Rot",
+              "q": "Blau",
+              "r": "Grün",
+              "s": "Gelb"
+            },
+            {
+              "f": "Lieblingsobst",
+              "p": "Apfel",
+              "q": "Banane",
+              "r": "Birne",
+              "s": "Kiwi"
+            },
+            {
+              "f": "Schulweg",
+              "p": "zu Fuß",
+              "q": "Rad",
+              "r": "Bus",
+              "s": "Auto"
+            },
+            {
+              "f": "Lieblingseis",
+              "p": "Vanille",
+              "q": "Schoko",
+              "r": "Erdbeer",
+              "s": "Zitrone"
+            }
+          ]
+        },
+        "a": {
+          "art": "ganz",
+          "min": 1,
+          "max": 10
+        },
+        "b": {
+          "art": "ganz",
+          "min": 1,
+          "max": 10
+        },
+        "c": {
+          "art": "ganz",
+          "min": 1,
+          "max": 10
+        },
+        "d": {
+          "art": "ganz",
+          "min": 1,
+          "max": 10
+        }
+      },
+      "aufgabe": {
+        "id": "saeulen-ablesen-aufgabe",
+        "typ": "zahl",
+        "frage": "Die Kinder der 1b wurden nach ihrem **{t.f}** gefragt. Wie viele Kinder haben **{t.r}** gewählt?",
+        "bilder": [
+          {
+            "art": "diagramm",
+            "form": "saeulen",
+            "kategorien": [
+              {
+                "name": "{t.p}",
+                "wert": "{a}"
+              },
+              {
+                "name": "{t.q}",
+                "wert": "{b}"
+              },
+              {
+                "name": "{t.r}",
+                "wert": "{c}"
+              },
+              {
+                "name": "{t.s}",
+                "wert": "{d}"
+              }
+            ],
+            "achse": "Anzahl der Kinder"
+          }
+        ],
+        "antwort": "{c}",
+        "kompetenz": "MS1-DZ-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Suche die Säule über „{t.r}“.",
+          "Geh vom oberen Ende der Säule waagrecht nach links zur Zahl."
+        ],
+        "loesungsweg": "Die Säule für {t.r} reicht bis {c}."
+      }
+    },
+    {
+      "id": "unterschied",
+      "beschreibung": "Unterschied zweier Werte aus einem Säulendiagramm.",
+      "parameter": {
+        "t": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "f": "Lieblingssport",
+              "p": "Fußball",
+              "q": "Tennis",
+              "r": "Turnen",
+              "s": "Schwimmen"
+            },
+            {
+              "f": "Lieblingstier",
+              "p": "Hund",
+              "q": "Katze",
+              "r": "Hase",
+              "s": "Pferd"
+            },
+            {
+              "f": "Lieblingsfarbe",
+              "p": "Rot",
+              "q": "Blau",
+              "r": "Grün",
+              "s": "Gelb"
+            },
+            {
+              "f": "Lieblingsobst",
+              "p": "Apfel",
+              "q": "Banane",
+              "r": "Birne",
+              "s": "Kiwi"
+            },
+            {
+              "f": "Schulweg",
+              "p": "zu Fuß",
+              "q": "Rad",
+              "r": "Bus",
+              "s": "Auto"
+            },
+            {
+              "f": "Lieblingseis",
+              "p": "Vanille",
+              "q": "Schoko",
+              "r": "Erdbeer",
+              "s": "Zitrone"
+            }
+          ]
+        },
+        "a": {
+          "art": "ganz",
+          "min": 6,
+          "max": 14
+        },
+        "b": {
+          "art": "ganz",
+          "min": 1,
+          "max": 14
+        },
+        "c": {
+          "art": "ganz",
+          "min": 1,
+          "max": 14
+        },
+        "d": {
+          "art": "ganz",
+          "min": 1,
+          "max": 5
+        }
+      },
+      "aufgabe": {
+        "id": "unterschied-aufgabe",
+        "typ": "zahl",
+        "frage": "Die Kinder der 1b wurden nach ihrem **{t.f}** gefragt. Wie viele Kinder **mehr** haben **{t.p}** gewählt als **{t.s}**?",
+        "bilder": [
+          {
+            "art": "diagramm",
+            "form": "saeulen",
+            "kategorien": [
+              {
+                "name": "{t.p}",
+                "wert": "{a}"
+              },
+              {
+                "name": "{t.q}",
+                "wert": "{b}"
+              },
+              {
+                "name": "{t.r}",
+                "wert": "{c}"
+              },
+              {
+                "name": "{t.s}",
+                "wert": "{d}"
+              }
+            ],
+            "achse": "Anzahl der Kinder"
+          }
+        ],
+        "antwort": "{a-d}",
+        "kompetenz": "MS1-DZ-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "summe-statt-differenz",
+          "nur-abgelesen"
+        ],
+        "hilfen": [
+          "Lies beide Werte ab.",
+          "„Wie viele mehr“ bedeutet: den Unterschied ausrechnen (Minus)."
+        ],
+        "loesungsweg": "{t.p}: {a}, {t.s}: {d}. Unterschied: {a} − {d} = {a-d}."
+      }
+    },
+    {
+      "id": "gesamt",
+      "beschreibung": "Gesamtzahl aus einem Balkendiagramm.",
+      "parameter": {
+        "t": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "f": "Lieblingssport",
+              "p": "Fußball",
+              "q": "Tennis",
+              "r": "Turnen",
+              "s": "Schwimmen"
+            },
+            {
+              "f": "Lieblingstier",
+              "p": "Hund",
+              "q": "Katze",
+              "r": "Hase",
+              "s": "Pferd"
+            },
+            {
+              "f": "Lieblingsfarbe",
+              "p": "Rot",
+              "q": "Blau",
+              "r": "Grün",
+              "s": "Gelb"
+            },
+            {
+              "f": "Lieblingsobst",
+              "p": "Apfel",
+              "q": "Banane",
+              "r": "Birne",
+              "s": "Kiwi"
+            },
+            {
+              "f": "Schulweg",
+              "p": "zu Fuß",
+              "q": "Rad",
+              "r": "Bus",
+              "s": "Auto"
+            },
+            {
+              "f": "Lieblingseis",
+              "p": "Vanille",
+              "q": "Schoko",
+              "r": "Erdbeer",
+              "s": "Zitrone"
+            }
+          ]
+        },
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        },
+        "b": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        },
+        "c": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        },
+        "d": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        }
+      },
+      "aufgabe": {
+        "id": "gesamt-aufgabe",
+        "typ": "zahl",
+        "frage": "Die Kinder der 1b wurden nach ihrem **{t.f}** gefragt. Jedes Kind hat **genau eine** Antwort gegeben. Wie viele Kinder wurden **insgesamt** befragt?",
+        "bilder": [
+          {
+            "art": "diagramm",
+            "form": "balken",
+            "kategorien": [
+              {
+                "name": "{t.p}",
+                "wert": "{a}"
+              },
+              {
+                "name": "{t.q}",
+                "wert": "{b}"
+              },
+              {
+                "name": "{t.r}",
+                "wert": "{c}"
+              },
+              {
+                "name": "{t.s}",
+                "wert": "{d}"
+              }
+            ],
+            "achse": "Anzahl der Kinder"
+          }
+        ],
+        "antwort": "{a+b+c+d}",
+        "kompetenz": "MS1-DZ-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "eine-vergessen"
+        ],
+        "hilfen": [
+          "Lies alle vier Werte ab.",
+          "Addiere sie: {a} + {b} + …"
+        ],
+        "loesungsweg": "{a} + {b} + {c} + {d} = {a+b+c+d} Kinder."
+      }
+    },
+    {
+      "id": "am-beliebtesten",
+      "beschreibung": "Häufigsten Wert im Diagramm erkennen.",
+      "parameter": {
+        "t": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "f": "Lieblingssport",
+              "p": "Fußball",
+              "q": "Tennis",
+              "r": "Turnen",
+              "s": "Schwimmen"
+            },
+            {
+              "f": "Lieblingstier",
+              "p": "Hund",
+              "q": "Katze",
+              "r": "Hase",
+              "s": "Pferd"
+            },
+            {
+              "f": "Lieblingsfarbe",
+              "p": "Rot",
+              "q": "Blau",
+              "r": "Grün",
+              "s": "Gelb"
+            },
+            {
+              "f": "Lieblingsobst",
+              "p": "Apfel",
+              "q": "Banane",
+              "r": "Birne",
+              "s": "Kiwi"
+            },
+            {
+              "f": "Schulweg",
+              "p": "zu Fuß",
+              "q": "Rad",
+              "r": "Bus",
+              "s": "Auto"
+            },
+            {
+              "f": "Lieblingseis",
+              "p": "Vanille",
+              "q": "Schoko",
+              "r": "Erdbeer",
+              "s": "Zitrone"
+            }
+          ]
+        },
+        "a": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        },
+        "b": {
+          "art": "ganz",
+          "min": 5,
+          "max": 12
+        },
+        "c": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        },
+        "d": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        }
+      },
+      "bedingungen": [
+        {
+          "art": "absteigend",
+          "parameter": [
+            "b",
+            "a"
+          ]
+        },
+        {
+          "art": "absteigend",
+          "parameter": [
+            "b",
+            "c"
+          ]
+        },
+        {
+          "art": "absteigend",
+          "parameter": [
+            "b",
+            "d"
+          ]
+        }
+      ],
+      "aufgabe": {
+        "id": "am-beliebtesten-aufgabe",
+        "typ": "auswahl",
+        "frage": "Die Kinder der 1b wurden nach ihrem **{t.f}** gefragt. Was wurde **am häufigsten** gewählt?",
+        "bilder": [
+          {
+            "art": "diagramm",
+            "form": "saeulen",
+            "kategorien": [
+              {
+                "name": "{t.p}",
+                "wert": "{a}"
+              },
+              {
+                "name": "{t.q}",
+                "wert": "{b}"
+              },
+              {
+                "name": "{t.r}",
+                "wert": "{c}"
+              },
+              {
+                "name": "{t.s}",
+                "wert": "{d}"
+              }
+            ],
+            "achse": "Anzahl der Kinder"
+          }
+        ],
+        "optionen": [
+          {
+            "id": "a",
+            "text": "{t.p}"
+          },
+          {
+            "id": "b",
+            "text": "{t.q}"
+          },
+          {
+            "id": "c",
+            "text": "{t.r}"
+          },
+          {
+            "id": "d",
+            "text": "{t.s}"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS1-DZ-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Welche Säule ist am höchsten?",
+          "Vergleiche die oberen Enden der Säulen."
+        ],
+        "loesungsweg": "Die höchste Säule gehört zu {t.q} ({b} Kinder)."
+      }
+    },
+    {
+      "id": "zwischen-linien",
+      "beschreibung": "Ablesen zwischen zwei Gitterlinien (Skala 10). (Standard AHS)",
+      "parameter": {
+        "t": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "f": "Wie viele Bücher hat die Klasse in jedem Monat gelesen?",
+              "p": "Okt.",
+              "q": "Nov.",
+              "r": "Dez.",
+              "s": "Jän.",
+              "x": "Bücher"
+            },
+            {
+              "f": "Wie viele Besucher hatte der Schulflohmarkt an jedem Tag?",
+              "p": "Mo",
+              "q": "Di",
+              "r": "Mi",
+              "s": "Do",
+              "x": "Besucher"
+            },
+            {
+              "f": "Wie viele Kilogramm Altpapier hat jede Klasse gesammelt?",
+              "p": "1a",
+              "q": "1b",
+              "r": "1c",
+              "s": "1d",
+              "x": "kg"
+            }
+          ]
+        },
+        "a": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        },
+        "q": {
+          "art": "ganz",
+          "min": 1,
+          "max": 8
+        },
+        "c": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        },
+        "d": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        }
+      },
+      "aufgabe": {
+        "id": "zwischen-linien-aufgabe",
+        "typ": "zahl",
+        "frage": "{t.f} Lies den Wert für **{t.q}** ab.",
+        "bilder": [
+          {
+            "art": "diagramm",
+            "form": "saeulen",
+            "kategorien": [
+              {
+                "name": "{t.p}",
+                "wert": "{10*a}"
+              },
+              {
+                "name": "{t.q}",
+                "wert": "{10*q+5}"
+              },
+              {
+                "name": "{t.r}",
+                "wert": "{10*c}"
+              },
+              {
+                "name": "{t.s}",
+                "wert": "{10*d}"
+              }
+            ],
+            "achse": "{t.x}",
+            "skala": 10
+          }
+        ],
+        "antwort": "{10*q+5}",
+        "kompetenz": "MS1-DZ-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "fehler": [
+          "untere-linie",
+          "obere-linie"
+        ],
+        "hilfen": [
+          "Die Linien gehen in **Zehnerschritten**. Wo genau endet die Säule?",
+          "Sie endet genau **in der Mitte** zwischen {10*q} und {10*q+10}."
+        ],
+        "loesungsweg": "Die Säule endet in der Mitte zwischen {10*q} und {10*q+10}, also bei {10*q+5}."
+      }
+    },
+    {
+      "id": "kaestchen",
+      "beschreibung": "Säulenhöhe bei einem Maßstab (1 Kästchen = 2 Kinder) bestimmen. (Standard AHS)",
+      "parameter": {
+        "t": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "f": "Lieblingssport",
+              "p": "Fußball",
+              "q": "Tennis",
+              "r": "Turnen",
+              "s": "Schwimmen"
+            },
+            {
+              "f": "Lieblingstier",
+              "p": "Hund",
+              "q": "Katze",
+              "r": "Hase",
+              "s": "Pferd"
+            },
+            {
+              "f": "Lieblingsfarbe",
+              "p": "Rot",
+              "q": "Blau",
+              "r": "Grün",
+              "s": "Gelb"
+            },
+            {
+              "f": "Lieblingsobst",
+              "p": "Apfel",
+              "q": "Banane",
+              "r": "Birne",
+              "s": "Kiwi"
+            },
+            {
+              "f": "Schulweg",
+              "p": "zu Fuß",
+              "q": "Rad",
+              "r": "Bus",
+              "s": "Auto"
+            },
+            {
+              "f": "Lieblingseis",
+              "p": "Vanille",
+              "q": "Schoko",
+              "r": "Erdbeer",
+              "s": "Zitrone"
+            }
+          ]
+        },
+        "k": {
+          "art": "ganz",
+          "min": 3,
+          "max": 14
+        },
+        "m": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "z": 2
+            },
+            {
+              "z": 5
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "kaestchen-aufgabe",
+        "typ": "zahl",
+        "frage": "Du zeichnest ein Säulendiagramm. **1 Kästchen** steht für **{m.z} Kinder**. Wie viele Kästchen hoch wird die Säule für **{t.p}** mit **{k*m.z} Kindern**?",
+        "antwort": "{k}",
+        "kompetenz": "MS1-DZ-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "nicht-geteilt"
+        ],
+        "hilfen": [
+          "Ein Kästchen bedeutet {m.z} Kinder. Wie oft passt {m.z} in {k*m.z}?",
+          "Rechne {k*m.z} : {m.z}."
+        ],
+        "loesungsweg": "{k*m.z} : {m.z} = {k} Kästchen."
+      }
+    }
+  ],
+  "fehlerkatalog": [
+    {
+      "id": "buendel-als-vier",
+      "beschreibung": "Fünferbündel nur als 4 gezählt (Querstrich vergessen).",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{4*g+r}"
+      },
+      "rueckmeldung": "Du hast den **Querstrich** nicht mitgezählt. Ein Bündel hat 4 senkrechte Striche **und** einen Querstrich – zusammen **5**."
+    },
+    {
+      "id": "summe-statt-differenz",
+      "beschreibung": "Addiert statt subtrahiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a+d}"
+      },
+      "rueckmeldung": "Du hast addiert. „Wie viele **mehr**“ fragt nach dem **Unterschied**: größere Zahl minus kleinere Zahl."
+    },
+    {
+      "id": "nur-abgelesen",
+      "beschreibung": "Nur einen Wert abgelesen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a}"
+      },
+      "rueckmeldung": "Das ist nur der Wert von {t.p}. Gefragt ist, um wie viel er **größer** ist als der von {t.s}."
+    },
+    {
+      "id": "eine-vergessen",
+      "beschreibung": "Einen Balken vergessen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a+b+c}"
+      },
+      "rueckmeldung": "Hast du alle **vier** Balken addiert? Der letzte fehlt."
+    },
+    {
+      "id": "untere-linie",
+      "beschreibung": "An der unteren Gitterlinie abgelesen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{10*q}"
+      },
+      "rueckmeldung": "Die Säule ist **höher** als {10*q} – sie endet zwischen zwei Linien. Was liegt genau in der Mitte zwischen {10*q} und {10*q+10}?"
+    },
+    {
+      "id": "obere-linie",
+      "beschreibung": "An der oberen Gitterlinie abgelesen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{10*q+10}"
+      },
+      "rueckmeldung": "Die Säule erreicht {10*q+10} **nicht** ganz – sie endet in der Mitte zwischen zwei Linien."
+    },
+    {
+      "id": "nicht-geteilt",
+      "beschreibung": "Anzahl der Kinder statt Kästchen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{k*m.z}"
+      },
+      "rueckmeldung": "Das ist die Anzahl der **Kinder**. Ein Kästchen steht aber für {m.z} Kinder – teile durch {m.z}."
+    }
+  ],
+  "hausuebung": {
+    "einleitung": "Deine Hausübung: Schau bei jedem Diagramm zuerst auf die Skala!",
+    "aufgaben": [
+      {
+        "vorlage": "saeulen-ablesen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "unterschied",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "gesamt",
+        "anzahl": 1
+      },
+      {
+        "id": "h-wetter",
+        "typ": "zahl",
+        "frage": "Lena notiert einen Monat lang das Wetter: 12 Sonnentage, 9 Regentage, der Rest war bewölkt. Der Monat hatte **30 Tage**. Wie viele Tage waren bewölkt?",
+        "antwort": "9",
+        "textaufgabe": true,
+        "kompetenz": "MS1-DZ-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Alle Tage zusammen sind 30.",
+          "30 − 12 − 9."
+        ],
+        "loesungsweg": "30 − 12 − 9 = 9 bewölkte Tage."
+      },
+      {
+        "id": "h-autos",
+        "typ": "zahl",
+        "frage": "Max zählt 10 Minuten lang die Autos vor der Schule. In seiner Strichliste stehen bei „rot“ **3 Fünferbündel und 4 Striche**. Wie viele rote Autos sind das?",
+        "antwort": "19",
+        "textaufgabe": true,
+        "kompetenz": "MS1-DZ-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Ein Fünferbündel = 5.",
+          "3 · 5 + 4."
+        ],
+        "loesungsweg": "3 · 5 + 4 = 19 rote Autos."
+      }
+    ]
+  },
+  "wiederholung": {
+    "abstaendeTage": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "aufgaben": [
+      {
+        "vorlage": "strichliste-zaehlen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "saeulen-ablesen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "unterschied",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "gesamt",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "zwischen-linien",
+        "anzahl": 1
+      }
+    ]
+  },
+  "lernzielkontrolle": {
+    "einleitung": "Jetzt kannst du zeigen, was du gelernt hast – wie bei einer kleinen Schularbeit. Es gibt keine Tipps und du hast pro Aufgabe einen Versuch. Am Ende siehst du, was du schon sicher kannst und was du noch üben solltest.",
+    "aufgaben": [
+      {
+        "vorlage": "strichliste-zaehlen",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "saeulen-ablesen",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "am-beliebtesten",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "unterschied",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "gesamt",
+        "niveau": "standard"
+      },
+      {
+        "id": "t-passend",
+        "typ": "auswahl",
+        "frage": "Rot: 5, Blau: 3, Grün: 6. Welches Diagramm passt?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Diagramm A",
+            "bild": {
+              "art": "diagramm",
+              "form": "saeulen",
+              "kategorien": [
+                {
+                  "name": "Rot",
+                  "wert": 3
+                },
+                {
+                  "name": "Blau",
+                  "wert": 5
+                },
+                {
+                  "name": "Grün",
+                  "wert": 6
+                }
+              ]
+            }
+          },
+          {
+            "id": "b",
+            "text": "Diagramm B",
+            "bild": {
+              "art": "diagramm",
+              "form": "saeulen",
+              "kategorien": [
+                {
+                  "name": "Rot",
+                  "wert": 5
+                },
+                {
+                  "name": "Blau",
+                  "wert": 3
+                },
+                {
+                  "name": "Grün",
+                  "wert": 6
+                }
+              ]
+            }
+          },
+          {
+            "id": "c",
+            "text": "Diagramm C",
+            "bild": {
+              "art": "diagramm",
+              "form": "saeulen",
+              "kategorien": [
+                {
+                  "name": "Rot",
+                  "wert": 5
+                },
+                {
+                  "name": "Blau",
+                  "wert": 6
+                },
+                {
+                  "name": "Grün",
+                  "wert": 3
+                }
+              ]
+            }
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "niveau": "standard",
+        "kompetenz": "MS1-DZ-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Vergleiche jede Säule.",
+          "Grün am höchsten, Blau am niedrigsten."
+        ],
+        "loesungsweg": "Diagramm B zeigt Rot 5, Blau 3, Grün 6."
+      },
+      {
+        "vorlage": "unterschied",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "zwischen-linien",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "kaestchen",
+        "niveau": "standardAHS"
+      },
+      {
+        "id": "t-fehlend",
+        "typ": "zahl",
+        "frage": "25 Kinder wurden nach ihrem Lieblingsobst gefragt. Apfel: 8, Banane: 6, Birne: 4. Der Rest hat Kiwi gewählt. Wie viele Kinder haben **Kiwi** gewählt?",
+        "antwort": "7",
+        "niveau": "standardAHS",
+        "kompetenz": "MS1-DZ-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Addiere die bekannten Werte.",
+          "25 − 18."
+        ],
+        "loesungsweg": "8 + 6 + 4 = 18. 25 − 18 = 7."
+      }
+    ]
+  }
+}

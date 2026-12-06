@@ -501,6 +501,10 @@ a.knopf { display: inline-flex; align-items: center; justify-content: center; te
   .wertetabelle th, .wertetabelle td { padding: 0.3rem 0.35rem; min-width: 1.9rem; }
   .wertetabelle th { max-width: 6.5rem; }
 }
+@media (max-width: 22rem) {
+  .wertetabelle { font-size: 0.92rem; }
+  .wertetabelle th, .wertetabelle td { padding: 0.25rem 0.22rem; min-width: 1.7rem; }
+}
 .auswahl-option .wertetabelle-rahmen { flex: 1 1 auto; }
 .wertetabelle-luecke { background: var(--farbe-akzent-hell); color: #8a4510; font-weight: 700; }
 .wertetabelle-rahmen figcaption { font-size: 0.9rem; margin-top: 0.3rem; }
@@ -529,4 +533,17 @@ a.knopf { display: inline-flex; align-items: center; justify-content: center; te
 .geo-messer circle { fill: #2b5d8a; }
 .geo-messer-flaeche { fill: rgba(120, 170, 220, 0.16); stroke: #2b5d8a; stroke-width: 1.5; }
 .geo-messer-aussen { font-size: 14px; font-weight: 700; fill: #1d4a70; }
+.diagramm { margin: 0; max-width: 100%; }
+.diagramm > svg { display: block; width: 100%; height: auto; margin: 0 auto; }
+.diag-gitter { stroke: #cfdcd5; stroke-width: 1; }
+.diag-achslinie { stroke: var(--farbe-text); stroke-width: 2; }
+.diag-zahl { font-size: 13px; fill: var(--farbe-text); }
+.diag-name { font-size: 13px; font-weight: 600; fill: var(--farbe-text); }
+.diag-wert { font-size: 13px; font-weight: 700; fill: var(--farbe-primaer-dunkel); }
+.diag-achse { font-size: 13px; font-style: italic; fill: var(--farbe-gedaempft); }
+.diag-saeule { fill: var(--farbe-akzent); stroke: #c2561a; stroke-width: 1.5; }
+.diag-striche line { stroke: var(--farbe-text); stroke-width: 2.2; stroke-linecap: round; }
+.diag-strichliste td.diag-strich-zelle { text-align: left; }
+.diag-striche { display: block; max-width: none; }
+.diagramm figcaption { font-size: 0.9rem; margin-top: 0.3rem; text-align: center; }
 .geo-messer-innen { font-size: 12px; fill: #5a7690; }

@@ -182,6 +182,8 @@ export function erzeugeAusVorlage(vorlage: Vorlage, seed: number): KonkreteAufga
         if (e.typ === "vieleck") e.punkte = e.punkte.map((q) => [k(q[0], "punkte"), k(q[1], "punkte")] as [number, number]);
         if (e.typ === "rechterWinkel" || e.typ === "winkel") { e.bei = [k(e.bei[0], "bei"), k(e.bei[1], "bei")]; e.a = [k(e.a[0], "a"), k(e.a[1], "a")]; e.b = [k(e.b[0], "b"), k(e.b[1], "b")]; }
       }
+    } else if (b.art === "diagramm") {
+      for (const k of b.kategorien) k.wert = alsGanzzahl(k.wert, "wert", vorlage.id, 0);
     } else if (b.art !== "rechnung" && b.art !== "tabelle") {
       b.teile = alsGanzzahl(b.teile, "teile", vorlage.id);
       b.gefaerbt = alsGanzzahl(b.gefaerbt, "gefaerbt", vorlage.id, 0);
