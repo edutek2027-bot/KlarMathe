@@ -1,0 +1,67 @@
+/* Calm, high-contrast, mobile-first base styles. */
+:root {
+  --farbe-text: #1b2430;
+  --farbe-hintergrund: #f6f7f4;
+  --farbe-karte: #ffffff;
+  --farbe-primaer: #1f5f8b;
+  --farbe-primaer-dunkel: #174a6c;
+  --farbe-rand: #d5dbe0;
+  --farbe-gedaempft: #4f5b66;
+  --fokus: 3px solid #e09f1f;
+  --radius: 12px;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 18px;
+  line-height: 1.55;
+  color: var(--farbe-text);
+  background: var(--farbe-hintergrund);
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+
+.seite { min-height: 100vh; display: flex; flex-direction: column; }
+
+.kopf {
+  display: flex; align-items: center; gap: 0.6rem;
+  padding: 0.8rem 1rem; background: var(--farbe-primaer); color: #fff;
+}
+.logo {
+  display: inline-grid; place-items: center; width: 2.2rem; height: 2.2rem;
+  border-radius: 8px; background: #fff; color: var(--farbe-primaer); font-weight: 700;
+}
+.name { font-size: 1.2rem; font-weight: 700; letter-spacing: 0.02em; }
+
+.inhalt { flex: 1; width: 100%; max-width: 46rem; margin: 0 auto; padding: 1.2rem 1rem 2rem; }
+h1 { font-size: 1.6rem; line-height: 1.25; margin: 0.4rem 0 0.8rem; }
+h2 { font-size: 1.2rem; margin: 0 0 0.8rem; }
+.einleitung { color: var(--farbe-gedaempft); }
+
+.karte {
+  background: var(--farbe-karte); border: 1px solid var(--farbe-rand);
+  border-radius: var(--radius); padding: 1rem; margin: 1.2rem 0;
+}
+.einheit {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.8rem;
+}
+.einheit-klasse { font-size: 0.85rem; color: var(--farbe-gedaempft); }
+.einheit-titel { font-weight: 600; }
+
+.knopf {
+  min-height: 48px; min-width: 48px; padding: 0.6rem 1.2rem;
+  border: none; border-radius: 10px; font: inherit; font-weight: 600;
+  background: var(--farbe-primaer); color: #fff; cursor: pointer;
+}
+.knopf:hover:not(:disabled) { background: var(--farbe-primaer-dunkel); }
+.knopf:disabled { background: #8a98a5; cursor: not-allowed; }
+:focus-visible { outline: var(--fokus); outline-offset: 2px; }
+
+.hinweis { font-size: 0.95rem; color: var(--farbe-gedaempft); }
+.fuss {
+  padding: 1rem; text-align: center; font-size: 0.85rem; color: var(--farbe-gedaempft);
+  border-top: 1px solid var(--farbe-rand);
+}
+
+@media (min-width: 768px) {
+  :root { font-size: 19px; }
+  h1 { font-size: 2rem; }
+}
