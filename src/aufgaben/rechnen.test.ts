@@ -3,7 +3,8 @@
 import { describe, expect, it } from "vitest";
 import { bild, vorlage } from "../inhalt/schema";
 import { rechnungBeschreibung } from "../komponenten/Rechnung";
-import { erzeugeParameter } from "./erzeugen";
+import { erzeugeAusVorlage, erzeugeParameter } from "./erzeugen";
+import { platzhalterText, type Kontext } from "./platzhalter";
 import { Zufall } from "./zufall";
 
 describe("ganze Zahl aus einer Liste („werte“)", () => {
@@ -41,5 +42,34 @@ describe("Bild „rechnung“", () => {
     expect(rechnungBeschreibung({ zahlen: ["5", "2,35"], rechenzeichen: "−", ergebnis: "2,65" })).toBe(
       "Schriftliche Rechnung, Komma unter Komma: 5 minus 2,35 gleich 2,65",
     );
+  });
+});
+
+describe("Auswahl-Parameter („wahl“)", () => {
+  const v = vorlage.parse({
+    id: "einheiten",
+    parameter: {
+      e: { art: "wahl", optionen: [{ von: "m", nach: "cm", f: 100 }, { von: "kg", nach: "g", f: 1000 }] },
+      k: { art: "ganz", min: 2, max: 9 },
+    },
+    aufgabe: { id: "einheiten-a", typ: "zahl", frage: "{k} {e.von} = ☐ {e.nach}", antwort: "{k*e.f}", einheit: "{e.nach}", hilfen: ["a", "b"], loesungsweg: "{dez: k/e.f}" },
+  });
+  it("Felder als Text und Zahlenfelder in Rechnungen", () => {
+    for (let s = 0; s < 50; s++) {
+      const a = erzeugeAusVorlage(v, s);
+      if (a.typ !== "zahl") throw new Error();
+      const k = (a.kontext!.k as { wert: number }).wert;
+      const m = a.frage.match(/^(\d) (m|kg) = ☐ (cm|g)$/);
+      expect(m).not.toBeNull();
+      expect(a.antwort).toBe(String(m![2] === "m" ? k * 100 : k * 1000));
+      expect(a.einheit).toBe(m![3]);
+    }
+  });
+  it("klare Fehlermeldungen", () => {
+    const k: Kontext = { e: { art: "wahl", werte: { von: "m", f: 100 } } };
+    expect(() => platzhalterText("e", k)).toThrow(/Feld/);
+    expect(() => platzhalterText("e.bis", k)).toThrow(/kein Feld/);
+    expect(() => platzhalterText("e.von*2", k)).toThrow(/keine Zahl/);
+    expect(platzhalterText("e.f*3", k)).toBe("300");
   });
 });

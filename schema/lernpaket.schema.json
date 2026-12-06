@@ -7314,6 +7314,43 @@
                     "stellen"
                   ],
                   "additionalProperties": false
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "art": {
+                      "type": "string",
+                      "const": "wahl"
+                    },
+                    "optionen": {
+                      "minItems": 1,
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "propertyNames": {
+                          "type": "string",
+                          "pattern": "^[a-z]+$"
+                        },
+                        "additionalProperties": {
+                          "anyOf": [
+                            {
+                              "type": "string"
+                            },
+                            {
+                              "type": "integer",
+                              "minimum": -9007199254740991,
+                              "maximum": 9007199254740991
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  },
+                  "required": [
+                    "art",
+                    "optionen"
+                  ],
+                  "additionalProperties": false
                 }
               ]
             }

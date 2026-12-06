@@ -219,7 +219,18 @@ const dezimalParameter = z.strictObject({
   nachkomma: bereich.optional(),
 });
 
-const parameter = z.discriminatedUnion("art", [bruchParameter, ganzParameter, dezimalParameter]);
+/**
+ * one entry chosen at random from a list, e.g. a pair of units:
+ * { "von": "m", "nach": "cm", "f": 100 } -> {e.von}, {e.nach}, and {e.f} also in calculations
+ */
+const wahlParameter = z.strictObject({
+  art: z.literal("wahl"),
+  optionen: z
+    .array(z.record(z.string().regex(/^[a-z]+$/, "Feldnamen bestehen nur aus Kleinbuchstaben, z. B. „von“."), z.union([z.string(), z.number().int()])))
+    .min(1, "Mindestens 1 Möglichkeit."),
+});
+
+const parameter = z.discriminatedUnion("art", [bruchParameter, ganzParameter, dezimalParameter, wahlParameter]);
 
 const bedingung = z.strictObject({
   art: z.enum([

@@ -8,6 +8,8 @@
 //   {a.runden1}    rounded to 1 decimal place (runden0 … runden3), e.g. "0,4"
 //   {a.abschneiden1} cut off after 1 place (abschneiden0 … abschneiden3) – for typical mistakes
 //   {k}            a whole-number parameter
+//   {e.von}        a field of a "wahl" parameter (one entry chosen from a list); number fields
+//                  can be used in calculations, e.g. {k*e.f}
 //   {dez: a*10}    a calculation, written as decimal number ("3,5" instead of "7/2")
 // Decimal parameters ("dezimal"): {a} is the decimal with all its places, e.g. "0,35";
 //   {a.z}/{a.n} give the Zehnerbruch, e.g. 35 and 100.
@@ -22,13 +24,21 @@ export type Parameterwert =
   | { art: "bruch"; z: number; n: number }
   | { art: "ganz"; wert: number }
   /** decimal z/n with n = 10^stellen, e.g. 0,35 = 35/100 */
-  | { art: "dezimal"; z: number; n: number; stellen: number };
+  | { art: "dezimal"; z: number; n: number; stellen: number }
+  /** one entry from a list, e.g. { von: "m", nach: "cm", f: 100 } */
+  | { art: "wahl"; werte: Record<string, string | number> };
 export type Kontext = Record<string, Parameterwert>;
 
 export class PlatzhalterFehler extends Error {}
 
 function wertAlsBruch(p: Parameterwert): Bruch {
+  if (p.art === "wahl") throw new PlatzhalterFehler("Ein Auswahl-Parameter hat keinen Zahlenwert – nimm ein Feld, z. B. {e.f}.");
   return p.art === "ganz" ? Bruch.ganz(p.wert) : Bruch.von(p.z, p.n);
+}
+
+function wahlFeld(name: string, p: Extract<Parameterwert, { art: "wahl" }>, feld: string): string | number {
+  if (!(feld in p.werte)) throw new PlatzhalterFehler(`„${name}“ hat kein Feld „${feld}“.`);
+  return p.werte[feld];
 }
 
 function holeParameter(name: string, kontext: Kontext): Parameterwert {
@@ -43,7 +53,7 @@ type Token = { art: "zahl"; wert: number } | { art: "name"; wert: string } | { a
 
 function zerlege(ausdruck: string): Token[] {
   const tokens: Token[] = [];
-  const re = /\s*(?:(\d+)|([a-z](?:\.(?:z|n))?)|([-+*/()]))/y;
+  const re = /\s*(?:(\d+)|([a-z](?:\.[a-z]+)?)|([-+*/()]))/y;
   let pos = 0;
   while (pos < ausdruck.length) {
     if (/^\s+$/.test(ausdruck.slice(pos))) break;
@@ -71,6 +81,12 @@ function rechne(ausdruck: string, kontext: Kontext): Bruch {
       const [name, teil] = t.wert.split(".");
       const p = holeParameter(name, kontext);
       if (!teil) return wertAlsBruch(p);
+      if (p.art === "wahl") {
+        const w = wahlFeld(name, p, teil);
+        if (typeof w !== "number") throw new PlatzhalterFehler(`„${name}.${teil}“ ist keine Zahl und kann nicht gerechnet werden.`);
+        return Bruch.ganz(w);
+      }
+      if (teil !== "z" && teil !== "n") throw new PlatzhalterFehler(`Unverständlicher Platzhalter „{${ausdruck}}“.`);
       if (p.art === "ganz") throw new PlatzhalterFehler(`„${name}“ ist eine ganze Zahl und hat kein „.${teil}“.`);
       return Bruch.ganz(teil === "z" ? p.z : p.n);
     }
@@ -138,10 +154,15 @@ export function platzhalterText(inhalt: string, kontext: Kontext): string {
     const p = holeParameter(rund[1], kontext);
     return aufStellen(wertAlsBruch(p), Number(rund[3]), rund[2] as "runden" | "abschneiden");
   }
+  const feld = inhalt.trim().match(/^([a-z])\.([a-z]+)$/);
+  if (feld && kontext[feld[1]]?.art === "wahl") {
+    return String(wahlFeld(feld[1], kontext[feld[1]] as Extract<Parameterwert, { art: "wahl" }>, feld[2]));
+  }
   const einfach = inhalt.trim().match(/^([a-z])(?:\.(z|n|gekuerzt|dezimal|gemischt))?$/);
   if (einfach) {
     const p = holeParameter(einfach[1], kontext);
     const teil = einfach[2];
+    if (p.art === "wahl") throw new PlatzhalterFehler(`„${einfach[1]}“ ist eine Auswahl: Nimm ein Feld, z. B. {${einfach[1]}.von}.`);
     if (p.art === "ganz") {
       if (teil) throw new PlatzhalterFehler(`„${einfach[1]}“ ist eine ganze Zahl und hat kein „.${teil}“.`);
       return String(p.wert);

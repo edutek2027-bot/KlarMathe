@@ -4,9 +4,9 @@ Avusturya'daki Mittelschule öğrencileri için, özel ders (Nachhilfe) alıyorm
 başına matematik çalışılabilecek bir web uygulaması. Uygulamanın tamamı Almanca
 (Avusturya Almancası) hazırlanır.
 
-> **Durum:** Pilot tamam (9 adım). Üç ünite baştan sona çalışılabiliyor (1. Klasse):
-> "Bruchzahlen darstellen und vergleichen", "Dezimalzahlen darstellen und vergleichen" ve
-> "Mit Dezimalzahlen rechnen" (hepsi öğretmen kontrolü bekliyor). Her ünitede açıklama, alıştırma, Hausübung, test,
+> **Durum:** Pilot tamam (9 adım). Dört ünite baştan sona çalışılabiliyor (1. Klasse):
+> "Bruchzahlen darstellen und vergleichen", "Dezimalzahlen darstellen und vergleichen",
+> "Mit Dezimalzahlen rechnen" ve "Größen und Maßeinheiten" (hepsi öğretmen kontrolü bekliyor). Her ünitede açıklama, alıştırma, Hausübung, test,
 > sonuç, aralıklı tekrar ve öğrenci/veli ilerleme sayfası var. **Yayından önce yapılması gerekenler**
 > aşağıda, "Açık işler" bölümünde.
 >
@@ -105,6 +105,8 @@ Fehlerkatalog. Her soru denenebilir. "Lösungsweg und Tipps" açılabilir. Şabl
 | `1 1/2` | Tam sayılı kesir (gemischte Zahl) |
 | `0,75`, `,75`, `0.75` | Ondalık sayı (nokta kabul edilir ama "Österreich: Komma" ipucu verilir) |
 | `2`, `-3` | Tam sayı |
+| `3 600`, `12 000,5` | Büyük sayılar (üçlü gruplar arasında boşluk) |
+| `250 cm` | Görevin birimi `cm` ise birim yazılabilir (birim zaten kutunun yanında gösterilir) |
 
 Değerler kesin hesaplanır: `1/2 = 2/4 = 0,5` aynı sayıdır. Görev isterse biçim de kontrol
 edilir (örn. "tamamen sadeleştirilmiş kesir"). Değer doğru ama biçim eksikse sonuç
@@ -213,6 +215,28 @@ Dosya: `inhalte/lernpakete/1-klasse/mit-dezimalzahlen-rechnen.json` (yetkinlik `
 işlemlerin istendiği (özellikle ondalık · ondalık ve ondalık : doğal sayı), sayıların büyüklüğü,
 Textaufgaben. Kontrolden sonra `status` alanını `"geprüft"` yapın.
 
+### 7.0d Dördüncü ünite: Größen und Maßeinheiten (öğretmen kontrolü)
+Dosya: `inhalte/lernpakete/1-klasse/groessen-und-masseinheiten.json` (yetkinlik `MS1-ZM-07`)
+
+İçindekiler:
+- **Vorwissen-Check:** 5 soru (·100, :10, 4 · 60, ondalık karşılaştırma ve toplama).
+  Başarısızlıkta `MS1-ZM-06`, `MS1-ZM-05` ve `MS1-ZM-02` önerilir.
+- **Erklärung:** 9 bölüm: büyüklük nedir (Maßzahl + Maßeinheit), uzunluk (mm–km),
+  kütle (g, dag, kg, t), birim dönüştürme, ondalık sayılarla dönüştürme, çok birimli
+  büyüklükler (2 m 5 cm = 2,05 m), zaman (s, min, h, Tag), zaman aralıkları, büyüklüklerle hesap
+- **Musterbeispiele:** 3 (3 kg 25 dag, gezi süresi, hediye kurdelesi)
+- **Üben:** 3 seviye, 10 şablon (birimler her seferinde rastgele seçilir) ve tahmin soruları
+  (kapı, elma, kurşun kalem). Farklı birimlerle çıkarma sadece Standard AHS'de.
+- **Fehlerkatalog:** 11 tipik hata, ör. yanlış yön (bölmek yerine çarpmak), 2,5 m = 25 cm,
+  2 m 5 cm = 2,5 m, zamanda 100 ile dönüştürmek (2 h 15 min = 215 min),
+  birimleri dönüştürmeden toplamak, yanlış dönüşüm sayısı
+- **Hausübung:** 3 Textaufgabe (okul çantası, tren yolculuğu, hediye kurdelesi)
+- **Wiederholung:** 5 soru; **Lernzielkontrolle:** 12 soru, üç seviyeden
+
+Öğretmenin özellikle kontrol etmesi gerekenler (**PRÜFEN**): 1. Klasse'de hangi birimlerin
+istendiği (bu ünitede hacim/litre ve alan yok; alan için ayrı ünite `MS1-FK-03`), tahmin
+sorularındaki değerler, zaman aralığı soruları. Kontrolden sonra `status` alanını `"geprüft"` yapın.
+
 ### 7.1 Lehrplan metinlerini doldurmak
 `inhalte/lehrplan/mittelschule.json` dosyasında 1. Klasse için 14 yetkinlik var. Örneğin
 `MS1-ZM-04` = Bruchzahlen darstellen und vergleichen. Her yetkinlikte
@@ -302,6 +326,7 @@ Alıştırma listesinde kullanımı: `{ "vorlage": "vergleich-zufall", "anzahl":
 |---|---|
 | `"art": "bruch"` | `nenner`: aralık `{ "min": 2, "max": 12 }` veya liste `[2, 4, 8]`; isteğe bağlı `zaehler` aralığı; `kuerzbar`: `true` (her zaman sadeleşir) / `false` (hiç sadeleşmez) / yazılmazsa ikisi de; `echt`: `true` (varsayılan, kesir < 1) / `false` |
 | `"art": "ganz"` | `min`, `max` (tam sayı, örn. genişletme çarpanı) **veya** bir liste: `"werte": [10, 100, 1000]` |
+| `"art": "wahl"` | bir listeden rastgele bir seçenek, örn. birim çifti: `"optionen": [{"von": "m", "nach": "cm", "f": 100}, …]`. Metinde `{e.von}`, `{e.nach}`; sayı alanları hesapta da kullanılabilir: `{k*e.f}`. Bütün seçeneklerde aynı alanlar olmalı. |
 | `"art": "dezimal"` | `stellen`: virgülden sonra kaç basamak (1–3); isteğe bağlı `ganze` (tam kısım aralığı, varsayılan 0) ve `nachkomma` (virgülden sonraki kısım aralığı, örn. `{ "min": 11, "max": 99 }`). Son basamak hiçbir zaman 0 olmaz (0,50 değil 0,5). |
 
 **Koşullar (`bedingungen`)**: `verschieden` (yazılışları farklı), `nichtGleichwertig`
@@ -436,7 +461,7 @@ Otomatik olarak kontrol edilenler (320 piksel telefon genişliğinde ve bilgisay
 
 ## 11. Açık işler (yayından önce)
 
-1. **Öğretmen kontrolü:** Üç ünitenin içeriğini bir matematik öğretmeni kontrol etmeli (`#/vorschau`).
+1. **Öğretmen kontrolü:** Dört ünitenin içeriğini bir matematik öğretmeni kontrol etmeli (`#/vorschau`).
    Sonra ünite dosyasında `"status": "geprüft"` yazılmalı.
 2. **Lehrplan metinleri:** `inhalte/lehrplan/mittelschule.json` dosyasındaki 14 yetkinliğin
    "PRÜFEN: Text aus RIS übernehmen" metinleri RIS'teki resmi metinle değiştirilmeli.
@@ -450,7 +475,8 @@ Otomatik olarak kontrol edilenler (320 piksel telefon genişliğinde ve bilgisay
 ### Sonraki olası adımlar
 - Yeni üniteler: çoğu zaman yalnızca yeni bir JSON dosyası gerekir (bölüm 7.2).
   Dezimalzahlen ünitesi için küçük kod eklemeleri yapıldı (ondalık parametre, yeni hata tanıyıcılar),
-  "Mit Dezimalzahlen rechnen" için de liste parametresi (`werte`) ve yazılı hesap görseli (`rechnung`).
+  "Mit Dezimalzahlen rechnen" için de liste parametresi (`werte`) ve yazılı hesap görseli (`rechnung`),
+  "Größen und Maßeinheiten" için seçim parametresi (`wahl`).
 - Yapay zekâ (LLM) desteği: cevap kontrolü `Bewerter` arayüzü üzerinden yapılıyor. Örneğin
   "Begründen" soruları için ileride bir yapay zekâ kontrolü eklenebilir. Bunun için
   veri koruma (DSGVO) açısından ayrıca karar verilmesi gerekir.

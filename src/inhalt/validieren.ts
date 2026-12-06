@@ -470,6 +470,14 @@ export function pruefeLernpaket(daten: unknown, lehrplan?: Lehrplan): Pruefergeb
     const fehlerVorher = ergebnis.fehler.length;
     for (const [name, p] of Object.entries(v.parameter)) {
       if (p.art === "ganz" && p.min! > p.max!) fehler(`${pfad}.parameter.${name}`, "„min“ ist größer als „max“.");
+      if (p.art === "wahl") {
+        const felder = Object.keys(p.optionen[0]).sort().join(", ");
+        p.optionen.forEach((o, j) => {
+          if (Object.keys(o).sort().join(", ") !== felder) {
+            fehler(`${pfad}.parameter.${name}.optionen[${j}]`, `Alle Möglichkeiten brauchen dieselben Felder (${felder}).`);
+          }
+        });
+      }
       if (p.art === "bruch") {
         if (!Array.isArray(p.nenner) && (p.nenner.min > p.nenner.max || p.nenner.min < 1)) {
           fehler(`${pfad}.parameter.${name}.nenner`, "Der Nenner-Bereich ist ungültig (min ≥ 1 und min ≤ max).");

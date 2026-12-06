@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { Bruch } from "./bruch";
 import { leseEingabe, MELDUNG_LEER, MELDUNG_NENNER_NULL, MELDUNG_UNVERSTAENDLICH } from "./eingabe";
 
 function wert(text: string): string {
@@ -61,5 +62,19 @@ describe("leseEingabe – ungültige Eingaben mit verständlicher Meldung", () =
   });
   it("zu lange Zahlen", () => {
     expect(leseEingabe("12345678901/2").ok).toBe(false);
+  });
+});
+
+describe("Tausender mit Leerzeichen", () => {
+  it("3 600 und 12 000,5", () => {
+    const a = leseEingabe("3 600");
+    expect(a.ok && a.wert.gleich(Bruch.ganz(3600))).toBe(true);
+    const b = leseEingabe("12 000,5");
+    expect(b.ok && b.wert.gleich(Bruch.von(24001, 2))).toBe(true);
+  });
+  it("gemischte Zahlen bleiben gemischte Zahlen", () => {
+    const c = leseEingabe("1 1/2");
+    expect(c.ok && c.form).toBe("gemischt");
+    expect(leseEingabe("3 60").ok).toBe(false);
   });
 });

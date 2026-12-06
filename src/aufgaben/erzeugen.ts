@@ -53,6 +53,7 @@ function paare<T>(liste: T[]): [T, T][] {
 }
 
 function wert(p: Parameterwert): [number, number] {
+  if (p.art === "wahl") throw new VorlagenFehler("Mit Auswahl-Parametern geht nur die Bedingung „verschieden“.");
   return p.art === "ganz" ? [p.wert, 1] : [p.z, p.n];
 }
 
@@ -71,6 +72,7 @@ function bedingungErfuellt(b: Vorlage["bedingungen"][number], kontext: Kontext, 
     });
   switch (b.art) {
     case "verschieden":
+      if (werte.some((p) => p.art === "wahl")) return paare(werte).every(([x, y]) => JSON.stringify(x) !== JSON.stringify(y));
       return paare(werte).every(([x, y]) => wert(x)[0] !== wert(y)[0] || wert(x)[1] !== wert(y)[1]);
     case "nichtGleichwertig":
       return paare(werte).every(([x, y]) => wert(x)[0] * wert(y)[1] !== wert(y)[0] * wert(x)[1]);
@@ -109,7 +111,9 @@ export function erzeugeParameter(vorlage: Vorlage, zufall: Zufall): Kontext {
           ? ({ art: "ganz", wert: p.werte ? zufall.waehle(p.werte) : zufall.ganz(p.min!, p.max!) } as const)
           : p.art === "dezimal"
             ? erzeugeDezimal(p, zufall)
-            : erzeugeBruch(p, zufall);
+            : p.art === "wahl"
+              ? ({ art: "wahl", werte: zufall.waehle(p.optionen) } as const)
+              : erzeugeBruch(p, zufall);
       if (!w) {
         ok = false;
         break;

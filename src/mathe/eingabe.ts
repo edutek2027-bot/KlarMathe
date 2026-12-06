@@ -4,6 +4,7 @@
 //   Bruch           "3/4", "3 / 4", "3:4" (":" is the Austrian division sign)
 //   gemischte Zahl  "1 1/2", "-2 3/4"
 //   Dezimalzahl     "0,5", ",5", "1,25" (a dot "0.5" is accepted too)
+//   große Zahlen    "3 600" (space between groups of three digits)
 // The parser also keeps the numbers exactly as typed (e.g. 2/4 stays 2/4),
 // so that the checker can tell whether a fraction was reduced.
 
@@ -64,6 +65,9 @@ export function leseEingabe(roh: string): Eingabe {
   if (text.length > MAX_LAENGE) return ungueltig(MELDUNG_ZU_GROSS);
 
   let m: RegExpMatchArray | null;
+
+  // thousands separated by spaces, as usual in Austria: "3 600", "12 000,5"
+  if (/^[+-]?\d{1,3}( \d{3})+([,.]\d+)?$/.test(text)) return leseEingabe(text.replace(/ /g, ""));
 
   // ganze Zahl
   if ((m = text.match(/^([+-]?)(\d+)$/))) {

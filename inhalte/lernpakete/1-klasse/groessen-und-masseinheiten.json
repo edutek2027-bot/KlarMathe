@@ -1,0 +1,1516 @@
+{
+  "$schema": "../../../schema/lernpaket.schema.json",
+  "status": "zu prüfen (Lehrkraft)",
+  "id": "groessen-und-masseinheiten",
+  "titel": "Größen und Maßeinheiten",
+  "version": 1,
+  "kurzbeschreibung": "Du lernst Längen-, Massen- und Zeitmaße kennen, schätzt Größen, rechnest zwischen Einheiten um (auch mit Dezimalzahlen), schreibst mehrnamige Größen als Dezimalzahl, berechnest Zeitspannen und rechnest mit Größen.",
+  "lehrplanBezug": {
+    "klasse": 1,
+    "kompetenzbereich": "Zahlen und Maße",
+    "kompetenzen": [
+      "MS1-ZM-07"
+    ],
+    "handlungsbereiche": [
+      "Darstellen und Interpretieren",
+      "Operieren",
+      "Vermuten und Begründen",
+      "Modellieren und Problemlösen"
+    ]
+  },
+  "vorwissenCheck": {
+    "einleitung": "Bevor wir starten: Löse diese kurzen Aufgaben. So sehen wir, ob du alles mitbringst, was du für Größen und Einheiten brauchst.",
+    "aufgaben": [
+      {
+        "id": "vw-mal-hundert",
+        "typ": "zahl",
+        "frage": "Rechne: **3,45 · 100**",
+        "antwort": "345",
+        "format": "dezimal",
+        "kompetenz": "MS1-ZM-06",
+        "hilfen": [
+          "Beim Multiplizieren mit 100 wandert das Komma.",
+          "Mal 100: zwei Stellen nach rechts."
+        ],
+        "loesungsweg": "3,45 · 100 = 345."
+      },
+      {
+        "id": "vw-durch-zehn",
+        "typ": "zahl",
+        "frage": "Rechne: **4,2 : 10**",
+        "antwort": "0,42",
+        "format": "dezimal",
+        "kompetenz": "MS1-ZM-06",
+        "hilfen": [
+          "Beim Dividieren durch 10 wandert das Komma.",
+          "Durch 10: eine Stelle nach links."
+        ],
+        "loesungsweg": "4,2 : 10 = 0,42."
+      },
+      {
+        "id": "vw-mal-sechzig",
+        "typ": "zahl",
+        "frage": "Rechne: **4 · 60**",
+        "antwort": "240",
+        "kompetenz": "MS1-ZM-02",
+        "hilfen": [
+          "Rechne 4 · 6 und hänge dann eine Null an.",
+          "4 · 6 = 24."
+        ],
+        "loesungsweg": "4 · 60 = 240."
+      },
+      {
+        "id": "vw-vergleich",
+        "typ": "vergleich",
+        "frage": "Setze das richtige Zeichen ein: <, = oder >.",
+        "links": "2,5",
+        "rechts": "2,45",
+        "kompetenz": "MS1-ZM-05",
+        "hilfen": [
+          "Gib beiden Zahlen gleich viele Stellen nach dem Komma.",
+          "Vergleiche Stelle für Stelle von links."
+        ],
+        "loesungsweg": "2,5 = 2,50 und 2,50 > 2,45."
+      },
+      {
+        "id": "vw-addieren",
+        "typ": "zahl",
+        "frage": "Rechne: **1,35 + 0,8**",
+        "antwort": "2,15",
+        "format": "dezimal",
+        "kompetenz": "MS1-ZM-06",
+        "hilfen": [
+          "Komma unter Komma: 0,8 = 0,80.",
+          "Dann von rechts nach links addieren."
+        ],
+        "loesungsweg": "1,35 + 0,80 = 2,15."
+      }
+    ],
+    "bestehensgrenze": 0.6,
+    "beiNichtBestehen": {
+      "text": "Einige Grundlagen sitzen noch nicht ganz. Wiederhole zuerst **Mit Dezimalzahlen rechnen**, besonders mal und durch 10, 100, 1000. Du kannst aber auch gleich weitermachen – nimm dir dann bei den Tipps ruhig mehr Zeit.",
+      "empfehlung": [
+        "MS1-ZM-06",
+        "MS1-ZM-05",
+        "MS1-ZM-02"
+      ]
+    }
+  },
+  "erklaerung": {
+    "einleitung": "Wie lang ist dein Schulweg? Wie schwer ist deine Schultasche? Wie lange dauert eine Schulstunde? Solche Angaben heißen **Größen**. Du lernst die wichtigsten Einheiten kennen und wie man zwischen ihnen umrechnet.",
+    "abschnitte": [
+      {
+        "titel": "Was ist eine Größe?",
+        "text": "Eine Größe besteht aus einer **Maßzahl** und einer **Maßeinheit**.\nBeispiel: **3 m** – die Maßzahl ist 3, die Maßeinheit ist m (Meter).\nOhne Einheit weiß man nicht, was gemeint ist: „3“ kann 3 m, 3 kg oder 3 Minuten sein.\nWichtige Größen sind **Längen**, **Massen** (Gewicht), **Zeiten** und **Geldbeträge**."
+      },
+      {
+        "titel": "Längenmaße",
+        "text": "Millimeter (mm), Zentimeter (cm), Dezimeter (dm), Meter (m), Kilometer (km)\n1 cm = 10 mm\n1 dm = 10 cm\n1 m = 10 dm = 100 cm = 1000 mm\n1 km = 1000 m",
+        "alltag": "Ein Fingernagel ist etwa 1 cm breit. Eine Tür ist etwa 2 m hoch. Zu Fuß gehst du in einer Viertelstunde ungefähr 1 km."
+      },
+      {
+        "titel": "Massenmaße",
+        "text": "Gramm (g), Dekagramm (dag), Kilogramm (kg), Tonne (t)\n1 dag = 10 g\n1 kg = 100 dag = 1000 g\n1 t = 1000 kg",
+        "alltag": "In Österreich kauft man Wurst und Käse oft in Dekagramm: 10 dag Extrawurst sind 100 g. Ein Liter Milch wiegt etwa 1 kg, ein Auto etwa 1 t."
+      },
+      {
+        "titel": "Umrechnen",
+        "text": "Die Zahl, mit der man umrechnet, heißt **Umrechnungszahl** (z. B. 100 bei m und cm).\nVon der **größeren** zur **kleineren** Einheit: **mal** Umrechnungszahl. Die kleinere Einheit passt öfter hinein, also wird die Maßzahl größer.\n3 m = 3 · 100 cm = 300 cm\nVon der **kleineren** zur **größeren** Einheit: **durch** Umrechnungszahl.\n4000 g = 4000 : 1000 kg = 4 kg"
+      },
+      {
+        "titel": "Umrechnen mit Dezimalzahlen",
+        "text": "Beim Umrechnen mit 10, 100 oder 1000 verschiebst du einfach das **Komma**.\n2,5 m = 250 cm (mal 100: Komma 2 Stellen nach rechts)\n1,2 kg = 1200 g (mal 1000: Komma 3 Stellen nach rechts)\n235 cm = 2,35 m (durch 100: Komma 2 Stellen nach links)\n**Achtung:** 2,5 m sind nicht 25 cm!"
+      },
+      {
+        "titel": "Mehrnamige Größen",
+        "text": "„2 m 35 cm“ ist eine **mehrnamige** Größe (zwei Einheiten). Als Dezimalzahl: **2,35 m**.\nWeil 1 m = 100 cm ist, brauchst du **zwei** Stellen nach dem Komma:\n2 m 5 cm = **2,05 m** (nicht 2,5 m!)\nBei km und m brauchst du **drei** Stellen: 3 km 40 m = **3,040 km** = 3,04 km.",
+        "alltag": "Auf dem Preisschild steht 3,05 €. Das sind 3 € und 5 Cent."
+      },
+      {
+        "titel": "Zeitmaße",
+        "text": "Sekunde (s), Minute (min), Stunde (h), Tag\n1 min = 60 s\n1 h = 60 min\n1 Tag = 24 h\n**Achtung:** Bei der Zeit ist die Umrechnungszahl **60 oder 24**, nicht 10 oder 100!\n2 h 15 min = 120 min + 15 min = 135 min (nicht 215 min)"
+      },
+      {
+        "titel": "Zeitspannen berechnen",
+        "text": "Wie lange dauert es von 7:45 Uhr bis 12:20 Uhr? Rechne in Schritten:\n7:45 → 8:00: 15 min\n8:00 → 12:00: 4 h = 240 min\n12:00 → 12:20: 20 min\nZusammen: 15 + 240 + 20 = **275 min** = 4 h 35 min."
+      },
+      {
+        "titel": "Rechnen mit Größen",
+        "text": "Du kannst nur Größen mit **derselben Einheit** addieren oder subtrahieren. Rechne also zuerst um!\n2,5 m + 80 cm = 2,5 m + 0,8 m = **3,3 m**\n1,2 kg − 350 g = 1200 g − 350 g = **850 g**\nTipp: Oft ist es einfacher, in die kleinere Einheit umzurechnen. Dann hast du keine Kommas."
+      }
+    ]
+  },
+  "musterbeispiele": [
+    {
+      "titel": "Mehrnamige Größe als Dezimalzahl",
+      "aufgabe": "Schreib 3 kg 25 dag und 3 kg 5 dag als Dezimalzahl in kg.",
+      "schritte": [
+        {
+          "schritt": "1 kg = 100 dag",
+          "begruendung": "Die Umrechnungszahl ist 100, also brauchen wir zwei Stellen nach dem Komma."
+        },
+        {
+          "schritt": "25 dag = [[25/100]] kg = 0,25 kg → 3 kg 25 dag = 3,25 kg",
+          "begruendung": "Dekagramm sind Hundertstel Kilogramm."
+        },
+        {
+          "schritt": "5 dag = [[5/100]] kg = 0,05 kg → 3 kg 5 dag = 3,05 kg",
+          "begruendung": "Die Null hält den Platz der Zehntel frei."
+        }
+      ],
+      "ergebnis": "3 kg 25 dag = 3,25 kg und 3 kg 5 dag = 3,05 kg."
+    },
+    {
+      "titel": "Eine Zeitspanne berechnen",
+      "aufgabe": "Der Ausflug beginnt um 8:35 Uhr und endet um 10:10 Uhr. Wie viele Minuten dauert er?",
+      "schritte": [
+        {
+          "schritt": "8:35 → 9:00: 25 min",
+          "begruendung": "Zuerst bis zur nächsten vollen Stunde."
+        },
+        {
+          "schritt": "9:00 → 10:00: 60 min",
+          "begruendung": "Dann die vollen Stunden."
+        },
+        {
+          "schritt": "10:00 → 10:10: 10 min",
+          "begruendung": "Zum Schluss die restlichen Minuten."
+        },
+        {
+          "schritt": "25 + 60 + 10 = 95 min",
+          "begruendung": "Alle Teile zusammenzählen."
+        }
+      ],
+      "ergebnis": "Der Ausflug dauert 95 Minuten (1 h 35 min)."
+    },
+    {
+      "titel": "Rechnen mit verschiedenen Einheiten",
+      "aufgabe": "Ein Geschenkband ist 2 m lang. Lisa schneidet 3 Stücke zu je 45 cm ab. Wie viel Band bleibt übrig?",
+      "schritte": [
+        {
+          "schritt": "2 m = 200 cm",
+          "begruendung": "Alles in dieselbe Einheit umrechnen. Mit cm gibt es keine Kommas."
+        },
+        {
+          "schritt": "3 · 45 cm = 135 cm",
+          "begruendung": "So viel schneidet Lisa insgesamt ab."
+        },
+        {
+          "schritt": "200 cm − 135 cm = 65 cm",
+          "begruendung": "Der Rest bleibt übrig."
+        }
+      ],
+      "ergebnis": "Es bleiben 65 cm (0,65 m) übrig."
+    }
+  ],
+  "ueben": {
+    "grundlagen": [
+      {
+        "id": "g-laengenmasse",
+        "typ": "auswahl",
+        "frage": "Welche Einheiten sind **Längenmaße**? Es können mehrere richtig sein.",
+        "optionen": [
+          {
+            "id": "m",
+            "text": "m"
+          },
+          {
+            "id": "kg",
+            "text": "kg"
+          },
+          {
+            "id": "cm",
+            "text": "cm"
+          },
+          {
+            "id": "min",
+            "text": "min"
+          },
+          {
+            "id": "km",
+            "text": "km"
+          }
+        ],
+        "richtig": [
+          "m",
+          "cm",
+          "km"
+        ],
+        "mehrfach": true,
+        "kompetenz": "MS1-ZM-07",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Mit Längenmaßen misst man, wie lang, breit oder hoch etwas ist.",
+          "kg ist ein Massenmaß, min ein Zeitmaß."
+        ],
+        "loesungsweg": "Längenmaße: m (Meter), cm (Zentimeter), km (Kilometer). kg misst die Masse, min die Zeit."
+      },
+      {
+        "vorlage": "umrechnen-klein",
+        "anzahl": 3
+      },
+      {
+        "vorlage": "umrechnen-gross",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "zeit-klein",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "zeit-gross",
+        "anzahl": 1
+      },
+      {
+        "id": "g-schaetzen-tuer",
+        "typ": "auswahl",
+        "frage": "Wie hoch ist eine Tür **ungefähr**?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "2 cm"
+          },
+          {
+            "id": "b",
+            "text": "2 m"
+          },
+          {
+            "id": "c",
+            "text": "20 m"
+          },
+          {
+            "id": "d",
+            "text": "2 km"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS1-ZM-07",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Denk an deine eigene Größe. Eine Tür ist etwas höher als ein Erwachsener.",
+          "Ein Erwachsener ist etwa 1,70 m groß."
+        ],
+        "loesungsweg": "Eine Tür ist etwa 2 m hoch – ein bisschen höher als ein Erwachsener."
+      },
+      {
+        "id": "g-schaetzen-apfel",
+        "typ": "auswahl",
+        "frage": "Wie schwer ist ein Apfel **ungefähr**?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "15 g"
+          },
+          {
+            "id": "b",
+            "text": "15 dag"
+          },
+          {
+            "id": "c",
+            "text": "15 kg"
+          },
+          {
+            "id": "d",
+            "text": "1,5 t"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS1-ZM-07",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "1 kg ist etwa so schwer wie ein Liter Milch.",
+          "Ungefähr 6 bis 7 Äpfel wiegen zusammen 1 kg."
+        ],
+        "loesungsweg": "Ein Apfel wiegt etwa 15 dag = 150 g. 15 g wäre so leicht wie ein paar Blätter Papier."
+      }
+    ],
+    "standard": [
+      {
+        "vorlage": "dezimal-klein",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "dezimal-gross",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "mehrnamig",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "zeit-gemischt",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "rechnen-summe",
+        "anzahl": 2
+      },
+      {
+        "id": "s-schultag",
+        "typ": "zahl",
+        "frage": "Die Schule beginnt um **7:45 Uhr** und endet um **12:20 Uhr**. Wie viele Minuten dauert der Schultag?",
+        "antwort": "275",
+        "einheit": "min",
+        "textaufgabe": true,
+        "kompetenz": "MS1-ZM-07",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Rechne in Schritten: zuerst bis zur nächsten vollen Stunde.",
+          "7:45 → 8:00, dann 8:00 → 12:00, dann 12:00 → 12:20."
+        ],
+        "loesungsweg": "15 min + 240 min + 20 min = 275 min."
+      },
+      {
+        "id": "s-film",
+        "typ": "auswahl",
+        "frage": "Ein Film beginnt um **19:35 Uhr** und dauert **1 h 50 min**. Wann endet er?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "20:85 Uhr"
+          },
+          {
+            "id": "b",
+            "text": "21:25 Uhr"
+          },
+          {
+            "id": "c",
+            "text": "21:15 Uhr"
+          },
+          {
+            "id": "d",
+            "text": "20:25 Uhr"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "textaufgabe": true,
+        "kompetenz": "MS1-ZM-07",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Zähle zuerst die ganze Stunde dazu.",
+          "Dann die 50 Minuten. Denk daran: Nach 59 Minuten beginnt eine neue Stunde."
+        ],
+        "loesungsweg": "19:35 + 1 h = 20:35. Dann + 25 min = 21:00, + 25 min = 21:25."
+      }
+    ],
+    "standardAHS": [
+      {
+        "vorlage": "rechnen-differenz",
+        "anzahl": 2
+      },
+      {
+        "id": "a-gleich-lang",
+        "typ": "auswahl",
+        "frage": "Welche Angaben sind **gleich lang wie 2,5 m**? Es können mehrere richtig sein.",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "250 cm"
+          },
+          {
+            "id": "b",
+            "text": "25 dm"
+          },
+          {
+            "id": "c",
+            "text": "2 m 5 cm"
+          },
+          {
+            "id": "d",
+            "text": "2500 mm"
+          },
+          {
+            "id": "e",
+            "text": "0,25 km"
+          }
+        ],
+        "richtig": [
+          "a",
+          "b",
+          "d"
+        ],
+        "mehrfach": true,
+        "kompetenz": "MS1-ZM-07",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Rechne 2,5 m in jede Einheit um.",
+          "1 m = 10 dm = 100 cm = 1000 mm, 1 km = 1000 m."
+        ],
+        "loesungsweg": "2,5 m = 25 dm = 250 cm = 2500 mm. 2 m 5 cm = 2,05 m und 0,25 km = 250 m."
+      },
+      {
+        "id": "a-schwerste",
+        "typ": "auswahl",
+        "frage": "Was ist am **schwersten**?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "1,2 kg"
+          },
+          {
+            "id": "b",
+            "text": "1150 g"
+          },
+          {
+            "id": "c",
+            "text": "119 dag"
+          },
+          {
+            "id": "d",
+            "text": "1 kg 25 dag"
+          }
+        ],
+        "richtig": [
+          "d"
+        ],
+        "kompetenz": "MS1-ZM-07",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Rechne alles in dieselbe Einheit um, zum Beispiel in Gramm.",
+          "1 kg = 100 dag = 1000 g."
+        ],
+        "loesungsweg": "In Gramm: 1200 g, 1150 g, 1190 g und 1250 g. Am schwersten ist 1 kg 25 dag."
+      },
+      {
+        "id": "a-schulweg",
+        "typ": "zahl",
+        "frage": "Lea geht **1,2 km** zur Schule. Wie viele **Meter** geht sie an einem Tag hin und zurück?",
+        "antwort": "2400",
+        "einheit": "m",
+        "textaufgabe": true,
+        "kompetenz": "MS1-ZM-07",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "umrechnungszahl"
+        ],
+        "hilfen": [
+          "Hin und zurück ist der Weg zweimal.",
+          "Rechne 1,2 km in m um: 1 km = 1000 m."
+        ],
+        "loesungsweg": "1,2 km = 1200 m. Hin und zurück: 2 · 1200 m = 2400 m."
+      }
+    ]
+  },
+  "vorlagen": [
+    {
+      "id": "umrechnen-klein",
+      "beschreibung": "In die nächstkleinere Einheit umrechnen (natürliche Zahlen).",
+      "parameter": {
+        "e": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "von": "m",
+              "nach": "cm",
+              "f": 100
+            },
+            {
+              "von": "cm",
+              "nach": "mm",
+              "f": 10
+            },
+            {
+              "von": "m",
+              "nach": "dm",
+              "f": 10
+            },
+            {
+              "von": "dm",
+              "nach": "cm",
+              "f": 10
+            },
+            {
+              "von": "km",
+              "nach": "m",
+              "f": 1000
+            },
+            {
+              "von": "m",
+              "nach": "mm",
+              "f": 1000
+            },
+            {
+              "von": "kg",
+              "nach": "dag",
+              "f": 100
+            },
+            {
+              "von": "dag",
+              "nach": "g",
+              "f": 10
+            },
+            {
+              "von": "kg",
+              "nach": "g",
+              "f": 1000
+            },
+            {
+              "von": "t",
+              "nach": "kg",
+              "f": 1000
+            },
+            {
+              "von": "€",
+              "nach": "Cent",
+              "f": 100
+            }
+          ]
+        },
+        "k": {
+          "art": "ganz",
+          "min": 2,
+          "max": 30
+        }
+      },
+      "aufgabe": {
+        "id": "umrechnen-klein-aufgabe",
+        "typ": "zahl",
+        "frage": "Rechne um: **{k} {e.von}** = ☐ {e.nach}",
+        "antwort": "{k*e.f}",
+        "einheit": "{e.nach}",
+        "kompetenz": "MS1-ZM-07",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "richtung-klein",
+          "umrechnungszahl"
+        ],
+        "hilfen": [
+          "Wie viele {e.nach} hat 1 {e.von}?",
+          "1 {e.von} = {e.f} {e.nach}. Von der größeren zur kleineren Einheit rechnest du **mal** {e.f}."
+        ],
+        "loesungsweg": "1 {e.von} = {e.f} {e.nach}. Also {k} {e.von} = {k} · {e.f} {e.nach} = {k*e.f} {e.nach}."
+      }
+    },
+    {
+      "id": "umrechnen-gross",
+      "beschreibung": "In die größere Einheit umrechnen (natürliche Zahlen).",
+      "parameter": {
+        "e": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "von": "m",
+              "nach": "cm",
+              "f": 100
+            },
+            {
+              "von": "cm",
+              "nach": "mm",
+              "f": 10
+            },
+            {
+              "von": "m",
+              "nach": "dm",
+              "f": 10
+            },
+            {
+              "von": "dm",
+              "nach": "cm",
+              "f": 10
+            },
+            {
+              "von": "km",
+              "nach": "m",
+              "f": 1000
+            },
+            {
+              "von": "m",
+              "nach": "mm",
+              "f": 1000
+            },
+            {
+              "von": "kg",
+              "nach": "dag",
+              "f": 100
+            },
+            {
+              "von": "dag",
+              "nach": "g",
+              "f": 10
+            },
+            {
+              "von": "kg",
+              "nach": "g",
+              "f": 1000
+            },
+            {
+              "von": "t",
+              "nach": "kg",
+              "f": 1000
+            },
+            {
+              "von": "€",
+              "nach": "Cent",
+              "f": 100
+            }
+          ]
+        },
+        "k": {
+          "art": "ganz",
+          "min": 2,
+          "max": 30
+        }
+      },
+      "aufgabe": {
+        "id": "umrechnen-gross-aufgabe",
+        "typ": "zahl",
+        "frage": "Rechne um: **{k*e.f} {e.nach}** = ☐ {e.von}",
+        "antwort": "{k}",
+        "einheit": "{e.von}",
+        "kompetenz": "MS1-ZM-07",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "richtung-gross",
+          "umrechnungszahl"
+        ],
+        "hilfen": [
+          "Wie viele {e.nach} hat 1 {e.von}?",
+          "1 {e.von} = {e.f} {e.nach}. Von der kleineren zur größeren Einheit rechnest du **durch** {e.f}."
+        ],
+        "loesungsweg": "1 {e.von} = {e.f} {e.nach}. Also {k*e.f} {e.nach} = {k*e.f} : {e.f} {e.von} = {k} {e.von}."
+      }
+    },
+    {
+      "id": "dezimal-klein",
+      "beschreibung": "Eine Größe mit Dezimalzahl in die kleinere Einheit umrechnen (2,5 m = 250 cm).",
+      "parameter": {
+        "e": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "von": "m",
+              "nach": "cm",
+              "f": 100
+            },
+            {
+              "von": "cm",
+              "nach": "mm",
+              "f": 10
+            },
+            {
+              "von": "m",
+              "nach": "dm",
+              "f": 10
+            },
+            {
+              "von": "dm",
+              "nach": "cm",
+              "f": 10
+            },
+            {
+              "von": "km",
+              "nach": "m",
+              "f": 1000
+            },
+            {
+              "von": "m",
+              "nach": "mm",
+              "f": 1000
+            },
+            {
+              "von": "kg",
+              "nach": "dag",
+              "f": 100
+            },
+            {
+              "von": "dag",
+              "nach": "g",
+              "f": 10
+            },
+            {
+              "von": "kg",
+              "nach": "g",
+              "f": 1000
+            },
+            {
+              "von": "t",
+              "nach": "kg",
+              "f": 1000
+            },
+            {
+              "von": "€",
+              "nach": "Cent",
+              "f": 100
+            }
+          ]
+        },
+        "a": {
+          "art": "dezimal",
+          "stellen": 1,
+          "ganze": {
+            "min": 0,
+            "max": 20
+          }
+        }
+      },
+      "aufgabe": {
+        "id": "dezimal-klein-aufgabe",
+        "typ": "zahl",
+        "frage": "Rechne um: **{a} {e.von}** = ☐ {e.nach}",
+        "antwort": "{dez: a*e.f}",
+        "einheit": "{e.nach}",
+        "format": "dezimal",
+        "kompetenz": "MS1-ZM-07",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "richtung-klein-dez",
+          "komma-weg",
+          "umrechnungszahl"
+        ],
+        "hilfen": [
+          "Wie viele {e.nach} hat 1 {e.von}?",
+          "1 {e.von} = {e.f} {e.nach}. Von der größeren zur kleineren Einheit rechnest du **mal** {e.f}.",
+          "Beim Multiplizieren mit 10, 100 oder 1000 wandert das Komma nach rechts."
+        ],
+        "loesungsweg": "1 {e.von} = {e.f} {e.nach}. Also {a} {e.von} = {a} · {e.f} {e.nach} = {dez: a*e.f} {e.nach}."
+      }
+    },
+    {
+      "id": "dezimal-gross",
+      "beschreibung": "In die größere Einheit umrechnen, Ergebnis ist eine Dezimalzahl (235 cm = 2,35 m).",
+      "parameter": {
+        "e": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "von": "m",
+              "nach": "cm",
+              "f": 100
+            },
+            {
+              "von": "km",
+              "nach": "m",
+              "f": 1000
+            },
+            {
+              "von": "m",
+              "nach": "mm",
+              "f": 1000
+            },
+            {
+              "von": "kg",
+              "nach": "dag",
+              "f": 100
+            },
+            {
+              "von": "kg",
+              "nach": "g",
+              "f": 1000
+            },
+            {
+              "von": "t",
+              "nach": "kg",
+              "f": 1000
+            },
+            {
+              "von": "€",
+              "nach": "Cent",
+              "f": 100
+            }
+          ]
+        },
+        "a": {
+          "art": "dezimal",
+          "stellen": 2,
+          "ganze": {
+            "min": 0,
+            "max": 20
+          }
+        }
+      },
+      "aufgabe": {
+        "id": "dezimal-gross-aufgabe",
+        "typ": "zahl",
+        "frage": "Rechne um: **{dez: a*e.f} {e.nach}** = ☐ {e.von}",
+        "antwort": "{a}",
+        "einheit": "{e.von}",
+        "format": "dezimal",
+        "kompetenz": "MS1-ZM-07",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "richtung-gross-dez",
+          "umrechnungszahl"
+        ],
+        "hilfen": [
+          "Wie viele {e.nach} hat 1 {e.von}?",
+          "1 {e.von} = {e.f} {e.nach}. Von der kleineren zur größeren Einheit rechnest du **durch** {e.f}.",
+          "Beim Dividieren durch 10, 100 oder 1000 wandert das Komma nach links."
+        ],
+        "loesungsweg": "1 {e.von} = {e.f} {e.nach}. Also {dez: a*e.f} {e.nach} = {dez: a*e.f} : {e.f} {e.von} = {a} {e.von}."
+      }
+    },
+    {
+      "id": "mehrnamig",
+      "beschreibung": "Mehrnamige Größe als Dezimalzahl schreiben (2 m 5 cm = 2,05 m).",
+      "parameter": {
+        "e": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "von": "m",
+              "nach": "cm",
+              "f": 100
+            },
+            {
+              "von": "km",
+              "nach": "m",
+              "f": 1000
+            },
+            {
+              "von": "m",
+              "nach": "mm",
+              "f": 1000
+            },
+            {
+              "von": "kg",
+              "nach": "dag",
+              "f": 100
+            },
+            {
+              "von": "kg",
+              "nach": "g",
+              "f": 1000
+            },
+            {
+              "von": "t",
+              "nach": "kg",
+              "f": 1000
+            },
+            {
+              "von": "€",
+              "nach": "Cent",
+              "f": 100
+            }
+          ]
+        },
+        "g": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        },
+        "h": {
+          "art": "ganz",
+          "min": 1,
+          "max": 99
+        }
+      },
+      "aufgabe": {
+        "id": "mehrnamig-aufgabe",
+        "typ": "zahl",
+        "frage": "Schreib als Dezimalzahl: **{g} {e.von} {h} {e.nach}** = ☐ {e.von}",
+        "antwort": "{dez: g+h/e.f}",
+        "einheit": "{e.von}",
+        "format": "dezimal",
+        "kompetenz": "MS1-ZM-07",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "fehler": [
+          "platzhalter-null",
+          "umrechnungszahl"
+        ],
+        "hilfen": [
+          "1 {e.von} = {e.f} {e.nach}. Wie viele Stellen nach dem Komma brauchst du also?",
+          "{h} {e.nach} sind [[{h}/{e.f}]] {e.von}. Achte auf Nullen als Platzhalter."
+        ],
+        "loesungsweg": "{h} {e.nach} = [[{h}/{e.f}]] {e.von} = {dez: h/e.f} {e.von}. Also {g} {e.von} {h} {e.nach} = {dez: g+h/e.f} {e.von}."
+      }
+    },
+    {
+      "id": "zeit-klein",
+      "beschreibung": "Zeit in die kleinere Einheit umrechnen (Umrechnungszahl 60 bzw. 24).",
+      "parameter": {
+        "e": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "von": "h",
+              "nach": "min",
+              "f": 60
+            },
+            {
+              "von": "min",
+              "nach": "s",
+              "f": 60
+            },
+            {
+              "von": "Tage",
+              "nach": "h",
+              "f": 24
+            }
+          ]
+        },
+        "k": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        }
+      },
+      "aufgabe": {
+        "id": "zeit-klein-aufgabe",
+        "typ": "zahl",
+        "frage": "Rechne um: **{k} {e.von}** = ☐ {e.nach}",
+        "antwort": "{k*e.f}",
+        "einheit": "{e.nach}",
+        "kompetenz": "MS1-ZM-07",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "zeit-hundert"
+        ],
+        "hilfen": [
+          "Achtung: Bei der Zeit ist die Umrechnungszahl **nicht** 10 oder 100.",
+          "1 Tag = 24 h, 1 h = 60 min, 1 min = 60 s."
+        ],
+        "loesungsweg": "{k} {e.von} = {k} · {e.f} {e.nach} = {k*e.f} {e.nach}."
+      }
+    },
+    {
+      "id": "zeit-gross",
+      "beschreibung": "Zeit in die größere Einheit umrechnen.",
+      "parameter": {
+        "e": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "von": "h",
+              "nach": "min",
+              "f": 60
+            },
+            {
+              "von": "min",
+              "nach": "s",
+              "f": 60
+            },
+            {
+              "von": "Tage",
+              "nach": "h",
+              "f": 24
+            }
+          ]
+        },
+        "k": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        }
+      },
+      "aufgabe": {
+        "id": "zeit-gross-aufgabe",
+        "typ": "zahl",
+        "frage": "Rechne um: **{k*e.f} {e.nach}** = ☐ {e.von}",
+        "antwort": "{k}",
+        "einheit": "{e.von}",
+        "kompetenz": "MS1-ZM-07",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "zeit-hundert-gross"
+        ],
+        "hilfen": [
+          "Achtung: Bei der Zeit ist die Umrechnungszahl **nicht** 10 oder 100.",
+          "1 Tag = 24 h, 1 h = 60 min, 1 min = 60 s. Wie oft passt die Umrechnungszahl hinein?"
+        ],
+        "loesungsweg": "{k*e.f} : {e.f} = {k}. Also {k*e.f} {e.nach} = {k} {e.von}."
+      }
+    },
+    {
+      "id": "zeit-gemischt",
+      "beschreibung": "Stunden und Minuten in Minuten umrechnen (2 h 15 min = 135 min).",
+      "parameter": {
+        "g": {
+          "art": "ganz",
+          "min": 1,
+          "max": 5
+        },
+        "m": {
+          "art": "ganz",
+          "min": 5,
+          "max": 55
+        }
+      },
+      "aufgabe": {
+        "id": "zeit-gemischt-aufgabe",
+        "typ": "zahl",
+        "frage": "Wie viele Minuten sind **{g} h {m} min**?",
+        "antwort": "{g*60+m}",
+        "einheit": "min",
+        "kompetenz": "MS1-ZM-07",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "zeit-hundert-gemischt"
+        ],
+        "hilfen": [
+          "Rechne zuerst die Stunden in Minuten um: 1 h = 60 min.",
+          "Zähle dann die {m} min dazu."
+        ],
+        "loesungsweg": "{g} h = {g} · 60 min = {g*60} min. Dazu {m} min: {g*60} + {m} = {g*60+m} min."
+      }
+    },
+    {
+      "id": "rechnen-summe",
+      "beschreibung": "Größen mit verschiedenen Einheiten addieren (2,35 m + 48 cm).",
+      "parameter": {
+        "e": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "von": "m",
+              "nach": "cm",
+              "f": 100
+            },
+            {
+              "von": "km",
+              "nach": "m",
+              "f": 1000
+            },
+            {
+              "von": "m",
+              "nach": "mm",
+              "f": 1000
+            },
+            {
+              "von": "kg",
+              "nach": "dag",
+              "f": 100
+            },
+            {
+              "von": "kg",
+              "nach": "g",
+              "f": 1000
+            },
+            {
+              "von": "t",
+              "nach": "kg",
+              "f": 1000
+            },
+            {
+              "von": "€",
+              "nach": "Cent",
+              "f": 100
+            }
+          ]
+        },
+        "a": {
+          "art": "dezimal",
+          "stellen": 2,
+          "ganze": {
+            "min": 1,
+            "max": 9
+          }
+        },
+        "k": {
+          "art": "ganz",
+          "min": 11,
+          "max": 99
+        }
+      },
+      "aufgabe": {
+        "id": "rechnen-summe-aufgabe",
+        "typ": "zahl",
+        "frage": "Rechne: **{a} {e.von} + {k} {e.nach}** = ☐ {e.von}",
+        "antwort": "{dez: a+k/e.f}",
+        "einheit": "{e.von}",
+        "format": "dezimal",
+        "kompetenz": "MS1-ZM-07",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "ohne-umrechnen",
+          "umrechnungszahl"
+        ],
+        "hilfen": [
+          "Du darfst nur Größen mit **derselben Einheit** addieren.",
+          "Rechne zuerst {k} {e.nach} in {e.von} um: 1 {e.von} = {e.f} {e.nach}.",
+          "Dann Komma unter Komma addieren."
+        ],
+        "loesungsweg": "{k} {e.nach} = {dez: k/e.f} {e.von}. Dann {a} + {dez: k/e.f} = {dez: a+k/e.f}. Ergebnis: {dez: a+k/e.f} {e.von}."
+      }
+    },
+    {
+      "id": "rechnen-differenz",
+      "beschreibung": "Größen mit verschiedenen Einheiten subtrahieren, Ergebnis in der kleineren Einheit (Standard AHS).",
+      "parameter": {
+        "e": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "von": "km",
+              "nach": "m",
+              "f": 1000
+            },
+            {
+              "von": "kg",
+              "nach": "g",
+              "f": 1000
+            },
+            {
+              "von": "t",
+              "nach": "kg",
+              "f": 1000
+            }
+          ]
+        },
+        "a": {
+          "art": "dezimal",
+          "stellen": 1,
+          "ganze": {
+            "min": 1,
+            "max": 5
+          }
+        },
+        "k": {
+          "art": "ganz",
+          "min": 105,
+          "max": 995
+        }
+      },
+      "aufgabe": {
+        "id": "rechnen-differenz-aufgabe",
+        "typ": "zahl",
+        "frage": "Rechne: **{a} {e.von} − {k} {e.nach}** = ☐ {e.nach}",
+        "antwort": "{a*e.f-k}",
+        "einheit": "{e.nach}",
+        "kompetenz": "MS1-ZM-07",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "umrechnungszahl"
+        ],
+        "hilfen": [
+          "Rechne zuerst {a} {e.von} in {e.nach} um.",
+          "1 {e.von} = {e.f} {e.nach}. Dann kannst du subtrahieren."
+        ],
+        "loesungsweg": "{a} {e.von} = {dez: a*e.f} {e.nach}. Dann {dez: a*e.f} − {k} = {a*e.f-k}. Ergebnis: {a*e.f-k} {e.nach}."
+      }
+    }
+  ],
+  "fehlerkatalog": [
+    {
+      "id": "richtung-klein",
+      "beschreibung": "Von der größeren in die kleinere Einheit dividiert statt multipliziert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{dez: k/e.f}"
+      },
+      "rueckmeldung": "Du hast dividiert. Eine **kleinere** Einheit passt aber **öfter** hinein – die Zahl muss also größer werden. Rechne mal {e.f}."
+    },
+    {
+      "id": "richtung-klein-dez",
+      "beschreibung": "Von der größeren in die kleinere Einheit dividiert statt multipliziert (Dezimalzahl).",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{dez: a/e.f}"
+      },
+      "rueckmeldung": "Du hast dividiert. Eine **kleinere** Einheit passt aber **öfter** hinein – die Zahl muss also größer werden. Rechne mal {e.f}."
+    },
+    {
+      "id": "richtung-gross",
+      "beschreibung": "Von der kleineren in die größere Einheit multipliziert statt dividiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{k*e.f*e.f}"
+      },
+      "rueckmeldung": "Du hast multipliziert. Eine **größere** Einheit passt aber **seltener** hinein – die Zahl muss also kleiner werden. Rechne durch {e.f}."
+    },
+    {
+      "id": "richtung-gross-dez",
+      "beschreibung": "Von der kleineren in die größere Einheit multipliziert statt dividiert (Dezimalzahl).",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{dez: a*e.f*e.f}"
+      },
+      "rueckmeldung": "Du hast multipliziert. Eine **größere** Einheit passt aber **seltener** hinein – die Zahl muss also kleiner werden. Rechne durch {e.f}."
+    },
+    {
+      "id": "komma-weg",
+      "beschreibung": "Beim Umrechnen nur das Komma weggelassen (2,5 m = 25 cm).",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a.z}"
+      },
+      "rueckmeldung": "Du hast nur das Komma weggelassen. Überlege: 1 {e.von} = {e.f} {e.nach}. Um wie viele Stellen muss das Komma also wandern?"
+    },
+    {
+      "id": "platzhalter-null",
+      "beschreibung": "Bei mehrnamigen Größen die Null als Platzhalter vergessen (2 m 5 cm = 2,5 m).",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{g},{h}"
+      },
+      "rueckmeldung": "Vorsicht: 1 {e.von} = {e.f} {e.nach}. Darum brauchst du nach dem Komma so viele Stellen, wie {e.f} Nullen hat. Fehlende Stellen füllst du vorne mit **Nullen** auf."
+    },
+    {
+      "id": "zeit-hundert",
+      "beschreibung": "Bei der Zeit mit 100 statt mit 60 (bzw. 24) umgerechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{k*100}"
+      },
+      "rueckmeldung": "Bei der Zeit ist die Umrechnungszahl nicht 100! 1 Tag = 24 h, 1 h = 60 min, 1 min = 60 s."
+    },
+    {
+      "id": "zeit-hundert-gross",
+      "beschreibung": "Bei der Zeit durch 100 statt durch 60 (bzw. 24) dividiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{dez: k*e.f/100}"
+      },
+      "rueckmeldung": "Bei der Zeit ist die Umrechnungszahl nicht 100! 1 Tag = 24 h, 1 h = 60 min, 1 min = 60 s."
+    },
+    {
+      "id": "zeit-hundert-gemischt",
+      "beschreibung": "Stunden und Minuten einfach nebeneinander geschrieben (2 h 15 min = 215 min).",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{g*100+m}"
+      },
+      "rueckmeldung": "Eine Stunde hat **60** Minuten, nicht 100. Rechne zuerst die Stunden in Minuten um und zähle dann die Minuten dazu."
+    },
+    {
+      "id": "ohne-umrechnen",
+      "beschreibung": "Größen mit verschiedenen Einheiten ohne Umrechnen addiert (2,35 m + 48 cm = 50,35 m).",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{dez: a+k}"
+      },
+      "rueckmeldung": "Du hast {e.von} und {e.nach} einfach zusammengezählt. Das geht nicht! Rechne zuerst alles in **dieselbe Einheit** um."
+    },
+    {
+      "id": "umrechnungszahl",
+      "beschreibung": "Falsche Umrechnungszahl verwendet (Ergebnis 10-, 100- oder 1000-mal zu groß oder zu klein).",
+      "erkennung": {
+        "art": "stellenwertVerschoben"
+      },
+      "rueckmeldung": "Die Ziffern stimmen, aber die **Umrechnungszahl** passt nicht. Schau in der Einheitentabelle nach: Ist es 10, 100 oder 1000?"
+    }
+  ],
+  "hausuebung": {
+    "einleitung": "Deine Hausübung: Löse die Aufgaben in Ruhe. Schreib bei Textaufgaben immer die Einheit dazu und rechne zuerst alles in dieselbe Einheit um.",
+    "aufgaben": [
+      {
+        "vorlage": "umrechnen-klein",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "dezimal-gross",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "mehrnamig",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "zeit-gemischt",
+        "anzahl": 1
+      },
+      {
+        "id": "h-schultasche",
+        "typ": "zahl",
+        "frage": "Bens Schultasche wiegt **4,5 kg**. Er packt noch eine Jause mit **35 dag** dazu. Wie schwer ist die Schultasche jetzt?",
+        "antwort": "4,85",
+        "einheit": "kg",
+        "format": "dezimal",
+        "textaufgabe": true,
+        "kompetenz": "MS1-ZM-07",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "umrechnungszahl"
+        ],
+        "hilfen": [
+          "Rechne zuerst 35 dag in kg um: 1 kg = 100 dag.",
+          "Dann Komma unter Komma addieren."
+        ],
+        "loesungsweg": "35 dag = 0,35 kg. 4,50 kg + 0,35 kg = 4,85 kg."
+      },
+      {
+        "id": "h-zug",
+        "typ": "zahl",
+        "frage": "Der Zug fährt um **14:50 Uhr** ab und kommt um **16:15 Uhr** an. Wie viele Minuten dauert die Fahrt?",
+        "antwort": "85",
+        "einheit": "min",
+        "textaufgabe": true,
+        "kompetenz": "MS1-ZM-07",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Rechne in Schritten: zuerst bis zur nächsten vollen Stunde.",
+          "14:50 → 15:00, dann 15:00 → 16:00, dann 16:00 → 16:15."
+        ],
+        "loesungsweg": "10 min + 60 min + 15 min = 85 min."
+      },
+      {
+        "id": "h-band",
+        "typ": "zahl",
+        "frage": "Lisa hat ein **2 m** langes Geschenkband. Sie schneidet **4 Stücke zu je 35 cm** ab. Wie viele Zentimeter bleiben übrig?",
+        "antwort": "60",
+        "einheit": "cm",
+        "textaufgabe": true,
+        "kompetenz": "MS1-ZM-07",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "umrechnungszahl"
+        ],
+        "hilfen": [
+          "Rechne 2 m in cm um.",
+          "Wie viel schneidet Lisa insgesamt ab? 4 · 35 cm."
+        ],
+        "loesungsweg": "2 m = 200 cm. 4 · 35 cm = 140 cm. 200 cm − 140 cm = 60 cm."
+      }
+    ]
+  },
+  "wiederholung": {
+    "abstaendeTage": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "aufgaben": [
+      {
+        "vorlage": "umrechnen-klein",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "dezimal-klein",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "mehrnamig",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "zeit-gemischt",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "rechnen-summe",
+        "anzahl": 1
+      }
+    ]
+  },
+  "lernzielkontrolle": {
+    "einleitung": "Jetzt kannst du zeigen, was du gelernt hast – wie bei einer kleinen Schularbeit. Es gibt keine Tipps und du hast pro Aufgabe einen Versuch. Am Ende siehst du, was du schon sicher kannst und was du noch üben solltest.",
+    "aufgaben": [
+      {
+        "vorlage": "umrechnen-klein",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "umrechnen-gross",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "zeit-klein",
+        "niveau": "grundlagen"
+      },
+      {
+        "id": "t-bleistift",
+        "typ": "auswahl",
+        "frage": "Wie lang ist ein neuer Bleistift **ungefähr**?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "17 mm"
+          },
+          {
+            "id": "b",
+            "text": "17 cm"
+          },
+          {
+            "id": "c",
+            "text": "17 dm"
+          },
+          {
+            "id": "d",
+            "text": "1,7 m"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "niveau": "grundlagen",
+        "kompetenz": "MS1-ZM-07",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Vergleiche mit deinem Lineal.",
+          "Ein Schullineal ist meist 30 cm lang."
+        ],
+        "loesungsweg": "Ein Bleistift ist etwa 17 cm lang, also etwas mehr als ein halbes Lineal."
+      },
+      {
+        "vorlage": "dezimal-klein",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "dezimal-gross",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "mehrnamig",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "zeit-gemischt",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "rechnen-summe",
+        "niveau": "standard"
+      },
+      {
+        "id": "t-turnstunde",
+        "typ": "zahl",
+        "frage": "Die Turnstunde beginnt um **8:50 Uhr** und endet um **10:25 Uhr**. Wie viele Minuten dauert sie?",
+        "antwort": "95",
+        "einheit": "min",
+        "textaufgabe": true,
+        "niveau": "standard",
+        "kompetenz": "MS1-ZM-07",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Rechne in Schritten bis zur vollen Stunde.",
+          "8:50 → 9:00 → 10:00 → 10:25."
+        ],
+        "loesungsweg": "10 min + 60 min + 25 min = 95 min."
+      },
+      {
+        "vorlage": "rechnen-differenz",
+        "niveau": "standardAHS"
+      },
+      {
+        "id": "t-leichteste",
+        "typ": "auswahl",
+        "frage": "Was ist am **leichtesten**?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "0,8 kg"
+          },
+          {
+            "id": "b",
+            "text": "750 g"
+          },
+          {
+            "id": "c",
+            "text": "78 dag"
+          },
+          {
+            "id": "d",
+            "text": "1 kg − 210 g"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "niveau": "standardAHS",
+        "kompetenz": "MS1-ZM-07",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Rechne alles in Gramm um.",
+          "1 kg = 100 dag = 1000 g."
+        ],
+        "loesungsweg": "In Gramm: 800 g, 750 g, 780 g und 790 g. Am leichtesten ist 750 g."
+      }
+    ]
+  }
+}

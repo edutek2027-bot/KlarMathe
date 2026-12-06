@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { pruefeAufgabe } from "./aufgabePruefen";
 import { Bruch } from "../mathe/bruch";
 import {
   MELDUNGEN,
@@ -122,5 +123,14 @@ describe("pruefeMarkierung", () => {
     expect(pruefeMarkierung(3, 4, b(3, 4)).status).toBe("richtig");
     expect(pruefeMarkierung(5, 8, b(3, 4)).status).toBe("falsch");
     expect(pruefeMarkierung(0, 8, b(3, 4)).status).toBe("ungueltig");
+  });
+});
+
+describe("Antwort mit Einheit", () => {
+  const a = { id: "x", typ: "zahl", frage: "3 m = ☐ cm", antwort: "300", einheit: "cm", format: "beliebig", hilfen: ["a", "b"], loesungsweg: "c" } as const;
+  it("„300 cm“ und „300cm“ werden angenommen, „300 m“ nicht", () => {
+    expect(pruefeAufgabe(a as never, { typ: "zahl", text: "300 cm" }).status).toBe("richtig");
+    expect(pruefeAufgabe(a as never, { typ: "zahl", text: "300cm" }).status).toBe("richtig");
+    expect(pruefeAufgabe(a as never, { typ: "zahl", text: "300 m" }).status).not.toBe("richtig");
   });
 });

@@ -56,11 +56,23 @@ function grundpruefung(a: KonkreteAufgabe, antwort: Antwort): Bewertung {
   }
 }
 
+/** "250 cm" is accepted when the unit of the task is cm (the unit is shown next to the field anyway) */
+function ohneEinheit(aufgabe: KonkreteAufgabe, antwort: Antwort): Antwort {
+  if (aufgabe.typ !== "zahl" || antwort.typ !== "zahl" || !aufgabe.einheit) return antwort;
+  const text = antwort.text.trim();
+  const einheit = aufgabe.einheit.trim();
+  if (text.length > einheit.length && text.toLowerCase().endsWith(einheit.toLowerCase())) {
+    return { ...antwort, text: text.slice(0, -einheit.length).trim() };
+  }
+  return antwort;
+}
+
 export function pruefeAufgabe(
   aufgabe: KonkreteAufgabe,
   antwort: Antwort,
   fehlerkatalog: readonly FehlerEintrag[] = [],
 ): Bewertung {
+  antwort = ohneEinheit(aufgabe, antwort);
   const bewertung = grundpruefung(aufgabe, antwort);
   if (bewertung.status !== "falsch") return bewertung;
 
