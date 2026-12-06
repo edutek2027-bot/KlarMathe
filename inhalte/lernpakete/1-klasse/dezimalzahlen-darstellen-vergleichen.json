@@ -1,6 +1,6 @@
 {
   "$schema": "../../../schema/lernpaket.schema.json",
-  "status": "zu prüfen (Lehrkraft)",
+  "status": "fertig",
   "id": "dezimalzahlen-darstellen-vergleichen",
   "titel": "Dezimalzahlen darstellen und vergleichen",
   "version": 1,

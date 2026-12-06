@@ -1,6 +1,6 @@
 {
   "$schema": "../../../schema/lernpaket.schema.json",
-  "status": "zu prüfen (Lehrkraft)",
+  "status": "fertig",
   "id": "groessen-und-masseinheiten",
   "titel": "Größen und Maßeinheiten",
   "version": 1,

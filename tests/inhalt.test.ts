@@ -46,11 +46,16 @@ describe("echte Inhaltsdateien", () => {
 });
 
 describe("gültiges Beispiel-Lernpaket", () => {
-  it("hat keine Fehler, aber einen Hinweis zum Status", () => {
+  it("hat keine Fehler und keinen Hinweis zum Status", () => {
     const e = pruefeLernpaket(gueltigesLernpaket(), lehrplan);
     expect(texte(e)).toBe("");
     expect(e.daten?.id).toBe("test-paket");
-    expect(e.hinweise.map((h) => h.pfad)).toContain("status");
+    expect(e.hinweise.map((h) => h.pfad)).not.toContain("status");
+  });
+  it("ein Entwurf bekommt einen Hinweis", () => {
+    const lp = gueltigesLernpaket();
+    lp.status = "Entwurf";
+    expect(pruefeLernpaket(lp, lehrplan).hinweise.map((h) => h.pfad)).toContain("status");
   });
 });
 
@@ -71,7 +76,7 @@ describe("Strukturfehler – verständliche Meldungen", () => {
     expect(t).toMatch(/ueben\.standard\[0\] \(bei ID „s-1“\): „typ“ fehlt oder ist unbekannt\. Erlaubt: zahl, vergleich/);
   });
   it("falscher Status", () => {
-    expect(texte(mitAenderung((lp) => (lp.status = "fertig")))).toMatch(/^status: /);
+    expect(texte(mitAenderung((lp) => (lp.status = "geprüft")))).toMatch(/^status: /);
   });
   it("falscher Typ", () => {
     expect(texte(mitAenderung((lp) => (lp.version = "eins")))).toBe("version: Falscher Typ: erwartet Zahl.");

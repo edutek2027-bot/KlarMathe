@@ -22,9 +22,9 @@ function alleTexte(a: unknown): string[] {
   return [];
 }
 
-it("das Lernpaket ist gültig und zur Prüfung markiert", () => {
+it("das Lernpaket ist gültig und fertig", () => {
   expect(lp).toBeDefined();
-  expect(lp.status).toBe("zu prüfen (Lehrkraft)");
+  expect(lp.status).toBe("fertig");
 });
 
 describe.each(lp?.vorlagen.map((v) => [v.id, v] as const) ?? [])("Vorlage %s", (_, vorlage) => {

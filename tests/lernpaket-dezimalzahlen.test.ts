@@ -52,9 +52,9 @@ function richtigeAntwort(a: KonkreteAufgabe): Antwort {
   }
 }
 
-it("das Lernpaket ist gültig und zur Prüfung markiert", () => {
+it("das Lernpaket ist gültig und fertig", () => {
   expect(lp).toBeDefined();
-  expect(lp.status).toBe("zu prüfen (Lehrkraft)");
+  expect(lp.status).toBe("fertig");
   expect(lp.lehrplanBezug.kompetenzen).toEqual(["MS1-ZM-05"]);
 });
 

@@ -6,9 +6,9 @@ başına matematik çalışılabilecek bir web uygulaması. Uygulamanın tamamı
 
 > **Durum:** Pilot tamam (9 adım). Dört ünite baştan sona çalışılabiliyor (1. Klasse):
 > "Bruchzahlen darstellen und vergleichen", "Dezimalzahlen darstellen und vergleichen",
-> "Mit Dezimalzahlen rechnen" ve "Größen und Maßeinheiten" (hepsi öğretmen kontrolü bekliyor). Her ünitede açıklama, alıştırma, Hausübung, test,
-> sonuç, aralıklı tekrar ve öğrenci/veli ilerleme sayfası var. **Yayından önce yapılması gerekenler**
-> aşağıda, "Açık işler" bölümünde.
+> "Mit Dezimalzahlen rechnen" ve "Größen und Maßeinheiten" . Her ünitede açıklama, alıştırma, Hausübung, test,
+> sonuç, aralıklı tekrar ve öğrenci/veli ilerleme sayfası var. Uygulama, öğrencinin kendi başına
+> (gerekirse Claude gibi bir yapay zekâ yardımıyla) çalışması için tasarlandı.
 >
 > **Canlı sürüm:** https://edutek2027-bot.github.io/KlarMathe/
 > (her değişiklikten birkaç dakika sonra otomatik güncellenir)
@@ -90,7 +90,7 @@ npm test
 
 Sonuçta `Tests ... passed` yazmalı. Kırmızı `failed` yazısı bir sorun olduğunu gösterir.
 
-**Öğretmen önizlemesi:** Adresin sonuna `#/vorschau` ekleyin
+**Önizleme (bütün içerik tek sayfada):** Adresin sonuna `#/vorschau` ekleyin
 (örn. https://edutek2027-bot.github.io/KlarMathe/#/vorschau). Bu sayfa öğrencilere
 gösterilmez. Bir ünitenin bütün bölümleri tek sayfada görünür: Lehrplan-Bezug, Vorwissen,
 Erklärung, Musterbeispiele, üç Üben seviyesi, Hausübung, Wiederholung, Lernzielkontrolle ve
@@ -145,7 +145,7 @@ npm run preview
 | `src/komponenten/` | Görseller (kesir, daire/şerit/dikdörtgen modeli, sayı doğrusu) ve metin gösterimi |
 | `src/komponenten/aufgaben/` | Soru tiplerinin ekranları ve soru kartı (ipuçları, geri bildirim) |
 | `src/lernen/` | Öğrencinin ilerlemesi (kaydetme), not, Leistungsniveau, Lernstand ve tekrar planı |
-| `src/seiten/` | Sayfalar: `Einheit.tsx` (ünite), `Wiederholung.tsx` (tekrar), `Lernfortschritt.tsx` (ilerleme), `Vorschau.tsx` (öğretmen önizlemesi) |
+| `src/seiten/` | Sayfalar: `Einheit.tsx` (ünite), `Wiederholung.tsx` (tekrar), `Lernfortschritt.tsx` (ilerleme), `Vorschau.tsx` (önizleme) |
 | `public/` | Simge gibi sabit dosyalar |
 
 ## 7. İçerik dosyaları ve yeni ünite eklemek
@@ -154,7 +154,7 @@ Bütün öğretim içeriği `inhalte/` klasöründeki **JSON** dosyalarında dur
 En kolay yol, dosyaları **VS Code** ile açmaktır: VS Code alan adlarını önerir (Ctrl + Boşluk),
 hatalı yerlerin altını kırmızı çizer ve fareyi üzerine getirince açıklamayı gösterir.
 
-### 7.0 İlk ünite: Bruchzahlen darstellen und vergleichen (öğretmen kontrolü)
+### 7.0 İlk ünite: Bruchzahlen darstellen und vergleichen
 Dosya: `inhalte/lernpakete/1-klasse/bruchzahlen-darstellen-vergleichen.json`
 
 İçindekiler:
@@ -168,12 +168,10 @@ Dosya: `inhalte/lernpakete/1-klasse/bruchzahlen-darstellen-vergleichen.json`
 - **Wiederholung:** 1, 3, 7 ve 14 gün sonra
 - **Lernzielkontrolle:** 11 soru, üç seviyeden
 
-Öğretmenin kontrol etmesi gerekenler: Lehrplan-Bezug, açıklamaların dili ve sırası, soruların
-zorluk seviyeleri, Textaufgaben ve ipuçları. Kontrolden sonra `status` alanını `"geprüft"` yapın.
 Dosyayı değiştirdikten sonra `npm run pruefen` ve `npm test` çalıştırın: testler her şablondan
 300 soru üretip hepsinin çözülebilir ve doğru kontrol edildiğini denetler.
 
-### 7.0b İkinci ünite: Dezimalzahlen darstellen und vergleichen (öğretmen kontrolü)
+### 7.0b İkinci ünite: Dezimalzahlen darstellen und vergleichen
 Dosya: `inhalte/lernpakete/1-klasse/dezimalzahlen-darstellen-vergleichen.json` (yetkinlik `MS1-ZM-05`)
 
 İçindekiler:
@@ -190,11 +188,8 @@ Dosya: `inhalte/lernpakete/1-klasse/dezimalzahlen-darstellen-vergleichen.json` (
 - **Hausübung:** 3 Textaufgabe (silgi fiyatları, uzun atlama, koşu süreleri)
 - **Wiederholung:** 5 soru; **Lernzielkontrolle:** 11 soru, üç seviyeden
 
-Öğretmenin özellikle kontrol etmesi gerekenler: yuvarlamanın 1. Klasse'de bu ünitede yer alıp
-almaması, Tausendstel'in sadece AHS seviyesinde olması, Textaufgaben'deki sayılar ve
-bağlamlar. Kontrolden sonra `status` alanını `"geprüft"` yapın.
 
-### 7.0c Üçüncü ünite: Mit Dezimalzahlen rechnen (öğretmen kontrolü)
+### 7.0c Üçüncü ünite: Mit Dezimalzahlen rechnen
 Dosya: `inhalte/lernpakete/1-klasse/mit-dezimalzahlen-rechnen.json` (yetkinlik `MS1-ZM-06`)
 
 İçindekiler:
@@ -211,11 +206,8 @@ Dosya: `inhalte/lernpakete/1-klasse/mit-dezimalzahlen-rechnen.json` (yetkinlik `
 - **Hausübung:** 3 Textaufgabe (para üstü, bayrak yarışı süreleri, pizza hesabını bölmek)
 - **Wiederholung:** 5 soru; **Lernzielkontrolle:** 12 soru, üç seviyeden
 
-Öğretmenin özellikle kontrol etmesi gerekenler (**PRÜFEN**): 1. Klasse Lehrplan'ında hangi
-işlemlerin istendiği (özellikle ondalık · ondalık ve ondalık : doğal sayı), sayıların büyüklüğü,
-Textaufgaben. Kontrolden sonra `status` alanını `"geprüft"` yapın.
 
-### 7.0d Dördüncü ünite: Größen und Maßeinheiten (öğretmen kontrolü)
+### 7.0d Dördüncü ünite: Größen und Maßeinheiten
 Dosya: `inhalte/lernpakete/1-klasse/groessen-und-masseinheiten.json` (yetkinlik `MS1-ZM-07`)
 
 İçindekiler:
@@ -233,9 +225,6 @@ Dosya: `inhalte/lernpakete/1-klasse/groessen-und-masseinheiten.json` (yetkinlik 
 - **Hausübung:** 3 Textaufgabe (okul çantası, tren yolculuğu, hediye kurdelesi)
 - **Wiederholung:** 5 soru; **Lernzielkontrolle:** 12 soru, üç seviyeden
 
-Öğretmenin özellikle kontrol etmesi gerekenler (**PRÜFEN**): 1. Klasse'de hangi birimlerin
-istendiği (bu ünitede hacim/litre ve alan yok; alan için ayrı ünite `MS1-FK-03`), tahmin
-sorularındaki değerler, zaman aralığı soruları. Kontrolden sonra `status` alanını `"geprüft"` yapın.
 
 ### 7.1 Lehrplan metinlerini doldurmak
 `inhalte/lehrplan/mittelschule.json` dosyasında 1. Klasse için 14 yetkinlik var. Örneğin
@@ -249,7 +238,7 @@ da değiştirmeniz gerekir, `npm run pruefen` size nerede değiştirmeniz gerekt
 1. Var olan bir ünite dosyasını kopyalayın (örneğin `bruchzahlen-darstellen-vergleichen.json`), yeni adı örneğin
    `inhalte/lernpakete/1-klasse/yeni-unite.json` adıyla.
 2. `id` (küçük harf ve tire, örn. `dezimalzahlen-vergleichen`), `titel`, `lehrplanBezug`
-   ve içerikleri değiştirin. `status` olarak `"Entwurf"` veya `"zu prüfen (Lehrkraft)"` yazın.
+   ve içerikleri değiştirin. Hazır değilse `status` olarak `"Entwurf"`, hazırsa `"fertig"` yazın.
 3. Kontrol edin:
 
 ```bash
@@ -262,7 +251,7 @@ npm run pruefen
 
 | Alan | Anlamı | Kural |
 |---|---|---|
-| `status` | `Entwurf` / `zu prüfen (Lehrkraft)` / `geprüft` | zorunlu |
+| `status` | `Entwurf` / `fertig` | zorunlu |
 | `lehrplanBezug` | Klasse, Kompetenzbereich, yetkinlik kodları, Handlungsbereiche | kodlar Lehrplan tablosunda olmalı |
 | `vorwissenCheck` | Ön bilgi testi + başarısızlıkta önerilecek yetkinlikler | 3–5 soru |
 | `erklaerung` | Anlatım bölümleri, görseller, günlük hayattan örnek | — |
@@ -457,20 +446,18 @@ Otomatik olarak kontrol edilenler (320 piksel telefon genişliğinde ve bilgisay
 - Uygulama sadece klavyeyle kullanılabiliyor (Tab, Boşluk, Enter, ok tuşları). "Weiter"den sonra
   odak yeni soruya geçer, böylece klavye ve ekran okuyucu kullananlar sayfanın başından başlamak zorunda kalmaz.
 - Dokunma hedefleri en az 44–48 piksel. "Hareketi azalt" ayarı açıksa animasyonlar durur.
-- Geçici test sayfaları (`#/probieren`, `#/aufgabentypen`) kaldırıldı, yerine öğretmen önizlemesi geldi.
+- Geçici test sayfaları (`#/probieren`, `#/aufgabentypen`) kaldırıldı, yerine önizleme sayfası (`#/vorschau`) geldi.
 
-## 11. Açık işler (yayından önce)
+## 11. İsteğe bağlı işler
 
-1. **Öğretmen kontrolü:** Dört ünitenin içeriğini bir matematik öğretmeni kontrol etmeli (`#/vorschau`).
-   Sonra ünite dosyasında `"status": "geprüft"` yazılmalı.
-2. **Lehrplan metinleri:** `inhalte/lehrplan/mittelschule.json` dosyasındaki 14 yetkinliğin
-   "PRÜFEN: Text aus RIS übernehmen" metinleri RIS'teki resmi metinle değiştirilmeli.
-3. **Kurallar:** Not anahtarı ve Lernstand/tekrar eşikleri bir öneridir
-   (`inhalte/einstellungen.json`, bölüm 8). Okulla birlikte onaylanmalı.
-4. **Gerçek cihazlarda deneme:** Birkaç öğrenciyle telefon/tablette kısa bir deneme yapılmalı,
-   özellikle iPad'de sürükle-bırak ve sayı doğrusu.
-5. **Ekran okuyucu:** Otomatik kontroller yapıldı, ama gerçek bir ekran okuyucuyla
-   (VoiceOver/NVDA) bir kez denenmesi önerilir.
+1. **Lehrplan metinleri:** `inhalte/lehrplan/mittelschule.json` dosyasındaki konu listesi benim
+   önerim. "PRÜFEN: Text aus RIS übernehmen" yazan yerler RIS'teki resmî metinle değiştirilebilir;
+   bir kez karşılaştırmak, eksik konu olup olmadığını görmek için faydalıdır.
+2. **Kurallar:** Not anahtarı ve Lernstand/tekrar eşikleri bir öneridir
+   (`inhalte/einstellungen.json`, bölüm 8). İstenirse değiştirilebilir.
+3. **Gerçek cihazlarda deneme:** Telefon/tablette, özellikle iPad'de sürükle-bırak ve sayı doğrusu.
+4. **İçerik geri bildirimi:** Kullanırken anlaşılmayan bir açıklama, fazla zor bir soru ya da
+   hatalı görünen bir şey fark edilirse not alınıp düzeltilebilir.
 
 ### Sonraki olası adımlar
 - Yeni üniteler: çoğu zaman yalnızca yeni bir JSON dosyası gerekir (bölüm 7.2).

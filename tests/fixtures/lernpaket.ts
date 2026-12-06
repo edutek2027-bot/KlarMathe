@@ -11,7 +11,7 @@ export function gueltigesLernpaket(): Record<string, any> {
   return {
     id: "test-paket",
     titel: "Testpaket",
-    status: "zu prüfen (Lehrkraft)",
+    status: "fertig",
     version: 1,
     kurzbeschreibung: "Nur für Tests.",
     lehrplanBezug: {

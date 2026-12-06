@@ -20,7 +20,7 @@ export function Vorschau() {
   return (
     <main className="inhalt vorschau">
       <a href="#/" className="zurueck-link">← Übersicht</a>
-      <h1>Vorschau für Lehrkräfte</h1>
+      <h1>Vorschau: alle Inhalte</h1>
       <p className="einleitung">
         Hier sehen Sie alle Teile einer Lerneinheit auf einer Seite. Jede Aufgabe kann ausprobiert werden.
         Aufgaben aus Vorlagen bekommen mit „Neue Zahlen“ neue Werte. Diese Seite ist für Schüler:innen nicht verlinkt.
@@ -48,7 +48,7 @@ function PaketVorschau({ paket }: { paket: Lernpaket }) {
       <section className="karte">
         <h2>{paket.titel}</h2>
         <p>
-          <span className={`status-marke${paket.status === "geprüft" ? " status-geprueft" : ""}`}>Status: {paket.status}</span>{" "}
+          <span className={`status-marke${paket.status === "fertig" ? " status-geprueft" : ""}`}>Status: {paket.status}</span>{" "}
           · Version {paket.version} · Datei-ID <code>{paket.id}</code>
         </p>
         <Text als="p">{paket.kurzbeschreibung}</Text>
@@ -175,7 +175,7 @@ function VorschauAufgabe({ nr, aufgabe, paket }: { nr: number; aufgabe: Konkrete
       </div>
       <AufgabeKarte key={runde} aufgabe={aufgabe} fehlerkatalog={paket.fehlerkatalog} />
       <details className="vorschau-loesung">
-        <summary>Lösungsweg und Tipps (für Lehrkräfte)</summary>
+        <summary>Lösungsweg und Tipps</summary>
         <p><strong>Lösungsweg:</strong> <Text>{aufgabe.loesungsweg}</Text></p>
         <ol>{aufgabe.hilfen.map((h, i) => <li key={i}><Text>{h}</Text></li>)}</ol>
         {aufgabe.fehler?.length ? <p className="hinweis">Geprüfte typische Fehler: {aufgabe.fehler.join(", ")}</p> : null}

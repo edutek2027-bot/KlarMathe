@@ -29,7 +29,7 @@ export const HANDLUNGSBEREICHE = [
 
 export const NIVEAUS = ["grundlagen", "standard", "standardAHS"] as const;
 
-export const STATUS_WERTE = ["Entwurf", "zu prüfen (Lehrkraft)", "geprüft"] as const;
+export const STATUS_WERTE = ["Entwurf", "fertig"] as const;
 
 const text = z.string().trim().min(1, "Dieser Text darf nicht leer sein.");
 const id = z

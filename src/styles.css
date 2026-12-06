@@ -368,7 +368,7 @@ a.knopf { display: inline-flex; align-items: center; justify-content: center; te
   .karte { box-shadow: none; break-inside: avoid; }
 }
 
-/* ---------- Vorschau für Lehrkräfte (Schritt 9) ---------- */
+/* ---------- Vorschau (Schritt 9) ---------- */
 .vorschau-abschnitt { margin: 1.4rem 0; }
 .vorschau-abschnitt > summary { cursor: pointer; list-style: revert; }
 .vorschau-abschnitt > summary h2 { display: inline; }

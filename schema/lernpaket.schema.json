@@ -17,8 +17,7 @@
       "type": "string",
       "enum": [
         "Entwurf",
-        "zu prüfen (Lehrkraft)",
-        "geprüft"
+        "fertig"
       ]
     },
     "version": {

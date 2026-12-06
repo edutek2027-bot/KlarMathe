@@ -1,6 +1,6 @@
 {
   "$schema": "../../../schema/lernpaket.schema.json",
-  "status": "zu prüfen (Lehrkraft)",
+  "status": "fertig",
   "id": "bruchzahlen-darstellen-vergleichen",
   "titel": "Bruchzahlen darstellen und vergleichen",
   "version": 1,

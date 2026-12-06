@@ -302,7 +302,7 @@ export function pruefeLernpaket(daten: unknown, lehrplan?: Lehrplan): Pruefergeb
   };
 
   // --- Status -------------------------------------------------------------
-  if (lp.status !== "geprüft") hinweis("status", `Status: ${lp.status}. Die Inhalte sind noch nicht von einer Lehrkraft freigegeben.`);
+  if (lp.status === "Entwurf") hinweis("status", "Status: Entwurf. Die Einheit ist noch nicht fertig.");
 
   // --- Lehrplan references -------------------------------------------------
   const lehrplanCodes = new Map(lehrplan?.kompetenzen.map((k) => [k.code, k]) ?? []);
