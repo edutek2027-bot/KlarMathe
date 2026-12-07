@@ -1,0 +1,991 @@
+{
+  "$schema": "../../../schema/lernpaket.schema.json",
+  "status": "fertig",
+  "id": "lineare-gleichungen",
+  "titel": "Lineare Gleichungen lösen",
+  "version": 1,
+  "kurzbeschreibung": "Du löst lineare Gleichungen mit Klammern, mit x auf beiden Seiten und mit negativen Lösungen, formst Formeln um und löst Textaufgaben.",
+  "lehrplanBezug": {
+    "klasse": 3,
+    "kompetenzbereich": "Variablen und Funktionen",
+    "kompetenzen": [
+      "MS3-VF-02"
+    ],
+    "handlungsbereiche": [
+      "Darstellen und Interpretieren",
+      "Operieren",
+      "Vermuten und Begründen",
+      "Modellieren und Problemlösen"
+    ]
+  },
+  "vorwissenCheck": {
+    "einleitung": "Bevor wir starten: einfache Gleichungen und Terme umformen.",
+    "aufgaben": [
+      {
+        "id": "vw-einfach",
+        "typ": "zahl",
+        "frage": "Löse: 4x + 7 = 31",
+        "antwort": "6",
+        "kompetenz": "MS2-VF-01",
+        "hilfen": [
+          "− 7.",
+          "24 : 4."
+        ],
+        "loesungsweg": "x = 6"
+      },
+      {
+        "id": "vw-minus",
+        "typ": "zahl",
+        "frage": "Berechne: −12 + 5",
+        "antwort": "-7",
+        "kompetenz": "MS3-ZM-01",
+        "hilfen": [
+          "Verschiedene Vorzeichen.",
+          "12 − 5 = 7."
+        ],
+        "loesungsweg": "−7"
+      },
+      {
+        "id": "vw-geteilt",
+        "typ": "zahl",
+        "frage": "Berechne: (−24) : 6",
+        "antwort": "-4",
+        "kompetenz": "MS3-ZM-02",
+        "hilfen": [
+          "24 : 6 = 4.",
+          "Verschiedene Vorzeichen."
+        ],
+        "loesungsweg": "−4"
+      },
+      {
+        "id": "vw-klammer",
+        "typ": "zahl",
+        "frage": "Löse die Klammer auf: 9 − (4 − x) = 5 + ☐x",
+        "antwort": "1",
+        "kompetenz": "MS3-VF-01",
+        "hilfen": [
+          "Minus vor der Klammer.",
+          "9 − 4 + x."
+        ],
+        "loesungsweg": "5 + x, also 1x"
+      },
+      {
+        "id": "vw-zusammen",
+        "typ": "zahl",
+        "frage": "Fasse zusammen: 7x − 3x = ☐x",
+        "antwort": "4",
+        "kompetenz": "MS3-VF-01",
+        "hilfen": [
+          "7 − 3.",
+          "4x."
+        ],
+        "loesungsweg": "4x"
+      }
+    ],
+    "bestehensgrenze": 0.6,
+    "beiNichtBestehen": {
+      "text": "Einige Grundlagen sitzen noch nicht ganz. Wiederhole zuerst **Terme und einfache Gleichungen** und **Terme umformen**. Du kannst aber auch gleich weitermachen.",
+      "empfehlung": [
+        "MS2-VF-01",
+        "MS3-VF-01"
+      ]
+    }
+  },
+  "erklaerung": {
+    "einleitung": "Eine Gleichung ist wie eine **Waage** im Gleichgewicht: Was du auf einer Seite machst, musst du auch auf der anderen machen.",
+    "abschnitte": [
+      {
+        "titel": "Äquivalenzumformungen",
+        "text": "Erlaubt ist, auf **beiden Seiten** dasselbe zu tun:\n• dieselbe Zahl (oder denselben Term) addieren oder subtrahieren\n• mit derselben Zahl (≠ 0) multiplizieren oder dividieren\nZiel: x allein auf einer Seite."
+      },
+      {
+        "titel": "Der Lösungsplan",
+        "text": "1. **Klammern** auflösen\n2. Jede Seite **zusammenfassen**\n3. Alle **x auf eine Seite**, alle Zahlen auf die andere\n4. Durch die Zahl vor x **dividieren**\n5. **Probe**: Lösung in die ursprüngliche Gleichung einsetzen"
+      },
+      {
+        "titel": "Beispiel",
+        "text": "3 · (x − 2) = 5x + 4\n3x − 6 = 5x + 4   | − 3x\n−6 = 2x + 4   | − 4\n−10 = 2x   | : 2\nx = −5\nProbe: 3 · (−7) = −21 und 5 · (−5) + 4 = −21 ✓"
+      },
+      {
+        "titel": "Negative Lösungen",
+        "text": "Lösungen dürfen auch **negativ** sein – oder Brüche. Achte beim Dividieren auf die Vorzeichenregeln:\n−4x = 20 → x = 20 : (−4) = −5"
+      },
+      {
+        "titel": "Textaufgaben",
+        "text": "1. **Unbekannte festlegen:** „x sei …“\n2. **Gleichung aufstellen:** Text Satz für Satz in Mathematik übersetzen\n3. **Lösen**\n4. **Antwortsatz** schreiben und prüfen, ob das Ergebnis sinnvoll ist"
+      }
+    ]
+  },
+  "musterbeispiele": [
+    {
+      "titel": "Gleichung mit Klammer",
+      "aufgabe": "Löse 4 · (x + 3) = 2x − 6.",
+      "schritte": [
+        {
+          "schritt": "4x + 12 = 2x − 6",
+          "begruendung": "Klammer auflösen."
+        },
+        {
+          "schritt": "2x + 12 = −6",
+          "begruendung": "− 2x"
+        },
+        {
+          "schritt": "2x = −18",
+          "begruendung": "− 12"
+        },
+        {
+          "schritt": "x = −9",
+          "begruendung": ": 2"
+        }
+      ],
+      "ergebnis": "x = −9 (Probe: 4 · (−6) = −24, 2 · (−9) − 6 = −24 ✓)"
+    },
+    {
+      "titel": "Textaufgabe",
+      "aufgabe": "Ein Vater ist 28 Jahre älter als seine Tochter. Zusammen sind sie 52 Jahre alt. Wie alt ist die Tochter?",
+      "schritte": [
+        {
+          "schritt": "Tochter: x, Vater: x + 28",
+          "begruendung": "Unbekannte festlegen."
+        },
+        {
+          "schritt": "x + x + 28 = 52",
+          "begruendung": "Gleichung aufstellen."
+        },
+        {
+          "schritt": "2x = 24 → x = 12",
+          "begruendung": "Lösen."
+        }
+      ],
+      "ergebnis": "Die Tochter ist 12 Jahre alt (der Vater 40)."
+    }
+  ],
+  "ueben": {
+    "grundlagen": [
+      {
+        "vorlage": "negativ",
+        "anzahl": 3
+      },
+      {
+        "vorlage": "geteilt",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "beidseitig",
+        "anzahl": 2
+      },
+      {
+        "id": "g-probe",
+        "typ": "auswahl",
+        "frage": "Ist x = −3 eine Lösung von 2x + 10 = 4?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Ja"
+          },
+          {
+            "id": "b",
+            "text": "Nein"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS3-VF-02",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Setze −3 ein.",
+          "2 · (−3) + 10 = ?"
+        ],
+        "loesungsweg": "2 · (−3) + 10 = −6 + 10 = 4 ✓"
+      }
+    ],
+    "standard": [
+      {
+        "vorlage": "minus-klammer",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "klammer",
+        "anzahl": 3
+      },
+      {
+        "vorlage": "umfang",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "zahlenraetsel",
+        "anzahl": 2
+      },
+      {
+        "id": "s-schritt",
+        "typ": "auswahl",
+        "frage": "Welche Umformung ist bei **5x − 7 = 2x + 8** **falsch**?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "− 2x auf beiden Seiten"
+          },
+          {
+            "id": "b",
+            "text": "+ 7 auf beiden Seiten"
+          },
+          {
+            "id": "c",
+            "text": "− 8 nur auf der rechten Seite"
+          }
+        ],
+        "richtig": [
+          "c"
+        ],
+        "kompetenz": "MS3-VF-02",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Eine Waage bleibt nur im Gleichgewicht, wenn …",
+          "… beide Seiten gleich behandelt werden."
+        ],
+        "loesungsweg": "Man muss immer auf **beiden** Seiten dasselbe tun."
+      },
+      {
+        "id": "s-bruch",
+        "typ": "zahl",
+        "frage": "Löse: 3x + 4 = 5 (Gib die Lösung als Bruch an.)",
+        "antwort": "1/3",
+        "format": "bruch",
+        "kompetenz": "MS3-VF-02",
+        "handlungsbereich": "Operieren",
+        "hilfen": [
+          "3x = 1.",
+          "x = 1 : 3."
+        ],
+        "loesungsweg": "x = [[1/3]]"
+      }
+    ],
+    "standardAHS": [
+      {
+        "vorlage": "aufeinanderfolgend",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "entgegen",
+        "anzahl": 2
+      },
+      {
+        "id": "a-geschwister",
+        "typ": "zahl",
+        "frage": "Mia ist **3 Jahre älter** als Tom. In **5 Jahren** sind beide zusammen **37 Jahre** alt. Wie alt ist Tom **heute**?",
+        "antwort": "12",
+        "einheit": "Jahre",
+        "textaufgabe": true,
+        "kompetenz": "MS3-VF-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Tom heute: x, Mia heute: x + 3. In 5 Jahren: x + 5 und x + 8.",
+          "x + 5 + x + 8 = 37"
+        ],
+        "loesungsweg": "2x + 13 = 37 → 2x = 24 → x = 12. Tom ist heute 12."
+      }
+    ]
+  },
+  "vorlagen": [
+    {
+      "id": "negativ",
+      "beschreibung": "Gleichung ax + b = c mit negativer Lösung.",
+      "parameter": {
+        "x": {
+          "art": "ganz",
+          "min": -9,
+          "max": -1
+        },
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        },
+        "b": {
+          "art": "ganz",
+          "werte": [
+            -15,
+            -14,
+            -13,
+            -12,
+            -11,
+            -10,
+            -9,
+            -8,
+            -7,
+            -6,
+            -5,
+            -4,
+            -3,
+            -2,
+            -1,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "negativ-aufgabe",
+        "typ": "zahl",
+        "frage": "Löse die Gleichung:\n**{a}x {vz: b} = {neg: a*x+b}**",
+        "antwort": "{x}",
+        "kompetenz": "MS3-VF-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "loesung-vorzeichen",
+          "falsch-rueber"
+        ],
+        "hilfen": [
+          "Bringe zuerst die Zahl {neg: b} auf die andere Seite (Gegenrechnung).",
+          "{a}x = {neg: a*x}. Dann durch {a}."
+        ],
+        "loesungsweg": "{a}x = {neg: a*x+b} {vz: 0-b} = {neg: a*x}\nx = {neg: a*x} : {a} = {neg: x}"
+      }
+    },
+    {
+      "id": "beidseitig",
+      "beschreibung": "x auf beiden Seiten.",
+      "parameter": {
+        "x": {
+          "art": "ganz",
+          "min": -8,
+          "max": 8
+        },
+        "q": {
+          "art": "ganz",
+          "min": 1,
+          "max": 6
+        },
+        "m": {
+          "art": "ganz",
+          "min": 2,
+          "max": 5
+        },
+        "b": {
+          "art": "ganz",
+          "min": 1,
+          "max": 12
+        }
+      },
+      "aufgabe": {
+        "id": "beidseitig-aufgabe",
+        "typ": "zahl",
+        "frage": "Löse die Gleichung:\n**{q+m}x − {b} = {q}x {vz: m*x-b}**",
+        "antwort": "{x}",
+        "kompetenz": "MS3-VF-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "b-falsch-rueber"
+        ],
+        "hilfen": [
+          "Bringe alle x auf eine Seite: − {q}x auf beiden Seiten.",
+          "{m}x − {b} = {neg: m*x-b}. Dann + {b}."
+        ],
+        "loesungsweg": "{q+m}x − {q}x = {m}x\n{m}x − {b} = {neg: m*x-b}\n{m}x = {neg: m*x}\nx = {neg: x}"
+      }
+    },
+    {
+      "id": "minus-klammer",
+      "beschreibung": "Gleichung mit Minus vor der Klammer.",
+      "parameter": {
+        "x": {
+          "art": "ganz",
+          "min": -6,
+          "max": 9
+        },
+        "m": {
+          "art": "ganz",
+          "min": 2,
+          "max": 6
+        },
+        "b": {
+          "art": "ganz",
+          "min": 1,
+          "max": 5
+        },
+        "c": {
+          "art": "ganz",
+          "min": 1,
+          "max": 15
+        }
+      },
+      "aufgabe": {
+        "id": "minus-klammer-aufgabe",
+        "typ": "zahl",
+        "frage": "Löse die Gleichung:\n**{b+m}x − ({b}x − {c}) = {neg: m*x+c}**",
+        "antwort": "{x}",
+        "kompetenz": "MS3-VF-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "minus-klammer-gleichung"
+        ],
+        "hilfen": [
+          "Löse zuerst die Klammer auf: Minus vor der Klammer dreht die Vorzeichen um.",
+          "{b+m}x − {b}x + {c} = {m}x + {c}"
+        ],
+        "loesungsweg": "{m}x + {c} = {neg: m*x+c}\n{m}x = {neg: m*x}\nx = {neg: x}"
+      }
+    },
+    {
+      "id": "klammer",
+      "beschreibung": "Gleichung mit Klammer und x auf beiden Seiten.",
+      "parameter": {
+        "x": {
+          "art": "ganz",
+          "min": -6,
+          "max": 8
+        },
+        "k": {
+          "art": "ganz",
+          "min": 2,
+          "max": 6
+        },
+        "m": {
+          "art": "ganz",
+          "min": 1,
+          "max": 4
+        },
+        "a": {
+          "art": "ganz",
+          "werte": [
+            -9,
+            -8,
+            -7,
+            -6,
+            -5,
+            -4,
+            -3,
+            -2,
+            -1,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "klammer-aufgabe",
+        "typ": "zahl",
+        "frage": "Löse die Gleichung:\n**{k} · (x {vz: a}) = {k+m}x {vz: k*a-m*x}**",
+        "antwort": "{x}",
+        "kompetenz": "MS3-VF-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "klammer-nur-erstes"
+        ],
+        "hilfen": [
+          "Multipliziere die Klammer aus: {k}x {vz: k*a}.",
+          "Bringe die x auf die rechte Seite: − {k}x."
+        ],
+        "loesungsweg": "{k}x {vz: k*a} = {k+m}x {vz: k*a-m*x}\n{neg: k*a} {vz: m*x-k*a} = {m}x\n{neg: m*x} = {m}x\nx = {neg: x}"
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "a",
+            "x"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geteilt",
+      "beschreibung": "Gleichung mit x : a.",
+      "parameter": {
+        "t": {
+          "art": "ganz",
+          "werte": [
+            -8,
+            -7,
+            -6,
+            -5,
+            -4,
+            -3,
+            -2,
+            -1,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        },
+        "b": {
+          "art": "ganz",
+          "werte": [
+            -9,
+            -8,
+            -7,
+            -6,
+            -5,
+            -4,
+            -3,
+            -2,
+            -1,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "geteilt-aufgabe",
+        "typ": "zahl",
+        "frage": "Löse die Gleichung:\n**x : {a} {vz: b} = {neg: t+b}**",
+        "antwort": "{a*t}",
+        "kompetenz": "MS3-VF-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "geteilt-statt-mal"
+        ],
+        "hilfen": [
+          "Zuerst {vz: 0-b} auf beiden Seiten: x : {a} = {neg: t}.",
+          "Umkehrung von „: {a}“ ist „· {a}“."
+        ],
+        "loesungsweg": "x : {a} = {neg: t}\nx = {neg: t} · {a} = {neg: a*t}"
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "t",
+            "b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "umfang",
+      "beschreibung": "Formel umformen: Seite aus dem Umfang.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 3,
+          "max": 20
+        },
+        "b": {
+          "art": "ganz",
+          "min": 2,
+          "max": 15
+        }
+      },
+      "aufgabe": {
+        "id": "umfang-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein Rechteck hat den Umfang **{2*a+2*b} cm**. Eine Seite ist **{a} cm** lang. Wie lang ist die andere Seite?",
+        "antwort": "{b}",
+        "einheit": "cm",
+        "textaufgabe": true,
+        "kompetenz": "MS3-VF-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "umfang-eine-seite",
+          "umfang-nicht-halbiert"
+        ],
+        "hilfen": [
+          "u = 2a + 2b. Setze ein: {2*a+2*b} = 2 · {a} + 2b.",
+          "2b = {2*a+2*b} − {2*a}"
+        ],
+        "loesungsweg": "{2*a+2*b} = {2*a} + 2b\n2b = {2*b}\nb = {b} cm"
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zahlenraetsel",
+      "beschreibung": "Zahlenrätsel mit Klammer.",
+      "parameter": {
+        "x": {
+          "art": "ganz",
+          "min": -5,
+          "max": 20
+        },
+        "s": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        },
+        "k": {
+          "art": "ganz",
+          "min": 2,
+          "max": 6
+        }
+      },
+      "aufgabe": {
+        "id": "zahlenraetsel-aufgabe",
+        "typ": "zahl",
+        "frage": "Ich denke mir eine Zahl, subtrahiere **{s}** und multipliziere das Ergebnis mit **{k}**. Ich erhalte **{neg: k*(x-s)}**. Welche Zahl habe ich mir gedacht?",
+        "antwort": "{x}",
+        "textaufgabe": true,
+        "kompetenz": "MS3-VF-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "raetsel-klammer-vergessen"
+        ],
+        "hilfen": [
+          "Gleichung: {k} · (x − {s}) = {neg: k*(x-s)}",
+          "Zuerst durch {k}, dann + {s}."
+        ],
+        "loesungsweg": "{k} · (x − {s}) = {neg: k*(x-s)}\nx − {s} = {neg: x-s}\nx = {neg: x}"
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "x",
+            "s"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aufeinanderfolgend",
+      "beschreibung": "Drei aufeinanderfolgende ganze Zahlen. (Standard AHS)",
+      "parameter": {
+        "x": {
+          "art": "ganz",
+          "min": -20,
+          "max": 40
+        }
+      },
+      "aufgabe": {
+        "id": "aufeinanderfolgend-aufgabe",
+        "typ": "zahl",
+        "frage": "Die Summe von drei aufeinanderfolgenden ganzen Zahlen ist **{neg: 3*x+3}**. Wie heißt die **kleinste** der drei Zahlen?",
+        "antwort": "{x}",
+        "textaufgabe": true,
+        "kompetenz": "MS3-VF-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "mittlere-zahl"
+        ],
+        "hilfen": [
+          "Nenne die kleinste Zahl x. Dann heißen die anderen x + 1 und x + 2.",
+          "x + (x + 1) + (x + 2) = 3x + 3"
+        ],
+        "loesungsweg": "3x + 3 = {neg: 3*x+3}\n3x = {neg: 3*x}\nx = {neg: x}  (die Zahlen sind {neg: x}, {neg: x+1}, {neg: x+2})"
+      }
+    },
+    {
+      "id": "entgegen",
+      "beschreibung": "Bewegungsaufgabe: einander entgegen. (Standard AHS)",
+      "parameter": {
+        "t": {
+          "art": "ganz",
+          "min": 1,
+          "max": 5
+        },
+        "p": {
+          "art": "ganz",
+          "min": 4,
+          "max": 12
+        },
+        "q": {
+          "art": "ganz",
+          "min": 4,
+          "max": 12
+        }
+      },
+      "aufgabe": {
+        "id": "entgegen-aufgabe",
+        "typ": "zahl",
+        "frage": "Zwei Orte sind **{10*(p+q)*t} km** voneinander entfernt. Gleichzeitig fährt von jedem Ort ein Auto los, einander entgegen: eines mit **{10*p} km/h**, das andere mit **{10*q} km/h**. Nach wie vielen **Stunden** treffen sie sich?",
+        "antwort": "{t}",
+        "einheit": "h",
+        "textaufgabe": true,
+        "kompetenz": "MS3-VF-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "nur-ein-auto"
+        ],
+        "hilfen": [
+          "Nach t Stunden ist das eine Auto {10*p}t km gefahren, das andere {10*q}t km.",
+          "{10*p}t + {10*q}t = {10*(p+q)*t}"
+        ],
+        "loesungsweg": "{10*(p+q)}t = {10*(p+q)*t}\nt = {t} Stunden"
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "p",
+            "q"
+          ]
+        }
+      ]
+    }
+  ],
+  "fehlerkatalog": [
+    {
+      "id": "loesung-vorzeichen",
+      "beschreibung": "Vorzeichen der Lösung falsch.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{0-x}"
+      },
+      "rueckmeldung": "Der Betrag stimmt, aber das **Vorzeichen** nicht. Mach die Probe: Setze deine Lösung ein!"
+    },
+    {
+      "id": "falsch-rueber",
+      "beschreibung": "Zahl mit falschem Vorzeichen hinübergebracht.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{x+2*b/a}"
+      },
+      "rueckmeldung": "Beim Hinüberbringen ändert sich das Rechenzeichen: Aus {vz: b} wird {vz: 0-b}."
+    },
+    {
+      "id": "b-falsch-rueber",
+      "beschreibung": "− {b} falsch hinübergebracht.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{x-2*b/m}"
+      },
+      "rueckmeldung": "− {b} wird auf der anderen Seite zu **+ {b}** (Gegenrechnung)."
+    },
+    {
+      "id": "minus-klammer-gleichung",
+      "beschreibung": "Vorzeichen in der Klammer nicht umgedreht.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{x+2*c/m}"
+      },
+      "rueckmeldung": "Minus vor der Klammer: − ({b}x − {c}) = − {b}x **+ {c}**."
+    },
+    {
+      "id": "klammer-nur-erstes",
+      "beschreibung": "Nur das erste Glied in der Klammer multipliziert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{(a-(k*a-m*x))/m}"
+      },
+      "rueckmeldung": "Beim Ausmultiplizieren wird **jedes** Glied in der Klammer mit {k} multipliziert: {k} · x und {k} · {kl: a}."
+    },
+    {
+      "id": "geteilt-statt-mal",
+      "beschreibung": "Durch a geteilt statt multipliziert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{t/a}"
+      },
+      "rueckmeldung": "Die Umkehrung von **: {a}** ist **· {a}**."
+    },
+    {
+      "id": "umfang-eine-seite",
+      "beschreibung": "a nur einmal abgezogen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{b+a/2}"
+      },
+      "rueckmeldung": "Im Umfang kommt jede Seite **zweimal** vor: Ziehe 2 · {a} ab."
+    },
+    {
+      "id": "umfang-nicht-halbiert",
+      "beschreibung": "2b statt b angegeben.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{2*b}"
+      },
+      "rueckmeldung": "Das ist **2b** (beide Seiten zusammen). Teile noch durch 2."
+    },
+    {
+      "id": "raetsel-klammer-vergessen",
+      "beschreibung": "Ohne Klammer gerechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{(k*(x-s)+s)/k}"
+      },
+      "rueckmeldung": "Zuerst wird subtrahiert, **dann** multipliziert: {k} · **(x − {s})**."
+    },
+    {
+      "id": "mittlere-zahl",
+      "beschreibung": "Mittlere Zahl angegeben.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{x+1}"
+      },
+      "rueckmeldung": "Das ist die **mittlere** Zahl. Gesucht ist die kleinste."
+    },
+    {
+      "id": "nur-ein-auto",
+      "beschreibung": "Nur ein Auto berücksichtigt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{(p+q)*t/p}"
+      },
+      "rueckmeldung": "**Beide** Autos fahren aufeinander zu – ihre Strecken zusammen ergeben die Entfernung."
+    }
+  ],
+  "hausuebung": {
+    "einleitung": "Deine Hausübung: Löse Schritt für Schritt und mach immer die Probe.",
+    "aufgaben": [
+      {
+        "vorlage": "negativ",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "beidseitig",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "klammer",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "zahlenraetsel",
+        "anzahl": 1
+      },
+      {
+        "id": "h-taxi",
+        "typ": "zahl",
+        "frage": "Ein Taxi kostet **4 €** Grundgebühr und **2 €** pro Kilometer. Eine Fahrt kostete **30 €**. Wie viele Kilometer war die Fahrt lang?",
+        "antwort": "13",
+        "einheit": "km",
+        "textaufgabe": true,
+        "kompetenz": "MS3-VF-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "4 + 2x = 30.",
+          "2x = 26."
+        ],
+        "loesungsweg": "4 + 2x = 30 → x = 13 km"
+      },
+      {
+        "id": "h-preis",
+        "typ": "zahl",
+        "frage": "3 Hefte und 1 Block kosten zusammen **7 €**. Ein Block kostet **1 € mehr** als ein Heft. Wie viel kostet ein Heft? (Dezimalzahl)",
+        "antwort": "1,5",
+        "einheit": "€",
+        "textaufgabe": true,
+        "kompetenz": "MS3-VF-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Heft x, Block x + 1.",
+          "3x + x + 1 = 7."
+        ],
+        "loesungsweg": "4x + 1 = 7 → x = 1,5 €"
+      }
+    ]
+  },
+  "wiederholung": {
+    "abstaendeTage": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "aufgaben": [
+      {
+        "vorlage": "negativ",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "beidseitig",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "minus-klammer",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "klammer",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "geteilt",
+        "anzahl": 1
+      }
+    ]
+  },
+  "lernzielkontrolle": {
+    "einleitung": "Jetzt kannst du zeigen, was du gelernt hast – wie bei einer kleinen Schularbeit. Es gibt keine Tipps und du hast pro Aufgabe einen Versuch. Am Ende siehst du, was du schon sicher kannst und was du noch üben solltest.",
+    "aufgaben": [
+      {
+        "vorlage": "negativ",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "geteilt",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "beidseitig",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "minus-klammer",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "klammer",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "umfang",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "zahlenraetsel",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "aufeinanderfolgend",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "entgegen",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "klammer",
+        "niveau": "standardAHS"
+      }
+    ]
+  }
+}

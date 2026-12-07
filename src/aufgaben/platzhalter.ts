@@ -181,10 +181,12 @@ export function platzhalterText(inhalt: string, kontext: Kontext): string {
     return String(b.zaehler).replace(/[-0-9]/g, (c) => "⁻⁰¹²³⁴⁵⁶⁷⁸⁹"["-0123456789".indexOf(c)]);
   }
   // signed numbers for display: {neg: a-b} -> "−3", {kl: a-b} -> "(−3)" (positive numbers stay plain)
-  const vz = inhalt.trim().match(/^(neg|kl):\s*(.+)$/);
+  // {vz: c} -> "+ 3" or "− 3" (operator and amount), e.g. "5x {vz: c} = 12"
+  const vz = inhalt.trim().match(/^(neg|kl|vz):\s*(.+)$/);
   if (vz) {
     const b = rechne(vz[2], kontext);
     const text = (b.istGanz() ? String(b.zaehler) : (bruchAlsDezimal(b) ?? b.toString())).replace("-", "−");
+    if (vz[1] === "vz") return b.zaehler < 0 ? `− ${text.slice(1)}` : `+ ${text}`;
     return vz[1] === "kl" && b.zaehler < 0 ? `(${text})` : text;
   }
   const gem = inhalt.trim().match(/^gem:\s*(.+)$/);

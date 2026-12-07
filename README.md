@@ -327,6 +327,18 @@ Dosya: `inhalte/lernpakete/3-klasse/terme-umformen.json` (yetkinlik `MS3-VF-01`)
   (x − a)²'de orta terimin işaretini unutmak, (−x)²'yi negatif almak
 - **Lernzielkontrolle:** 10 soru, üç seviyeden
 
+### 7.3f 3. Klasse – Lineare Gleichungen lösen
+Dosya: `inhalte/lernpakete/3-klasse/lineare-gleichungen.json` (yetkinlik `MS3-VF-02`)
+
+- **Erklärung:** 5 bölüm: denk dönüşümleri (terazi), 5 adımlı çözüm planı (doğrulama dahil), örnek çözüm,
+  negatif çözümler, problemlerde denklem kurma
+- **Üben:** 9 şablon (negatif çözümlü denklem, iki tarafta x, eksi parantez, parantezli denklem, x : a, çevreden
+  kenar bulma, sayı bilmecesi; AHS'de ardışık sayılar ve karşılıklı hareket problemi)
+- **Fehlerkatalog:** 11 tipik hata, ör. karşıya geçirirken işareti değiştirmemek, parantezde sadece ilk terimi çarpmak,
+  ": a"nın tersini bölme sanmak, ortanca sayıyı vermek
+- **Lernzielkontrolle:** 10 soru, üç seviyeden
+- Kod: yeni yer tutucu `{vz: …}` ("+ 3" / "− 3").
+
 ### 7.0 İlk ünite: Bruchzahlen darstellen und vergleichen
 Dosya: `inhalte/lernpakete/1-klasse/bruchzahlen-darstellen-vergleichen.json`
 
@@ -701,6 +713,7 @@ Alıştırma listesinde kullanımı: `{ "vorlage": "vergleich-zufall", "anzahl":
 | `{kl: a-b}` | negatifse parantez içinde, örn. `(−3)`; pozitifse sadece `3` (örn. `5 − {kl: 0-a}`) |
 | `{a^n}` | üs alma (tam sayı üs, en çok 30), örn. `{10^n}`, `{(0-a)^3}` |
 | `{hoch: n}` | üst simge olarak yazar, örn. `10{hoch: n}` → `10⁶` |
+| `{vz: c}` | işaret ve değer: `+ 3` ya da `− 3`, örn. `5x {vz: c} = 12` |
 | `{tsd: a*1000}` | tam sayı binlik boşluklarla yazılır, örn. `12 345` (satır sonunda bölünmez) |
 | `{a.n*k}`, `{a+b}`, `{1-a}` | küçük hesaplar (+ − · : ve parantez), sonuç sadeleştirilmiş |
 

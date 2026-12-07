@@ -79,3 +79,11 @@ describe("Potenzen: ^ und {hoch: …}", () => {
     expect(() => ersetzePlatzhalter("{2^31}", k)).toThrow(PlatzhalterFehler);
   });
 });
+
+describe("{vz: …}", () => {
+  it("schreibt Rechenzeichen und Betrag", () => {
+    const k = { a: { art: "ganz" as const, wert: 2 }, b: { art: "ganz" as const, wert: 5 } };
+    expect(ersetzePlatzhalter("3x {vz: a-b} = 0", k)).toBe("3x − 3 = 0");
+    expect(ersetzePlatzhalter("3x {vz: b-a} = 0", k)).toBe("3x + 3 = 0");
+  });
+});
