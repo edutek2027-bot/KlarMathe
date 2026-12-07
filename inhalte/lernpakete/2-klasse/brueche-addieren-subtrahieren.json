@@ -1,0 +1,1075 @@
+{
+  "$schema": "../../../schema/lernpaket.schema.json",
+  "status": "fertig",
+  "id": "brueche-addieren-subtrahieren",
+  "titel": "Brüche addieren und subtrahieren",
+  "version": 1,
+  "kurzbeschreibung": "Du addierst und subtrahierst gleichnamige und ungleichnamige Brüche, findest den gemeinsamen Nenner, kürzt Ergebnisse und rechnest mit gemischten Zahlen.",
+  "lehrplanBezug": {
+    "klasse": 2,
+    "kompetenzbereich": "Zahlen und Maße",
+    "kompetenzen": [
+      "MS2-ZM-01"
+    ],
+    "handlungsbereiche": [
+      "Darstellen und Interpretieren",
+      "Operieren",
+      "Vermuten und Begründen",
+      "Modellieren und Problemlösen"
+    ]
+  },
+  "vorwissenCheck": {
+    "einleitung": "Bevor wir starten: Kannst du Brüche erweitern, kürzen und vergleichen?",
+    "aufgaben": [
+      {
+        "id": "vw-erweitern",
+        "typ": "zahl",
+        "frage": "Erweitere [[2/3]] auf den Nenner **12**.",
+        "antwort": "8/12",
+        "nenner": 12,
+        "kompetenz": "MS1-ZM-04",
+        "hilfen": [
+          "3 · 4 = 12.",
+          "Zähler auch mal 4."
+        ],
+        "loesungsweg": "[[2/3]] = [[8/12]]"
+      },
+      {
+        "id": "vw-kuerzen",
+        "typ": "zahl",
+        "frage": "Kürze so weit wie möglich: [[6/8]]",
+        "antwort": "3/4",
+        "format": "gekuerzt",
+        "kompetenz": "MS1-ZM-04",
+        "hilfen": [
+          "Durch welche Zahl kannst du 6 und 8 teilen?",
+          "Beide durch 2."
+        ],
+        "loesungsweg": "[[6/8]] = [[3/4]]"
+      },
+      {
+        "id": "vw-kgv",
+        "typ": "zahl",
+        "frage": "Was ist das **kleinste gemeinsame Vielfache** von 4 und 6?",
+        "antwort": "12",
+        "kompetenz": "MS1-ZM-03",
+        "hilfen": [
+          "Vielfache von 4: 4, 8, 12, …",
+          "Vielfache von 6: 6, 12, …"
+        ],
+        "loesungsweg": "kgV(4, 6) = 12."
+      },
+      {
+        "id": "vw-vergleich",
+        "typ": "vergleich",
+        "frage": "Vergleiche die Brüche.",
+        "links": "3/4",
+        "rechts": "1/2",
+        "kompetenz": "MS1-ZM-04",
+        "hilfen": [
+          "Bring beide auf den Nenner 4.",
+          "[[1/2]] = [[2/4]]."
+        ],
+        "loesungsweg": "[[3/4]] > [[1/2]]"
+      },
+      {
+        "id": "vw-ganzes",
+        "typ": "zahl",
+        "frage": "Wie viele Viertel sind ein Ganzes?",
+        "antwort": "4",
+        "kompetenz": "MS1-ZM-04",
+        "hilfen": [
+          "Zeichne einen Kreis und teile ihn in Viertel.",
+          "[[4/4]] = 1."
+        ],
+        "loesungsweg": "[[4/4]] = 1, also 4 Viertel."
+      }
+    ],
+    "bestehensgrenze": 0.6,
+    "beiNichtBestehen": {
+      "text": "Einige Grundlagen sitzen noch nicht ganz. Wiederhole zuerst **Bruchzahlen darstellen und vergleichen** und **Teiler und Vielfache**. Du kannst aber auch gleich weitermachen.",
+      "empfehlung": [
+        "MS1-ZM-04",
+        "MS1-ZM-03"
+      ]
+    }
+  },
+  "erklaerung": {
+    "einleitung": "Du hast [[1/4]] einer Pizza gegessen, dein Bruder [[2/4]]. Wie viel ist weg? Und was, wenn er [[1/3]] gegessen hätte? Darum geht es hier.",
+    "abschnitte": [
+      {
+        "titel": "Gleichnamige Brüche",
+        "text": "Brüche mit **gleichem Nenner** heißen **gleichnamig**.\nSie werden addiert oder subtrahiert, indem man die **Zähler** addiert bzw. subtrahiert. Der **Nenner bleibt gleich**.\n[[1/4]] + [[2/4]] = [[3/4]]\nDenn: 1 Viertel + 2 Viertel = 3 Viertel – so wie 1 Apfel + 2 Äpfel = 3 Äpfel.",
+        "bilder": [
+          {
+            "art": "kreis",
+            "teile": 4,
+            "gefaerbt": 1,
+            "beschriftung": "1/4"
+          },
+          {
+            "art": "kreis",
+            "teile": 4,
+            "gefaerbt": 2,
+            "beschriftung": "2/4"
+          },
+          {
+            "art": "kreis",
+            "teile": 4,
+            "gefaerbt": 3,
+            "beschriftung": "3/4"
+          }
+        ]
+      },
+      {
+        "titel": "Achtung: Nenner nicht addieren!",
+        "text": "Ein häufiger Fehler: [[1/2]] + [[1/2]] = [[2/4]]? **Falsch!** Zwei halbe Pizzen sind eine ganze Pizza: [[1/2]] + [[1/2]] = [[2/2]] = 1.\nDer Nenner gibt nur an, **in wie viele Teile** das Ganze geteilt ist. Das ändert sich beim Addieren nicht."
+      },
+      {
+        "titel": "Ungleichnamige Brüche",
+        "text": "Haben die Brüche **verschiedene Nenner**, bringt man sie zuerst auf einen **gemeinsamen Nenner**.\nAm einfachsten ist das **kleinste gemeinsame Vielfache (kgV)** der Nenner.\n[[1/2]] + [[1/3]]: kgV(2, 3) = 6\n[[1/2]] = [[3/6]] und [[1/3]] = [[2/6]]\n[[3/6]] + [[2/6]] = [[5/6]]",
+        "bilder": [
+          {
+            "art": "streifen",
+            "teile": 6,
+            "gefaerbt": 3,
+            "beschriftung": "1/2 = 3/6"
+          },
+          {
+            "art": "streifen",
+            "teile": 6,
+            "gefaerbt": 2,
+            "beschriftung": "1/3 = 2/6"
+          },
+          {
+            "art": "streifen",
+            "teile": 6,
+            "gefaerbt": 5,
+            "beschriftung": "5/6"
+          }
+        ]
+      },
+      {
+        "titel": "Ergebnis kürzen",
+        "text": "Kürze das Ergebnis immer so weit wie möglich.\n[[1/4]] + [[1/12]] = [[3/12]] + [[1/12]] = [[4/12]] = [[1/3]]\nIst das Ergebnis größer als 1, kannst du es auch als **gemischte Zahl** schreiben: [[5/4]] = [[1 1/4]]."
+      },
+      {
+        "titel": "Gemischte Zahlen",
+        "text": "Bei gemischten Zahlen addierst du **Ganze und Brüche getrennt**.\n[[2 1/2]] + [[1 3/4]]: Ganze 2 + 1 = 3. Brüche [[2/4]] + [[3/4]] = [[5/4]] = [[1 1/4]].\nZusammen: 3 + [[1 1/4]] = [[4 1/4]]."
+      },
+      {
+        "titel": "Sachaufgaben",
+        "text": "„Wie viel bleibt übrig?“: Das Ganze ist **1**. Rechne zuerst den verbrauchten Teil aus und ziehe ihn von 1 ab.\nBeispiel: [[1/4]] und [[1/8]] einer Torte werden gegessen. [[1/4]] + [[1/8]] = [[3/8]]. Übrig: 1 − [[3/8]] = [[5/8]]."
+      }
+    ]
+  },
+  "musterbeispiele": [
+    {
+      "titel": "Ungleichnamige Brüche addieren",
+      "aufgabe": "Berechne [[3/4]] + [[1/6]].",
+      "schritte": [
+        {
+          "schritt": "kgV(4, 6) = 12",
+          "begruendung": "Gemeinsamer Nenner."
+        },
+        {
+          "schritt": "[[3/4]] = [[9/12]], [[1/6]] = [[2/12]]",
+          "begruendung": "Mit 3 bzw. 2 erweitert."
+        },
+        {
+          "schritt": "[[9/12]] + [[2/12]] = [[11/12]]",
+          "begruendung": "Zähler addieren, Nenner bleibt."
+        }
+      ],
+      "ergebnis": "[[3/4]] + [[1/6]] = [[11/12]]"
+    },
+    {
+      "titel": "Subtrahieren und kürzen",
+      "aufgabe": "Berechne [[5/6]] − [[1/2]].",
+      "schritte": [
+        {
+          "schritt": "[[1/2]] = [[3/6]]",
+          "begruendung": "6 ist schon ein Vielfaches von 2."
+        },
+        {
+          "schritt": "[[5/6]] − [[3/6]] = [[2/6]]",
+          "begruendung": "Zähler subtrahieren."
+        },
+        {
+          "schritt": "[[2/6]] = [[1/3]]",
+          "begruendung": "Durch 2 gekürzt."
+        }
+      ],
+      "ergebnis": "[[5/6]] − [[1/2]] = [[1/3]]"
+    },
+    {
+      "titel": "Gemischte Zahlen",
+      "aufgabe": "Berechne [[1 2/3]] + [[2 1/2]].",
+      "schritte": [
+        {
+          "schritt": "Ganze: 1 + 2 = 3",
+          "begruendung": "Ganze zuerst."
+        },
+        {
+          "schritt": "[[2/3]] + [[1/2]] = [[4/6]] + [[3/6]] = [[7/6]] = [[1 1/6]]",
+          "begruendung": "Brüche auf den Nenner 6."
+        },
+        {
+          "schritt": "3 + [[1 1/6]] = [[4 1/6]]",
+          "begruendung": "Übertrag dazu."
+        }
+      ],
+      "ergebnis": "[[1 2/3]] + [[2 1/2]] = [[4 1/6]]"
+    }
+  ],
+  "ueben": {
+    "grundlagen": [
+      {
+        "vorlage": "gleichnamig-plus",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "gleichnamig-minus",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "erweitern",
+        "anzahl": 2
+      },
+      {
+        "id": "g-fehler",
+        "typ": "auswahl",
+        "frage": "Lisa rechnet: [[1/3]] + [[1/3]] = [[2/6]]. Was stimmt?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Richtig."
+          },
+          {
+            "id": "b",
+            "text": "Falsch: Der Nenner bleibt 3, das Ergebnis ist [[2/3]]."
+          },
+          {
+            "id": "c",
+            "text": "Falsch: Das Ergebnis ist [[1/3]]."
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS2-ZM-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Wie viele Drittel sind es zusammen?",
+          "Ein Drittel und noch ein Drittel …"
+        ],
+        "loesungsweg": "1 Drittel + 1 Drittel = 2 Drittel = [[2/3]]."
+      }
+    ],
+    "standard": [
+      {
+        "id": "s-kgv",
+        "typ": "zahl",
+        "frage": "Welcher **gemeinsame Nenner** ist für [[1/4]] + [[5/6]] am kleinsten?",
+        "antwort": "12",
+        "kompetenz": "MS2-ZM-01",
+        "handlungsbereich": "Operieren",
+        "hilfen": [
+          "Suche das kleinste gemeinsame Vielfache von 4 und 6.",
+          "4, 8, 12 … und 6, 12 …"
+        ],
+        "loesungsweg": "kgV(4, 6) = 12."
+      },
+      {
+        "id": "s-zehntel",
+        "typ": "zahl",
+        "frage": "Rechne und kürze: [[7/10]] − [[1/5]]",
+        "antwort": "1/2",
+        "format": "gekuerzt",
+        "kompetenz": "MS2-ZM-01",
+        "handlungsbereich": "Operieren",
+        "hilfen": [
+          "[[1/5]] = [[2/10]].",
+          "[[7/10]] − [[2/10]] = [[5/10]]."
+        ],
+        "loesungsweg": "[[7/10]] − [[2/10]] = [[5/10]] = [[1/2]]"
+      },
+      {
+        "vorlage": "vielfacher-nenner",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "ungleichnamig-plus",
+        "anzahl": 3
+      },
+      {
+        "vorlage": "ungleichnamig-minus",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "pizza",
+        "anzahl": 1
+      }
+    ],
+    "standardAHS": [
+      {
+        "vorlage": "gemischt-plus",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "ergaenzen",
+        "anzahl": 2
+      },
+      {
+        "id": "a-drei",
+        "typ": "zahl",
+        "frage": "Rechne und kürze: [[1/2]] + [[1/3]] + [[1/6]]",
+        "antwort": "1",
+        "format": "gekuerzt",
+        "kompetenz": "MS2-ZM-01",
+        "handlungsbereich": "Operieren",
+        "hilfen": [
+          "Gemeinsamer Nenner 6.",
+          "[[3/6]] + [[2/6]] + [[1/6]]."
+        ],
+        "loesungsweg": "[[3/6]] + [[2/6]] + [[1/6]] = [[6/6]] = 1"
+      }
+    ]
+  },
+  "vorlagen": [
+    {
+      "id": "gleichnamig-plus",
+      "beschreibung": "Gleichnamige Brüche addieren.",
+      "parameter": {
+        "n": {
+          "art": "ganz",
+          "min": 3,
+          "max": 12
+        },
+        "a": {
+          "art": "ganz",
+          "min": 1,
+          "max": 11
+        },
+        "b": {
+          "art": "ganz",
+          "min": 1,
+          "max": 11
+        }
+      },
+      "aufgabe": {
+        "id": "gleichnamig-plus-aufgabe",
+        "typ": "zahl",
+        "frage": "Rechne und kürze, wenn möglich: [[{a}/{n}]] + [[{b}/{n}]]",
+        "antwort": "{a/n+b/n}",
+        "format": "gekuerzt",
+        "kompetenz": "MS2-ZM-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "nenner-addiert-gleich"
+        ],
+        "hilfen": [
+          "Die Nenner sind gleich: Du zählst nur die **Zähler** zusammen.",
+          "Der Nenner bleibt {n}. Zähler: {a} + {b} = [[{a+b}]]."
+        ],
+        "loesungsweg": "[[{a}/{n}]] + [[{b}/{n}]] = [[{a+b}/{n}]] = [[{a/n+b/n}]]"
+      },
+      "bedingungen": [
+        {
+          "art": "aufsteigend",
+          "parameter": [
+            "a",
+            "n"
+          ]
+        },
+        {
+          "art": "aufsteigend",
+          "parameter": [
+            "b",
+            "n"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gleichnamig-minus",
+      "beschreibung": "Gleichnamige Brüche subtrahieren.",
+      "parameter": {
+        "n": {
+          "art": "ganz",
+          "min": 3,
+          "max": 12
+        },
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 11
+        },
+        "b": {
+          "art": "ganz",
+          "min": 1,
+          "max": 10
+        }
+      },
+      "aufgabe": {
+        "id": "gleichnamig-minus-aufgabe",
+        "typ": "zahl",
+        "frage": "Rechne und kürze, wenn möglich: [[{a}/{n}]] − [[{b}/{n}]]",
+        "antwort": "{a/n-b/n}",
+        "format": "gekuerzt",
+        "kompetenz": "MS2-ZM-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "addiert-statt-subtrahiert"
+        ],
+        "hilfen": [
+          "Gleiche Nenner: Nur die Zähler werden subtrahiert.",
+          "Zähler: {a} − {b}. Der Nenner {n} bleibt."
+        ],
+        "loesungsweg": "[[{a}/{n}]] − [[{b}/{n}]] = [[{a-b}/{n}]] = [[{a/n-b/n}]]"
+      },
+      "bedingungen": [
+        {
+          "art": "aufsteigend",
+          "parameter": [
+            "a",
+            "n"
+          ]
+        },
+        {
+          "art": "absteigend",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "erweitern",
+      "beschreibung": "Einen Bruch auf einen vorgegebenen Nenner erweitern.",
+      "parameter": {
+        "a": {
+          "art": "bruch",
+          "nenner": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kuerzbar": false
+        },
+        "k": {
+          "art": "ganz",
+          "min": 2,
+          "max": 6
+        }
+      },
+      "aufgabe": {
+        "id": "erweitern-aufgabe",
+        "typ": "zahl",
+        "frage": "Erweitere [[{a}]] auf den Nenner **{a.n*k}**.",
+        "antwort": "{a.z*k}/{a.n*k}",
+        "nenner": "{a.n*k}",
+        "kompetenz": "MS2-ZM-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "nur-nenner-erweitert"
+        ],
+        "hilfen": [
+          "Mit welcher Zahl musst du {a.n} multiplizieren, um {a.n*k} zu erhalten?",
+          "Multipliziere Zähler **und** Nenner mit {k}."
+        ],
+        "loesungsweg": "{a.n} · {k} = {a.n*k}, also auch {a.z} · {k} = {a.z*k}: [[{a}]] = [[{a.z*k}/{a.n*k}]]"
+      }
+    },
+    {
+      "id": "vielfacher-nenner",
+      "beschreibung": "Brüche addieren, ein Nenner ist ein Vielfaches des anderen.",
+      "parameter": {
+        "a": {
+          "art": "bruch",
+          "nenner": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "kuerzbar": false
+        },
+        "k": {
+          "art": "ganz",
+          "min": 2,
+          "max": 3
+        },
+        "z": {
+          "art": "ganz",
+          "min": 1,
+          "max": 5
+        }
+      },
+      "aufgabe": {
+        "id": "vielfacher-nenner-aufgabe",
+        "typ": "zahl",
+        "frage": "Rechne und kürze, wenn möglich: [[{a}]] + [[{z}/{a.n*k}]]",
+        "antwort": "{a+z/(a.n*k)}",
+        "format": "gekuerzt",
+        "kompetenz": "MS2-ZM-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "zaehler-nenner-addiert-v",
+          "nicht-erweitert"
+        ],
+        "hilfen": [
+          "Der gemeinsame Nenner ist {a.n*k}.",
+          "Erweitere [[{a}]] mit {k}: [[{a.z*k}/{a.n*k}]]."
+        ],
+        "loesungsweg": "[[{a}]] + [[{z}/{a.n*k}]] = [[{a.z*k}/{a.n*k}]] + [[{z}/{a.n*k}]] = [[{a.z*k+z}/{a.n*k}]] = [[{a+z/(a.n*k)}]]"
+      },
+      "bedingungen": [
+        {
+          "art": "aufsteigend",
+          "parameter": [
+            "z",
+            "k"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ungleichnamig-plus",
+      "beschreibung": "Ungleichnamige Brüche addieren (gemeinsamer Nenner).",
+      "parameter": {
+        "a": {
+          "art": "bruch",
+          "nenner": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        "b": {
+          "art": "bruch",
+          "nenner": [
+            3,
+            4,
+            6,
+            8,
+            10
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "ungleichnamig-plus-aufgabe",
+        "typ": "zahl",
+        "frage": "Rechne und kürze, wenn möglich: [[{a}]] + [[{b}]]",
+        "antwort": "{a+b}",
+        "format": "gekuerzt",
+        "kompetenz": "MS2-ZM-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "zaehler-nenner-addiert"
+        ],
+        "hilfen": [
+          "Finde zuerst einen **gemeinsamen Nenner** (das kleinste gemeinsame Vielfache von {a.n} und {b.n}).",
+          "Erweitere beide Brüche auf diesen Nenner, dann addiere die Zähler."
+        ],
+        "loesungsweg": "Gemeinsamer Nenner, dann Zähler addieren: [[{a}]] + [[{b}]] = [[{a+b}]]"
+      },
+      "bedingungen": [
+        {
+          "art": "verschiedenerNenner",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ungleichnamig-minus",
+      "beschreibung": "Ungleichnamige Brüche subtrahieren.",
+      "parameter": {
+        "a": {
+          "art": "bruch",
+          "nenner": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        "b": {
+          "art": "bruch",
+          "nenner": [
+            3,
+            4,
+            6,
+            8,
+            10
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "ungleichnamig-minus-aufgabe",
+        "typ": "zahl",
+        "frage": "Rechne und kürze, wenn möglich: [[{a}]] − [[{b}]]",
+        "antwort": "{a-b}",
+        "format": "gekuerzt",
+        "kompetenz": "MS2-ZM-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "zaehler-nenner-subtrahiert",
+          "addiert-ungleich"
+        ],
+        "hilfen": [
+          "Gemeinsamen Nenner suchen (kgV von {a.n} und {b.n}).",
+          "Beide Brüche erweitern, dann die Zähler subtrahieren."
+        ],
+        "loesungsweg": "Gemeinsamer Nenner, dann Zähler subtrahieren: [[{a}]] − [[{b}]] = [[{a-b}]]"
+      },
+      "bedingungen": [
+        {
+          "art": "verschiedenerNenner",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        },
+        {
+          "art": "absteigend",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pizza",
+      "beschreibung": "Sachaufgabe: Was bleibt übrig?",
+      "parameter": {
+        "a": {
+          "art": "bruch",
+          "nenner": [
+            3,
+            4
+          ],
+          "zaehler": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "b": {
+          "art": "bruch",
+          "nenner": [
+            6,
+            8,
+            12
+          ],
+          "zaehler": {
+            "min": 1,
+            "max": 3
+          }
+        },
+        "p": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "x": "Pizza",
+              "w": "Anna",
+              "v": "Ben"
+            },
+            {
+              "x": "Torte",
+              "w": "Lea",
+              "v": "Tim"
+            },
+            {
+              "x": "Lasagne",
+              "w": "Mia",
+              "v": "Jonas"
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "pizza-aufgabe",
+        "typ": "zahl",
+        "frage": "{p.w} isst [[{a}]] einer {p.x}, {p.v} isst [[{b}]] davon. Welcher Teil der {p.x} bleibt übrig?",
+        "antwort": "{1-a-b}",
+        "format": "gekuerzt",
+        "textaufgabe": true,
+        "kompetenz": "MS2-ZM-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "nur-gegessen"
+        ],
+        "hilfen": [
+          "Die ganze {p.x} ist 1 = ein Ganzes.",
+          "Rechne zuerst, wie viel gegessen wurde, und zieh das von 1 ab."
+        ],
+        "loesungsweg": "Gegessen: [[{a}]] + [[{b}]] = [[{a+b}]]. Übrig: 1 − [[{a+b}]] = [[{1-a-b}]]"
+      },
+      "bedingungen": [
+        {
+          "art": "verschiedenerNenner",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gemischt-plus",
+      "beschreibung": "Gemischte Zahlen addieren. (Standard AHS)",
+      "parameter": {
+        "g": {
+          "art": "ganz",
+          "min": 1,
+          "max": 4
+        },
+        "h": {
+          "art": "ganz",
+          "min": 1,
+          "max": 3
+        },
+        "a": {
+          "art": "bruch",
+          "nenner": [
+            2,
+            3,
+            4,
+            6
+          ],
+          "kuerzbar": false
+        },
+        "b": {
+          "art": "bruch",
+          "nenner": [
+            2,
+            3,
+            4,
+            6
+          ],
+          "kuerzbar": false
+        }
+      },
+      "aufgabe": {
+        "id": "gemischt-plus-aufgabe",
+        "typ": "zahl",
+        "frage": "Rechne und schreib das Ergebnis als gemischte Zahl: [[{g} {a}]] + [[{h} {b}]]",
+        "antwort": "{gem: g+a+h+b}",
+        "format": "gemischt",
+        "kompetenz": "MS2-ZM-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "ganze-vergessen",
+          "ganze-zu-zaehler"
+        ],
+        "hilfen": [
+          "Addiere zuerst die Ganzen: {g} + {h} = {g+h}.",
+          "Dann die Brüche: [[{a}]] + [[{b}]] = [[{a+b}]]. Ist das mehr als 1?"
+        ],
+        "loesungsweg": "Ganze: {g} + {h} = {g+h}. Brüche: [[{a}]] + [[{b}]] = [[{a+b}]]. Zusammen: [[{gem: g+a+h+b}]]"
+      }
+    },
+    {
+      "id": "ergaenzen",
+      "beschreibung": "Fehlenden Summanden bestimmen. (Standard AHS)",
+      "parameter": {
+        "a": {
+          "art": "bruch",
+          "nenner": [
+            3,
+            4,
+            6,
+            8
+          ]
+        },
+        "b": {
+          "art": "bruch",
+          "nenner": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "ergaenzen-aufgabe",
+        "typ": "zahl",
+        "frage": "Welcher Bruch fehlt? [[{a}]] + ☐ = [[{b}]]",
+        "antwort": "{b-a}",
+        "format": "gekuerzt",
+        "kompetenz": "MS2-ZM-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "fehler": [
+          "ergaenzen-addiert"
+        ],
+        "hilfen": [
+          "Was musst du zu [[{a}]] dazugeben, um auf [[{b}]] zu kommen?",
+          "Rechne rückwärts: [[{b}]] − [[{a}]]."
+        ],
+        "loesungsweg": "☐ = [[{b}]] − [[{a}]] = [[{b-a}]]. Probe: [[{a}]] + [[{b-a}]] = [[{b}]] ✓"
+      },
+      "bedingungen": [
+        {
+          "art": "absteigend",
+          "parameter": [
+            "b",
+            "a"
+          ]
+        },
+        {
+          "art": "verschiedenerNenner",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        }
+      ]
+    }
+  ],
+  "fehlerkatalog": [
+    {
+      "id": "nenner-addiert-gleich",
+      "beschreibung": "Zähler und Nenner addiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{(a+b)/(2*n)}"
+      },
+      "rueckmeldung": "Du hast auch die **Nenner** addiert. Der Nenner sagt nur, **wie groß** die Teile sind – das ändert sich nicht. Nur die Zähler werden addiert."
+    },
+    {
+      "id": "addiert-statt-subtrahiert",
+      "beschreibung": "Addiert statt subtrahiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a/n+b/n}"
+      },
+      "rueckmeldung": "Schau auf das Rechenzeichen: Hier wird **subtrahiert**."
+    },
+    {
+      "id": "nur-nenner-erweitert",
+      "beschreibung": "Nur den Nenner multipliziert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a.z/(a.n*k)}"
+      },
+      "rueckmeldung": "Beim Erweitern musst du **Zähler und Nenner** mit derselben Zahl multiplizieren – sonst ändert sich der Wert."
+    },
+    {
+      "id": "zaehler-nenner-addiert-v",
+      "beschreibung": "Zähler plus Zähler, Nenner plus Nenner.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{(a.z+z)/(a.n+a.n*k)}"
+      },
+      "rueckmeldung": "Nenner darf man nicht addieren! Bring beide Brüche zuerst auf den **gleichen Nenner**."
+    },
+    {
+      "id": "nicht-erweitert",
+      "beschreibung": "Zähler addiert, ohne den ersten Bruch zu erweitern.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{(a.z+z)/(a.n*k)}"
+      },
+      "rueckmeldung": "Du hast den großen Nenner genommen, aber den Zähler von [[{a}]] nicht mit erweitert. Zähler **und** Nenner mit {k} multiplizieren!"
+    },
+    {
+      "id": "zaehler-nenner-addiert",
+      "beschreibung": "Zähler plus Zähler, Nenner plus Nenner.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{(a.z+b.z)/(a.n+b.n)}"
+      },
+      "rueckmeldung": "Nenner darf man nicht einfach addieren! Ein Halb plus ein Halb ist ein Ganzes, nicht [[2/4]]. Bring beide Brüche zuerst auf einen **gemeinsamen Nenner**."
+    },
+    {
+      "id": "zaehler-nenner-subtrahiert",
+      "beschreibung": "Zähler minus Zähler, Nenner minus Nenner.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{(a.z-b.z)/(a.n-b.n)}"
+      },
+      "rueckmeldung": "Nenner darf man nicht subtrahieren! Bring beide Brüche zuerst auf einen **gemeinsamen Nenner**."
+    },
+    {
+      "id": "addiert-ungleich",
+      "beschreibung": "Addiert statt subtrahiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a+b}"
+      },
+      "rueckmeldung": "Schau auf das Rechenzeichen: Hier wird **subtrahiert**."
+    },
+    {
+      "id": "nur-gegessen",
+      "beschreibung": "Nur ausgerechnet, wie viel gegessen wurde.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a+b}"
+      },
+      "rueckmeldung": "Das ist der Teil, der **gegessen** wurde. Gefragt ist, was **übrig bleibt**: 1 minus diesen Teil."
+    },
+    {
+      "id": "ganze-vergessen",
+      "beschreibung": "Nur die Brüche addiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a+b}"
+      },
+      "rueckmeldung": "Du hast die **Ganzen** vergessen: {g} + {h} gehört auch dazu."
+    },
+    {
+      "id": "ganze-zu-zaehler",
+      "beschreibung": "Ganze nicht beachtet, nur Brüche und eine Ganze.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{g+h+a+b-1}"
+      },
+      "rueckmeldung": "Prüfe den Übertrag: Wenn die Brüche zusammen mehr als 1 ergeben, wird daraus eine zusätzliche Ganze."
+    },
+    {
+      "id": "ergaenzen-addiert",
+      "beschreibung": "Addiert statt subtrahiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a+b}"
+      },
+      "rueckmeldung": "Du hast die Brüche addiert. Gesucht ist, was **fehlt**: Rechne [[{b}]] − [[{a}]]."
+    }
+  ],
+  "hausuebung": {
+    "einleitung": "Deine Hausübung: Denk an den gemeinsamen Nenner und ans Kürzen!",
+    "aufgaben": [
+      {
+        "vorlage": "gleichnamig-plus",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "ungleichnamig-plus",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "ungleichnamig-minus",
+        "anzahl": 1
+      },
+      {
+        "id": "h-saft",
+        "typ": "zahl",
+        "frage": "In einer Flasche sind [[3/4]] Liter Saft. Max trinkt [[1/3]] Liter. Wie viel Liter sind noch in der Flasche?",
+        "antwort": "5/12",
+        "format": "gekuerzt",
+        "einheit": "l",
+        "textaufgabe": true,
+        "kompetenz": "MS2-ZM-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Gemeinsamer Nenner von 4 und 3.",
+          "[[9/12]] − [[4/12]]."
+        ],
+        "loesungsweg": "[[3/4]] − [[1/3]] = [[9/12]] − [[4/12]] = [[5/12]] Liter."
+      },
+      {
+        "id": "h-weg",
+        "typ": "zahl",
+        "frage": "Emma läuft [[1/2]] km zur Bushaltestelle und dann noch [[3/10]] km zur Schule. Wie weit ist ihr Schulweg?",
+        "antwort": "4/5",
+        "format": "gekuerzt",
+        "einheit": "km",
+        "textaufgabe": true,
+        "kompetenz": "MS2-ZM-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Gemeinsamer Nenner 10.",
+          "[[5/10]] + [[3/10]]."
+        ],
+        "loesungsweg": "[[5/10]] + [[3/10]] = [[8/10]] = [[4/5]] km."
+      }
+    ]
+  },
+  "wiederholung": {
+    "abstaendeTage": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "aufgaben": [
+      {
+        "vorlage": "gleichnamig-plus",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "ungleichnamig-plus",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "ungleichnamig-minus",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "pizza",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "erweitern",
+        "anzahl": 1
+      }
+    ]
+  },
+  "lernzielkontrolle": {
+    "einleitung": "Jetzt kannst du zeigen, was du gelernt hast – wie bei einer kleinen Schularbeit. Es gibt keine Tipps und du hast pro Aufgabe einen Versuch. Am Ende siehst du, was du schon sicher kannst und was du noch üben solltest.",
+    "aufgaben": [
+      {
+        "vorlage": "gleichnamig-plus",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "gleichnamig-minus",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "erweitern",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "vielfacher-nenner",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "ungleichnamig-plus",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "ungleichnamig-plus",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "ungleichnamig-minus",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "pizza",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "gemischt-plus",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "ergaenzen",
+        "niveau": "standardAHS"
+      }
+    ]
+  }
+}

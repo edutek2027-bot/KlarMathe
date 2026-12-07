@@ -11,6 +11,7 @@
 //   {e.von}        a field of a "wahl" parameter (one entry chosen from a list); number fields
 //                  can be used in calculations, e.g. {k*e.f}
 //   {dez: a*10}    a calculation, written as decimal number ("3,5" instead of "7/2")
+//   {gem: a+b}     a calculation, written as mixed number ("1 1/4" instead of "5/4")
 // Decimal parameters ("dezimal"): {a} is the decimal with all its places, e.g. "0,35";
 //   {a.z}/{a.n} give the Zehnerbruch, e.g. 35 and 100.
 //   {a.n*k}        small calculations with + - * / and brackets, e.g. {a+b}, {(a.z+1)*2}
@@ -161,6 +162,8 @@ export function platzhalterText(inhalt: string, kontext: Kontext): string {
     if (d === null) throw new PlatzhalterFehler(`„{${inhalt}}“ hat keine endliche Dezimaldarstellung.`);
     return d;
   }
+  const gem = inhalt.trim().match(/^gem:\s*(.+)$/);
+  if (gem) return formatiereGemischt(rechne(gem[1], kontext));
   const rund = inhalt.trim().match(/^([a-z])\.(runden|abschneiden)([0-3])$/);
   if (rund) {
     const p = holeParameter(rund[1], kontext);

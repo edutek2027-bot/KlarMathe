@@ -155,6 +155,18 @@ Bütün öğretim içeriği `inhalte/` klasöründeki **JSON** dosyalarında dur
 En kolay yol, dosyaları **VS Code** ile açmaktır: VS Code alan adlarını önerir (Ctrl + Boşluk),
 hatalı yerlerin altını kırmızı çizer ve fareyi üzerine getirince açıklamayı gösterir.
 
+### 7.2a 2. Klasse – Brüche addieren und subtrahieren
+Dosya: `inhalte/lernpakete/2-klasse/brueche-addieren-subtrahieren.json` (yetkinlik `MS2-ZM-01`)
+
+- **Erklärung:** 6 bölüm (çizimli): paydaları eşit kesirler, "paydalar toplanmaz!" uyarısı, ortak payda (EKOK),
+  sonucu sadeleştirme, tam sayılı kesirler (gemischte Zahlen), "geriye ne kaldı?" problemleri
+- **Üben:** 9 şablon: eşit paydalı toplama/çıkarma, genişletme, farklı paydalı toplama/çıkarma, pizza problemi;
+  Standard AHS'de tam sayılı kesirler ve eksik kesri bulma
+- **Fehlerkatalog:** 12 tipik hata, ör. payları ve paydaları ayrı ayrı toplamak ([[1/2]] + [[1/3]] = [[2/5]]),
+  sadece paydayı genişletmek, tam kısımları unutmak, "kalan" yerine "yenen" kısmı vermek
+- Sonuçların sadeleştirilmesi istenir (sadeleştirilmemiş doğru cevap "fast richtig" sayılır).
+- **Lernzielkontrolle:** 10 soru, üç seviyeden
+
 ### 7.0 İlk ünite: Bruchzahlen darstellen und vergleichen
 Dosya: `inhalte/lernpakete/1-klasse/bruchzahlen-darstellen-vergleichen.json`
 
@@ -524,6 +536,7 @@ Alıştırma listesinde kullanımı: `{ "vorlage": "vergleich-zufall", "anzahl":
 | `{d.runden1}` … `{d.runden3}`, `{d.runden0}` | yuvarlanmış, örn. `0,4` (5'ten itibaren yukarı) |
 | `{d.abschneiden1}` … | yuvarlamadan kesilmiş, örn. `0,3` (tipik hatalar için) |
 | `{dez: d*10}` | hesap sonucu ondalık yazılır, örn. `3,5` |
+| `{gem: g+a+b}` | hesap sonucu tam sayılı kesir yazılır, örn. `1 1/4` |
 | `{tsd: a*1000}` | tam sayı binlik boşluklarla yazılır, örn. `12 345` (satır sonunda bölünmez) |
 | `{a.n*k}`, `{a+b}`, `{1-a}` | küçük hesaplar (+ − · : ve parantez), sonuç sadeleştirilmiş |
 

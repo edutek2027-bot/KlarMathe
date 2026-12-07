@@ -2,7 +2,7 @@
   "$schema": "../../schema/lehrplan.schema.json",
   "schulart": "Mittelschule",
   "quelle": "PRÜFEN: Fundstelle im RIS eintragen (Lehrplan der Mittelschule, Unterrichtsgegenstand Mathematik)",
-  "hinweis": "Die Arbeitstitel und die Einteilung der 1. Klasse sind ein Vorschlag von KlarMathe und keine offiziellen Formulierungen. Die offiziellen Texte bitte aus dem RIS in das Feld „lehrplantext“ kopieren und die Einteilung dabei überprüfen.",
+  "hinweis": "Die Arbeitstitel und die Einteilung der 1. und 2. Klasse sind ein Vorschlag von KlarMathe und keine offiziellen Formulierungen. Die offiziellen Texte bitte aus dem RIS in das Feld „lehrplantext“ kopieren und die Einteilung dabei überprüfen.",
   "kompetenzen": [
     {
       "code": "MS1-ZM-01",
@@ -142,6 +142,111 @@
       "lehrplantext": "PRÜFEN: Text aus RIS übernehmen",
       "voraussetzungen": [
         "MS1-ZM-01"
+      ]
+    },
+    {
+      "code": "MS2-ZM-01",
+      "klasse": 2,
+      "kompetenzbereich": "Zahlen und Maße",
+      "arbeitstitel": "Brüche addieren und subtrahieren",
+      "lehrplantext": "PRÜFEN: Text aus RIS übernehmen",
+      "voraussetzungen": [
+        "MS1-ZM-04",
+        "MS1-ZM-03"
+      ]
+    },
+    {
+      "code": "MS2-ZM-02",
+      "klasse": 2,
+      "kompetenzbereich": "Zahlen und Maße",
+      "arbeitstitel": "Brüche multiplizieren und dividieren",
+      "lehrplantext": "PRÜFEN: Text aus RIS übernehmen",
+      "voraussetzungen": [
+        "MS2-ZM-01"
+      ]
+    },
+    {
+      "code": "MS2-ZM-03",
+      "klasse": 2,
+      "kompetenzbereich": "Zahlen und Maße",
+      "arbeitstitel": "Prozent: Grundbegriffe",
+      "lehrplantext": "PRÜFEN: Text aus RIS übernehmen",
+      "voraussetzungen": [
+        "MS1-ZM-05",
+        "MS2-ZM-02"
+      ]
+    },
+    {
+      "code": "MS2-VF-01",
+      "klasse": 2,
+      "kompetenzbereich": "Variablen und Funktionen",
+      "arbeitstitel": "Terme und einfache Gleichungen",
+      "lehrplantext": "PRÜFEN: Text aus RIS übernehmen",
+      "voraussetzungen": [
+        "MS1-VF-01"
+      ]
+    },
+    {
+      "code": "MS2-VF-02",
+      "klasse": 2,
+      "kompetenzbereich": "Variablen und Funktionen",
+      "arbeitstitel": "Direkte und indirekte Proportionalität",
+      "lehrplantext": "PRÜFEN: Text aus RIS übernehmen",
+      "voraussetzungen": [
+        "MS1-VF-02"
+      ]
+    },
+    {
+      "code": "MS2-FK-01",
+      "klasse": 2,
+      "kompetenzbereich": "Figuren und Körper",
+      "arbeitstitel": "Dreiecke",
+      "lehrplantext": "PRÜFEN: Text aus RIS übernehmen",
+      "voraussetzungen": [
+        "MS1-FK-02"
+      ]
+    },
+    {
+      "code": "MS2-FK-02",
+      "klasse": 2,
+      "kompetenzbereich": "Figuren und Körper",
+      "arbeitstitel": "Vierecke und Symmetrie",
+      "lehrplantext": "PRÜFEN: Text aus RIS übernehmen",
+      "voraussetzungen": [
+        "MS2-FK-01"
+      ]
+    },
+    {
+      "code": "MS2-FK-03",
+      "klasse": 2,
+      "kompetenzbereich": "Figuren und Körper",
+      "arbeitstitel": "Flächeninhalt von Dreieck, Parallelogramm und Trapez",
+      "lehrplantext": "PRÜFEN: Text aus RIS übernehmen",
+      "voraussetzungen": [
+        "MS1-FK-03",
+        "MS2-FK-02"
+      ]
+    },
+    {
+      "code": "MS2-FK-04",
+      "klasse": 2,
+      "kompetenzbereich": "Figuren und Körper",
+      "arbeitstitel": "Prismen: Oberfläche und Volumen",
+      "lehrplantext": "PRÜFEN: Text aus RIS übernehmen",
+      "voraussetzungen": [
+        "MS1-FK-04",
+        "MS2-FK-03"
+      ]
+    },
+    {
+      "code": "MS2-DZ-01",
+      "klasse": 2,
+      "kompetenzbereich": "Daten und Zufall",
+      "arbeitstitel": "Mittelwert und relative Häufigkeit",
+      "lehrplantext": "PRÜFEN: Text aus RIS übernehmen",
+      "voraussetzungen": [
+        "MS1-DZ-01",
+        "MS2-ZM-03"
       ]
     }
   ]

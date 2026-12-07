@@ -38,3 +38,12 @@ describe("Platzhalter", () => {
     expect(() => ersetzePlatzhalter("{a ? b}", k)).toThrow(PlatzhalterFehler);
   });
 });
+
+describe("{gem: …}", () => {
+  it("schreibt Rechenergebnisse als gemischte Zahl", () => {
+    const k = { a: { art: "bruch" as const, z: 3, n: 4 }, g: { art: "ganz" as const, wert: 2 } };
+    expect(ersetzePlatzhalter("{gem: g+a+a}", k)).toBe("3 1/2");
+    expect(ersetzePlatzhalter("{gem: a}", k)).toBe("3/4");
+    expect(ersetzePlatzhalter("{gem: a+a+a+a}", k)).toBe("3");
+  });
+});
