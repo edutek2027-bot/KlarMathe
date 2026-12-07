@@ -1,0 +1,979 @@
+{
+  "$schema": "../../../schema/lernpaket.schema.json",
+  "status": "fertig",
+  "id": "brueche-multiplizieren-dividieren",
+  "titel": "Brüche multiplizieren und dividieren",
+  "version": 1,
+  "kurzbeschreibung": "Du multiplizierst und dividierst Brüche, bildest den Kehrwert, berechnest Anteile von Größen und löst Sachaufgaben.",
+  "lehrplanBezug": {
+    "klasse": 2,
+    "kompetenzbereich": "Zahlen und Maße",
+    "kompetenzen": [
+      "MS2-ZM-02"
+    ],
+    "handlungsbereiche": [
+      "Darstellen und Interpretieren",
+      "Operieren",
+      "Vermuten und Begründen",
+      "Modellieren und Problemlösen"
+    ]
+  },
+  "vorwissenCheck": {
+    "einleitung": "Bevor wir starten: Kürzen, Erweitern und das Einmaleins brauchst du gleich.",
+    "aufgaben": [
+      {
+        "id": "vw-kuerzen",
+        "typ": "zahl",
+        "frage": "Kürze so weit wie möglich: [[12/18]]",
+        "antwort": "2/3",
+        "format": "gekuerzt",
+        "kompetenz": "MS1-ZM-04",
+        "hilfen": [
+          "Größter gemeinsamer Teiler von 12 und 18?",
+          "Durch 6."
+        ],
+        "loesungsweg": "[[12/18]] = [[2/3]]"
+      },
+      {
+        "id": "vw-plus",
+        "typ": "zahl",
+        "frage": "Rechne: [[1/4]] + [[1/2]]",
+        "antwort": "3/4",
+        "format": "gekuerzt",
+        "kompetenz": "MS2-ZM-01",
+        "hilfen": [
+          "[[1/2]] = [[2/4]].",
+          "[[1/4]] + [[2/4]]."
+        ],
+        "loesungsweg": "[[1/4]] + [[2/4]] = [[3/4]]"
+      },
+      {
+        "id": "vw-mal",
+        "typ": "zahl",
+        "frage": "Rechne: 7 · 8",
+        "antwort": "56",
+        "kompetenz": "MS1-ZM-02",
+        "hilfen": [
+          "Siebenerreihe.",
+          "7 · 8 = 56."
+        ],
+        "loesungsweg": "56"
+      },
+      {
+        "id": "vw-drittel",
+        "typ": "zahl",
+        "frage": "Wie viel ist ein **Drittel** von 24?",
+        "antwort": "8",
+        "kompetenz": "MS1-ZM-04",
+        "hilfen": [
+          "Teile 24 in 3 gleiche Teile.",
+          "24 : 3."
+        ],
+        "loesungsweg": "24 : 3 = 8."
+      },
+      {
+        "id": "vw-unecht",
+        "typ": "zahl",
+        "frage": "Schreib [[7/4]] als gemischte Zahl.",
+        "antwort": "1 3/4",
+        "format": "gemischt",
+        "kompetenz": "MS1-ZM-04",
+        "hilfen": [
+          "Wie viele ganze Vierer passen in 7?",
+          "4 passt einmal, Rest 3."
+        ],
+        "loesungsweg": "[[7/4]] = [[1 3/4]]"
+      }
+    ],
+    "bestehensgrenze": 0.6,
+    "beiNichtBestehen": {
+      "text": "Einige Grundlagen sitzen noch nicht ganz. Wiederhole zuerst **Brüche addieren und subtrahieren**. Du kannst aber auch gleich weitermachen.",
+      "empfehlung": [
+        "MS2-ZM-01",
+        "MS1-ZM-04"
+      ]
+    }
+  },
+  "erklaerung": {
+    "einleitung": "Drei Kinder bekommen je [[3/4]] Liter Saft – wie viel ist das zusammen? Und wie viele [[1/4]]-Liter-Becher kann man aus 2 Litern füllen? Hier lernst du Mal- und Durch-Rechnen mit Brüchen.",
+    "abschnitte": [
+      {
+        "titel": "Bruch mal Zahl",
+        "text": "[[3/4]] · 3 heißt: [[3/4]] + [[3/4]] + [[3/4]] = [[9/4]].\nRegel: Nur den **Zähler** mit der Zahl multiplizieren, der Nenner bleibt.\n[[3/4]] · 3 = [[9/4]] = [[2 1/4]]",
+        "bilder": [
+          {
+            "art": "kreis",
+            "teile": 4,
+            "gefaerbt": 3,
+            "beschriftung": "3/4"
+          },
+          {
+            "art": "kreis",
+            "teile": 4,
+            "gefaerbt": 3,
+            "beschriftung": "3/4"
+          },
+          {
+            "art": "kreis",
+            "teile": 4,
+            "gefaerbt": 3,
+            "beschriftung": "3/4"
+          }
+        ]
+      },
+      {
+        "titel": "Anteil von einer Größe",
+        "text": "„[[3/4]] von 20 €“ bedeutet [[3/4]] · 20.\nSo rechnest du: zuerst **durch den Nenner** (ein Viertel von 20 € = 5 €), dann **mal den Zähler** (3 · 5 € = 15 €)."
+      },
+      {
+        "titel": "Bruch mal Bruch",
+        "text": "**Zähler mal Zähler, Nenner mal Nenner.**\n[[2/3]] · [[3/5]] = [[6/15]] = [[2/5]]\nTipp: **Vorher kürzen** (auch über Kreuz) macht die Zahlen kleiner: Die 3 im Nenner und die 3 im Zähler kürzen sich weg → [[2/1]] · [[1/5]] = [[2/5]].\nAnders als beim Addieren brauchst du **keinen gemeinsamen Nenner**!",
+        "bilder": [
+          {
+            "art": "rechteck",
+            "teile": 15,
+            "gefaerbt": 6,
+            "beschriftung": "2/3 von 3/5 = 6/15"
+          }
+        ]
+      },
+      {
+        "titel": "Der Kehrwert",
+        "text": "Vertauscht man Zähler und Nenner, erhält man den **Kehrwert**.\nKehrwert von [[3/4]] ist [[4/3]]. Kehrwert von 5 ist [[1/5]].\nEin Bruch mal sein Kehrwert ergibt immer 1: [[3/4]] · [[4/3]] = 1."
+      },
+      {
+        "titel": "Dividieren",
+        "text": "**Durch einen Bruch dividieren = mit dem Kehrwert multiplizieren.**\n[[3/4]] : [[1/8]] = [[3/4]] · [[8/1]] = 6\n(Denn in [[3/4]] passen 6 Achtel.)\nDurch eine Zahl dividieren: [[2/3]] : 4 = [[2/3]] · [[1/4]] = [[2/12]] = [[1/6]]"
+      },
+      {
+        "titel": "Gemischte Zahlen",
+        "text": "Beim Multiplizieren und Dividieren verwandelst du gemischte Zahlen zuerst in **unechte Brüche**.\n[[2 1/3]] · 2 = [[7/3]] · 2 = [[14/3]] = [[4 2/3]]"
+      }
+    ]
+  },
+  "musterbeispiele": [
+    {
+      "titel": "Bruch mal Bruch mit Kürzen",
+      "aufgabe": "Berechne [[4/9]] · [[3/8]].",
+      "schritte": [
+        {
+          "schritt": "4 und 8 durch 4 kürzen, 3 und 9 durch 3 kürzen",
+          "begruendung": "Über Kreuz kürzen."
+        },
+        {
+          "schritt": "[[1/3]] · [[1/2]] = [[1/6]]",
+          "begruendung": "Zähler mal Zähler, Nenner mal Nenner."
+        }
+      ],
+      "ergebnis": "[[4/9]] · [[3/8]] = [[1/6]]"
+    },
+    {
+      "titel": "Bruch durch Bruch",
+      "aufgabe": "Berechne [[5/6]] : [[2/3]].",
+      "schritte": [
+        {
+          "schritt": "[[5/6]] · [[3/2]]",
+          "begruendung": "Mit dem Kehrwert von [[2/3]] multiplizieren."
+        },
+        {
+          "schritt": "[[15/12]] = [[5/4]] = [[1 1/4]]",
+          "begruendung": "Multiplizieren und kürzen."
+        }
+      ],
+      "ergebnis": "[[5/6]] : [[2/3]] = [[1 1/4]]"
+    },
+    {
+      "titel": "Anteil berechnen",
+      "aufgabe": "Eine Klasse hat 28 Kinder. [[3/7]] davon fahren mit dem Bus. Wie viele sind das?",
+      "schritte": [
+        {
+          "schritt": "28 : 7 = 4",
+          "begruendung": "Ein Siebentel."
+        },
+        {
+          "schritt": "4 · 3 = 12",
+          "begruendung": "Drei Siebentel."
+        }
+      ],
+      "ergebnis": "12 Kinder fahren mit dem Bus."
+    }
+  ],
+  "ueben": {
+    "grundlagen": [
+      {
+        "id": "g-von",
+        "typ": "zahl",
+        "frage": "Wie viel sind [[2/5]] von 35 Äpfeln?",
+        "antwort": "14",
+        "kompetenz": "MS2-ZM-02",
+        "handlungsbereich": "Operieren",
+        "hilfen": [
+          "35 : 5 = 7 (ein Fünftel).",
+          "7 · 2."
+        ],
+        "loesungsweg": "35 : 5 = 7, 7 · 2 = 14 Äpfel."
+      },
+      {
+        "vorlage": "kehrwert",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "mal-zahl",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "anteil-von",
+        "anzahl": 2
+      },
+      {
+        "id": "g-regel",
+        "typ": "auswahl",
+        "frage": "Wie multipliziert man zwei Brüche?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Zähler mal Zähler und Nenner mal Nenner"
+          },
+          {
+            "id": "b",
+            "text": "Zuerst gemeinsamer Nenner, dann Zähler mal Zähler"
+          },
+          {
+            "id": "c",
+            "text": "Zähler plus Zähler, Nenner mal Nenner"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS2-ZM-02",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Beim Multiplizieren brauchst du keinen gemeinsamen Nenner.",
+          "Oben mal oben, unten mal unten."
+        ],
+        "loesungsweg": "Zähler mal Zähler, Nenner mal Nenner."
+      }
+    ],
+    "standard": [
+      {
+        "vorlage": "mal-bruch",
+        "anzahl": 3
+      },
+      {
+        "vorlage": "durch-zahl",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "durch-bruch",
+        "anzahl": 3
+      },
+      {
+        "vorlage": "flaschen",
+        "anzahl": 1
+      },
+      {
+        "id": "s-kuerzen",
+        "typ": "zahl",
+        "frage": "Kürze vorher und rechne: [[5/12]] · [[4/15]]",
+        "antwort": "1/9",
+        "format": "gekuerzt",
+        "kompetenz": "MS2-ZM-02",
+        "handlungsbereich": "Operieren",
+        "hilfen": [
+          "5 und 15 durch 5 kürzen, 4 und 12 durch 4.",
+          "[[1/3]] · [[1/3]]."
+        ],
+        "loesungsweg": "[[1/3]] · [[1/3]] = [[1/9]]"
+      }
+    ],
+    "standardAHS": [
+      {
+        "vorlage": "gemischt-mal",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "rest-anteil",
+        "anzahl": 2
+      },
+      {
+        "id": "a-groesser",
+        "typ": "auswahl",
+        "frage": "Ist [[3/4]] · [[2/3]] größer oder kleiner als [[3/4]]?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "größer, weil man multipliziert"
+          },
+          {
+            "id": "b",
+            "text": "kleiner, weil man mit einer Zahl kleiner als 1 multipliziert"
+          },
+          {
+            "id": "c",
+            "text": "gleich groß"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS2-ZM-02",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "[[2/3]] ist weniger als ein Ganzes.",
+          "Zwei Drittel **von** [[3/4]] ist ein Teil davon."
+        ],
+        "loesungsweg": "Mal einer Zahl kleiner als 1 wird das Ergebnis kleiner: [[1/2]] < [[3/4]]."
+      }
+    ]
+  },
+  "vorlagen": [
+    {
+      "id": "kehrwert",
+      "beschreibung": "Den Kehrwert eines Bruchs angeben.",
+      "parameter": {
+        "a": {
+          "art": "bruch",
+          "nenner": {
+            "min": 2,
+            "max": 12
+          },
+          "kuerzbar": false
+        }
+      },
+      "aufgabe": {
+        "id": "kehrwert-aufgabe",
+        "typ": "zahl",
+        "frage": "Gib den **Kehrwert** von [[{a}]] an.",
+        "antwort": "{1/a}",
+        "kompetenz": "MS2-ZM-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "kehrwert-gleich"
+        ],
+        "hilfen": [
+          "Beim Kehrwert werden Zähler und Nenner **vertauscht**.",
+          "Aus [[{a}]] wird [[{a.n}/{a.z}]]."
+        ],
+        "loesungsweg": "Kehrwert von [[{a}]] ist [[{a.n}/{a.z}]]."
+      }
+    },
+    {
+      "id": "mal-zahl",
+      "beschreibung": "Bruch mal natürliche Zahl.",
+      "parameter": {
+        "a": {
+          "art": "bruch",
+          "nenner": [
+            3,
+            4,
+            5,
+            6,
+            8,
+            10,
+            12
+          ]
+        },
+        "k": {
+          "art": "ganz",
+          "min": 2,
+          "max": 6
+        }
+      },
+      "aufgabe": {
+        "id": "mal-zahl-aufgabe",
+        "typ": "zahl",
+        "frage": "Rechne und kürze, wenn möglich: [[{a}]] · {k}",
+        "antwort": "{a*k}",
+        "format": "gekuerzt",
+        "kompetenz": "MS2-ZM-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "beide-multipliziert"
+        ],
+        "hilfen": [
+          "Nur der **Zähler** wird mit {k} multipliziert. Der Nenner bleibt.",
+          "{a.z} · {k} = {a.z*k}. Dann kürzen."
+        ],
+        "loesungsweg": "[[{a}]] · {k} = [[{a.z*k}/{a.n}]] = [[{a*k}]]"
+      }
+    },
+    {
+      "id": "mal-bruch",
+      "beschreibung": "Bruch mal Bruch.",
+      "parameter": {
+        "a": {
+          "art": "bruch",
+          "nenner": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            8
+          ]
+        },
+        "b": {
+          "art": "bruch",
+          "nenner": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            9,
+            10
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "mal-bruch-aufgabe",
+        "typ": "zahl",
+        "frage": "Rechne und kürze, wenn möglich: [[{a}]] · [[{b}]]",
+        "antwort": "{a*b}",
+        "format": "gekuerzt",
+        "kompetenz": "MS2-ZM-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "mal-addiert",
+          "nenner-addiert-mal"
+        ],
+        "hilfen": [
+          "**Zähler mal Zähler**, **Nenner mal Nenner**. Einen gemeinsamen Nenner brauchst du hier **nicht**!",
+          "Kürze vorher über Kreuz, dann werden die Zahlen kleiner."
+        ],
+        "loesungsweg": "[[{a}]] · [[{b}]] = [[{a.z*b.z}/{a.n*b.n}]] = [[{a*b}]]"
+      }
+    },
+    {
+      "id": "durch-zahl",
+      "beschreibung": "Bruch durch natürliche Zahl.",
+      "parameter": {
+        "a": {
+          "art": "bruch",
+          "nenner": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            8
+          ]
+        },
+        "k": {
+          "art": "ganz",
+          "min": 2,
+          "max": 5
+        }
+      },
+      "aufgabe": {
+        "id": "durch-zahl-aufgabe",
+        "typ": "zahl",
+        "frage": "Rechne und kürze, wenn möglich: [[{a}]] : {k}",
+        "antwort": "{a/k}",
+        "format": "gekuerzt",
+        "kompetenz": "MS2-ZM-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "mal-statt-durch"
+        ],
+        "hilfen": [
+          "Wird etwas in {k} Teile geteilt, wird jeder Teil {k}-mal **kleiner**.",
+          "Multipliziere den **Nenner** mit {k} (oder teile den Zähler, wenn das geht)."
+        ],
+        "loesungsweg": "[[{a}]] : {k} = [[{a.z}/{a.n*k}]] = [[{a/k}]]"
+      }
+    },
+    {
+      "id": "durch-bruch",
+      "beschreibung": "Bruch durch Bruch (mit dem Kehrwert multiplizieren).",
+      "parameter": {
+        "a": {
+          "art": "bruch",
+          "nenner": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            8
+          ]
+        },
+        "b": {
+          "art": "bruch",
+          "nenner": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "durch-bruch-aufgabe",
+        "typ": "zahl",
+        "frage": "Rechne und kürze, wenn möglich: [[{a}]] : [[{b}]]",
+        "antwort": "{a/b}",
+        "format": "gekuerzt",
+        "kompetenz": "MS2-ZM-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "kein-kehrwert",
+          "falscher-kehrwert"
+        ],
+        "hilfen": [
+          "Durch einen Bruch dividieren heißt: mit dem **Kehrwert** multiplizieren.",
+          "[[{a}]] : [[{b}]] = [[{a}]] · [[{b.n}/{b.z}]]"
+        ],
+        "loesungsweg": "[[{a}]] : [[{b}]] = [[{a}]] · [[{b.n}/{b.z}]] = [[{a/b}]]"
+      },
+      "bedingungen": [
+        {
+          "art": "nichtGleichwertig",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anteil-von",
+      "beschreibung": "Bruchteil einer Größe berechnen.",
+      "parameter": {
+        "a": {
+          "art": "bruch",
+          "nenner": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            10
+          ]
+        },
+        "x": {
+          "art": "ganz",
+          "min": 2,
+          "max": 12
+        },
+        "e": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "v": "Euro",
+              "e": "€",
+              "s": "Ein Fahrrad kostet"
+            },
+            {
+              "v": "Kilogramm",
+              "e": "kg",
+              "s": "Ein Sack Erdäpfel wiegt"
+            },
+            {
+              "v": "Minuten",
+              "e": "min",
+              "s": "Der Film dauert"
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "anteil-von-aufgabe",
+        "typ": "zahl",
+        "frage": "{e.s} **{x*a.n} {e.e}**. Wie viel sind [[{a}]] davon?",
+        "antwort": "{a*x*a.n}",
+        "einheit": "{e.e}",
+        "kompetenz": "MS2-ZM-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "nur-ein-teil",
+          "falsch-herum"
+        ],
+        "hilfen": [
+          "Teile zuerst durch den **Nenner** {a.n}: So viel ist ein Teil.",
+          "Dann mal den **Zähler** {a.z}."
+        ],
+        "loesungsweg": "{x*a.n} : {a.n} = {x}, {x} · {a.z} = {a.z*x} {e.e}."
+      }
+    },
+    {
+      "id": "flaschen",
+      "beschreibung": "Sachaufgabe: Wie oft passt ein Bruchteil hinein?",
+      "parameter": {
+        "n": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "n": 2
+            },
+            {
+              "n": 3
+            },
+            {
+              "n": 4
+            },
+            {
+              "n": 5
+            },
+            {
+              "n": 10
+            }
+          ]
+        },
+        "k": {
+          "art": "ganz",
+          "min": 2,
+          "max": 12
+        }
+      },
+      "aufgabe": {
+        "id": "flaschen-aufgabe",
+        "typ": "zahl",
+        "frage": "Wie viele Flaschen mit [[1/{n.n}]] Liter kann man mit **{k} Litern** Saft füllen?",
+        "antwort": "{k*n.n}",
+        "textaufgabe": true,
+        "kompetenz": "MS2-ZM-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "flaschen-mal"
+        ],
+        "hilfen": [
+          "Wie viele [[1/{n.n}]]-Liter-Flaschen sind in **einem** Liter?",
+          "{k} : [[1/{n.n}]] = {k} · {n.n}"
+        ],
+        "loesungsweg": "In einen Liter passen {n.n} Flaschen. {k} · {n.n} = {k*n.n} Flaschen."
+      }
+    },
+    {
+      "id": "gemischt-mal",
+      "beschreibung": "Gemischte Zahl mal natürliche Zahl. (Standard AHS)",
+      "parameter": {
+        "g": {
+          "art": "ganz",
+          "min": 1,
+          "max": 4
+        },
+        "a": {
+          "art": "bruch",
+          "nenner": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "kuerzbar": false
+        },
+        "k": {
+          "art": "ganz",
+          "min": 2,
+          "max": 5
+        }
+      },
+      "aufgabe": {
+        "id": "gemischt-mal-aufgabe",
+        "typ": "zahl",
+        "frage": "Rechne und schreib als gemischte Zahl: [[{g} {a}]] · {k}",
+        "antwort": "{gem: (g+a)*k}",
+        "format": "gemischt",
+        "kompetenz": "MS2-ZM-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "nur-ganze-mal"
+        ],
+        "hilfen": [
+          "Verwandle die gemischte Zahl zuerst in einen unechten Bruch.",
+          "[[{g} {a}]] = [[{g*a.n+a.z}/{a.n}]]. Dann mal {k}."
+        ],
+        "loesungsweg": "[[{g} {a}]] · {k} = [[{g*a.n+a.z}/{a.n}]] · {k} = [[{(g*a.n+a.z)*k}/{a.n}]] = [[{gem: (g+a)*k}]]"
+      }
+    },
+    {
+      "id": "rest-anteil",
+      "beschreibung": "Anteil vom Rest. (Standard AHS)",
+      "parameter": {
+        "a": {
+          "art": "bruch",
+          "nenner": [
+            3,
+            4,
+            5
+          ],
+          "zaehler": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "b": {
+          "art": "bruch",
+          "nenner": [
+            2,
+            3,
+            4
+          ],
+          "zaehler": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "x": {
+          "art": "ganz",
+          "min": 2,
+          "max": 6
+        }
+      },
+      "aufgabe": {
+        "id": "rest-anteil-aufgabe",
+        "typ": "zahl",
+        "frage": "Von **{x*a.n*b.n} €** Taschengeld gibt Sara [[{a}]] für Bücher aus. Vom **Rest** spart sie [[{b}]]. Wie viel Euro spart sie?",
+        "antwort": "{(1-a)*b*x*a.n*b.n}",
+        "einheit": "€",
+        "textaufgabe": true,
+        "kompetenz": "MS2-ZM-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "vom-ganzen"
+        ],
+        "hilfen": [
+          "Rechne zuerst, wie viel für Bücher ausgegeben wird, und dann den Rest.",
+          "Nimm [[{b}]] vom **Rest**, nicht vom ganzen Geld."
+        ],
+        "loesungsweg": "Bücher: [[{a}]] von {x*a.n*b.n} € = {a*x*a.n*b.n} €. Rest: {(1-a)*x*a.n*b.n} €. Davon [[{b}]]: {(1-a)*b*x*a.n*b.n} €."
+      }
+    }
+  ],
+  "fehlerkatalog": [
+    {
+      "id": "kehrwert-gleich",
+      "beschreibung": "Bruch unverändert gelassen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a}"
+      },
+      "rueckmeldung": "Beim Kehrwert werden Zähler und Nenner **vertauscht** – oben und unten tauschen den Platz."
+    },
+    {
+      "id": "beide-multipliziert",
+      "beschreibung": "Zähler und Nenner mit der Zahl multipliziert (= erweitert).",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a}"
+      },
+      "rueckmeldung": "Du hast Zähler **und** Nenner multipliziert – das ist Erweitern, der Wert bleibt gleich. Beim Multiplizieren mit einer Zahl wird nur der **Zähler** multipliziert."
+    },
+    {
+      "id": "mal-addiert",
+      "beschreibung": "Addiert statt multipliziert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a+b}"
+      },
+      "rueckmeldung": "Hier wird **multipliziert**: Zähler mal Zähler, Nenner mal Nenner."
+    },
+    {
+      "id": "nenner-addiert-mal",
+      "beschreibung": "Nenner addiert statt multipliziert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{(a.z*b.z)/(a.n+b.n)}"
+      },
+      "rueckmeldung": "Beim Multiplizieren werden auch die **Nenner multipliziert**, nicht addiert."
+    },
+    {
+      "id": "mal-statt-durch",
+      "beschreibung": "Multipliziert statt dividiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a*k}"
+      },
+      "rueckmeldung": "Du hast multipliziert. Beim Dividieren durch {k} wird das Ergebnis **kleiner**: Multipliziere den **Nenner** mit {k}."
+    },
+    {
+      "id": "kein-kehrwert",
+      "beschreibung": "Einfach multipliziert, ohne Kehrwert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a*b}"
+      },
+      "rueckmeldung": "Du hast multipliziert, ohne den **Kehrwert** zu bilden. Durch [[{b}]] dividieren heißt: mal [[{b.n}/{b.z}]]."
+    },
+    {
+      "id": "falscher-kehrwert",
+      "beschreibung": "Kehrwert vom ersten Bruch genommen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{b/a}"
+      },
+      "rueckmeldung": "Du hast den Kehrwert vom **falschen** Bruch genommen. Nur der zweite Bruch (der Divisor) wird umgedreht."
+    },
+    {
+      "id": "nur-ein-teil",
+      "beschreibung": "Nur durch den Nenner geteilt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{x}"
+      },
+      "rueckmeldung": "Das ist erst **ein** Teil ([[1/{a.n}]]). Du brauchst {a.z} solche Teile: noch mal {a.z}."
+    },
+    {
+      "id": "falsch-herum",
+      "beschreibung": "Durch den Zähler geteilt und mit dem Nenner multipliziert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{x*a.n*a.n/a.z}"
+      },
+      "rueckmeldung": "Umgekehrt: Teile durch den **Nenner** ({a.n}) und multipliziere mit dem **Zähler** ({a.z})."
+    },
+    {
+      "id": "flaschen-mal",
+      "beschreibung": "Mit dem Bruch multipliziert statt dividiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{k/n.n}"
+      },
+      "rueckmeldung": "Du hast {k} · [[1/{n.n}]] gerechnet. Gefragt ist, **wie oft** [[1/{n.n}]] in {k} hineinpasst – also dividieren."
+    },
+    {
+      "id": "nur-ganze-mal",
+      "beschreibung": "Nur die Ganzen multipliziert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{g*k+a}"
+      },
+      "rueckmeldung": "Du hast nur die Ganzen mit {k} multipliziert. Auch der Bruchteil [[{a}]] muss mal {k} genommen werden."
+    },
+    {
+      "id": "vom-ganzen",
+      "beschreibung": "Den zweiten Anteil vom ganzen Betrag genommen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{b*x*a.n*b.n}"
+      },
+      "rueckmeldung": "Sara spart [[{b}]] vom **Rest**, nicht vom ganzen Taschengeld. Zieh zuerst das Geld für Bücher ab."
+    }
+  ],
+  "hausuebung": {
+    "einleitung": "Deine Hausübung: Mal – Zähler mal Zähler, Nenner mal Nenner. Durch – mit dem Kehrwert multiplizieren.",
+    "aufgaben": [
+      {
+        "vorlage": "mal-bruch",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "durch-bruch",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "anteil-von",
+        "anzahl": 1
+      },
+      {
+        "id": "h-kuchen",
+        "typ": "zahl",
+        "frage": "Für einen Kuchen braucht man [[3/4]] kg Mehl. Wie viel Mehl braucht man für **3 Kuchen**? (gemischte Zahl)",
+        "antwort": "2 1/4",
+        "format": "gemischt",
+        "einheit": "kg",
+        "textaufgabe": true,
+        "kompetenz": "MS2-ZM-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "[[3/4]] · 3.",
+          "[[9/4]] als gemischte Zahl."
+        ],
+        "loesungsweg": "[[3/4]] · 3 = [[9/4]] = [[2 1/4]] kg."
+      },
+      {
+        "id": "h-band",
+        "typ": "zahl",
+        "frage": "Ein Band ist [[3/4]] m lang. Es wird in Stücke zu je [[1/8]] m geschnitten. Wie viele Stücke entstehen?",
+        "antwort": "6",
+        "textaufgabe": true,
+        "kompetenz": "MS2-ZM-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Wie oft passt [[1/8]] in [[3/4]]?",
+          "[[3/4]] : [[1/8]] = [[3/4]] · 8."
+        ],
+        "loesungsweg": "[[3/4]] : [[1/8]] = 6 Stücke."
+      }
+    ]
+  },
+  "wiederholung": {
+    "abstaendeTage": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "aufgaben": [
+      {
+        "vorlage": "mal-zahl",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "mal-bruch",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "durch-bruch",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "anteil-von",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "kehrwert",
+        "anzahl": 1
+      }
+    ]
+  },
+  "lernzielkontrolle": {
+    "einleitung": "Jetzt kannst du zeigen, was du gelernt hast – wie bei einer kleinen Schularbeit. Es gibt keine Tipps und du hast pro Aufgabe einen Versuch. Am Ende siehst du, was du schon sicher kannst und was du noch üben solltest.",
+    "aufgaben": [
+      {
+        "vorlage": "kehrwert",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "mal-zahl",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "anteil-von",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "mal-bruch",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "mal-bruch",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "durch-zahl",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "durch-bruch",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "flaschen",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "gemischt-mal",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "rest-anteil",
+        "niveau": "standardAHS"
+      }
+    ]
+  }
+}

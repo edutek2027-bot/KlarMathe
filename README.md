@@ -167,6 +167,16 @@ Dosya: `inhalte/lernpakete/2-klasse/brueche-addieren-subtrahieren.json` (yetkinl
 - Sonuçların sadeleştirilmesi istenir (sadeleştirilmemiş doğru cevap "fast richtig" sayılır).
 - **Lernzielkontrolle:** 10 soru, üç seviyeden
 
+### 7.2b 2. Klasse – Brüche multiplizieren und dividieren
+Dosya: `inhalte/lernpakete/2-klasse/brueche-multiplizieren-dividieren.json` (yetkinlik `MS2-ZM-02`)
+
+- **Erklärung:** 6 bölüm: kesir × sayı, bir büyüklüğün kesri ("20 €'nun [[3/4]]'ü"), kesir × kesir (çapraz sadeleştirme),
+  ters kesir (Kehrwert), bölme = ters kesirle çarpma, tam sayılı kesirler
+- **Üben:** 9 şablon (ters kesir, çarpma, bölme, pay hesabı, şişe problemi; AHS'de tam sayılı kesir ve "kalanın kesri")
+- **Fehlerkatalog:** 12 tipik hata, ör. sayıyla çarparken payı ve paydayı birlikte çarpmak (= genişletmek),
+  bölmede ters kesir almamak veya yanlış kesri ters çevirmek, "kalanın" yerine "tamamın" kesrini almak
+- **Lernzielkontrolle:** 10 soru, üç seviyeden
+
 ### 7.0 İlk ünite: Bruchzahlen darstellen und vergleichen
 Dosya: `inhalte/lernpakete/1-klasse/bruchzahlen-darstellen-vergleichen.json`
 
