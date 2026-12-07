@@ -47,3 +47,14 @@ describe("{gem: …}", () => {
     expect(ersetzePlatzhalter("{gem: a+a+a+a}", k)).toBe("3");
   });
 });
+
+describe("{neg: …} und {kl: …}", () => {
+  it("schreibt negative Zahlen mit echtem Minus, bei kl: in Klammern", () => {
+    const k = { a: { art: "ganz" as const, wert: 2 }, b: { art: "ganz" as const, wert: 5 } };
+    expect(ersetzePlatzhalter("{neg: a-b}", k)).toBe("−3");
+    expect(ersetzePlatzhalter("{kl: a-b}", k)).toBe("(−3)");
+    expect(ersetzePlatzhalter("{kl: b-a}", k)).toBe("3");
+    expect(ersetzePlatzhalter("{neg: (a-b)/2}", k)).toBe("−1,5");
+    expect(ersetzePlatzhalter("{kl: 0-a}", k)).toBe("(−2)");
+  });
+});

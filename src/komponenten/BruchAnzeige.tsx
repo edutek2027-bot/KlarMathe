@@ -47,6 +47,6 @@ export function BruchAnzeige({ text, gross = false }: { text: string; gross?: bo
   }
   // plain numbers: show with Austrian decimal comma
   const e = leseEingabe(t);
-  const anzeige = e.ok && e.form === "dezimal" ? t.replace(".", ",") : t;
+  const anzeige = (e.ok && e.form === "dezimal" ? t.replace(".", ",") : t).replace(/^-/, "−");
   return <span className={gross ? "zahl-gross" : undefined}>{anzeige}</span>;
 }

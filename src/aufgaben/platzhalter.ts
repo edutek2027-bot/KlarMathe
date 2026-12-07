@@ -162,6 +162,13 @@ export function platzhalterText(inhalt: string, kontext: Kontext): string {
     if (d === null) throw new PlatzhalterFehler(`„{${inhalt}}“ hat keine endliche Dezimaldarstellung.`);
     return d;
   }
+  // signed numbers for display: {neg: a-b} -> "−3", {kl: a-b} -> "(−3)" (positive numbers stay plain)
+  const vz = inhalt.trim().match(/^(neg|kl):\s*(.+)$/);
+  if (vz) {
+    const b = rechne(vz[2], kontext);
+    const text = (b.istGanz() ? String(b.zaehler) : (bruchAlsDezimal(b) ?? b.toString())).replace("-", "−");
+    return vz[1] === "kl" && b.zaehler < 0 ? `(${text})` : text;
+  }
   const gem = inhalt.trim().match(/^gem:\s*(.+)$/);
   if (gem) return formatiereGemischt(rechne(gem[1], kontext));
   const rund = inhalt.trim().match(/^([a-z])\.(runden|abschneiden)([0-3])$/);

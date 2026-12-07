@@ -269,6 +269,18 @@ Dosya: `inhalte/lernpakete/2-klasse/mittelwert-relative-haeufigkeit.json` (yetki
 - **Lernzielkontrolle:** 10 soru, üç seviyeden
 - Kod: sütun grafiğinde değerler gösterildiğinde en üstteki sayı artık eksen başlığıyla çakışmıyor.
 
+### 7.3a 3. Klasse – Negative Zahlen: darstellen, ordnen, addieren und subtrahieren
+Dosya: `inhalte/lernpakete/3-klasse/negative-zahlen.json` (yetkinlik `MS3-ZM-01`)
+
+- **Erklärung:** 5 bölüm: negatif sayılar ve sayı doğrusu, mutlak değer ve ters sayı, sıralama,
+  sayı doğrusunda toplama/çıkarma (+ sağa, − sola), negatif sayı çıkarmak = tersini eklemek
+- **Üben:** 10 şablon (sayı doğrusunda işaretleme, karşılaştırma, sıralama, sıcaklık farkı, toplama, çıkarma,
+  eksi-eksi; AHS'de üç sayının toplamı, banka hesabı, deniz seviyesine göre yükseklik farkı)
+- **Fehlerkatalog:** 7 tipik hata, ör. işaretleri farklı sayılarda mutlak değerleri toplamak, sonucun işaretini yanlış almak,
+  − (−3) yerine − 3 hesaplamak
+- **Lernzielkontrolle:** 10 soru, üç seviyeden
+- Kod: yeni yer tutucular `{neg: …}` ve `{kl: …}`; düz sayılarda eksi işareti artık tipografik "−" olarak gösteriliyor.
+
 ### 7.0 İlk ünite: Bruchzahlen darstellen und vergleichen
 Dosya: `inhalte/lernpakete/1-klasse/bruchzahlen-darstellen-vergleichen.json`
 
@@ -639,6 +651,8 @@ Alıştırma listesinde kullanımı: `{ "vorlage": "vergleich-zufall", "anzahl":
 | `{d.abschneiden1}` … | yuvarlamadan kesilmiş, örn. `0,3` (tipik hatalar için) |
 | `{dez: d*10}` | hesap sonucu ondalık yazılır, örn. `3,5` |
 | `{gem: g+a+b}` | hesap sonucu tam sayılı kesir yazılır, örn. `1 1/4` |
+| `{neg: a-b}` | negatif sonuç gerçek eksi işaretiyle yazılır, örn. `−3` |
+| `{kl: a-b}` | negatifse parantez içinde, örn. `(−3)`; pozitifse sadece `3` (örn. `5 − {kl: 0-a}`) |
 | `{tsd: a*1000}` | tam sayı binlik boşluklarla yazılır, örn. `12 345` (satır sonunda bölünmez) |
 | `{a.n*k}`, `{a+b}`, `{1-a}` | küçük hesaplar (+ − · : ve parantez), sonuç sadeleştirilmiş |
 

@@ -2,7 +2,7 @@
   "$schema": "../../schema/lehrplan.schema.json",
   "schulart": "Mittelschule",
   "quelle": "PRÜFEN: Fundstelle im RIS eintragen (Lehrplan der Mittelschule, Unterrichtsgegenstand Mathematik)",
-  "hinweis": "Die Arbeitstitel und die Einteilung der 1. und 2. Klasse sind ein Vorschlag von KlarMathe und keine offiziellen Formulierungen. Die offiziellen Texte bitte aus dem RIS in das Feld „lehrplantext“ kopieren und die Einteilung dabei überprüfen.",
+  "hinweis": "Die Arbeitstitel und die Einteilung der 1. bis 3. Klasse sind ein Vorschlag von KlarMathe und keine offiziellen Formulierungen. Die offiziellen Texte bitte aus dem RIS in das Feld „lehrplantext“ kopieren und die Einteilung dabei überprüfen.",
   "kompetenzen": [
     {
       "code": "MS1-ZM-01",
@@ -247,6 +247,112 @@
       "voraussetzungen": [
         "MS1-DZ-01",
         "MS2-ZM-03"
+      ]
+    },
+    {
+      "code": "MS3-ZM-01",
+      "klasse": 3,
+      "kompetenzbereich": "Zahlen und Maße",
+      "arbeitstitel": "Negative Zahlen: darstellen, ordnen, addieren und subtrahieren",
+      "lehrplantext": "PRÜFEN: Text aus RIS übernehmen",
+      "voraussetzungen": [
+        "MS1-ZM-01",
+        "MS1-ZM-05"
+      ]
+    },
+    {
+      "code": "MS3-ZM-02",
+      "klasse": 3,
+      "kompetenzbereich": "Zahlen und Maße",
+      "arbeitstitel": "Rationale Zahlen multiplizieren und dividieren",
+      "lehrplantext": "PRÜFEN: Text aus RIS übernehmen",
+      "voraussetzungen": [
+        "MS3-ZM-01",
+        "MS2-ZM-02"
+      ]
+    },
+    {
+      "code": "MS3-ZM-03",
+      "klasse": 3,
+      "kompetenzbereich": "Zahlen und Maße",
+      "arbeitstitel": "Potenzen und Zehnerpotenzen",
+      "lehrplantext": "PRÜFEN: Text aus RIS übernehmen",
+      "voraussetzungen": [
+        "MS1-ZM-02",
+        "MS3-ZM-02"
+      ]
+    },
+    {
+      "code": "MS3-ZM-04",
+      "klasse": 3,
+      "kompetenzbereich": "Zahlen und Maße",
+      "arbeitstitel": "Prozentrechnung: Grundwert, Prozentwert, Prozentsatz",
+      "lehrplantext": "PRÜFEN: Text aus RIS übernehmen",
+      "voraussetzungen": [
+        "MS2-ZM-03"
+      ]
+    },
+    {
+      "code": "MS3-VF-01",
+      "klasse": 3,
+      "kompetenzbereich": "Variablen und Funktionen",
+      "arbeitstitel": "Terme umformen",
+      "lehrplantext": "PRÜFEN: Text aus RIS übernehmen",
+      "voraussetzungen": [
+        "MS2-VF-01",
+        "MS3-ZM-02"
+      ]
+    },
+    {
+      "code": "MS3-VF-02",
+      "klasse": 3,
+      "kompetenzbereich": "Variablen und Funktionen",
+      "arbeitstitel": "Lineare Gleichungen lösen",
+      "lehrplantext": "PRÜFEN: Text aus RIS übernehmen",
+      "voraussetzungen": [
+        "MS3-VF-01"
+      ]
+    },
+    {
+      "code": "MS3-FK-01",
+      "klasse": 3,
+      "kompetenzbereich": "Figuren und Körper",
+      "arbeitstitel": "Der Satz des Pythagoras",
+      "lehrplantext": "PRÜFEN: Text aus RIS übernehmen",
+      "voraussetzungen": [
+        "MS2-FK-01",
+        "MS3-ZM-03"
+      ]
+    },
+    {
+      "code": "MS3-FK-02",
+      "klasse": 3,
+      "kompetenzbereich": "Figuren und Körper",
+      "arbeitstitel": "Kreis: Umfang und Flächeninhalt",
+      "lehrplantext": "PRÜFEN: Text aus RIS übernehmen",
+      "voraussetzungen": [
+        "MS2-FK-03"
+      ]
+    },
+    {
+      "code": "MS3-FK-03",
+      "klasse": 3,
+      "kompetenzbereich": "Figuren und Körper",
+      "arbeitstitel": "Ähnlichkeit und Maßstab",
+      "lehrplantext": "PRÜFEN: Text aus RIS übernehmen",
+      "voraussetzungen": [
+        "MS2-VF-02",
+        "MS2-FK-02"
+      ]
+    },
+    {
+      "code": "MS3-DZ-01",
+      "klasse": 3,
+      "kompetenzbereich": "Daten und Zufall",
+      "arbeitstitel": "Zufall und Wahrscheinlichkeit",
+      "lehrplantext": "PRÜFEN: Text aus RIS übernehmen",
+      "voraussetzungen": [
+        "MS2-DZ-01"
       ]
     }
   ]

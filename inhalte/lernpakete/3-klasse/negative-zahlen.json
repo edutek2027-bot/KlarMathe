@@ -1,0 +1,922 @@
+{
+  "$schema": "../../../schema/lernpaket.schema.json",
+  "status": "fertig",
+  "id": "negative-zahlen",
+  "titel": "Negative Zahlen: darstellen, ordnen, addieren und subtrahieren",
+  "version": 1,
+  "kurzbeschreibung": "Du stellst negative Zahlen am Zahlenstrahl dar, ordnest sie und rechnest mit ihnen plus und minus – mit Temperaturen, Kontoständen und Höhen.",
+  "lehrplanBezug": {
+    "klasse": 3,
+    "kompetenzbereich": "Zahlen und Maße",
+    "kompetenzen": [
+      "MS3-ZM-01"
+    ],
+    "handlungsbereiche": [
+      "Darstellen und Interpretieren",
+      "Operieren",
+      "Vermuten und Begründen",
+      "Modellieren und Problemlösen"
+    ]
+  },
+  "vorwissenCheck": {
+    "einleitung": "Bevor wir starten: Zahlenstrahl, Addieren und Subtrahieren.",
+    "aufgaben": [
+      {
+        "id": "vw-diff",
+        "typ": "zahl",
+        "frage": "Berechne: 23 − 9",
+        "antwort": "14",
+        "kompetenz": "MS1-ZM-01",
+        "hilfen": [
+          "Erst bis 20, dann weiter.",
+          "23 − 3 − 6."
+        ],
+        "loesungsweg": "14"
+      },
+      {
+        "id": "vw-summe",
+        "typ": "zahl",
+        "frage": "Berechne: 17 + 8",
+        "antwort": "25",
+        "kompetenz": "MS1-ZM-01",
+        "hilfen": [
+          "17 + 3 = 20.",
+          "+ 5."
+        ],
+        "loesungsweg": "25"
+      },
+      {
+        "id": "vw-ordnen",
+        "typ": "ordnen",
+        "frage": "Ordne die Zahlen. Beginne mit der kleinsten.",
+        "zahlen": [
+          "2,5",
+          "12",
+          "0,5",
+          "2"
+        ],
+        "kompetenz": "MS1-ZM-05",
+        "hilfen": [
+          "Vergleiche zuerst die Stellen.",
+          "Die kleinste ist 0,5."
+        ],
+        "loesungsweg": "0,5 < 2 < 2,5 < 12"
+      },
+      {
+        "id": "vw-zs",
+        "typ": "zahlenstrahl",
+        "frage": "Markiere die Zahl 6 auf dem Zahlenstrahl.",
+        "ziel": "6",
+        "von": "0",
+        "bis": "10",
+        "einteilung": 10,
+        "kompetenz": "MS1-ZM-01",
+        "hilfen": [
+          "Jeder Teilstrich ist 1.",
+          "6 Schritte nach rechts."
+        ],
+        "loesungsweg": "Teilstrich 6."
+      },
+      {
+        "id": "vw-unterschied",
+        "typ": "zahl",
+        "frage": "Wie groß ist der Unterschied zwischen 8 und 20?",
+        "antwort": "12",
+        "kompetenz": "MS1-ZM-01",
+        "hilfen": [
+          "Größere minus kleinere Zahl.",
+          "20 − 8."
+        ],
+        "loesungsweg": "12"
+      }
+    ],
+    "bestehensgrenze": 0.6,
+    "beiNichtBestehen": {
+      "text": "Einige Grundlagen sitzen noch nicht ganz. Wiederhole zuerst **Natürliche Zahlen darstellen und ordnen** und **Mit natürlichen Zahlen rechnen**. Du kannst aber auch gleich weitermachen.",
+      "empfehlung": [
+        "MS1-ZM-01",
+        "MS1-ZM-02"
+      ]
+    }
+  },
+  "erklaerung": {
+    "einleitung": "Unter null: Temperaturen im Winter, Schulden auf dem Konto, Tiefen unter dem Meeresspiegel. Dafür brauchen wir **negative Zahlen**.",
+    "abschnitte": [
+      {
+        "titel": "Negative Zahlen",
+        "text": "Zahlen **kleiner als 0** heißen **negative Zahlen**. Man schreibt ein Minus davor: −3 (sprich: „minus drei“).\nAuf dem Zahlenstrahl liegen sie **links von 0**. Die Zahlen …, −2, −1, 0, 1, 2, … heißen **ganze Zahlen**.",
+        "bilder": [
+          {
+            "art": "zahlenstrahl",
+            "von": "-5",
+            "bis": "5",
+            "einteilung": 10,
+            "punkte": [
+              {
+                "wert": "-3",
+                "beschriftung": "−3"
+              },
+              {
+                "wert": "0",
+                "beschriftung": "0"
+              },
+              {
+                "wert": "2",
+                "beschriftung": "2"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titel": "Betrag und Gegenzahl",
+        "text": "Der **Betrag** ist der Abstand einer Zahl von 0: |−3| = 3 und |3| = 3.\nDie **Gegenzahl** liegt auf der anderen Seite von 0, gleich weit weg: Die Gegenzahl von −3 ist 3."
+      },
+      {
+        "titel": "Ordnen",
+        "text": "Auf dem Zahlenstrahl ist die Zahl **weiter links** immer die **kleinere**.\n−8 < −3 < 0 < 2\nAchtung: −8 ist kleiner als −3, obwohl 8 größer als 3 ist! (−8 °C ist kälter als −3 °C.)"
+      },
+      {
+        "titel": "Addieren und Subtrahieren",
+        "text": "Denk an den Zahlenstrahl: **+** heißt nach **rechts**, **−** heißt nach **links** gehen.\n−5 + 8 = 3 (von −5 acht Schritte nach rechts)\n2 − 7 = −5 (von 2 sieben Schritte nach links)\n**Verschiedene Vorzeichen:** Beträge subtrahieren, das Vorzeichen kommt von der Zahl mit dem größeren Betrag."
+      },
+      {
+        "titel": "Eine negative Zahl subtrahieren",
+        "text": "Eine negative Zahl **subtrahieren** heißt: ihre **Gegenzahl addieren**.\n4 − (−3) = 4 + 3 = 7\nBeispiel: Von −3 °C auf 4 °C sind es 4 − (−3) = 7 Grad.\nNegative Zahlen nach einem Rechenzeichen schreibt man in **Klammern**."
+      }
+    ]
+  },
+  "musterbeispiele": [
+    {
+      "titel": "Temperatur",
+      "aufgabe": "In der Nacht hatte es −6 °C, am Nachmittag 5 °C. Um wie viel Grad ist es wärmer geworden?",
+      "schritte": [
+        {
+          "schritt": "Von −6 bis 0: 6 Grad",
+          "begruendung": "Erst bis zum Nullpunkt."
+        },
+        {
+          "schritt": "Von 0 bis 5: 5 Grad",
+          "begruendung": "Dann weiter."
+        },
+        {
+          "schritt": "6 + 5 = 11",
+          "begruendung": "Oder: 5 − (−6) = 5 + 6."
+        }
+      ],
+      "ergebnis": "Es ist um 11 Grad wärmer geworden."
+    },
+    {
+      "titel": "Rechnen",
+      "aufgabe": "Berechne −9 + 4 − (−2).",
+      "schritte": [
+        {
+          "schritt": "−9 + 4 = −5",
+          "begruendung": "Verschiedene Vorzeichen: 9 − 4 = 5, Vorzeichen von −9."
+        },
+        {
+          "schritt": "−5 − (−2) = −5 + 2 = −3",
+          "begruendung": "Gegenzahl addieren."
+        }
+      ],
+      "ergebnis": "−3"
+    }
+  ],
+  "ueben": {
+    "grundlagen": [
+      {
+        "vorlage": "zahlenstrahl",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "vergleichen",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "ordnen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "temperatur",
+        "anzahl": 2
+      },
+      {
+        "id": "g-gegenzahl",
+        "typ": "zahl",
+        "frage": "Wie heißt die **Gegenzahl** von 7?",
+        "antwort": "-7",
+        "kompetenz": "MS3-ZM-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Auf der anderen Seite von 0.",
+          "Gleicher Abstand."
+        ],
+        "loesungsweg": "Die Gegenzahl von 7 ist −7."
+      },
+      {
+        "id": "g-betrag",
+        "typ": "zahl",
+        "frage": "Wie groß ist der **Betrag** von −12?",
+        "antwort": "12",
+        "kompetenz": "MS3-ZM-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Abstand von 0.",
+          "Ohne Vorzeichen."
+        ],
+        "loesungsweg": "|−12| = 12"
+      }
+    ],
+    "standard": [
+      {
+        "vorlage": "addieren",
+        "anzahl": 3
+      },
+      {
+        "vorlage": "subtrahieren",
+        "anzahl": 3
+      },
+      {
+        "vorlage": "minus-minus",
+        "anzahl": 2
+      },
+      {
+        "id": "s-wahr",
+        "typ": "auswahl",
+        "frage": "Welche Aussage ist **richtig**?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "−10 ist größer als −2."
+          },
+          {
+            "id": "b",
+            "text": "−10 ist kleiner als −2."
+          },
+          {
+            "id": "c",
+            "text": "Beide sind gleich groß."
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS3-ZM-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Wo liegen sie auf dem Zahlenstrahl?",
+          "−10 liegt weiter links."
+        ],
+        "loesungsweg": "−10 < −2, denn −10 liegt weiter links."
+      }
+    ],
+    "standardAHS": [
+      {
+        "vorlage": "summe-drei",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "kontostand",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "hoehenunterschied",
+        "anzahl": 1
+      },
+      {
+        "id": "a-geschichte",
+        "typ": "zahl",
+        "frage": "Archimedes wurde um **287 v. Chr.** geboren und starb **212 v. Chr.** Wie alt wurde er etwa?",
+        "antwort": "75",
+        "einheit": "Jahre",
+        "textaufgabe": true,
+        "kompetenz": "MS3-ZM-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Jahre v. Chr. kann man als negative Zahlen schreiben: −287 und −212.",
+          "−212 − (−287)"
+        ],
+        "loesungsweg": "−212 − (−287) = −212 + 287 = 75 Jahre."
+      }
+    ]
+  },
+  "vorlagen": [
+    {
+      "id": "zahlenstrahl",
+      "beschreibung": "Negative und positive ganze Zahlen auf dem Zahlenstrahl markieren.",
+      "parameter": {
+        "x": {
+          "art": "ganz",
+          "min": -10,
+          "max": 10
+        }
+      },
+      "aufgabe": {
+        "id": "zahlenstrahl-aufgabe",
+        "typ": "zahlenstrahl",
+        "frage": "Markiere die Zahl **{neg: x}** auf dem Zahlenstrahl. Er geht von −10 bis 10, der Teilstrich **in der Mitte ist 0**. (Jeder Teilstrich ist 1.)",
+        "ziel": "{x}",
+        "von": "-10",
+        "bis": "10",
+        "einteilung": 20,
+        "kompetenz": "MS3-ZM-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Die Mitte des Zahlenstrahls ist 0. Negative Zahlen liegen **links** von 0.",
+          "Zähle von 0 aus {neg: x} Schritte."
+        ],
+        "loesungsweg": "{neg: x} liegt bei Teilstrich {x+10} (von links gezählt)."
+      }
+    },
+    {
+      "id": "vergleichen",
+      "beschreibung": "Zwei negative Zahlen vergleichen.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 1,
+          "max": 20
+        },
+        "b": {
+          "art": "ganz",
+          "min": 1,
+          "max": 20
+        }
+      },
+      "aufgabe": {
+        "id": "vergleichen-aufgabe",
+        "typ": "vergleich",
+        "frage": "Setze das richtige Zeichen ein.",
+        "links": "{0-a}",
+        "rechts": "{0-b}",
+        "kompetenz": "MS3-ZM-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Auf dem Zahlenstrahl ist die Zahl **weiter links** die kleinere.",
+          "Bei negativen Zahlen: Je größer der Betrag, desto **kleiner** die Zahl."
+        ],
+        "loesungsweg": "{neg: 0-a} und {neg: 0-b}: Die Zahl weiter links auf dem Zahlenstrahl ist kleiner."
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ordnen",
+      "beschreibung": "Positive und negative Zahlen ordnen.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": -15,
+          "max": 15
+        },
+        "b": {
+          "art": "ganz",
+          "min": -15,
+          "max": 15
+        },
+        "c": {
+          "art": "ganz",
+          "min": -15,
+          "max": -1
+        },
+        "d": {
+          "art": "ganz",
+          "min": 1,
+          "max": 15
+        },
+        "e": {
+          "art": "ganz",
+          "min": -15,
+          "max": -1
+        }
+      },
+      "aufgabe": {
+        "id": "ordnen-aufgabe",
+        "typ": "ordnen",
+        "frage": "Ordne die Zahlen der Größe nach. Beginne mit der **kleinsten**.",
+        "zahlen": [
+          "{a}",
+          "{b}",
+          "{c}",
+          "{d}",
+          "{e}"
+        ],
+        "richtung": "aufsteigend",
+        "kompetenz": "MS3-ZM-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Negative Zahlen sind kleiner als 0, positive größer.",
+          "Bei negativen Zahlen ist die mit dem größten Betrag die kleinste."
+        ],
+        "loesungsweg": "Ordne von links nach rechts auf dem Zahlenstrahl."
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "temperatur",
+      "beschreibung": "Temperaturunterschied über 0 °C hinweg.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 15
+        },
+        "b": {
+          "art": "ganz",
+          "min": 1,
+          "max": 20
+        },
+        "z": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "ort": "In Innsbruck"
+            },
+            {
+              "ort": "Am Hochkar"
+            },
+            {
+              "ort": "In Linz"
+            },
+            {
+              "ort": "Am Großglockner"
+            },
+            {
+              "ort": "In Bregenz"
+            },
+            {
+              "ort": "In Graz"
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "temperatur-aufgabe",
+        "typ": "zahl",
+        "frage": "{z.ort} hatte es am Morgen **{neg: 0-a} °C**, zu Mittag **{b} °C**. Um wie viel Grad ist es wärmer geworden?",
+        "antwort": "{a+b}",
+        "einheit": "°C",
+        "textaufgabe": true,
+        "kompetenz": "MS3-ZM-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "temp-abgezogen"
+        ],
+        "hilfen": [
+          "Von {neg: 0-a} bis 0 sind es {a} Grad. Von 0 bis {b} sind es {b} Grad.",
+          "Zähle beide Teile zusammen."
+        ],
+        "loesungsweg": "Von {neg: 0-a} °C bis 0 °C: {a} Grad. Von 0 °C bis {b} °C: {b} Grad. Zusammen: {a+b} Grad."
+      }
+    },
+    {
+      "id": "addieren",
+      "beschreibung": "Eine negative und eine positive Zahl addieren.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 1,
+          "max": 15
+        },
+        "b": {
+          "art": "ganz",
+          "min": 1,
+          "max": 15
+        }
+      },
+      "aufgabe": {
+        "id": "addieren-aufgabe",
+        "typ": "zahl",
+        "frage": "Berechne: **{neg: 0-a} + {b}**",
+        "antwort": "{b-a}",
+        "kompetenz": "MS3-ZM-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "betraege-addiert",
+          "vorzeichen-falsch"
+        ],
+        "hilfen": [
+          "Starte auf dem Zahlenstrahl bei {neg: 0-a} und gehe {b} Schritte nach **rechts**.",
+          "Das Ergebnis hat das Vorzeichen der Zahl mit dem größeren Betrag."
+        ],
+        "loesungsweg": "{neg: 0-a} + {b} = {neg: b-a}"
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "subtrahieren",
+      "beschreibung": "Größere Zahl von kleinerer subtrahieren – Ergebnis negativ.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 1,
+          "max": 15
+        },
+        "b": {
+          "art": "ganz",
+          "min": 2,
+          "max": 25
+        }
+      },
+      "aufgabe": {
+        "id": "subtrahieren-aufgabe",
+        "typ": "zahl",
+        "frage": "Berechne: **{a} − {b}**",
+        "antwort": "{a-b}",
+        "kompetenz": "MS3-ZM-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "minus-vergessen"
+        ],
+        "hilfen": [
+          "Starte bei {a} und gehe {b} Schritte nach **links**.",
+          "Nach {a} Schritten bist du bei 0, dann noch {b-a} weiter."
+        ],
+        "loesungsweg": "{a} − {b} = {neg: a-b}"
+      },
+      "bedingungen": [
+        {
+          "art": "aufsteigend",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "minus-minus",
+      "beschreibung": "Eine negative Zahl subtrahieren.",
+      "parameter": {
+        "x": {
+          "art": "ganz",
+          "min": -12,
+          "max": 12
+        },
+        "y": {
+          "art": "ganz",
+          "min": 1,
+          "max": 12
+        }
+      },
+      "aufgabe": {
+        "id": "minus-minus-aufgabe",
+        "typ": "zahl",
+        "frage": "Berechne: **{neg: x} − {kl: 0-y}**",
+        "antwort": "{x+y}",
+        "kompetenz": "MS3-ZM-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "minus-minus-falsch"
+        ],
+        "hilfen": [
+          "Eine negative Zahl subtrahieren heißt: ihre **Gegenzahl addieren**.",
+          "{neg: x} − {kl: 0-y} = {neg: x} + {y}"
+        ],
+        "loesungsweg": "{neg: x} − {kl: 0-y} = {neg: x} + {y} = {neg: x+y}"
+      }
+    },
+    {
+      "id": "summe-drei",
+      "beschreibung": "Mehrere Zahlen mit Vorzeichen addieren. (Standard AHS)",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": -15,
+          "max": 15
+        },
+        "b": {
+          "art": "ganz",
+          "min": -15,
+          "max": 15
+        },
+        "c": {
+          "art": "ganz",
+          "min": -15,
+          "max": 15
+        }
+      },
+      "aufgabe": {
+        "id": "summe-drei-aufgabe",
+        "typ": "zahl",
+        "frage": "Berechne: **{neg: a} + {kl: b} + {kl: c}**",
+        "antwort": "{a+b+c}",
+        "kompetenz": "MS3-ZM-01",
+        "handlungsbereich": "Operieren",
+        "hilfen": [
+          "Fasse zuerst alle positiven und alle negativen Zahlen zusammen.",
+          "Dann rechne „positiv − Betrag der negativen“."
+        ],
+        "loesungsweg": "{neg: a} + {kl: b} + {kl: c} = {neg: a+b+c}"
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "a",
+            "b",
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kontostand",
+      "beschreibung": "Kontostand mit Einzahlung und Abhebung. (Standard AHS)",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 10,
+          "max": 90
+        },
+        "b": {
+          "art": "ganz",
+          "min": 20,
+          "max": 150
+        },
+        "c": {
+          "art": "ganz",
+          "min": 20,
+          "max": 150
+        }
+      },
+      "aufgabe": {
+        "id": "kontostand-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein Konto steht auf **{neg: 0-a} €** (es ist überzogen). Es werden **{b} €** eingezahlt und danach **{c} €** abgehoben. Wie hoch ist der neue Kontostand?",
+        "antwort": "{b-a-c}",
+        "einheit": "€",
+        "textaufgabe": true,
+        "kompetenz": "MS3-ZM-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "konto-vorzeichen"
+        ],
+        "hilfen": [
+          "Einzahlen: + {b}. Abheben: − {c}.",
+          "{neg: 0-a} + {b} − {c}"
+        ],
+        "loesungsweg": "{neg: 0-a} + {b} = {neg: b-a}. {neg: b-a} − {c} = {neg: b-a-c} €."
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "b",
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoehenunterschied",
+      "beschreibung": "Höhenunterschied über und unter dem Meeresspiegel. (Standard AHS)",
+      "parameter": {
+        "h": {
+          "art": "ganz",
+          "min": 10,
+          "max": 90
+        },
+        "t": {
+          "art": "ganz",
+          "min": 5,
+          "max": 60
+        }
+      },
+      "aufgabe": {
+        "id": "hoehenunterschied-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein Hubschrauber fliegt **{10*h} m** über dem Meeresspiegel, direkt darunter taucht ein U-Boot in **{10*t} m** Tiefe ({neg: 0-10*t} m). Wie groß ist der Höhenunterschied?",
+        "antwort": "{10*h+10*t}",
+        "einheit": "m",
+        "textaufgabe": true,
+        "kompetenz": "MS3-ZM-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "fehler": [
+          "hoehe-abgezogen"
+        ],
+        "hilfen": [
+          "Vom U-Boot bis zur Wasseroberfläche (0 m) und von dort bis zum Hubschrauber.",
+          "{10*h} − {kl: 0-10*t}"
+        ],
+        "loesungsweg": "{10*h} − {kl: 0-10*t} = {10*h} + {10*t} = {10*h+10*t} m"
+      }
+    }
+  ],
+  "fehlerkatalog": [
+    {
+      "id": "temp-abgezogen",
+      "beschreibung": "Die Beträge subtrahiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{b-a}"
+      },
+      "rueckmeldung": "Die Temperatur steigt von **unter 0** auf **über 0**. Rechne beide Abschnitte zusammen: bis 0 und ab 0."
+    },
+    {
+      "id": "betraege-addiert",
+      "beschreibung": "Beträge addiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a+b}"
+      },
+      "rueckmeldung": "Du hast die Beträge addiert. Bei verschiedenen Vorzeichen **subtrahierst** du die Beträge."
+    },
+    {
+      "id": "vorzeichen-falsch",
+      "beschreibung": "Falsches Vorzeichen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a-b}"
+      },
+      "rueckmeldung": "Der Betrag stimmt, aber das **Vorzeichen** nicht. Welche Zahl hat den größeren Betrag – die positive oder die negative?"
+    },
+    {
+      "id": "minus-vergessen",
+      "beschreibung": "Minus vergessen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{b-a}"
+      },
+      "rueckmeldung": "Du bist über 0 hinaus nach links gegangen – das Ergebnis ist **negativ**."
+    },
+    {
+      "id": "minus-minus-falsch",
+      "beschreibung": "Statt Gegenzahl addiert subtrahiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{x-y}"
+      },
+      "rueckmeldung": "Minus mal Minus: **{neg: x} − {kl: 0-y}** bedeutet **{neg: x} + {y}**. Die Gegenzahl von {neg: 0-y} ist {y}."
+    },
+    {
+      "id": "konto-vorzeichen",
+      "beschreibung": "Mit +{a} statt −{a} begonnen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a+b-c}"
+      },
+      "rueckmeldung": "Das Konto war **überzogen**: Der Startwert ist {neg: 0-a}, nicht +{a}."
+    },
+    {
+      "id": "hoehe-abgezogen",
+      "beschreibung": "Beträge subtrahiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{10*h-10*t}"
+      },
+      "rueckmeldung": "Das U-Boot ist **unter** dem Meeresspiegel. Der Abstand geht über 0 hinweg: beide Strecken addieren."
+    }
+  ],
+  "hausuebung": {
+    "einleitung": "Deine Hausübung: Denk an den Zahlenstrahl – plus nach rechts, minus nach links.",
+    "aufgaben": [
+      {
+        "vorlage": "vergleichen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "addieren",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "subtrahieren",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "minus-minus",
+        "anzahl": 1
+      },
+      {
+        "id": "h-lift",
+        "typ": "zahl",
+        "frage": "Ein Lift startet im **2. Untergeschoß** (−2) und fährt **7 Stockwerke** nach oben. In welchem Stockwerk hält er?",
+        "antwort": "5",
+        "textaufgabe": true,
+        "kompetenz": "MS3-ZM-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "−2 + 7.",
+          "Von −2 sieben Schritte nach oben."
+        ],
+        "loesungsweg": "−2 + 7 = 5. Er hält im 5. Stock."
+      },
+      {
+        "id": "h-nacht",
+        "typ": "zahl",
+        "frage": "Am Abend hat es **3 °C**. In der Nacht sinkt die Temperatur um **8 Grad**. Wie kalt ist es dann?",
+        "antwort": "-5",
+        "einheit": "°C",
+        "textaufgabe": true,
+        "kompetenz": "MS3-ZM-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "3 − 8.",
+          "Über 0 hinaus nach unten."
+        ],
+        "loesungsweg": "3 − 8 = −5. Es hat −5 °C."
+      }
+    ]
+  },
+  "wiederholung": {
+    "abstaendeTage": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "aufgaben": [
+      {
+        "vorlage": "vergleichen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "temperatur",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "addieren",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "subtrahieren",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "minus-minus",
+        "anzahl": 1
+      }
+    ]
+  },
+  "lernzielkontrolle": {
+    "einleitung": "Jetzt kannst du zeigen, was du gelernt hast – wie bei einer kleinen Schularbeit. Es gibt keine Tipps und du hast pro Aufgabe einen Versuch. Am Ende siehst du, was du schon sicher kannst und was du noch üben solltest.",
+    "aufgaben": [
+      {
+        "vorlage": "zahlenstrahl",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "vergleichen",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "temperatur",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "addieren",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "subtrahieren",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "minus-minus",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "ordnen",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "summe-drei",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "kontostand",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "hoehenunterschied",
+        "niveau": "standardAHS"
+      }
+    ]
+  }
+}
