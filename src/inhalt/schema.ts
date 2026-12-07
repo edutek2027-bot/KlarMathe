@@ -136,6 +136,13 @@ const geometrieBild = z.strictObject({
         }),
         /** protractor (half of a Geodreieck) with an outer and an inner scale, centre at "bei", 0° to the right */
         z.strictObject({ typ: z.literal("winkelmesser"), bei: gitterpunkt, radius: z.number().min(2).max(6).default(3.5) }),
+        /** a circle around "mitte"; with "ausschnitt" (degrees) only that sector (from 0° = right, counter-clockwise) is filled */
+        z.strictObject({
+          typ: z.literal("kreis"), mitte: gitterpunkt, radius: z.number().min(0.5).max(8),
+          ausschnitt: z.number().min(1).max(359).optional(), name: elementName,
+          /** white inside, e.g. the hole of a ring (draw it after the outer circle) */
+          leer: z.boolean().default(false),
+        }),
         /** a filled polygon, e.g. a rectangle */
         z.strictObject({ typ: z.literal("vieleck"), punkte: z.array(gitterpunkt).min(3).max(8), name: elementName }),
       ]),

@@ -349,6 +349,13 @@ export function pruefeLernpaket(daten: unknown, lehrplan?: Lehrplan): Pruefergeb
         }
       }
       if (e.typ === "vieleck") e.punkte.forEach((q, j) => drin(q, `${ort}.punkte[${j}]`));
+      if (e.typ === "kreis") {
+        drin(e.mitte, `${ort}.mitte`);
+        const [x, y] = e.mitte.map(zahl);
+        if (x !== null && y !== null && (x - e.radius < -0.01 || y - e.radius < -0.01 || x + e.radius > b.breite + 0.01 || y + e.radius > b.hoehe + 0.01)) {
+          fehler(`${pfad}.${ort}`, `Der Kreis ragt aus der Zeichenfläche hinaus. Mach „radius“ kleiner oder die Zeichenfläche größer.`);
+        }
+      }
     });
   };
 

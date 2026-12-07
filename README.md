@@ -349,6 +349,18 @@ Dosya: `inhalte/lernpakete/3-klasse/satz-des-pythagoras.json` (yetkinlik `MS3-FK
 - **Fehlerkatalog:** 8 tipik hata, ör. kenarları doğrudan toplamak, karekök almayı unutmak, eğik kenarı yükseklik sanmak
 - **Lernzielkontrolle:** 10 soru, üç seviyeden
 
+### 7.3h 3. Klasse – Kreis: Umfang und Flächeninhalt
+Dosya: `inhalte/lernpakete/3-klasse/kreis.json` (yetkinlik `MS3-FK-02`)
+
+- **Erklärung:** 5 bölüm (çizimli): yarıçap ve çap, π sayısı, çevre (u = d · π), alan (A = r² · π),
+  daire dilimi ve halka
+- **Üben:** 8 şablon (çaptan/yarıçaptan çevre, yarıçaptan/çaptan alan, çevreden yarıçap, tekerleğin aldığı yol;
+  AHS'de daire halkası ve daire dilimi) – her yerde π ≈ 3,14 ile hesaplanıyor, sonuçlar tam ondalık sayı
+- **Fehlerkatalog:** 9 tipik hata, ör. çapı yarıçap gibi kullanmak, r'nin karesini almamak, alan yerine çevreyi hesaplamak,
+  halkada (R − r)² almak, dilim yerine bütün daire
+- **Lernzielkontrolle:** 10 soru, üç seviyeden
+- Kod: geometri çizimlerinde yeni öğe `kreis` (merkez, yarıçap; isteğe bağlı `ausschnitt` = dilim açısı, `leer` = içi boş).
+
 ### 7.0 İlk ünite: Bruchzahlen darstellen und vergleichen
 Dosya: `inhalte/lernpakete/1-klasse/bruchzahlen-darstellen-vergleichen.json`
 

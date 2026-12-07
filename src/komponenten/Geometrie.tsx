@@ -83,6 +83,28 @@ export function Geometrie({ breite, hoehe, hintergrund, elemente, beschreibung, 
                 </g>
               );
             }
+            case "kreis": {
+              const [mx, my] = pt(e.mitte);
+              const r = e.radius * U;
+              if (e.ausschnitt === undefined) {
+                return (
+                  <g key={k}>
+                    <circle cx={X(mx)} cy={Y(my)} r={r} className={e.leer ? "geo-loch" : "geo-flaeche"} />
+                    <circle cx={X(mx)} cy={Y(my)} r={2.5} className="geo-linie-ende" />
+                    {e.name && <text x={X(mx)} y={Y(my) + 22} textAnchor="middle" className="geo-name">{e.name}</text>}
+                  </g>
+                );
+              }
+              const w = (e.ausschnitt * Math.PI) / 180;
+              const ex = X(mx) + r * Math.cos(w), ey = Y(my) - r * Math.sin(w);
+              return (
+                <g key={k}>
+                  <circle cx={X(mx)} cy={Y(my)} r={r} className="geo-hilfslinie" fill="none" />
+                  <path d={`M${X(mx)} ${Y(my)} L${X(mx) + r} ${Y(my)} A${r} ${r} 0 ${e.ausschnitt > 180 ? 1 : 0} 0 ${ex} ${ey} Z`} className="geo-flaeche" />
+                  {e.name && <text x={X(mx) + r * 0.55 * Math.cos(w / 2)} y={Y(my) - r * 0.55 * Math.sin(w / 2) + 6} textAnchor="middle" className="geo-name">{e.name}</text>}
+                </g>
+              );
+            }
             case "strecke": {
               const [a, b] = [pt(e.von), pt(e.bis)];
               const d: [number, number] = [b[0] - a[0], b[1] - a[1]];

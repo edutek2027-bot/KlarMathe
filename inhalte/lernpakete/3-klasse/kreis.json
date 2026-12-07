@@ -1,0 +1,971 @@
+{
+  "$schema": "../../../schema/lernpaket.schema.json",
+  "status": "fertig",
+  "id": "kreis",
+  "titel": "Kreis: Umfang und Flächeninhalt",
+  "version": 1,
+  "kurzbeschreibung": "Du kennst Radius, Durchmesser und die Zahl π, berechnest Umfang und Flächeninhalt von Kreisen und löst Aufgaben mit Rädern, Kreisringen und Kreisausschnitten.",
+  "lehrplanBezug": {
+    "klasse": 3,
+    "kompetenzbereich": "Figuren und Körper",
+    "kompetenzen": [
+      "MS3-FK-02"
+    ],
+    "handlungsbereiche": [
+      "Darstellen und Interpretieren",
+      "Operieren",
+      "Vermuten und Begründen",
+      "Modellieren und Problemlösen"
+    ]
+  },
+  "vorwissenCheck": {
+    "einleitung": "Bevor wir starten: Dezimalzahlen multiplizieren, Quadratzahlen und Flächeneinheiten.",
+    "aufgaben": [
+      {
+        "id": "vw-mal",
+        "typ": "zahl",
+        "frage": "Berechne: 3,14 · 10",
+        "antwort": "31,4",
+        "kompetenz": "MS1-ZM-05",
+        "hilfen": [
+          "Komma eine Stelle nach rechts.",
+          "31,4."
+        ],
+        "loesungsweg": "31,4"
+      },
+      {
+        "id": "vw-mal2",
+        "typ": "zahl",
+        "frage": "Berechne: 3,14 · 4",
+        "antwort": "12,56",
+        "kompetenz": "MS1-ZM-05",
+        "hilfen": [
+          "3 · 4 = 12, 0,14 · 4 = 0,56.",
+          "12 + 0,56."
+        ],
+        "loesungsweg": "12,56"
+      },
+      {
+        "id": "vw-quadrat",
+        "typ": "zahl",
+        "frage": "Berechne: 7²",
+        "antwort": "49",
+        "kompetenz": "MS3-ZM-03",
+        "hilfen": [
+          "7 · 7.",
+          "49."
+        ],
+        "loesungsweg": "49"
+      },
+      {
+        "id": "vw-halb",
+        "typ": "zahl",
+        "frage": "Wie viel ist die Hälfte von 18?",
+        "antwort": "9",
+        "kompetenz": "MS1-ZM-02",
+        "hilfen": [
+          "18 : 2.",
+          "9."
+        ],
+        "loesungsweg": "9"
+      },
+      {
+        "id": "vw-flaeche",
+        "typ": "zahl",
+        "frage": "Ein Quadrat hat die Seite 6 cm. Wie groß ist seine Fläche?",
+        "antwort": "36",
+        "einheit": "cm²",
+        "kompetenz": "MS1-FK-03",
+        "hilfen": [
+          "a · a.",
+          "6 · 6."
+        ],
+        "loesungsweg": "36 cm²"
+      }
+    ],
+    "bestehensgrenze": 0.6,
+    "beiNichtBestehen": {
+      "text": "Einige Grundlagen sitzen noch nicht ganz. Wiederhole zuerst **Mit Dezimalzahlen rechnen** und **Flächeninhalt von Dreieck, Parallelogramm und Trapez**. Du kannst aber auch gleich weitermachen.",
+      "empfehlung": [
+        "MS1-ZM-06",
+        "MS2-FK-03"
+      ]
+    }
+  },
+  "erklaerung": {
+    "einleitung": "Räder, Pizzen, Uhren, Brunnen: Kreise sind überall. Mit der besonderen Zahl **π** berechnest du Umfang und Fläche.",
+    "abschnitte": [
+      {
+        "titel": "Radius und Durchmesser",
+        "text": "Alle Punkte des Kreises sind gleich weit vom **Mittelpunkt** entfernt. Dieser Abstand ist der **Radius r**.\nDer **Durchmesser d** geht durch den Mittelpunkt von Rand zu Rand: **d = 2 · r**",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 10,
+            "hoehe": 10,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "kreis",
+                "mitte": [
+                  5,
+                  5
+                ],
+                "radius": 4
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  5,
+                  5
+                ],
+                "bis": [
+                  5,
+                  1
+                ],
+                "name": "r",
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  1,
+                  5
+                ],
+                "bis": [
+                  9,
+                  5
+                ],
+                "name": "d",
+                "endpunkte": false
+              }
+            ],
+            "beschreibung": "Ein Kreis mit Mittelpunkt M. Vom Mittelpunkt zum Rand: der Radius r. Durch den Mittelpunkt von Rand zu Rand: der Durchmesser d = 2r."
+          }
+        ]
+      },
+      {
+        "titel": "Die Zahl π",
+        "text": "Bei **jedem** Kreis ist der Umfang etwas mehr als **3-mal** so groß wie der Durchmesser. Dieses Verhältnis heißt **π** (sprich: „pi“):\nπ = 3,14159… ≈ **3,14**"
+      },
+      {
+        "titel": "Umfang",
+        "text": "**u = d · π = 2 · r · π**\nBeispiel: d = 10 cm → u = 10 · 3,14 = 31,4 cm"
+      },
+      {
+        "titel": "Flächeninhalt",
+        "text": "**A = r² · π = r · r · π**\nBeispiel: r = 5 cm → A = 25 · 3,14 = 78,5 cm²\nAchtung: Mit dem **Radius** rechnen! Ist der Durchmesser gegeben, zuerst halbieren."
+      },
+      {
+        "titel": "Kreisausschnitt und Kreisring",
+        "text": "**Kreisausschnitt** mit Winkel α: der Anteil [[α/360]] des Kreises\nA = r² · π · α : 360 (90° = ein Viertel)\n**Kreisring:** großer Kreis minus kleiner Kreis\nA = R² · π − r² · π",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 10,
+            "hoehe": 10,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "kreis",
+                "mitte": [
+                  5,
+                  5
+                ],
+                "radius": 4,
+                "ausschnitt": 90,
+                "name": "90°"
+              }
+            ],
+            "beschreibung": "Ein Kreis, ein Viertel davon ist als Kreisausschnitt mit 90° gefärbt."
+          }
+        ]
+      }
+    ]
+  },
+  "musterbeispiele": [
+    {
+      "titel": "Umfang und Fläche",
+      "aufgabe": "Eine runde Pizza hat 30 cm Durchmesser. Berechne Umfang und Fläche.",
+      "schritte": [
+        {
+          "schritt": "u = 30 · 3,14 = 94,2 cm",
+          "begruendung": "u = d · π."
+        },
+        {
+          "schritt": "r = 15 cm",
+          "begruendung": "Für die Fläche brauchst du den Radius."
+        },
+        {
+          "schritt": "A = 15 · 15 · 3,14 = 706,5 cm²",
+          "begruendung": "A = r² · π."
+        }
+      ],
+      "ergebnis": "u = 94,2 cm, A = 706,5 cm²"
+    },
+    {
+      "titel": "Rückwärts",
+      "aufgabe": "Ein Baumstamm hat 1,57 m Umfang. Wie dick ist er (Durchmesser)?",
+      "schritte": [
+        {
+          "schritt": "d = u : π",
+          "begruendung": "Formel umformen."
+        },
+        {
+          "schritt": "d = 1,57 : 3,14 = 0,5 m",
+          "begruendung": "Dividieren."
+        }
+      ],
+      "ergebnis": "Der Stamm ist 0,5 m = 50 cm dick."
+    }
+  ],
+  "ueben": {
+    "grundlagen": [
+      {
+        "vorlage": "umfang-d",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "umfang-r",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "flaeche-r",
+        "anzahl": 2
+      },
+      {
+        "id": "g-durchmesser",
+        "typ": "zahl",
+        "frage": "Ein Kreis hat den Radius 7,5 cm. Wie groß ist sein Durchmesser?",
+        "antwort": "15",
+        "einheit": "cm",
+        "kompetenz": "MS3-FK-02",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "d = 2 · r.",
+          "2 · 7,5."
+        ],
+        "loesungsweg": "d = 15 cm"
+      },
+      {
+        "id": "g-pi",
+        "typ": "auswahl",
+        "frage": "Wie oft passt der Durchmesser ungefähr in den Umfang eines Kreises?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "etwa 2-mal"
+          },
+          {
+            "id": "b",
+            "text": "etwa 3-mal"
+          },
+          {
+            "id": "c",
+            "text": "etwa 4-mal"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS3-FK-02",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "π ≈ 3,14.",
+          "Etwas mehr als 3."
+        ],
+        "loesungsweg": "Etwa 3,14-mal – das ist π."
+      }
+    ],
+    "standard": [
+      {
+        "vorlage": "flaeche-d",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "radius-aus-umfang",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "rad",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "flaeche-r",
+        "anzahl": 1
+      },
+      {
+        "id": "s-doppelt",
+        "typ": "auswahl",
+        "frage": "Der Radius eines Kreises wird **verdoppelt**. Was passiert mit dem Flächeninhalt?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Er verdoppelt sich."
+          },
+          {
+            "id": "b",
+            "text": "Er wird 4-mal so groß."
+          },
+          {
+            "id": "c",
+            "text": "Er bleibt gleich."
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS3-FK-02",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Probiere: r = 1 und r = 2.",
+          "1² = 1, 2² = 4."
+        ],
+        "loesungsweg": "A = r² · π: (2r)² = 4r² – also 4-mal so groß."
+      }
+    ],
+    "standardAHS": [
+      {
+        "vorlage": "kreisring",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "sektor",
+        "anzahl": 2
+      },
+      {
+        "id": "a-quadrat",
+        "typ": "zahl",
+        "frage": "Aus einem quadratischen Blech mit **20 cm** Seitenlänge wird der größtmögliche Kreis ausgeschnitten. Wie viel cm² Abfall bleiben übrig? (π ≈ 3,14)",
+        "antwort": "86",
+        "einheit": "cm²",
+        "textaufgabe": true,
+        "kompetenz": "MS3-FK-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Quadrat: 20 · 20. Kreis: r = 10 cm.",
+          "400 − 314."
+        ],
+        "loesungsweg": "Quadrat 400 cm², Kreis 10 · 10 · 3,14 = 314 cm², Abfall 86 cm²"
+      }
+    ]
+  },
+  "vorlagen": [
+    {
+      "id": "umfang-d",
+      "beschreibung": "Umfang aus dem Durchmesser.",
+      "parameter": {
+        "d": {
+          "art": "ganz",
+          "min": 2,
+          "max": 30
+        }
+      },
+      "aufgabe": {
+        "id": "umfang-d-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein Kreis hat den Durchmesser **d = {d} cm**. Berechne seinen **Umfang**. Rechne mit **π ≈ 3,14**.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 10,
+            "hoehe": 10,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "kreis",
+                "mitte": [
+                  5,
+                  5
+                ],
+                "radius": 4
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  1,
+                  5
+                ],
+                "bis": [
+                  9,
+                  5
+                ],
+                "name": "d = {d} cm",
+                "endpunkte": false
+              }
+            ],
+            "beschreibung": "Ein Kreis, durch den Mittelpunkt ist der Durchmesser {d} cm eingezeichnet."
+          }
+        ],
+        "antwort": "{dez: d*314/100}",
+        "einheit": "cm",
+        "kompetenz": "MS3-FK-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "d-als-r"
+        ],
+        "hilfen": [
+          "u = d · π",
+          "u = {d} · 3,14"
+        ],
+        "loesungsweg": "u = d · π = {d} · 3,14 = {dez: d*314/100} cm"
+      }
+    },
+    {
+      "id": "umfang-r",
+      "beschreibung": "Umfang aus dem Radius.",
+      "parameter": {
+        "r": {
+          "art": "ganz",
+          "min": 1,
+          "max": 20
+        }
+      },
+      "aufgabe": {
+        "id": "umfang-r-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein Kreis hat den Radius **r = {r} cm**. Berechne seinen **Umfang**. Rechne mit **π ≈ 3,14**.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 10,
+            "hoehe": 10,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "kreis",
+                "mitte": [
+                  5,
+                  5
+                ],
+                "radius": 4
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  5,
+                  5
+                ],
+                "bis": [
+                  9,
+                  5
+                ],
+                "name": "r = {r} cm",
+                "endpunkte": false
+              }
+            ],
+            "beschreibung": "Ein Kreis, vom Mittelpunkt zum Rand ist der Radius {r} cm eingezeichnet."
+          }
+        ],
+        "antwort": "{dez: r*628/100}",
+        "einheit": "cm",
+        "kompetenz": "MS3-FK-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "r-statt-d"
+        ],
+        "hilfen": [
+          "Der Durchmesser ist doppelt so lang wie der Radius: d = {2*r} cm.",
+          "u = 2 · r · π = {2*r} · 3,14"
+        ],
+        "loesungsweg": "u = 2 · {r} · 3,14 = {dez: r*628/100} cm"
+      }
+    },
+    {
+      "id": "flaeche-r",
+      "beschreibung": "Flächeninhalt aus dem Radius.",
+      "parameter": {
+        "r": {
+          "art": "ganz",
+          "min": 1,
+          "max": 20
+        }
+      },
+      "aufgabe": {
+        "id": "flaeche-r-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein Kreis hat den Radius **r = {r} cm**. Berechne seinen **Flächeninhalt**. Rechne mit **π ≈ 3,14**.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 10,
+            "hoehe": 10,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "kreis",
+                "mitte": [
+                  5,
+                  5
+                ],
+                "radius": 4
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  5,
+                  5
+                ],
+                "bis": [
+                  9,
+                  5
+                ],
+                "name": "r = {r} cm",
+                "endpunkte": false
+              }
+            ],
+            "beschreibung": "Ein Kreis, vom Mittelpunkt zum Rand ist der Radius {r} cm eingezeichnet."
+          }
+        ],
+        "antwort": "{dez: r*r*314/100}",
+        "einheit": "cm²",
+        "kompetenz": "MS3-FK-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "nicht-quadriert",
+          "umfang-statt-flaeche"
+        ],
+        "hilfen": [
+          "A = r² · π",
+          "A = {r} · {r} · 3,14"
+        ],
+        "loesungsweg": "A = r² · π = {r*r} · 3,14 = {dez: r*r*314/100} cm²"
+      }
+    },
+    {
+      "id": "flaeche-d",
+      "beschreibung": "Flächeninhalt aus dem Durchmesser.",
+      "parameter": {
+        "h": {
+          "art": "ganz",
+          "min": 1,
+          "max": 20
+        }
+      },
+      "aufgabe": {
+        "id": "flaeche-d-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein kreisrunder Tisch hat den Durchmesser **{2*h} dm**. Wie groß ist die Tischplatte? Rechne mit **π ≈ 3,14**.",
+        "antwort": "{dez: h*h*314/100}",
+        "einheit": "dm²",
+        "textaufgabe": true,
+        "kompetenz": "MS3-FK-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "d-quadriert"
+        ],
+        "hilfen": [
+          "Zuerst den Radius: r = {2*h} : 2 = {h} dm.",
+          "A = r² · π"
+        ],
+        "loesungsweg": "r = {h} dm. A = {h*h} · 3,14 = {dez: h*h*314/100} dm²"
+      }
+    },
+    {
+      "id": "radius-aus-umfang",
+      "beschreibung": "Radius aus dem Umfang. (Standard)",
+      "parameter": {
+        "r": {
+          "art": "ganz",
+          "min": 1,
+          "max": 20
+        }
+      },
+      "aufgabe": {
+        "id": "radius-aus-umfang-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein Kreis hat den Umfang **{dez: r*628/100} cm**. Wie groß ist sein **Radius**? Rechne mit **π ≈ 3,14**.",
+        "antwort": "{r}",
+        "einheit": "cm",
+        "kompetenz": "MS3-FK-02",
+        "handlungsbereich": "Vermuten und Begründen",
+        "fehler": [
+          "durchmesser-statt-radius"
+        ],
+        "hilfen": [
+          "u = d · π, also d = u : π",
+          "d = {dez: r*628/100} : 3,14 = {2*r}. Und r?"
+        ],
+        "loesungsweg": "d = {dez: r*628/100} : 3,14 = {2*r} cm, r = {r} cm"
+      }
+    },
+    {
+      "id": "rad",
+      "beschreibung": "Strecke eines Rades nach mehreren Umdrehungen.",
+      "parameter": {
+        "w": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "was": "Ein Fahrradreifen",
+              "d": 70
+            },
+            {
+              "was": "Ein Scooter-Rad",
+              "d": 20
+            },
+            {
+              "was": "Ein Autoreifen",
+              "d": 60
+            },
+            {
+              "was": "Ein Rollstuhlrad",
+              "d": 50
+            }
+          ]
+        },
+        "n": {
+          "art": "ganz",
+          "min": 5,
+          "max": 20
+        }
+      },
+      "aufgabe": {
+        "id": "rad-aufgabe",
+        "typ": "zahl",
+        "frage": "{w.was} hat einen Durchmesser von **{w.d} cm**. Wie viele **Meter** legt er bei **{10*n} Umdrehungen** zurück? Rechne mit **π ≈ 3,14**.",
+        "antwort": "{dez: w.d*314*n/10000}",
+        "einheit": "m",
+        "textaufgabe": true,
+        "kompetenz": "MS3-FK-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "rad-in-cm"
+        ],
+        "hilfen": [
+          "Eine Umdrehung = ein Umfang: u = {w.d} · 3,14 cm.",
+          "Mal {10*n}, dann in Meter umrechnen (: 100)."
+        ],
+        "loesungsweg": "u = {w.d} · 3,14 = {dez: w.d*314/100} cm\n{10*n} · {dez: w.d*314/100} = {dez: w.d*314*n/1000} cm = {dez: w.d*314*n/10000} m"
+      }
+    },
+    {
+      "id": "kreisring",
+      "beschreibung": "Flächeninhalt eines Kreisrings. (Standard AHS)",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 10
+        },
+        "b": {
+          "art": "ganz",
+          "min": 1,
+          "max": 8
+        }
+      },
+      "aufgabe": {
+        "id": "kreisring-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein Kreisring hat außen den Radius **{a+b} cm** und innen den Radius **{a} cm**. Berechne seinen Flächeninhalt. Rechne mit **π ≈ 3,14**.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 10,
+            "hoehe": 10,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "kreis",
+                "mitte": [
+                  5,
+                  5
+                ],
+                "radius": 4
+              },
+              {
+                "typ": "kreis",
+                "mitte": [
+                  5,
+                  5
+                ],
+                "radius": 2.2,
+                "leer": true
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  5,
+                  5
+                ],
+                "bis": [
+                  9,
+                  5
+                ],
+                "name": "{a+b} cm",
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  5,
+                  5
+                ],
+                "bis": [
+                  5,
+                  7.2
+                ],
+                "name": "{a} cm",
+                "endpunkte": false
+              }
+            ],
+            "beschreibung": "Ein Kreisring: ein großer Kreis mit Radius {a+b} cm, in der Mitte ein kleiner Kreis mit Radius {a} cm."
+          }
+        ],
+        "antwort": "{dez: ((a+b)^2-a^2)*314/100}",
+        "einheit": "cm²",
+        "kompetenz": "MS3-FK-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "ring-differenz-quadriert"
+        ],
+        "hilfen": [
+          "Großer Kreis minus kleiner Kreis.",
+          "A = ({a+b}² − {a}²) · 3,14"
+        ],
+        "loesungsweg": "A = ({(a+b)^2} − {a^2}) · 3,14 = {(a+b)^2-a^2} · 3,14 = {dez: ((a+b)^2-a^2)*314/100} cm²"
+      }
+    },
+    {
+      "id": "sektor",
+      "beschreibung": "Flächeninhalt eines Kreisausschnitts. (Standard AHS)",
+      "parameter": {
+        "t": {
+          "art": "ganz",
+          "min": 1,
+          "max": 6
+        },
+        "w": {
+          "art": "ganz",
+          "werte": [
+            45,
+            90,
+            180,
+            270
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "sektor-aufgabe",
+        "typ": "zahl",
+        "frage": "Berechne den Flächeninhalt eines Kreisausschnitts mit **r = {4*t} cm** und dem Winkel **α = {w}°**. Rechne mit **π ≈ 3,14**.",
+        "antwort": "{dez: 16*t*t*314*w/36000}",
+        "einheit": "cm²",
+        "kompetenz": "MS3-FK-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "ganzer-kreis"
+        ],
+        "hilfen": [
+          "Der Ausschnitt ist der Anteil [[{w}/360]] des ganzen Kreises.",
+          "A = r² · π · α : 360"
+        ],
+        "loesungsweg": "Ganzer Kreis: {16*t*t} · 3,14 = {dez: 16*t*t*314/100} cm²\nAusschnitt: {dez: 16*t*t*314/100} · [[{w}/360]] = {dez: 16*t*t*314*w/36000} cm²"
+      }
+    }
+  ],
+  "fehlerkatalog": [
+    {
+      "id": "d-als-r",
+      "beschreibung": "Durchmesser wie Radius verwendet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{dez: d*628/100}"
+      },
+      "rueckmeldung": "Du hast 2 · {d} · π gerechnet. Gegeben ist aber schon der **Durchmesser**: u = d · π."
+    },
+    {
+      "id": "r-statt-d",
+      "beschreibung": "Radius statt Durchmesser.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{dez: r*314/100}"
+      },
+      "rueckmeldung": "u = **d** · π. Der Durchmesser ist doppelt so groß wie der Radius: d = {2*r} cm."
+    },
+    {
+      "id": "nicht-quadriert",
+      "beschreibung": "r nicht quadriert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{dez: r*314/100}"
+      },
+      "rueckmeldung": "In der Formel steht **r²** = r · r: A = {r} · {r} · π."
+    },
+    {
+      "id": "umfang-statt-flaeche",
+      "beschreibung": "Umfang berechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{dez: r*628/100}"
+      },
+      "rueckmeldung": "Das ist der **Umfang**. Für den Flächeninhalt gilt A = r² · π."
+    },
+    {
+      "id": "d-quadriert",
+      "beschreibung": "Mit dem Durchmesser gerechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{dez: 4*h*h*314/100}"
+      },
+      "rueckmeldung": "In der Formel steht der **Radius**: r = {2*h} : 2 = {h} dm."
+    },
+    {
+      "id": "durchmesser-statt-radius",
+      "beschreibung": "Durchmesser angegeben.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{2*r}"
+      },
+      "rueckmeldung": "Das ist der **Durchmesser**. Der Radius ist halb so groß."
+    },
+    {
+      "id": "rad-in-cm",
+      "beschreibung": "In cm statt m angegeben.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{dez: w.d*314*n/1000}"
+      },
+      "rueckmeldung": "Das Ergebnis ist in **cm**. Gefragt sind **Meter**: durch 100."
+    },
+    {
+      "id": "ring-differenz-quadriert",
+      "beschreibung": "(R − r)² gerechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{dez: b*b*314/100}"
+      },
+      "rueckmeldung": "Du hast die Radien zuerst subtrahiert. Richtig: **großer Kreis minus kleiner Kreis** – also R² · π − r² · π."
+    },
+    {
+      "id": "ganzer-kreis",
+      "beschreibung": "Ganzen Kreis berechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{dez: 16*t*t*314/100}"
+      },
+      "rueckmeldung": "Das ist der **ganze** Kreis. Der Ausschnitt ist nur [[{w}/360]] davon."
+    }
+  ],
+  "hausuebung": {
+    "einleitung": "Deine Hausübung: Prüfe immer zuerst – ist der Radius oder der Durchmesser gegeben?",
+    "aufgaben": [
+      {
+        "vorlage": "umfang-d",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "flaeche-r",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "flaeche-d",
+        "anzahl": 1
+      },
+      {
+        "id": "h-laufbahn",
+        "typ": "zahl",
+        "frage": "Ein kreisrunder Teich hat **10 m** Durchmesser. Lena läuft **5-mal** um den Teich herum. Wie viele Meter läuft sie? (π ≈ 3,14)",
+        "antwort": "157",
+        "einheit": "m",
+        "textaufgabe": true,
+        "kompetenz": "MS3-FK-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "u = 10 · 3,14.",
+          "Mal 5."
+        ],
+        "loesungsweg": "u = 31,4 m, 5 · 31,4 = 157 m"
+      },
+      {
+        "id": "h-beet",
+        "typ": "zahl",
+        "frage": "Ein kreisrundes Blumenbeet hat den Radius **3 m**. Ein Sack Erde reicht für **2 m²**. Wie viele Säcke braucht man mindestens? (π ≈ 3,14)",
+        "antwort": "15",
+        "textaufgabe": true,
+        "kompetenz": "MS3-FK-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "A = 9 · 3,14 = 28,26 m².",
+          "28,26 : 2 = 14,13 → aufrunden."
+        ],
+        "loesungsweg": "A = 28,26 m², 14,13 Säcke → 15 Säcke"
+      }
+    ]
+  },
+  "wiederholung": {
+    "abstaendeTage": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "aufgaben": [
+      {
+        "vorlage": "umfang-d",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "umfang-r",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "flaeche-r",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "flaeche-d",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "radius-aus-umfang",
+        "anzahl": 1
+      }
+    ]
+  },
+  "lernzielkontrolle": {
+    "einleitung": "Jetzt kannst du zeigen, was du gelernt hast – wie bei einer kleinen Schularbeit. Es gibt keine Tipps und du hast pro Aufgabe einen Versuch. Am Ende siehst du, was du schon sicher kannst und was du noch üben solltest.",
+    "aufgaben": [
+      {
+        "vorlage": "umfang-d",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "umfang-r",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "flaeche-r",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "flaeche-d",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "radius-aus-umfang",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "rad",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "flaeche-r",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "kreisring",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "sektor",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "kreisring",
+        "niveau": "standardAHS"
+      }
+    ]
+  }
+}
