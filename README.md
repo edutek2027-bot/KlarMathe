@@ -188,6 +188,17 @@ Dosya: `inhalte/lernpakete/2-klasse/prozent-grundbegriffe.json` (yetkinlik `MS2-
   sadece indirimi vermek, adedi doğrudan yüzde sanmak
 - **Lernzielkontrolle:** 10 soru, üç seviyeden
 
+### 7.2d 2. Klasse – Terme und einfache Gleichungen
+Dosya: `inhalte/lernpakete/2-klasse/terme-und-gleichungen.json` (yetkinlik `MS2-VF-01`)
+
+- **Erklärung:** 7 bölüm: benzer terimler, terim sadeleştirme, parantez açma (dağılma özelliği), denklem = terazi (çizimli),
+  denklem çözme adımları ve sağlama, iki tarafta x, problem kurma
+- **Üben:** 9 şablon (benzer terimler, sadeleştirme ve parantez açma çoktan seçmeli, terim değeri, ax − b = c, k(x + c) = r,
+  telefon tarifesi; AHS'de iki tarafta x ve yaş problemi)
+- **Fehlerkatalog:** 9 tipik hata, ör. 3x + 5x'i 15x yapmak, "3a" yı a = 4 için 34 okumak, ters işlemi yanlış yapmak,
+  parantezdeki ikinci terimi çarpmamak, sabit ücreti çıkarmayı unutmak
+- **Lernzielkontrolle:** 10 soru, üç seviyeden
+
 ### 7.0 İlk ünite: Bruchzahlen darstellen und vergleichen
 Dosya: `inhalte/lernpakete/1-klasse/bruchzahlen-darstellen-vergleichen.json`
 

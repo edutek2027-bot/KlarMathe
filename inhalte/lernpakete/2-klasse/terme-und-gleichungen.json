@@ -1,0 +1,1061 @@
+{
+  "$schema": "../../../schema/lernpaket.schema.json",
+  "status": "fertig",
+  "id": "terme-und-gleichungen",
+  "titel": "Terme und einfache Gleichungen",
+  "version": 1,
+  "kurzbeschreibung": "Du fasst gleichartige Terme zusammen, löst Klammern auf und löst Gleichungen mit Äquivalenzumformungen – auch in Textaufgaben.",
+  "lehrplanBezug": {
+    "klasse": 2,
+    "kompetenzbereich": "Variablen und Funktionen",
+    "kompetenzen": [
+      "MS2-VF-01"
+    ],
+    "handlungsbereiche": [
+      "Darstellen und Interpretieren",
+      "Operieren",
+      "Vermuten und Begründen",
+      "Modellieren und Problemlösen"
+    ]
+  },
+  "vorwissenCheck": {
+    "einleitung": "Bevor wir starten: Variablen, Punkt vor Strich und Umkehrrechnungen aus der 1. Klasse.",
+    "aufgaben": [
+      {
+        "id": "vw-einsetzen",
+        "typ": "zahl",
+        "frage": "Berechne 4 · x + 3 für x = 5.",
+        "antwort": "23",
+        "kompetenz": "MS1-VF-01",
+        "hilfen": [
+          "Setze 5 für x ein.",
+          "4 · 5 + 3."
+        ],
+        "loesungsweg": "20 + 3 = 23."
+      },
+      {
+        "id": "vw-umkehr",
+        "typ": "zahl",
+        "frage": "Löse: x + 17 = 40",
+        "antwort": "23",
+        "kompetenz": "MS1-VF-01",
+        "hilfen": [
+          "Umkehrrechnung von + 17.",
+          "40 − 17."
+        ],
+        "loesungsweg": "x = 23."
+      },
+      {
+        "id": "vw-mal",
+        "typ": "zahl",
+        "frage": "Löse: 6 · x = 42",
+        "antwort": "7",
+        "kompetenz": "MS1-VF-01",
+        "hilfen": [
+          "Umkehrrechnung von · 6.",
+          "42 : 6."
+        ],
+        "loesungsweg": "x = 7."
+      },
+      {
+        "id": "vw-punkt",
+        "typ": "zahl",
+        "frage": "Rechne: 3 + 4 · 5",
+        "antwort": "23",
+        "kompetenz": "MS1-ZM-02",
+        "hilfen": [
+          "Punkt vor Strich.",
+          "4 · 5 = 20."
+        ],
+        "loesungsweg": "3 + 20 = 23."
+      },
+      {
+        "id": "vw-klammer",
+        "typ": "zahl",
+        "frage": "Rechne: 3 · (4 + 5)",
+        "antwort": "27",
+        "kompetenz": "MS1-ZM-02",
+        "hilfen": [
+          "Klammer zuerst.",
+          "3 · 9."
+        ],
+        "loesungsweg": "27."
+      }
+    ],
+    "bestehensgrenze": 0.6,
+    "beiNichtBestehen": {
+      "text": "Einige Grundlagen sitzen noch nicht ganz. Wiederhole zuerst **Variablen als Platzhalter verwenden**. Du kannst aber auch gleich weitermachen.",
+      "empfehlung": [
+        "MS1-VF-01",
+        "MS1-ZM-02"
+      ]
+    }
+  },
+  "erklaerung": {
+    "einleitung": "Mit Termen kann man Rechenregeln kurz aufschreiben, mit Gleichungen findet man unbekannte Zahlen. Heute lernst du, Terme zu vereinfachen und Gleichungen Schritt für Schritt zu lösen.",
+    "abschnitte": [
+      {
+        "titel": "Gleichartige Terme",
+        "text": "3x bedeutet 3 · x. Terme mit **derselben Variable** heißen **gleichartig**. Man kann sie zusammenfassen wie Gegenstände:\n3 Äpfel + 5 Äpfel = 8 Äpfel → 3x + 5x = 8x\n**Nicht** zusammenfassen kann man x und Zahlen: 4x + 3 bleibt 4x + 3."
+      },
+      {
+        "titel": "Terme vereinfachen",
+        "text": "Ordne zuerst: Variablen zu Variablen, Zahlen zu Zahlen.\n5a + 2 + 3a + 7 = 5a + 3a + 2 + 7 = 8a + 9"
+      },
+      {
+        "titel": "Klammern auflösen",
+        "text": "Ein Faktor vor der Klammer wird mit **jedem Glied** in der Klammer multipliziert (**Verteilungsgesetz**):\n4 · (x + 3) = 4x + 12\n**Nicht**: 4x + 3 – die 3 muss auch mal 4 genommen werden!"
+      },
+      {
+        "titel": "Gleichungen sind wie eine Waage",
+        "text": "Eine Gleichung ist im **Gleichgewicht**, so wie eine Waage. Du darfst auf **beiden Seiten dasselbe** tun (addieren, subtrahieren, multiplizieren, dividieren) – dann bleibt sie im Gleichgewicht.\nDiese Schritte heißen **Äquivalenzumformungen**.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 14,
+            "hoehe": 6,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    6,
+                    1
+                  ],
+                  [
+                    6,
+                    3
+                  ],
+                  [
+                    1,
+                    3
+                  ]
+                ],
+                "name": "2x + 3"
+              },
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    8,
+                    1
+                  ],
+                  [
+                    13,
+                    1
+                  ],
+                  [
+                    13,
+                    3
+                  ],
+                  [
+                    8,
+                    3
+                  ]
+                ],
+                "name": "11"
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  3.5,
+                  4
+                ],
+                "bis": [
+                  10.5,
+                  4
+                ],
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  7,
+                  4
+                ],
+                "bis": [
+                  7,
+                  0.5
+                ],
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  5.5,
+                  0.5
+                ],
+                "bis": [
+                  8.5,
+                  0.5
+                ],
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  3.5,
+                  4
+                ],
+                "bis": [
+                  3.5,
+                  3
+                ],
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  10.5,
+                  4
+                ],
+                "bis": [
+                  10.5,
+                  3
+                ],
+                "endpunkte": false
+              }
+            ],
+            "beschreibung": "Eine Balkenwaage im Gleichgewicht: links liegt 2x + 3, rechts liegt 11."
+          }
+        ]
+      },
+      {
+        "titel": "Gleichungen lösen",
+        "text": "Ziel: x allein auf einer Seite.\n2x + 3 = 11 | − 3\n2x = 8 | : 2\nx = 4\n**Probe:** 2 · 4 + 3 = 11 ✓\nRegel: Zuerst + und − wegbringen, dann · und :."
+      },
+      {
+        "titel": "x auf beiden Seiten",
+        "text": "Bring zuerst alle x auf **eine Seite**:\n5x + 2 = 3x + 10 | − 3x\n2x + 2 = 10 | − 2\n2x = 8 | : 2\nx = 4"
+      },
+      {
+        "titel": "Textaufgaben",
+        "text": "1. Lege fest, wofür x steht (z. B. x = Alter des Sohnes).\n2. Stell eine Gleichung auf.\n3. Löse sie.\n4. Mach die Probe und schreib einen **Antwortsatz**."
+      }
+    ]
+  },
+  "musterbeispiele": [
+    {
+      "titel": "Gleichung mit zwei Schritten",
+      "aufgabe": "Löse 3x − 5 = 16.",
+      "schritte": [
+        {
+          "schritt": "3x − 5 = 16 | + 5",
+          "begruendung": "Minus 5 wird durch + 5 aufgehoben."
+        },
+        {
+          "schritt": "3x = 21 | : 3",
+          "begruendung": "Mal 3 wird durch : 3 aufgehoben."
+        },
+        {
+          "schritt": "x = 7",
+          "begruendung": "Probe: 3 · 7 − 5 = 16 ✓"
+        }
+      ],
+      "ergebnis": "x = 7"
+    },
+    {
+      "titel": "Gleichung mit Klammer",
+      "aufgabe": "Löse 4 · (x + 2) = 28.",
+      "schritte": [
+        {
+          "schritt": "4 · (x + 2) = 28 | : 4",
+          "begruendung": "Beide Seiten durch 4."
+        },
+        {
+          "schritt": "x + 2 = 7 | − 2",
+          "begruendung": "Umkehrrechnung."
+        },
+        {
+          "schritt": "x = 5",
+          "begruendung": "Probe: 4 · 7 = 28 ✓"
+        }
+      ],
+      "ergebnis": "x = 5"
+    },
+    {
+      "titel": "Textaufgabe",
+      "aufgabe": "Anna denkt sich eine Zahl, multipliziert sie mit 4 und addiert 7. Sie erhält 43. Welche Zahl?",
+      "schritte": [
+        {
+          "schritt": "4x + 7 = 43",
+          "begruendung": "Gleichung aufstellen."
+        },
+        {
+          "schritt": "4x = 36",
+          "begruendung": "− 7."
+        },
+        {
+          "schritt": "x = 9",
+          "begruendung": ": 4."
+        }
+      ],
+      "ergebnis": "Anna hat sich 9 gedacht."
+    }
+  ],
+  "ueben": {
+    "grundlagen": [
+      {
+        "vorlage": "gleichartige",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "termwert",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "gleichung-minus",
+        "anzahl": 2
+      },
+      {
+        "id": "g-aufstellen",
+        "typ": "auswahl",
+        "frage": "„Verdopple eine Zahl und addiere 5.“ Welcher Term passt?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "2x + 5"
+          },
+          {
+            "id": "b",
+            "text": "2 + x + 5"
+          },
+          {
+            "id": "c",
+            "text": "2 · (x + 5)"
+          },
+          {
+            "id": "d",
+            "text": "x + 2 · 5"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS2-VF-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Zuerst wird verdoppelt: 2 · x.",
+          "Dann + 5."
+        ],
+        "loesungsweg": "Verdoppeln: 2x, dann + 5: 2x + 5."
+      },
+      {
+        "id": "g-probe",
+        "typ": "auswahl",
+        "frage": "Ist x = 4 eine Lösung der Gleichung 3x + 2 = 14?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Ja"
+          },
+          {
+            "id": "b",
+            "text": "Nein"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS2-VF-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Setze 4 für x ein.",
+          "3 · 4 + 2 = ?"
+        ],
+        "loesungsweg": "3 · 4 + 2 = 14 ✓ – also ja."
+      }
+    ],
+    "standard": [
+      {
+        "vorlage": "vereinfachen",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "klammer",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "gleichung-klammer",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "tarif",
+        "anzahl": 2
+      },
+      {
+        "id": "s-umformung",
+        "typ": "auswahl",
+        "frage": "Welcher Schritt ist bei **5x + 4 = 29** als Erstes sinnvoll?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "auf beiden Seiten − 4"
+          },
+          {
+            "id": "b",
+            "text": "nur links : 5"
+          },
+          {
+            "id": "c",
+            "text": "auf beiden Seiten + 4"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS2-VF-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Zuerst die Zahl ohne x wegbringen.",
+          "+ 4 wird durch − 4 aufgehoben – auf **beiden** Seiten."
+        ],
+        "loesungsweg": "− 4 auf beiden Seiten: 5x = 25."
+      }
+    ],
+    "standardAHS": [
+      {
+        "vorlage": "beidseitig",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "alter",
+        "anzahl": 2
+      },
+      {
+        "id": "a-umfang",
+        "typ": "zahl",
+        "frage": "Ein Rechteck ist **3 cm länger als breit**. Sein Umfang ist **34 cm**. Wie breit ist es?",
+        "antwort": "7",
+        "einheit": "cm",
+        "textaufgabe": true,
+        "kompetenz": "MS2-VF-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Breite x, Länge x + 3. Umfang: 2x + 2(x + 3).",
+          "4x + 6 = 34."
+        ],
+        "loesungsweg": "4x + 6 = 34 → 4x = 28 → x = 7 cm."
+      }
+    ]
+  },
+  "vorlagen": [
+    {
+      "id": "gleichartige",
+      "beschreibung": "Gleichartige Terme zusammenfassen.",
+      "parameter": {
+        "p": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        },
+        "q": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        },
+        "v": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "v": "x"
+            },
+            {
+              "v": "a"
+            },
+            {
+              "v": "y"
+            },
+            {
+              "v": "b"
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "gleichartige-aufgabe",
+        "typ": "zahl",
+        "frage": "Fasse zusammen: **{p}{v.v} + {q}{v.v} = ☐ {v.v}**",
+        "antwort": "{p+q}",
+        "kompetenz": "MS2-VF-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "multipliziert-zusammen"
+        ],
+        "hilfen": [
+          "{p}{v.v} bedeutet {p} · {v.v}: {p} Stück von {v.v}.",
+          "{p} Stück + {q} Stück = ? Stück."
+        ],
+        "loesungsweg": "{p}{v.v} + {q}{v.v} = {p+q}{v.v}"
+      }
+    },
+    {
+      "id": "vereinfachen",
+      "beschreibung": "Terme mit Variablen und Zahlen vereinfachen.",
+      "parameter": {
+        "p": {
+          "art": "ganz",
+          "min": 2,
+          "max": 8
+        },
+        "q": {
+          "art": "ganz",
+          "min": 1,
+          "max": 6
+        },
+        "r": {
+          "art": "ganz",
+          "min": 2,
+          "max": 8
+        },
+        "s": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        }
+      },
+      "aufgabe": {
+        "id": "vereinfachen-aufgabe",
+        "typ": "auswahl",
+        "frage": "Vereinfache: **{p}a + {q} + {r}a + {s}**",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "{p+r}a + {q+s}"
+          },
+          {
+            "id": "b",
+            "text": "{p+q+r+s}a"
+          },
+          {
+            "id": "c",
+            "text": "{p+r}a + {q+s}a"
+          },
+          {
+            "id": "d",
+            "text": "{p*r}a + {q+s}"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS2-VF-01",
+        "handlungsbereich": "Operieren",
+        "hilfen": [
+          "Fasse nur **Gleichartiges** zusammen: a-Terme zu a-Termen, Zahlen zu Zahlen.",
+          "a-Terme: {p}a + {r}a. Zahlen: {q} + {s}."
+        ],
+        "loesungsweg": "{p}a + {r}a = {p+r}a und {q} + {s} = {q+s}, also {p+r}a + {q+s}."
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "p",
+            "r"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "klammer",
+      "beschreibung": "Klammer auflösen (Distributivgesetz).",
+      "parameter": {
+        "k": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        },
+        "c": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        }
+      },
+      "aufgabe": {
+        "id": "klammer-aufgabe",
+        "typ": "auswahl",
+        "frage": "Löse die Klammer auf: **{k} · (x + {c})**",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "{k}x + {k*c}"
+          },
+          {
+            "id": "b",
+            "text": "{k}x + {c}"
+          },
+          {
+            "id": "c",
+            "text": "{k+c}x"
+          },
+          {
+            "id": "d",
+            "text": "x + {k*c}"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS2-VF-01",
+        "handlungsbereich": "Operieren",
+        "hilfen": [
+          "Der Faktor vor der Klammer wird mit **jedem** Glied in der Klammer multipliziert.",
+          "{k} · x und {k} · {c}."
+        ],
+        "loesungsweg": "{k} · (x + {c}) = {k} · x + {k} · {c} = {k}x + {k*c}"
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "k",
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "termwert",
+      "beschreibung": "Wert eines Terms mit zwei Variablen.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        },
+        "b": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        },
+        "p": {
+          "art": "ganz",
+          "min": 2,
+          "max": 5
+        },
+        "q": {
+          "art": "ganz",
+          "min": 2,
+          "max": 5
+        }
+      },
+      "aufgabe": {
+        "id": "termwert-aufgabe",
+        "typ": "zahl",
+        "frage": "Berechne den Wert des Terms **{p}a + {q}b** für a = {a} und b = {b}.",
+        "antwort": "{p*a+q*b}",
+        "kompetenz": "MS2-VF-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "ziffern-angehaengt"
+        ],
+        "hilfen": [
+          "Setze für a die Zahl {a} und für b die Zahl {b} ein.",
+          "{p} · {a} + {q} · {b} – Punkt vor Strich!"
+        ],
+        "loesungsweg": "{p} · {a} + {q} · {b} = {p*a} + {q*b} = {p*a+q*b}"
+      }
+    },
+    {
+      "id": "gleichung-minus",
+      "beschreibung": "Gleichung ax − b = c lösen.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        },
+        "x": {
+          "art": "ganz",
+          "min": 2,
+          "max": 12
+        },
+        "b": {
+          "art": "ganz",
+          "min": 1,
+          "max": 15
+        }
+      },
+      "aufgabe": {
+        "id": "gleichung-minus-aufgabe",
+        "typ": "zahl",
+        "frage": "Löse die Gleichung: **{a}x − {b} = {a*x-b}**",
+        "antwort": "{x}",
+        "kompetenz": "MS2-VF-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "falsche-umkehr"
+        ],
+        "hilfen": [
+          "Zuerst **+ {b}** auf beiden Seiten: {a}x = {a*x}.",
+          "Dann **: {a}** auf beiden Seiten."
+        ],
+        "loesungsweg": "{a}x − {b} = {a*x-b} | + {b}\n{a}x = {a*x} | : {a}\nx = {x}\nProbe: {a} · {x} − {b} = {a*x-b} ✓"
+      }
+    },
+    {
+      "id": "gleichung-klammer",
+      "beschreibung": "Gleichung mit Klammer lösen.",
+      "parameter": {
+        "k": {
+          "art": "ganz",
+          "min": 2,
+          "max": 6
+        },
+        "x": {
+          "art": "ganz",
+          "min": 1,
+          "max": 10
+        },
+        "c": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        }
+      },
+      "aufgabe": {
+        "id": "gleichung-klammer-aufgabe",
+        "typ": "zahl",
+        "frage": "Löse die Gleichung: **{k} · (x + {c}) = {k*(x+c)}**",
+        "antwort": "{x}",
+        "kompetenz": "MS2-VF-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "klammer-nur-x"
+        ],
+        "hilfen": [
+          "Teile zuerst beide Seiten durch {k}: x + {c} = {x+c}.",
+          "Dann − {c}."
+        ],
+        "loesungsweg": "{k} · (x + {c}) = {k*(x+c)} | : {k}\nx + {c} = {x+c} | − {c}\nx = {x}"
+      }
+    },
+    {
+      "id": "beidseitig",
+      "beschreibung": "Gleichung mit x auf beiden Seiten. (Standard AHS)",
+      "parameter": {
+        "c": {
+          "art": "ganz",
+          "min": 1,
+          "max": 5
+        },
+        "m": {
+          "art": "ganz",
+          "min": 1,
+          "max": 4
+        },
+        "x": {
+          "art": "ganz",
+          "min": 1,
+          "max": 10
+        },
+        "b": {
+          "art": "ganz",
+          "min": 1,
+          "max": 12
+        }
+      },
+      "aufgabe": {
+        "id": "beidseitig-aufgabe",
+        "typ": "zahl",
+        "frage": "Löse die Gleichung: **{c+m}x + {b} = {c}x + {m*x+b}**",
+        "antwort": "{x}",
+        "kompetenz": "MS2-VF-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "x-nicht-zusammen",
+          "b-addiert"
+        ],
+        "hilfen": [
+          "Bring alle x auf eine Seite: − {c}x auf beiden Seiten.",
+          "{m}x + {b} = {m*x+b}. Dann − {b} und : {m}."
+        ],
+        "loesungsweg": "{c+m}x + {b} = {c}x + {m*x+b} | − {c}x\n{m}x + {b} = {m*x+b} | − {b}\n{m}x = {m*x} | : {m}\nx = {x}"
+      }
+    },
+    {
+      "id": "tarif",
+      "beschreibung": "Sachaufgabe mit Gleichung: Handytarif.",
+      "parameter": {
+        "g": {
+          "art": "ganz",
+          "min": 5,
+          "max": 15
+        },
+        "p": {
+          "art": "ganz",
+          "min": 2,
+          "max": 5
+        },
+        "x": {
+          "art": "ganz",
+          "min": 2,
+          "max": 12
+        }
+      },
+      "aufgabe": {
+        "id": "tarif-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein Handytarif kostet **{g} €** Grundgebühr im Monat und **{p} €** für jedes Gigabyte (GB). Lena zahlt im März **{g+p*x} €**. Wie viele GB hat sie verbraucht?",
+        "antwort": "{x}",
+        "einheit": "GB",
+        "textaufgabe": true,
+        "kompetenz": "MS2-VF-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "grundgebuehr-vergessen"
+        ],
+        "hilfen": [
+          "Stell eine Gleichung auf: {g} + {p} · x = {g+p*x}.",
+          "Zieh zuerst die Grundgebühr ab, dann : {p}."
+        ],
+        "loesungsweg": "{g} + {p}x = {g+p*x} | − {g}\n{p}x = {p*x} | : {p}\nx = {x} GB"
+      }
+    },
+    {
+      "id": "alter",
+      "beschreibung": "Zahlenrätsel / Altersrätsel mit Gleichung. (Standard AHS)",
+      "parameter": {
+        "x": {
+          "art": "ganz",
+          "min": 5,
+          "max": 16
+        },
+        "k": {
+          "art": "ganz",
+          "min": 3,
+          "max": 4
+        }
+      },
+      "aufgabe": {
+        "id": "alter-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein Vater ist **{k}-mal so alt** wie sein Sohn. Zusammen sind sie **{(k+1)*x} Jahre** alt. Wie alt ist der Sohn?",
+        "antwort": "{x}",
+        "einheit": "Jahre",
+        "textaufgabe": true,
+        "kompetenz": "MS2-VF-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "durch-k",
+          "vater-alter"
+        ],
+        "hilfen": [
+          "Sohn: x Jahre, Vater: {k}x Jahre. Zusammen: x + {k}x.",
+          "x + {k}x = {k+1}x = {(k+1)*x}."
+        ],
+        "loesungsweg": "x + {k}x = {(k+1)*x}\n{k+1}x = {(k+1)*x} | : {k+1}\nx = {x}. Der Sohn ist {x} Jahre alt (der Vater {k*x})."
+      }
+    }
+  ],
+  "fehlerkatalog": [
+    {
+      "id": "multipliziert-zusammen",
+      "beschreibung": "Die Zahlen multipliziert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{p*q}"
+      },
+      "rueckmeldung": "Gleichartige Terme werden **addiert**: {p} Stück + {q} Stück. Nicht multiplizieren!"
+    },
+    {
+      "id": "ziffern-angehaengt",
+      "beschreibung": "Variable als Ziffer angehängt (3a mit a = 4 als 34).",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{(10*p+a)+(10*q+b)}"
+      },
+      "rueckmeldung": "{p}a heißt {p} **mal** a – nicht die Ziffern nebeneinander schreiben."
+    },
+    {
+      "id": "falsche-umkehr",
+      "beschreibung": "Minus mit Minus umgekehrt (b abgezogen statt addiert).",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{(a*x-2*b)/a}"
+      },
+      "rueckmeldung": "Um „− {b}“ wegzubekommen, musst du **+ {b}** rechnen (Umkehrrechnung)."
+    },
+    {
+      "id": "klammer-nur-x",
+      "beschreibung": "Klammer nur teilweise beachtet (kx + c).",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{(k*(x+c)-c)/k}"
+      },
+      "rueckmeldung": "Die {k} wirkt auf **beide** Glieder in der Klammer. Teile zuerst beide Seiten durch {k}."
+    },
+    {
+      "id": "x-nicht-zusammen",
+      "beschreibung": "Durch den linken Faktor geteilt, ohne die x zusammenzufassen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{(m*x)/(c+m)}"
+      },
+      "rueckmeldung": "Bring zuerst alle x auf **eine** Seite: Rechne − {c}x auf beiden Seiten."
+    },
+    {
+      "id": "b-addiert",
+      "beschreibung": "Die Zahl addiert statt abgezogen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{(m*x+2*b)/m}"
+      },
+      "rueckmeldung": "Um „+ {b}“ wegzubekommen, musst du **− {b}** rechnen."
+    },
+    {
+      "id": "grundgebuehr-vergessen",
+      "beschreibung": "Grundgebühr nicht abgezogen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{(g+p*x)/p}"
+      },
+      "rueckmeldung": "Die Grundgebühr von {g} € muss zuerst abgezogen werden – sie hat nichts mit den GB zu tun."
+    },
+    {
+      "id": "durch-k",
+      "beschreibung": "Durch k statt durch k+1 geteilt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{(k+1)*x/k}"
+      },
+      "rueckmeldung": "Vater **und** Sohn zusammen sind x + {k}x = {k+1}x. Teile durch {k+1}."
+    },
+    {
+      "id": "vater-alter",
+      "beschreibung": "Das Alter des Vaters angegeben.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{k*x}"
+      },
+      "rueckmeldung": "Das ist das Alter des **Vaters**. Gefragt ist der Sohn."
+    }
+  ],
+  "hausuebung": {
+    "einleitung": "Deine Hausübung: Mach bei jeder Gleichung die Probe!",
+    "aufgaben": [
+      {
+        "vorlage": "vereinfachen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "gleichung-minus",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "gleichung-klammer",
+        "anzahl": 1
+      },
+      {
+        "id": "h-kino",
+        "typ": "zahl",
+        "frage": "Drei Freunde gehen ins Kino. Jeder zahlt den gleichen Eintritt, zusammen kaufen sie noch Popcorn um **6 €**. Sie zahlen insgesamt **33 €**. Wie viel kostet ein Kinoticket?",
+        "antwort": "9",
+        "einheit": "€",
+        "textaufgabe": true,
+        "kompetenz": "MS2-VF-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "3x + 6 = 33.",
+          "− 6, dann : 3."
+        ],
+        "loesungsweg": "3x + 6 = 33 → 3x = 27 → x = 9 €."
+      },
+      {
+        "id": "h-zahl",
+        "typ": "zahl",
+        "frage": "Wenn du eine Zahl mit 5 multiplizierst und 8 abziehst, erhältst du 42. Welche Zahl ist es?",
+        "antwort": "10",
+        "textaufgabe": true,
+        "kompetenz": "MS2-VF-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "5x − 8 = 42.",
+          "+ 8, dann : 5."
+        ],
+        "loesungsweg": "5x − 8 = 42 → 5x = 50 → x = 10."
+      }
+    ]
+  },
+  "wiederholung": {
+    "abstaendeTage": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "aufgaben": [
+      {
+        "vorlage": "gleichartige",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "vereinfachen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "klammer",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "gleichung-minus",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "gleichung-klammer",
+        "anzahl": 1
+      }
+    ]
+  },
+  "lernzielkontrolle": {
+    "einleitung": "Jetzt kannst du zeigen, was du gelernt hast – wie bei einer kleinen Schularbeit. Es gibt keine Tipps und du hast pro Aufgabe einen Versuch. Am Ende siehst du, was du schon sicher kannst und was du noch üben solltest.",
+    "aufgaben": [
+      {
+        "vorlage": "gleichartige",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "termwert",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "gleichung-minus",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "vereinfachen",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "klammer",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "gleichung-klammer",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "gleichung-minus",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "tarif",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "beidseitig",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "alter",
+        "niveau": "standardAHS"
+      }
+    ]
+  }
+}
