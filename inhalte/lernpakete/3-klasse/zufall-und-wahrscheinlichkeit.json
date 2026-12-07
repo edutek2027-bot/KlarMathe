@@ -1,0 +1,877 @@
+{
+  "$schema": "../../../schema/lernpaket.schema.json",
+  "status": "fertig",
+  "id": "zufall-und-wahrscheinlichkeit",
+  "titel": "Zufall und Wahrscheinlichkeit",
+  "version": 1,
+  "kurzbeschreibung": "Du berechnest Wahrscheinlichkeiten mit günstigen und möglichen Fällen, nutzt das Gegenereignis, schätzt Wahrscheinlichkeiten aus Versuchen und rechnest mit der Pfadregel.",
+  "lehrplanBezug": {
+    "klasse": 3,
+    "kompetenzbereich": "Daten und Zufall",
+    "kompetenzen": [
+      "MS3-DZ-01"
+    ],
+    "handlungsbereiche": [
+      "Darstellen und Interpretieren",
+      "Operieren",
+      "Vermuten und Begründen",
+      "Modellieren und Problemlösen"
+    ]
+  },
+  "vorwissenCheck": {
+    "einleitung": "Bevor wir starten: Brüche kürzen, Prozent und relative Häufigkeit.",
+    "aufgaben": [
+      {
+        "id": "vw-kuerzen",
+        "typ": "zahl",
+        "frage": "Kürze vollständig: [[4/12]]",
+        "antwort": "1/3",
+        "format": "gekuerzt",
+        "kompetenz": "MS1-ZM-04",
+        "hilfen": [
+          "Durch 4.",
+          "[[1/3]]."
+        ],
+        "loesungsweg": "[[1/3]]"
+      },
+      {
+        "id": "vw-prozent",
+        "typ": "zahl",
+        "frage": "Wie viel Prozent sind [[3/5]]?",
+        "antwort": "60",
+        "einheit": "%",
+        "kompetenz": "MS2-ZM-03",
+        "hilfen": [
+          "[[3/5]] = [[60/100]].",
+          "60 %."
+        ],
+        "loesungsweg": "60 %"
+      },
+      {
+        "id": "vw-relativ",
+        "typ": "zahl",
+        "frage": "In einer Klasse mit 20 Kindern haben 5 eine Brille. Wie groß ist die relative Häufigkeit? (gekürzter Bruch)",
+        "antwort": "1/4",
+        "format": "gekuerzt",
+        "kompetenz": "MS2-DZ-01",
+        "hilfen": [
+          "[[5/20]].",
+          "Kürzen."
+        ],
+        "loesungsweg": "[[5/20]] = [[1/4]]"
+      },
+      {
+        "id": "vw-mal",
+        "typ": "zahl",
+        "frage": "Berechne: [[1/2]] · [[1/3]]",
+        "antwort": "1/6",
+        "format": "gekuerzt",
+        "kompetenz": "MS2-ZM-02",
+        "hilfen": [
+          "Zähler mal Zähler, Nenner mal Nenner.",
+          "[[1/6]]."
+        ],
+        "loesungsweg": "[[1/6]]"
+      },
+      {
+        "id": "vw-rest",
+        "typ": "zahl",
+        "frage": "Berechne: 100 − 37",
+        "antwort": "63",
+        "kompetenz": "MS1-ZM-01",
+        "hilfen": [
+          "100 − 40 + 3.",
+          "63."
+        ],
+        "loesungsweg": "63"
+      }
+    ],
+    "bestehensgrenze": 0.6,
+    "beiNichtBestehen": {
+      "text": "Einige Grundlagen sitzen noch nicht ganz. Wiederhole zuerst **Mittelwert und relative Häufigkeit** und **Brüche multiplizieren und dividieren**. Du kannst aber auch gleich weitermachen.",
+      "empfehlung": [
+        "MS2-DZ-01",
+        "MS2-ZM-02"
+      ]
+    }
+  },
+  "erklaerung": {
+    "einleitung": "Würfeln, Lose ziehen, Glücksrad: Das Ergebnis ist **zufällig**. Trotzdem kann man berechnen, wie **wahrscheinlich** etwas ist.",
+    "abschnitte": [
+      {
+        "titel": "Zufallsexperimente",
+        "text": "Ein **Zufallsexperiment** hat mehrere mögliche **Ergebnisse** – welches eintritt, weiß man vorher nicht.\nBeispiel Würfel: Ergebnisse 1, 2, 3, 4, 5, 6\nEin **Ereignis** fasst Ergebnisse zusammen, z. B. „gerade Zahl“ = {2, 4, 6}."
+      },
+      {
+        "titel": "Laplace-Wahrscheinlichkeit",
+        "text": "Wenn alle Ergebnisse **gleich wahrscheinlich** sind:\n**P = günstige Fälle : mögliche Fälle**\nWürfel, gerade Zahl: P = [[3/6]] = [[1/2]] = 50 %\nGlücksrad mit 4 gleichen Feldern, 1 rot: P(rot) = [[1/4]] = 25 %",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 10,
+            "hoehe": 10,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "kreis",
+                "mitte": [
+                  5,
+                  5
+                ],
+                "radius": 4,
+                "leer": true
+              },
+              {
+                "typ": "kreis",
+                "mitte": [
+                  5,
+                  5
+                ],
+                "radius": 4,
+                "ausschnitt": 90,
+                "name": "rot"
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  5,
+                  5
+                ],
+                "bis": [
+                  5,
+                  1
+                ],
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  5,
+                  5
+                ],
+                "bis": [
+                  1,
+                  5
+                ],
+                "endpunkte": false
+              }
+            ],
+            "beschreibung": "Ein Glücksrad mit 4 gleich großen Feldern. Ein Feld (ein Viertel) ist rot gefärbt."
+          }
+        ]
+      },
+      {
+        "titel": "Von 0 bis 1",
+        "text": "Eine Wahrscheinlichkeit liegt immer zwischen **0** (unmöglich) und **1** (sicher), also zwischen 0 % und 100 %.\n**Gegenereignis:** P(nicht A) = 1 − P(A)\nP(keine Sechs) = 1 − [[1/6]] = [[5/6]]"
+      },
+      {
+        "titel": "Schätzen durch Versuche",
+        "text": "Bei einer Reißzwecke sind die Ergebnisse nicht gleich wahrscheinlich. Dann hilft nur: **oft probieren**.\nNach vielen Versuchen ist die **relative Häufigkeit** ein guter Schätzwert für die Wahrscheinlichkeit (Gesetz der großen Zahlen).\nUmgekehrt: Erwartete Anzahl ≈ Anzahl der Versuche · Wahrscheinlichkeit."
+      },
+      {
+        "titel": "Zweistufige Experimente",
+        "text": "Zweimal hintereinander (z. B. zwei Münzwürfe): Zeichne ein **Baumdiagramm**.\n**Pfadregel:** Entlang eines Pfades **multiplizieren**.\nP(zweimal Kopf) = [[1/2]] · [[1/2]] = [[1/4]]\n**Ohne Zurücklegen** ändern sich beim zweiten Zug die Zahlen!"
+      }
+    ]
+  },
+  "musterbeispiele": [
+    {
+      "titel": "Laplace",
+      "aufgabe": "In einer Klasse sind 12 Mädchen und 13 Buben. Ein Kind wird ausgelost. Wie wahrscheinlich ist es ein Mädchen?",
+      "schritte": [
+        {
+          "schritt": "Günstig: 12, möglich: 25",
+          "begruendung": "Alle Kinder haben dieselbe Chance."
+        },
+        {
+          "schritt": "P = [[12/25]] = [[48/100]] = 48 %",
+          "begruendung": "Als Prozent."
+        }
+      ],
+      "ergebnis": "48 %"
+    },
+    {
+      "titel": "Pfadregel",
+      "aufgabe": "Eine Münze wird geworfen und ein Würfel gewürfelt. Wie groß ist P(Kopf und Sechs)?",
+      "schritte": [
+        {
+          "schritt": "P(Kopf) = [[1/2]], P(Sechs) = [[1/6]]",
+          "begruendung": "Einzelne Wahrscheinlichkeiten."
+        },
+        {
+          "schritt": "[[1/2]] · [[1/6]] = [[1/12]]",
+          "begruendung": "Entlang des Pfades multiplizieren."
+        }
+      ],
+      "ergebnis": "[[1/12]]"
+    }
+  ],
+  "ueben": {
+    "grundlagen": [
+      {
+        "vorlage": "kugeln",
+        "anzahl": 3
+      },
+      {
+        "vorlage": "karten",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "gegenereignis",
+        "anzahl": 2
+      },
+      {
+        "id": "g-wuerfel",
+        "typ": "zahl",
+        "frage": "Du würfelst mit einem normalen Würfel. Wie groß ist die Wahrscheinlichkeit für eine **Zahl größer als 4**? (gekürzter Bruch)",
+        "antwort": "1/3",
+        "format": "gekuerzt",
+        "kompetenz": "MS3-DZ-01",
+        "handlungsbereich": "Operieren",
+        "hilfen": [
+          "Günstig: 5 und 6.",
+          "[[2/6]]."
+        ],
+        "loesungsweg": "[[2/6]] = [[1/3]]"
+      },
+      {
+        "id": "g-sicher",
+        "typ": "auswahl",
+        "frage": "Welches Ereignis ist **unmöglich**?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Mit einem Würfel eine 7 würfeln"
+          },
+          {
+            "id": "b",
+            "text": "Mit einem Würfel eine 1 würfeln"
+          },
+          {
+            "id": "c",
+            "text": "Mit einer Münze Kopf werfen"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS3-DZ-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Welche Zahlen hat ein Würfel?",
+          "1 bis 6."
+        ],
+        "loesungsweg": "Eine 7 gibt es auf einem normalen Würfel nicht: P = 0."
+      }
+    ],
+    "standard": [
+      {
+        "vorlage": "schaetzen",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "erwartet",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "kugeln",
+        "anzahl": 2
+      },
+      {
+        "id": "s-muenze",
+        "typ": "auswahl",
+        "frage": "Eine Münze zeigte 5-mal hintereinander Kopf. Was stimmt für den 6. Wurf?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Zahl ist jetzt wahrscheinlicher."
+          },
+          {
+            "id": "b",
+            "text": "Kopf ist jetzt wahrscheinlicher."
+          },
+          {
+            "id": "c",
+            "text": "Beides ist gleich wahrscheinlich (50 %)."
+          }
+        ],
+        "richtig": [
+          "c"
+        ],
+        "kompetenz": "MS3-DZ-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Hat die Münze ein Gedächtnis?",
+          "Jeder Wurf ist neu."
+        ],
+        "loesungsweg": "Die Münze „erinnert sich“ nicht: Kopf und Zahl bleiben je 50 %."
+      }
+    ],
+    "standardAHS": [
+      {
+        "vorlage": "zweimal",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "ohne-zuruecklegen",
+        "anzahl": 2
+      },
+      {
+        "id": "a-zwei-wuerfel",
+        "typ": "zahl",
+        "frage": "Zwei Würfel werden geworfen. Wie groß ist die Wahrscheinlichkeit, dass die **Augensumme 7** ist? (gekürzter Bruch)",
+        "antwort": "1/6",
+        "format": "gekuerzt",
+        "kompetenz": "MS3-DZ-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Es gibt 6 · 6 = 36 gleich wahrscheinliche Ergebnisse.",
+          "Summe 7: (1|6), (2|5), (3|4), (4|3), (5|2), (6|1)."
+        ],
+        "loesungsweg": "[[6/36]] = [[1/6]]"
+      }
+    ]
+  },
+  "vorlagen": [
+    {
+      "id": "kugeln",
+      "beschreibung": "Laplace-Wahrscheinlichkeit beim Ziehen aus einer Urne.",
+      "parameter": {
+        "w": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "f": "rote",
+              "a": "blaue",
+              "b": "grüne"
+            },
+            {
+              "f": "gelbe",
+              "a": "rote",
+              "b": "weiße"
+            },
+            {
+              "f": "schwarze",
+              "a": "weiße",
+              "b": "blaue"
+            },
+            {
+              "f": "grüne",
+              "a": "gelbe",
+              "b": "rote"
+            }
+          ]
+        },
+        "r": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        },
+        "b": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        },
+        "g": {
+          "art": "ganz",
+          "min": 2,
+          "max": 6
+        }
+      },
+      "aufgabe": {
+        "id": "kugeln-aufgabe",
+        "typ": "zahl",
+        "frage": "In einem Sack sind **{r} {w.f}**, **{b} {w.a}** und **{g} {w.b}** Kugeln. Du ziehst ohne hinzusehen eine Kugel. Wie groß ist die Wahrscheinlichkeit für eine **{w.f}** Kugel? (gekürzter Bruch)",
+        "antwort": "{r/(r+b+g)}",
+        "format": "gekuerzt",
+        "kompetenz": "MS3-DZ-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "gegen-rest",
+          "nur-anzahl"
+        ],
+        "hilfen": [
+          "P = günstige Fälle : mögliche Fälle",
+          "Günstig: {r}. Möglich: alle Kugeln, {r+b+g}."
+        ],
+        "loesungsweg": "P = [[{r}/{r+b+g}]] = [[{r/(r+b+g)}]]"
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "r",
+            "b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "karten",
+      "beschreibung": "Wahrscheinlichkeit bei Zahlenkarten.",
+      "parameter": {
+        "n": {
+          "art": "ganz",
+          "min": 10,
+          "max": 30
+        },
+        "k": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        }
+      },
+      "aufgabe": {
+        "id": "karten-aufgabe",
+        "typ": "zahl",
+        "frage": "In einer Schachtel liegen **{n} Karten** mit den Zahlen 1 bis {n}. Du ziehst eine Karte. Wie groß ist die Wahrscheinlichkeit, dass die Zahl **höchstens {k}** ist? (gekürzter Bruch)",
+        "antwort": "{k/n}",
+        "format": "gekuerzt",
+        "kompetenz": "MS3-DZ-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "karten-gegen-rest"
+        ],
+        "hilfen": [
+          "Günstig sind die Karten 1, 2, …, {k} – das sind {k} Karten.",
+          "P = {k} : {n}"
+        ],
+        "loesungsweg": "P = [[{k}/{n}]] = [[{k/n}]]"
+      }
+    },
+    {
+      "id": "gegenereignis",
+      "beschreibung": "Gegenereignis in Prozent.",
+      "parameter": {
+        "p": {
+          "art": "ganz",
+          "min": 5,
+          "max": 95
+        },
+        "w": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "e": "dass es morgen regnet"
+            },
+            {
+              "e": "dass der Bus pünktlich ist"
+            },
+            {
+              "e": "dass Lisa beim Elfmeter trifft"
+            },
+            {
+              "e": "dass ein Los gewinnt"
+            },
+            {
+              "e": "dass das Handy-Akku den Tag durchhält"
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "gegenereignis-aufgabe",
+        "typ": "zahl",
+        "frage": "Die Wahrscheinlichkeit, {w.e}, ist **{p} %**. Wie groß ist die Wahrscheinlichkeit, dass das **nicht** passiert?",
+        "antwort": "{100-p}",
+        "einheit": "%",
+        "kompetenz": "MS3-DZ-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "gegen-gleich"
+        ],
+        "hilfen": [
+          "Ein Ereignis und sein **Gegenereignis** ergeben zusammen 100 %.",
+          "100 % − {p} %"
+        ],
+        "loesungsweg": "P(nicht) = 100 % − {p} % = {100-p} %"
+      }
+    },
+    {
+      "id": "schaetzen",
+      "beschreibung": "Wahrscheinlichkeit aus relativer Häufigkeit schätzen.",
+      "parameter": {
+        "n": {
+          "art": "ganz",
+          "werte": [
+            100,
+            200,
+            500,
+            1000
+          ]
+        },
+        "p": {
+          "art": "ganz",
+          "min": 10,
+          "max": 90
+        },
+        "w": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "d": "Eine Reißzwecke",
+              "e": "auf dem Rücken"
+            },
+            {
+              "d": "Ein Spielstein",
+              "e": "auf der Kante"
+            },
+            {
+              "d": "Ein Becher",
+              "e": "auf dem Boden"
+            },
+            {
+              "d": "Eine Kronkorken-Kappe",
+              "e": "mit der Öffnung nach oben"
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "schaetzen-aufgabe",
+        "typ": "zahl",
+        "frage": "{w.d} wurde **{tsd: n}-mal** geworfen und landete **{tsd: n*p/100}-mal** {w.e}. Schätze die Wahrscheinlichkeit dafür in **Prozent**.",
+        "antwort": "{p}",
+        "einheit": "%",
+        "kompetenz": "MS3-DZ-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "anzahl-statt-anteil"
+        ],
+        "hilfen": [
+          "Bei vielen Versuchen ist die **relative Häufigkeit** ein guter Schätzwert.",
+          "{tsd: n*p/100} : {tsd: n} = ?"
+        ],
+        "loesungsweg": "{tsd: n*p/100} : {tsd: n} = {dez: p/100} = {p} %"
+      }
+    },
+    {
+      "id": "erwartet",
+      "beschreibung": "Erwartete Anzahl bei vielen Versuchen.",
+      "parameter": {
+        "s": {
+          "art": "ganz",
+          "min": 4,
+          "max": 10
+        },
+        "f": {
+          "art": "ganz",
+          "min": 1,
+          "max": 5
+        },
+        "t": {
+          "art": "ganz",
+          "min": 5,
+          "max": 20
+        }
+      },
+      "aufgabe": {
+        "id": "erwartet-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein Glücksrad hat **{s} gleich große Felder**, **{f}** davon sind rot. Es wird **{s*t}-mal** gedreht. Wie oft ist **ungefähr** Rot zu erwarten?",
+        "antwort": "{f*t}",
+        "textaufgabe": true,
+        "kompetenz": "MS3-DZ-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "nur-ein-feld"
+        ],
+        "hilfen": [
+          "P(rot) = [[{f}/{s}]]",
+          "Erwartete Anzahl = Anzahl der Versuche · P(rot) = {s*t} · [[{f}/{s}]]"
+        ],
+        "loesungsweg": "{s*t} · [[{f}/{s}]] = {s*t} : {s} · {f} = {f*t}"
+      },
+      "bedingungen": [
+        {
+          "art": "aufsteigend",
+          "parameter": [
+            "f",
+            "s"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zweimal",
+      "beschreibung": "Zweistufiges Zufallsexperiment: Pfadregel. (Standard AHS)",
+      "parameter": {
+        "b": {
+          "art": "ganz",
+          "min": 2,
+          "max": 8
+        },
+        "a": {
+          "art": "ganz",
+          "min": 1,
+          "max": 7
+        }
+      },
+      "aufgabe": {
+        "id": "zweimal-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein Glücksrad hat **{b} gleich große Felder**, davon **{a}** blau. Es wird **zweimal** gedreht. Wie groß ist die Wahrscheinlichkeit, dass **beide Male** Blau kommt? (gekürzter Bruch)",
+        "antwort": "{(a/b)^2}",
+        "format": "gekuerzt",
+        "kompetenz": "MS3-DZ-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "pfad-addiert",
+          "nur-einmal"
+        ],
+        "hilfen": [
+          "Pfadregel: Entlang eines Pfades im Baumdiagramm wird **multipliziert**.",
+          "[[{a}/{b}]] · [[{a}/{b}]]"
+        ],
+        "loesungsweg": "P = [[{a}/{b}]] · [[{a}/{b}]] = [[{a*a}/{b*b}]] = [[{(a/b)^2}]]"
+      },
+      "bedingungen": [
+        {
+          "art": "aufsteigend",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ohne-zuruecklegen",
+      "beschreibung": "Zweimal ziehen ohne Zurücklegen. (Standard AHS)",
+      "parameter": {
+        "r": {
+          "art": "ganz",
+          "min": 2,
+          "max": 6
+        },
+        "b": {
+          "art": "ganz",
+          "min": 1,
+          "max": 6
+        }
+      },
+      "aufgabe": {
+        "id": "ohne-zuruecklegen-aufgabe",
+        "typ": "zahl",
+        "frage": "In einer Dose sind **{r} rote** und **{b} blaue** Gummibärchen. Du nimmst **zwei** heraus (ohne Zurücklegen). Wie groß ist die Wahrscheinlichkeit, dass **beide rot** sind? (gekürzter Bruch)",
+        "antwort": "{r*(r-1)/((r+b)*(r+b-1))}",
+        "format": "gekuerzt",
+        "textaufgabe": true,
+        "kompetenz": "MS3-DZ-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "mit-zuruecklegen"
+        ],
+        "hilfen": [
+          "Erster Zug: [[{r}/{r+b}]]. Danach ist ein rotes weniger in der Dose!",
+          "Zweiter Zug: [[{r-1}/{r+b-1}]]. Multipliziere."
+        ],
+        "loesungsweg": "P = [[{r}/{r+b}]] · [[{r-1}/{r+b-1}]] = [[{r*(r-1)}/{(r+b)*(r+b-1)}]] = [[{r*(r-1)/((r+b)*(r+b-1))}]]"
+      }
+    }
+  ],
+  "fehlerkatalog": [
+    {
+      "id": "gegen-rest",
+      "beschreibung": "Günstige durch ungünstige Fälle.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{r/(b+g)}"
+      },
+      "rueckmeldung": "Unten stehen **alle** möglichen Fälle – also alle {r+b+g} Kugeln, nicht nur die anderen."
+    },
+    {
+      "id": "nur-anzahl",
+      "beschreibung": "Nur die Anzahl angegeben.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{r}"
+      },
+      "rueckmeldung": "Das ist die **Anzahl** der günstigen Kugeln. Die Wahrscheinlichkeit ist ein **Anteil**: günstige : mögliche."
+    },
+    {
+      "id": "karten-gegen-rest",
+      "beschreibung": "Durch die übrigen Karten geteilt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{k/(n-k)}"
+      },
+      "rueckmeldung": "Mögliche Fälle sind **alle** {n} Karten."
+    },
+    {
+      "id": "gegen-gleich",
+      "beschreibung": "Dieselbe Wahrscheinlichkeit angegeben.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{p}"
+      },
+      "rueckmeldung": "Das ist die Wahrscheinlichkeit, dass es **passiert**. Gesucht ist das **Gegenereignis**: 100 % − {p} %."
+    },
+    {
+      "id": "anzahl-statt-anteil",
+      "beschreibung": "Anzahl angegeben.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{n*p/100}"
+      },
+      "rueckmeldung": "Das ist die **Anzahl**. Gesucht ist der Anteil in Prozent: Anzahl : Würfe · 100."
+    },
+    {
+      "id": "nur-ein-feld",
+      "beschreibung": "Nur mit einem Feld gerechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{t}"
+      },
+      "rueckmeldung": "Es sind **{f}** rote Felder – die Wahrscheinlichkeit ist [[{f}/{s}]], nicht [[1/{s}]]."
+    },
+    {
+      "id": "pfad-addiert",
+      "beschreibung": "Wahrscheinlichkeiten addiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{2*a/b}"
+      },
+      "rueckmeldung": "Entlang eines Pfades wird **multipliziert**, nicht addiert."
+    },
+    {
+      "id": "nur-einmal",
+      "beschreibung": "Nur eine Drehung berücksichtigt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a/b}"
+      },
+      "rueckmeldung": "Das ist die Wahrscheinlichkeit für **eine** Drehung. Für zweimal Blau: [[{a}/{b}]] · [[{a}/{b}]]."
+    },
+    {
+      "id": "mit-zuruecklegen",
+      "beschreibung": "So gerechnet, als würde zurückgelegt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{(r/(r+b))^2}"
+      },
+      "rueckmeldung": "Nach dem ersten Zug ist **ein rotes Gummibärchen weniger** in der Dose – und insgesamt eines weniger."
+    }
+  ],
+  "hausuebung": {
+    "einleitung": "Deine Hausübung: Zähle günstige und mögliche Fälle genau.",
+    "aufgaben": [
+      {
+        "vorlage": "kugeln",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "gegenereignis",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "erwartet",
+        "anzahl": 1
+      },
+      {
+        "id": "h-tombola",
+        "typ": "zahl",
+        "frage": "Bei einer Tombola gibt es **200 Lose**, davon **30 Gewinne**. Wie groß ist die Gewinnchance in **Prozent**?",
+        "antwort": "15",
+        "einheit": "%",
+        "textaufgabe": true,
+        "kompetenz": "MS3-DZ-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "[[30/200]].",
+          "= [[15/100]]."
+        ],
+        "loesungsweg": "[[30/200]] = 15 %"
+      },
+      {
+        "id": "h-wuerfeln",
+        "typ": "zahl",
+        "frage": "Lukas würfelt **300-mal**. Wie oft kann er **ungefähr** eine Sechs erwarten?",
+        "antwort": "50",
+        "textaufgabe": true,
+        "kompetenz": "MS3-DZ-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "P(Sechs) = [[1/6]].",
+          "300 : 6."
+        ],
+        "loesungsweg": "300 · [[1/6]] = 50"
+      }
+    ]
+  },
+  "wiederholung": {
+    "abstaendeTage": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "aufgaben": [
+      {
+        "vorlage": "kugeln",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "karten",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "gegenereignis",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "schaetzen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "erwartet",
+        "anzahl": 1
+      }
+    ]
+  },
+  "lernzielkontrolle": {
+    "einleitung": "Jetzt kannst du zeigen, was du gelernt hast – wie bei einer kleinen Schularbeit. Es gibt keine Tipps und du hast pro Aufgabe einen Versuch. Am Ende siehst du, was du schon sicher kannst und was du noch üben solltest.",
+    "aufgaben": [
+      {
+        "vorlage": "kugeln",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "karten",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "gegenereignis",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "schaetzen",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "erwartet",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "kugeln",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "erwartet",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "zweimal",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "ohne-zuruecklegen",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "zweimal",
+        "niveau": "standardAHS"
+      }
+    ]
+  }
+}

@@ -4,12 +4,15 @@ Avusturya'daki Mittelschule öğrencileri için, özel ders (Nachhilfe) alıyorm
 başına matematik çalışılabilecek bir web uygulaması. Uygulamanın tamamı Almanca
 (Avusturya Almancası) hazırlanır.
 
-> **Durum:** Pilot tamam (9 adım). Yirmi dört ünite baştan sona çalışılabiliyor.
+> **Durum:** Pilot tamam (9 adım). Otuz dört ünite baştan sona çalışılabiliyor.
 > **1. Klasse (14):** "Natürliche Zahlen darstellen und ordnen", "Mit natürlichen Zahlen rechnen", "Teiler und Vielfache", "Geometrische Grundbegriffe", "Winkel", "Rechteck und Quadrat", "Quader und Würfel", "Daten erheben und darstellen", "Bruchzahlen darstellen und vergleichen", "Dezimalzahlen darstellen und vergleichen",
 > "Mit Dezimalzahlen rechnen", "Größen und Maßeinheiten", "Variablen als Platzhalter verwenden", "Zuordnungen in Tabellen darstellen".
 > **2. Klasse (10):** "Brüche addieren und subtrahieren", "Brüche multiplizieren und dividieren", "Prozent: Grundbegriffe",
 > "Terme und einfache Gleichungen", "Direkte und indirekte Proportionalität", "Dreiecke", "Vierecke und Symmetrie",
 > "Flächeninhalt von Dreieck, Parallelogramm und Trapez", "Prismen: Oberfläche und Volumen", "Mittelwert und relative Häufigkeit".
+> **3. Klasse (10):** "Negative Zahlen", "Rationale Zahlen multiplizieren und dividieren", "Potenzen, Zehnerpotenzen und Quadratwurzeln",
+> "Prozentrechnung", "Terme umformen", "Lineare Gleichungen lösen", "Der Satz des Pythagoras", "Kreis: Umfang und Flächeninhalt",
+> "Ähnlichkeit und Maßstab", "Zufall und Wahrscheinlichkeit".
 > Her ünitede açıklama, alıştırma, Hausübung, test,
 > sonuç, aralıklı tekrar ve öğrenci/veli ilerleme sayfası var. Uygulama, öğrencinin kendi başına
 > (gerekirse Claude gibi bir yapay zekâ yardımıyla) çalışması için tasarlandı.
@@ -370,6 +373,17 @@ Dosya: `inhalte/lernpakete/3-klasse/aehnlichkeit-und-massstab.json` (yetkinlik `
   gölgeden yükseklik; AHS'de büyütmede alan ve plandan gerçek alan)
 - **Fehlerkatalog:** 8 tipik hata, ör. birimleri eşitlememek, cm→m'de 1000'e bölmek, benzer şekillerde farkı eklemek
   (toplamsal düşünme), alanı sadece k ile çarpmak
+- **Lernzielkontrolle:** 10 soru, üç seviyeden
+
+### 7.3j 3. Klasse – Zufall und Wahrscheinlichkeit
+Dosya: `inhalte/lernpakete/3-klasse/zufall-und-wahrscheinlichkeit.json` (yetkinlik `MS3-DZ-01`)
+
+- **Erklärung:** 5 bölüm (çark çizimli): rastgele deney, sonuç ve olay, Laplace olasılığı (uygun : olası durumlar),
+  0 ile 1 arası ve tümleyen olay, denemelerle tahmin (büyük sayılar yasası), iki aşamalı deneyler ve yol kuralı
+- **Üben:** 7 şablon (torbadan top, sayı kartları, tümleyen olay (%), deneylerden olasılık tahmini, beklenen sayı;
+  AHS'de iki kez çevirme (yol kuralı) ve geri koymadan iki kez çekme)
+- **Fehlerkatalog:** 9 tipik hata, ör. paydaya sadece "diğerlerini" yazmak, olasılık yerine sayıyı vermek,
+  yol boyunca toplamak, geri koymadan çekmeyi geri koyarak hesaplamak
 - **Lernzielkontrolle:** 10 soru, üç seviyeden
 
 ### 7.0 İlk ünite: Bruchzahlen darstellen und vergleichen
