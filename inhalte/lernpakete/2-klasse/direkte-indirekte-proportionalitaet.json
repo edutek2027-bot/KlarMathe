@@ -1,0 +1,1302 @@
+{
+  "$schema": "../../../schema/lernpaket.schema.json",
+  "status": "fertig",
+  "id": "direkte-indirekte-proportionalitaet",
+  "titel": "Direkte und indirekte Proportionalität",
+  "version": 1,
+  "kurzbeschreibung": "Du erkennst direkt und indirekt proportionale Zuordnungen, ergänzt Wertetabellen, deutest Graphen und löst Aufgaben mit der Schlussrechnung.",
+  "lehrplanBezug": {
+    "klasse": 2,
+    "kompetenzbereich": "Variablen und Funktionen",
+    "kompetenzen": [
+      "MS2-VF-02"
+    ],
+    "handlungsbereiche": [
+      "Darstellen und Interpretieren",
+      "Operieren",
+      "Vermuten und Begründen",
+      "Modellieren und Problemlösen"
+    ]
+  },
+  "vorwissenCheck": {
+    "einleitung": "Bevor wir starten: Zuordnungen und Wertetabellen aus der 1. Klasse.",
+    "aufgaben": [
+      {
+        "id": "vw-preis",
+        "typ": "zahl",
+        "frage": "1 Kugel Eis kostet 2 €. Wie viel kosten 6 Kugeln?",
+        "antwort": "12",
+        "einheit": "€",
+        "kompetenz": "MS1-VF-02",
+        "hilfen": [
+          "6 · 2.",
+          "= 12."
+        ],
+        "loesungsweg": "12 €."
+      },
+      {
+        "id": "vw-durch",
+        "typ": "zahl",
+        "frage": "Rechne: 84 : 7",
+        "antwort": "12",
+        "kompetenz": "MS1-ZM-02",
+        "hilfen": [
+          "7 · 12 = 84.",
+          "= 12."
+        ],
+        "loesungsweg": "12."
+      },
+      {
+        "id": "vw-tabelle",
+        "typ": "zahl",
+        "frage": "In einer Tabelle steht: 2 Stück → 10 €, 4 Stück → 20 €. Wie viel Euro für 8 Stück?",
+        "antwort": "40",
+        "einheit": "€",
+        "kompetenz": "MS1-VF-02",
+        "hilfen": [
+          "Doppelt so viele Stück.",
+          "20 · 2."
+        ],
+        "loesungsweg": "40 €."
+      },
+      {
+        "id": "vw-gleichung",
+        "typ": "zahl",
+        "frage": "Löse: 3 · x = 24",
+        "antwort": "8",
+        "kompetenz": "MS1-VF-01",
+        "hilfen": [
+          "24 : 3.",
+          "= 8."
+        ],
+        "loesungsweg": "x = 8."
+      },
+      {
+        "id": "vw-zeit",
+        "typ": "zahl",
+        "frage": "Wie viele Minuten sind 2 Stunden?",
+        "antwort": "120",
+        "einheit": "min",
+        "kompetenz": "MS1-ZM-07",
+        "hilfen": [
+          "1 h = 60 min.",
+          "2 · 60."
+        ],
+        "loesungsweg": "120 min."
+      }
+    ],
+    "bestehensgrenze": 0.6,
+    "beiNichtBestehen": {
+      "text": "Einige Grundlagen sitzen noch nicht ganz. Wiederhole zuerst **Zuordnungen in Tabellen darstellen**. Du kannst aber auch gleich weitermachen.",
+      "empfehlung": [
+        "MS1-VF-02",
+        "MS1-ZM-02"
+      ]
+    }
+  },
+  "erklaerung": {
+    "einleitung": "Doppelt so viele Hefte kosten doppelt so viel. Doppelt so viele Maler brauchen aber nur halb so lange. Diese zwei Arten von Zuordnungen lernst du hier kennen.",
+    "abschnitte": [
+      {
+        "titel": "Direkt proportional",
+        "text": "Eine Zuordnung ist **direkt proportional**, wenn gilt:\n**doppelt so viel → doppelt so viel**, dreimal so viel → dreimal so viel, die Hälfte → die Hälfte.\nDer **Quotient** y : x ist immer gleich (Proportionalitätsfaktor).\nBeispiel: 1 Heft 2 €, 3 Hefte 6 €, 5 Hefte 10 €.\nIm Koordinatensystem liegen die Punkte auf einer **Geraden durch den Nullpunkt**.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 7,
+            "hoehe": 6,
+            "hintergrund": "koordinaten",
+            "elemente": [
+              {
+                "typ": "strecke",
+                "von": [
+                  0,
+                  0
+                ],
+                "bis": [
+                  6,
+                  6
+                ],
+                "endpunkte": false
+              },
+              {
+                "typ": "punkt",
+                "bei": [
+                  2,
+                  2
+                ]
+              },
+              {
+                "typ": "punkt",
+                "bei": [
+                  4,
+                  4
+                ]
+              }
+            ],
+            "beschreibung": "Koordinatensystem mit einer Geraden durch den Nullpunkt (0|0): je größer x, desto größer y, gleichmäßig."
+          }
+        ]
+      },
+      {
+        "titel": "Indirekt proportional",
+        "text": "Eine Zuordnung ist **indirekt proportional**, wenn gilt:\n**doppelt so viel → die Hälfte**, dreimal so viel → ein Drittel.\nDas **Produkt** x · y ist immer gleich.\nBeispiel: 1 Maler 12 Tage, 2 Maler 6 Tage, 3 Maler 4 Tage (1 · 12 = 2 · 6 = 3 · 4 = 12).\nIm Koordinatensystem liegen die Punkte auf einer **fallenden Kurve** (Hyperbel).",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 7,
+            "hoehe": 6,
+            "hintergrund": "koordinaten",
+            "elemente": [
+              {
+                "typ": "strecke",
+                "von": [
+                  1,
+                  6
+                ],
+                "bis": [
+                  1.5,
+                  4
+                ],
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  1.5,
+                  4
+                ],
+                "bis": [
+                  2,
+                  3
+                ],
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  2,
+                  3
+                ],
+                "bis": [
+                  3,
+                  2
+                ],
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  3,
+                  2
+                ],
+                "bis": [
+                  4,
+                  1.5
+                ],
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  4,
+                  1.5
+                ],
+                "bis": [
+                  6,
+                  1
+                ],
+                "endpunkte": false
+              },
+              {
+                "typ": "punkt",
+                "bei": [
+                  1,
+                  6
+                ]
+              },
+              {
+                "typ": "punkt",
+                "bei": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "typ": "punkt",
+                "bei": [
+                  3,
+                  2
+                ]
+              },
+              {
+                "typ": "punkt",
+                "bei": [
+                  6,
+                  1
+                ]
+              }
+            ],
+            "beschreibung": "Koordinatensystem mit einer fallenden Kurve durch die Punkte (1|6), (2|3), (3|2) und (6|1): x · y ist immer 6."
+          }
+        ]
+      },
+      {
+        "titel": "Nicht jede Zuordnung ist proportional",
+        "text": "Alter → Körpergröße: Ein doppelt so altes Kind ist **nicht** doppelt so groß.\nTaxi: 4 € Grundgebühr plus 2 € pro km – hier ist nichts proportional, die Gerade geht **nicht** durch den Nullpunkt.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 7,
+            "hoehe": 6,
+            "hintergrund": "koordinaten",
+            "elemente": [
+              {
+                "typ": "strecke",
+                "von": [
+                  0,
+                  2
+                ],
+                "bis": [
+                  6,
+                  5
+                ],
+                "endpunkte": false
+              }
+            ],
+            "beschreibung": "Koordinatensystem mit einer steigenden Geraden, die die y-Achse bei 2 schneidet – sie geht nicht durch den Nullpunkt."
+          }
+        ]
+      },
+      {
+        "titel": "Schlussrechnung (Dreisatz)",
+        "text": "Rechne immer über **die Einheit (1)**:\n**direkt:** 3 kg kosten 12 €. 1 kg: 12 : 3 = 4 €. 5 kg: 5 · 4 = 20 €.\n**indirekt:** 4 Pumpen brauchen 6 h. 1 Pumpe: 4 · 6 = 24 h. 3 Pumpen: 24 : 3 = 8 h.\nÜberlege zuerst: Wird es mehr oder weniger?"
+      }
+    ]
+  },
+  "musterbeispiele": [
+    {
+      "titel": "Direkte Proportionalität",
+      "aufgabe": "4 Kinokarten kosten 36 €. Wie viel kosten 7 Karten?",
+      "schritte": [
+        {
+          "schritt": "1 Karte: 36 € : 4 = 9 €",
+          "begruendung": "Auf die Einheit schließen."
+        },
+        {
+          "schritt": "7 Karten: 7 · 9 € = 63 €",
+          "begruendung": "Mehr Karten → mehr Geld."
+        }
+      ],
+      "ergebnis": "7 Karten kosten 63 €."
+    },
+    {
+      "titel": "Indirekte Proportionalität",
+      "aufgabe": "3 Bagger brauchen 8 Tage. Wie lange brauchen 4 Bagger?",
+      "schritte": [
+        {
+          "schritt": "1 Bagger: 3 · 8 = 24 Tage",
+          "begruendung": "Ein Bagger allein braucht länger."
+        },
+        {
+          "schritt": "4 Bagger: 24 : 4 = 6 Tage",
+          "begruendung": "Mehr Bagger → weniger Zeit."
+        }
+      ],
+      "ergebnis": "4 Bagger brauchen 6 Tage."
+    }
+  ],
+  "ueben": {
+    "grundlagen": [
+      {
+        "vorlage": "direkt",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "tabelle-direkt",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "faktor",
+        "anzahl": 1
+      },
+      {
+        "id": "g-erk1",
+        "typ": "auswahl",
+        "frage": "Welche Art von Zuordnung ist das? **Anzahl der Semmeln → Preis**",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "direkt proportional"
+          },
+          {
+            "id": "b",
+            "text": "indirekt proportional"
+          },
+          {
+            "id": "c",
+            "text": "weder noch"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS2-VF-02",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Was passiert, wenn du das eine verdoppelst?",
+          "Verdoppelt sich das andere, halbiert es sich – oder keins von beiden?"
+        ],
+        "loesungsweg": "Doppelt so viel → doppelt so viel: direkt proportional."
+      },
+      {
+        "id": "g-erk2",
+        "typ": "auswahl",
+        "frage": "Welche Art von Zuordnung ist das? **Anzahl der Pizzastücke (gleich große Pizza) → Größe eines Stücks**",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "direkt proportional"
+          },
+          {
+            "id": "b",
+            "text": "indirekt proportional"
+          },
+          {
+            "id": "c",
+            "text": "weder noch"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS2-VF-02",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Was passiert, wenn du das eine verdoppelst?",
+          "Verdoppelt sich das andere, halbiert es sich – oder keins von beiden?"
+        ],
+        "loesungsweg": "Doppelt so viel → die Hälfte: indirekt proportional."
+      }
+    ],
+    "standard": [
+      {
+        "vorlage": "indirekt",
+        "anzahl": 3
+      },
+      {
+        "vorlage": "tabelle-indirekt",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "direkt",
+        "anzahl": 1
+      },
+      {
+        "id": "s-erk3",
+        "typ": "auswahl",
+        "frage": "Welche Art von Zuordnung ist das? **Alter eines Kindes → Körpergröße**",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "direkt proportional"
+          },
+          {
+            "id": "b",
+            "text": "indirekt proportional"
+          },
+          {
+            "id": "c",
+            "text": "weder noch"
+          }
+        ],
+        "richtig": [
+          "c"
+        ],
+        "kompetenz": "MS2-VF-02",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Was passiert, wenn du das eine verdoppelst?",
+          "Verdoppelt sich das andere, halbiert es sich – oder keins von beiden?"
+        ],
+        "loesungsweg": "Weder verdoppelt noch halbiert es sich gleichmäßig: weder noch."
+      },
+      {
+        "id": "s-erk4",
+        "typ": "auswahl",
+        "frage": "Welche Art von Zuordnung ist das? **Geschwindigkeit → Fahrzeit für dieselbe Strecke**",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "direkt proportional"
+          },
+          {
+            "id": "b",
+            "text": "indirekt proportional"
+          },
+          {
+            "id": "c",
+            "text": "weder noch"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS2-VF-02",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Was passiert, wenn du das eine verdoppelst?",
+          "Verdoppelt sich das andere, halbiert es sich – oder keins von beiden?"
+        ],
+        "loesungsweg": "Doppelt so viel → die Hälfte: indirekt proportional."
+      }
+    ],
+    "standardAHS": [
+      {
+        "vorlage": "geschwindigkeit",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "vorrat",
+        "anzahl": 2
+      },
+      {
+        "id": "a-graph",
+        "typ": "auswahl",
+        "frage": "Welcher Graph gehört zu einer **direkt proportionalen** Zuordnung?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Graph A",
+            "bild": {
+              "art": "geometrie",
+              "breite": 7,
+              "hoehe": 6,
+              "hintergrund": "koordinaten",
+              "elemente": [
+                {
+                  "typ": "strecke",
+                  "von": [
+                    0,
+                    0
+                  ],
+                  "bis": [
+                    6,
+                    6
+                  ],
+                  "endpunkte": false
+                },
+                {
+                  "typ": "punkt",
+                  "bei": [
+                    2,
+                    2
+                  ]
+                },
+                {
+                  "typ": "punkt",
+                  "bei": [
+                    4,
+                    4
+                  ]
+                }
+              ],
+              "beschreibung": "Koordinatensystem mit einer Geraden durch den Nullpunkt (0|0): je größer x, desto größer y, gleichmäßig."
+            }
+          },
+          {
+            "id": "b",
+            "text": "Graph B",
+            "bild": {
+              "art": "geometrie",
+              "breite": 7,
+              "hoehe": 6,
+              "hintergrund": "koordinaten",
+              "elemente": [
+                {
+                  "typ": "strecke",
+                  "von": [
+                    0,
+                    2
+                  ],
+                  "bis": [
+                    6,
+                    5
+                  ],
+                  "endpunkte": false
+                }
+              ],
+              "beschreibung": "Koordinatensystem mit einer steigenden Geraden, die die y-Achse bei 2 schneidet – sie geht nicht durch den Nullpunkt."
+            }
+          },
+          {
+            "id": "c",
+            "text": "Graph C",
+            "bild": {
+              "art": "geometrie",
+              "breite": 7,
+              "hoehe": 6,
+              "hintergrund": "koordinaten",
+              "elemente": [
+                {
+                  "typ": "strecke",
+                  "von": [
+                    1,
+                    6
+                  ],
+                  "bis": [
+                    1.5,
+                    4
+                  ],
+                  "endpunkte": false
+                },
+                {
+                  "typ": "strecke",
+                  "von": [
+                    1.5,
+                    4
+                  ],
+                  "bis": [
+                    2,
+                    3
+                  ],
+                  "endpunkte": false
+                },
+                {
+                  "typ": "strecke",
+                  "von": [
+                    2,
+                    3
+                  ],
+                  "bis": [
+                    3,
+                    2
+                  ],
+                  "endpunkte": false
+                },
+                {
+                  "typ": "strecke",
+                  "von": [
+                    3,
+                    2
+                  ],
+                  "bis": [
+                    4,
+                    1.5
+                  ],
+                  "endpunkte": false
+                },
+                {
+                  "typ": "strecke",
+                  "von": [
+                    4,
+                    1.5
+                  ],
+                  "bis": [
+                    6,
+                    1
+                  ],
+                  "endpunkte": false
+                },
+                {
+                  "typ": "punkt",
+                  "bei": [
+                    1,
+                    6
+                  ]
+                },
+                {
+                  "typ": "punkt",
+                  "bei": [
+                    2,
+                    3
+                  ]
+                },
+                {
+                  "typ": "punkt",
+                  "bei": [
+                    3,
+                    2
+                  ]
+                },
+                {
+                  "typ": "punkt",
+                  "bei": [
+                    6,
+                    1
+                  ]
+                }
+              ],
+              "beschreibung": "Koordinatensystem mit einer fallenden Kurve durch die Punkte (1|6), (2|3), (3|2) und (6|1): x · y ist immer 6."
+            }
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS2-VF-02",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Bei direkter Proportionalität gehört zu x = 0 auch y = 0.",
+          "Gesucht ist eine Gerade durch den Nullpunkt."
+        ],
+        "loesungsweg": "Graph A ist eine Gerade durch den Nullpunkt."
+      }
+    ]
+  },
+  "vorlagen": [
+    {
+      "id": "direkt",
+      "beschreibung": "Schlussrechnung bei direkter Proportionalität.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        },
+        "b": {
+          "art": "ganz",
+          "min": 2,
+          "max": 15
+        },
+        "p": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        },
+        "w": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "s": "Hefte kosten",
+              "t": "Hefte",
+              "e": "€",
+              "f": "Wie viel kosten"
+            },
+            {
+              "s": "Kilogramm Äpfel kosten",
+              "t": "Kilogramm Äpfel",
+              "e": "€",
+              "f": "Wie viel kosten"
+            },
+            {
+              "s": "Stunden Arbeit bringen",
+              "t": "Stunden Arbeit",
+              "e": "€",
+              "f": "Wie viel bringen"
+            },
+            {
+              "s": "Liter Benzin kosten",
+              "t": "Liter Benzin",
+              "e": "€",
+              "f": "Wie viel kosten"
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "direkt-aufgabe",
+        "typ": "zahl",
+        "frage": "**{a} {w.s} {a*p} {w.e}**. {w.f} **{b} {w.t}**?",
+        "antwort": "{b*p}",
+        "einheit": "{w.e}",
+        "textaufgabe": true,
+        "kompetenz": "MS2-VF-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "indirekt-statt-direkt",
+          "plus-differenz"
+        ],
+        "hilfen": [
+          "Rechne zuerst auf **1** zurück: Was kostet bzw. bringt eine Einheit?",
+          "{a*p} : {a} = {p}. Dann mal {b}."
+        ],
+        "loesungsweg": "1 → {a*p} : {a} = {p} {w.e}. {b} → {b} · {p} = {b*p} {w.e}."
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "indirekt",
+      "beschreibung": "Schlussrechnung bei indirekter Proportionalität.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 6
+        },
+        "b": {
+          "art": "ganz",
+          "min": 2,
+          "max": 8
+        },
+        "k": {
+          "art": "ganz",
+          "min": 1,
+          "max": 4
+        },
+        "w": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "s": "Maler",
+              "t": "Tage",
+              "v": "streichen eine Schule in"
+            },
+            {
+              "s": "Pumpen",
+              "t": "Stunden",
+              "v": "leeren ein Becken in"
+            },
+            {
+              "s": "Bagger",
+              "t": "Tage",
+              "v": "heben eine Baugrube aus in"
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "indirekt-aufgabe",
+        "typ": "zahl",
+        "frage": "**{a} {w.s}** {w.v} **{b*k} {w.t}**. Wie lange brauchen **{b} {w.s}** (gleich schnell)?",
+        "antwort": "{a*k}",
+        "einheit": "{w.t}",
+        "textaufgabe": true,
+        "kompetenz": "MS2-VF-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "direkt-statt-indirekt"
+        ],
+        "hilfen": [
+          "Mehr {w.s} → **weniger** Zeit. Das ist **indirekt** proportional.",
+          "Rechne auf 1 zurück: 1 Einheit braucht {a}-mal so lange: {a} · {b*k}."
+        ],
+        "loesungsweg": "1 → {a} · {b*k} = {a*b*k} {w.t}. {b} → {a*b*k} : {b} = {a*k} {w.t}."
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tabelle-direkt",
+      "beschreibung": "Wertetabelle einer direkten Proportionalität ergänzen.",
+      "parameter": {
+        "p": {
+          "art": "ganz",
+          "min": 2,
+          "max": 12
+        },
+        "n": {
+          "art": "ganz",
+          "min": 5,
+          "max": 12
+        }
+      },
+      "aufgabe": {
+        "id": "tabelle-direkt-aufgabe",
+        "typ": "zahl",
+        "frage": "Die Zuordnung ist **direkt proportional**. Welche Zahl gehört in das leere Feld?",
+        "bilder": [
+          {
+            "art": "tabelle",
+            "zeilen": [
+              {
+                "titel": "Stück",
+                "werte": [
+                  "1",
+                  "2",
+                  "3",
+                  "{n}"
+                ]
+              },
+              {
+                "titel": "Preis in €",
+                "werte": [
+                  "{p}",
+                  "{2*p}",
+                  "{3*p}",
+                  "☐"
+                ]
+              }
+            ]
+          }
+        ],
+        "antwort": "{n*p}",
+        "kompetenz": "MS2-VF-02",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "fehler": [
+          "immer-plus"
+        ],
+        "hilfen": [
+          "Doppelt so viele → doppelt so viel.",
+          "Für 1 Stück: {p}. Also für {n} Stück: {n} · {p}."
+        ],
+        "loesungsweg": "1 Stück kostet {p} €, also {n} Stück {n*p} €."
+      }
+    },
+    {
+      "id": "tabelle-indirekt",
+      "beschreibung": "Wertetabelle einer indirekten Proportionalität ergänzen.",
+      "parameter": {
+        "k": {
+          "art": "ganz",
+          "min": 1,
+          "max": 5
+        },
+        "n": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "n": 3
+            },
+            {
+              "n": 4
+            },
+            {
+              "n": 6
+            },
+            {
+              "n": 12
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "tabelle-indirekt-aufgabe",
+        "typ": "zahl",
+        "frage": "Die Zuordnung ist **indirekt proportional**. Welche Zahl gehört in das leere Feld?",
+        "bilder": [
+          {
+            "art": "tabelle",
+            "zeilen": [
+              {
+                "titel": "Personen",
+                "werte": [
+                  "1",
+                  "2",
+                  "{n.n}"
+                ]
+              },
+              {
+                "titel": "Tage",
+                "werte": [
+                  "{12*k}",
+                  "{6*k}",
+                  "☐"
+                ]
+              }
+            ]
+          }
+        ],
+        "antwort": "{12*k/n.n}",
+        "kompetenz": "MS2-VF-02",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "fehler": [
+          "tabelle-direkt-gerechnet"
+        ],
+        "hilfen": [
+          "Doppelt so viele Personen → **halb** so lange.",
+          "Das Produkt bleibt gleich: 1 · {12*k} = {n.n} · ☐."
+        ],
+        "loesungsweg": "1 · {12*k} = {12*k}. {12*k} : {n.n} = {12*k/n.n}."
+      }
+    },
+    {
+      "id": "faktor",
+      "beschreibung": "Proportionalitätsfaktor bestimmen.",
+      "parameter": {
+        "k": {
+          "art": "ganz",
+          "min": 2,
+          "max": 15
+        },
+        "x": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        }
+      },
+      "aufgabe": {
+        "id": "faktor-aufgabe",
+        "typ": "zahl",
+        "frage": "Die Zuordnung x → y ist direkt proportional. Für x = {x} ist y = {k*x}. Wie groß ist y für **x = 1**?",
+        "antwort": "{k}",
+        "kompetenz": "MS2-VF-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "faktor-mal"
+        ],
+        "hilfen": [
+          "Teile y durch x.",
+          "{k*x} : {x}."
+        ],
+        "loesungsweg": "{k*x} : {x} = {k}. Der Faktor ist {k}: y = {k} · x."
+      }
+    },
+    {
+      "id": "geschwindigkeit",
+      "beschreibung": "Fahrzeit bei anderer Geschwindigkeit (indirekt). (Standard AHS)",
+      "parameter": {
+        "k": {
+          "art": "ganz",
+          "min": 1,
+          "max": 3
+        },
+        "v": {
+          "art": "ganz",
+          "werte": [
+            40,
+            60,
+            80,
+            120
+          ]
+        },
+        "w": {
+          "art": "ganz",
+          "werte": [
+            40,
+            60,
+            80,
+            120
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "geschwindigkeit-aufgabe",
+        "typ": "zahl",
+        "frage": "Mit **{v} km/h** braucht ein Auto für eine Strecke **{240*k/v} Stunden**. Wie viele Stunden braucht es bei **{w} km/h**?",
+        "antwort": "{240*k/w}",
+        "einheit": "h",
+        "kompetenz": "MS2-VF-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "geschw-direkt"
+        ],
+        "hilfen": [
+          "Schneller → **weniger** Zeit: indirekt proportional.",
+          "Die Strecke bleibt gleich: {v} · {240*k/v} = {240*k} km."
+        ],
+        "loesungsweg": "Strecke: {v} km/h · {240*k/v} h = {240*k} km. Bei {w} km/h: {240*k} : {w} = {240*k/w} h."
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "v",
+            "w"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vorrat",
+      "beschreibung": "Futtervorrat reicht für mehr Tiere kürzer. (Standard AHS)",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 6
+        },
+        "b": {
+          "art": "ganz",
+          "min": 2,
+          "max": 8
+        },
+        "k": {
+          "art": "ganz",
+          "min": 2,
+          "max": 5
+        }
+      },
+      "aufgabe": {
+        "id": "vorrat-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein Futtervorrat reicht für **{a} Pferde {b*k} Tage**. Es kommen **{b-a} Pferde** dazu. Wie viele Tage reicht das Futter jetzt?",
+        "antwort": "{a*k}",
+        "einheit": "Tage",
+        "textaufgabe": true,
+        "kompetenz": "MS2-VF-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "nur-dazugekommene"
+        ],
+        "hilfen": [
+          "Jetzt sind es {a} + {b-a} = {b} Pferde.",
+          "Mehr Pferde → weniger Tage. 1 Pferd: {a} · {b*k} Tage."
+        ],
+        "loesungsweg": "1 Pferd: {a} · {b*k} = {a*b*k} Tage. {b} Pferde: {a*b*k} : {b} = {a*k} Tage."
+      },
+      "bedingungen": [
+        {
+          "art": "absteigend",
+          "parameter": [
+            "b",
+            "a"
+          ]
+        }
+      ]
+    }
+  ],
+  "fehlerkatalog": [
+    {
+      "id": "indirekt-statt-direkt",
+      "beschreibung": "Wie indirekt proportional gerechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a*a*p/b}"
+      },
+      "rueckmeldung": "Mehr Stück → **mehr** Geld. Das ist **direkt** proportional: Rechne auf 1 zurück und multipliziere dann."
+    },
+    {
+      "id": "plus-differenz",
+      "beschreibung": "Die Differenz der Anzahlen dazugezählt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a*p+b-a}"
+      },
+      "rueckmeldung": "Bei direkter Proportionalität wird **vervielfacht**, nicht einfach dazugezählt. Rechne auf 1 Stück zurück."
+    },
+    {
+      "id": "direkt-statt-indirekt",
+      "beschreibung": "Wie direkt proportional gerechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{b*b*k/a}"
+      },
+      "rueckmeldung": "Mehr {w.s} brauchen **weniger** Zeit! Das ist **indirekt** proportional: Das Produkt bleibt gleich."
+    },
+    {
+      "id": "immer-plus",
+      "beschreibung": "In gleichen Schritten weitergezählt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{4*p}"
+      },
+      "rueckmeldung": "Achte auf die Zahl in der letzten Spalte: Es sind {n} Stück, nicht 4."
+    },
+    {
+      "id": "tabelle-direkt-gerechnet",
+      "beschreibung": "Wie direkt proportional gerechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{12*k*n.n}"
+      },
+      "rueckmeldung": "Mehr Personen → **weniger** Tage. Bei indirekter Proportionalität bleibt das **Produkt** gleich."
+    },
+    {
+      "id": "faktor-mal",
+      "beschreibung": "Multipliziert statt dividiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{k*x*x}"
+      },
+      "rueckmeldung": "Für x = 1 musst du **durch** {x} teilen."
+    },
+    {
+      "id": "geschw-direkt",
+      "beschreibung": "Direkt statt indirekt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{240*k*w/(v*v)}"
+      },
+      "rueckmeldung": "Schneller fahren heißt **kürzer** brauchen. Das ist indirekt proportional: Rechne zuerst die Strecke aus."
+    },
+    {
+      "id": "nur-dazugekommene",
+      "beschreibung": "Nur mit den neuen Pferden gerechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a*b*k/(b-a)}"
+      },
+      "rueckmeldung": "Die alten {a} Pferde fressen auch weiter! Zusammen sind es {b} Pferde."
+    }
+  ],
+  "hausuebung": {
+    "einleitung": "Deine Hausübung: Überlege immer zuerst – wird es mehr oder weniger?",
+    "aufgaben": [
+      {
+        "vorlage": "direkt",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "indirekt",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "tabelle-indirekt",
+        "anzahl": 1
+      },
+      {
+        "id": "h-rezept",
+        "typ": "zahl",
+        "frage": "Für 4 Personen braucht man 300 g Nudeln. Wie viel Gramm braucht man für **6 Personen**?",
+        "antwort": "450",
+        "einheit": "g",
+        "textaufgabe": true,
+        "kompetenz": "MS2-VF-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "1 Person: 300 : 4 = 75 g.",
+          "6 · 75."
+        ],
+        "loesungsweg": "75 g pro Person, 6 · 75 = 450 g."
+      },
+      {
+        "id": "h-bus",
+        "typ": "zahl",
+        "frage": "Für einen Ausflug kostet der Bus 600 €. Fahren **20 Kinder** mit, zahlt jedes 30 €. Wie viel zahlt jedes Kind, wenn **25 Kinder** mitfahren?",
+        "antwort": "24",
+        "einheit": "€",
+        "textaufgabe": true,
+        "kompetenz": "MS2-VF-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Der Buspreis bleibt gleich: 600 €.",
+          "600 : 25."
+        ],
+        "loesungsweg": "600 € : 25 = 24 € pro Kind."
+      }
+    ]
+  },
+  "wiederholung": {
+    "abstaendeTage": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "aufgaben": [
+      {
+        "vorlage": "direkt",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "indirekt",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "tabelle-direkt",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "tabelle-indirekt",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "faktor",
+        "anzahl": 1
+      }
+    ]
+  },
+  "lernzielkontrolle": {
+    "einleitung": "Jetzt kannst du zeigen, was du gelernt hast – wie bei einer kleinen Schularbeit. Es gibt keine Tipps und du hast pro Aufgabe einen Versuch. Am Ende siehst du, was du schon sicher kannst und was du noch üben solltest.",
+    "aufgaben": [
+      {
+        "vorlage": "direkt",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "tabelle-direkt",
+        "niveau": "grundlagen"
+      },
+      {
+        "id": "t-erk",
+        "typ": "auswahl",
+        "frage": "Welche Art von Zuordnung ist das? **Anzahl der gekauften Tickets → Gesamtpreis**",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "direkt proportional"
+          },
+          {
+            "id": "b",
+            "text": "indirekt proportional"
+          },
+          {
+            "id": "c",
+            "text": "weder noch"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS2-VF-02",
+        "handlungsbereich": "Vermuten und Begründen",
+        "niveau": "grundlagen",
+        "hilfen": [
+          "Was passiert, wenn du das eine verdoppelst?",
+          "Verdoppelt sich das andere, halbiert es sich – oder keins von beiden?"
+        ],
+        "loesungsweg": "Doppelt so viel → doppelt so viel: direkt proportional."
+      },
+      {
+        "vorlage": "indirekt",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "indirekt",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "tabelle-indirekt",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "faktor",
+        "niveau": "standard"
+      },
+      {
+        "id": "t-erk2",
+        "typ": "auswahl",
+        "frage": "Welche Art von Zuordnung ist das? **Anzahl der Arbeiter → Dauer der Arbeit**",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "direkt proportional"
+          },
+          {
+            "id": "b",
+            "text": "indirekt proportional"
+          },
+          {
+            "id": "c",
+            "text": "weder noch"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS2-VF-02",
+        "handlungsbereich": "Vermuten und Begründen",
+        "niveau": "standard",
+        "hilfen": [
+          "Was passiert, wenn du das eine verdoppelst?",
+          "Verdoppelt sich das andere, halbiert es sich – oder keins von beiden?"
+        ],
+        "loesungsweg": "Doppelt so viel → die Hälfte: indirekt proportional."
+      },
+      {
+        "vorlage": "geschwindigkeit",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "vorrat",
+        "niveau": "standardAHS"
+      }
+    ]
+  }
+}

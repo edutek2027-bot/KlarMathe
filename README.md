@@ -199,6 +199,17 @@ Dosya: `inhalte/lernpakete/2-klasse/terme-und-gleichungen.json` (yetkinlik `MS2-
   parantezdeki ikinci terimi çarpmamak, sabit ücreti çıkarmayı unutmak
 - **Lernzielkontrolle:** 10 soru, üç seviyeden
 
+### 7.2e 2. Klasse – Direkte und indirekte Proportionalität
+Dosya: `inhalte/lernpakete/2-klasse/direkte-indirekte-proportionalitaet.json` (yetkinlik `MS2-VF-02`)
+
+- **Erklärung:** 4 bölüm (grafikli): doğru orantı (orijinden geçen doğru), ters orantı (azalan eğri, çarpım sabit),
+  orantılı olmayan ilişkiler (taksi örneği), birim üzerinden hesap (Schlussrechnung / Dreisatz)
+- **Üben:** 7 şablon (doğru/ters orantı problemleri, tablo tamamlama, orantı katsayısı; AHS'de hız–süre ve yem stoku)
+  + "Hangi tür ilişki?" soruları ve seçenekleri grafik olan bir soru
+- **Fehlerkatalog:** 8 tipik hata, ör. doğru orantıyı ters orantı gibi hesaplamak (ve tersi), farkı eklemek,
+  yeni gelen hayvanlarla tek başına hesaplamak
+- **Lernzielkontrolle:** 10 soru, üç seviyeden
+
 ### 7.0 İlk ünite: Bruchzahlen darstellen und vergleichen
 Dosya: `inhalte/lernpakete/1-klasse/bruchzahlen-darstellen-vergleichen.json`
 
