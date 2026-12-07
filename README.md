@@ -316,6 +316,17 @@ Dosya: `inhalte/lernpakete/3-klasse/prozentrechnung.json` (yetkinlik `MS3-ZM-04`
 - **Lernzielkontrolle:** 10 soru, üç seviyeden
 - Kod: sayı ile birimi (`80 €`, `20 %`, `5 cm²`) artık satır sonunda ayrılmıyor.
 
+### 7.3e 3. Klasse – Terme umformen
+Dosya: `inhalte/lernpakete/3-klasse/terme-umformen.json` (yetkinlik `MS3-VF-01`)
+
+- **Erklärung:** 5 bölüm: işaretlerle benzer terimleri toplama, parantez önünde eksi, dağıtma (iki toplamın çarpımı
+  dikdörtgen alanıyla gösteriliyor), üç özdeşlik (binomische Formeln), ortak çarpan parantezine alma
+- **Üben:** 9 şablon ("☐" boşluğu doldurma: toplama, eksi parantez, negatif çarpanla dağıtma, iki toplamın çarpımı,
+  1./2./3. özdeşlik; AHS'de negatif sayı yerine koyma ve ortak çarpana ayırma); değişken harfi (x, y, a, b, z) değişiyor
+- **Fehlerkatalog:** 10 tipik hata, ör. eksi parantezde işaret değiştirmemek, orta terimde 2'yi unutmak,
+  (x − a)²'de orta terimin işaretini unutmak, (−x)²'yi negatif almak
+- **Lernzielkontrolle:** 10 soru, üç seviyeden
+
 ### 7.0 İlk ünite: Bruchzahlen darstellen und vergleichen
 Dosya: `inhalte/lernpakete/1-klasse/bruchzahlen-darstellen-vergleichen.json`
 

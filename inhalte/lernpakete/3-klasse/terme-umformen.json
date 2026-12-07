@@ -1,0 +1,1157 @@
+{
+  "$schema": "../../../schema/lernpaket.schema.json",
+  "status": "fertig",
+  "id": "terme-umformen",
+  "titel": "Terme umformen",
+  "version": 1,
+  "kurzbeschreibung": "Du fasst Terme mit Vorzeichen zusammen, löst Klammern auf (auch mit Minus davor), multiplizierst Summen, nutzt die binomischen Formeln und klammerst aus.",
+  "lehrplanBezug": {
+    "klasse": 3,
+    "kompetenzbereich": "Variablen und Funktionen",
+    "kompetenzen": [
+      "MS3-VF-01"
+    ],
+    "handlungsbereiche": [
+      "Darstellen und Interpretieren",
+      "Operieren",
+      "Vermuten und Begründen",
+      "Modellieren und Problemlösen"
+    ]
+  },
+  "vorwissenCheck": {
+    "einleitung": "Bevor wir starten: Terme aus der 2. Klasse und Rechnen mit Vorzeichen.",
+    "aufgaben": [
+      {
+        "id": "vw-zusammen",
+        "typ": "zahl",
+        "frage": "Fasse zusammen: 4x + 7x = ☐x",
+        "antwort": "11",
+        "kompetenz": "MS2-VF-01",
+        "hilfen": [
+          "Gleichartige Terme.",
+          "4 + 7."
+        ],
+        "loesungsweg": "11x"
+      },
+      {
+        "id": "vw-klammer",
+        "typ": "zahl",
+        "frage": "Multipliziere aus: 3 · (x + 5) = 3x + ☐",
+        "antwort": "15",
+        "kompetenz": "MS2-VF-01",
+        "hilfen": [
+          "Jeden Summanden mal 3.",
+          "3 · 5."
+        ],
+        "loesungsweg": "3x + 15"
+      },
+      {
+        "id": "vw-minus",
+        "typ": "zahl",
+        "frage": "Berechne: (−4) · (−6)",
+        "antwort": "24",
+        "kompetenz": "MS3-ZM-02",
+        "hilfen": [
+          "Minus mal Minus.",
+          "4 · 6."
+        ],
+        "loesungsweg": "24"
+      },
+      {
+        "id": "vw-diff",
+        "typ": "zahl",
+        "frage": "Berechne: 3 − 8",
+        "antwort": "-5",
+        "kompetenz": "MS3-ZM-01",
+        "hilfen": [
+          "Über 0 hinaus.",
+          "Negativ."
+        ],
+        "loesungsweg": "−5"
+      },
+      {
+        "id": "vw-quadrat",
+        "typ": "zahl",
+        "frage": "Berechne: (−7)²",
+        "antwort": "49",
+        "kompetenz": "MS3-ZM-03",
+        "hilfen": [
+          "(−7) · (−7).",
+          "Positiv."
+        ],
+        "loesungsweg": "49"
+      }
+    ],
+    "bestehensgrenze": 0.6,
+    "beiNichtBestehen": {
+      "text": "Einige Grundlagen sitzen noch nicht ganz. Wiederhole zuerst **Terme und einfache Gleichungen** und **Rationale Zahlen multiplizieren und dividieren**. Du kannst aber auch gleich weitermachen.",
+      "empfehlung": [
+        "MS2-VF-01",
+        "MS3-ZM-02"
+      ]
+    }
+  },
+  "erklaerung": {
+    "einleitung": "Terme umformen heißt: anders schreiben, ohne den Wert zu ändern. Jetzt auch mit negativen Zahlen, Klammern und Potenzen.",
+    "abschnitte": [
+      {
+        "titel": "Zusammenfassen",
+        "text": "Nur **gleichartige** Terme kann man zusammenfassen – dabei zählen die Vorzeichen:\n5x − 8x + 2x = −1x = −x\n3x² + 2x kann man **nicht** zusammenfassen (x² und x sind verschieden)."
+      },
+      {
+        "titel": "Minus vor der Klammer",
+        "text": "Ein **Plus** vor der Klammer: Klammer einfach weglassen.\nEin **Minus** vor der Klammer: Klammer weglassen und **alle Vorzeichen** in der Klammer **umdrehen**:\n10x − (3x − 4) = 10x − 3x + 4 = 7x + 4"
+      },
+      {
+        "titel": "Ausmultiplizieren",
+        "text": "Jeder Summand in der Klammer wird mit dem Faktor multipliziert – mit Vorzeichenregeln:\n−3 · (x − 5) = −3x + 15\n**Summe mal Summe:** jeder mit jedem\n(x + 2)(x + 5) = x² + 5x + 2x + 10 = x² + 7x + 10",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 12,
+            "hoehe": 9,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    7,
+                    1
+                  ],
+                  [
+                    7,
+                    7
+                  ],
+                  [
+                    1,
+                    7
+                  ]
+                ]
+              },
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    7,
+                    1
+                  ],
+                  [
+                    10,
+                    1
+                  ],
+                  [
+                    10,
+                    7
+                  ],
+                  [
+                    7,
+                    7
+                  ]
+                ]
+              },
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    7,
+                    7
+                  ],
+                  [
+                    7,
+                    8.5
+                  ],
+                  [
+                    1,
+                    8.5
+                  ]
+                ]
+              },
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    7,
+                    7
+                  ],
+                  [
+                    10,
+                    7
+                  ],
+                  [
+                    10,
+                    8.5
+                  ],
+                  [
+                    7,
+                    8.5
+                  ]
+                ]
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  7,
+                  1
+                ],
+                "bis": [
+                  1,
+                  1
+                ],
+                "name": "x",
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  10,
+                  1
+                ],
+                "bis": [
+                  7,
+                  1
+                ],
+                "name": "a",
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  1,
+                  1
+                ],
+                "bis": [
+                  1,
+                  7
+                ],
+                "name": "x",
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  1,
+                  7
+                ],
+                "bis": [
+                  1,
+                  8.5
+                ],
+                "name": "b",
+                "endpunkte": false
+              }
+            ],
+            "beschreibung": "Ein großes Rechteck mit den Seiten x + a und x + b ist in vier Teile zerlegt: x · x, a · x, x · b und a · b."
+          }
+        ]
+      },
+      {
+        "titel": "Binomische Formeln",
+        "text": "1. (a + b)² = a² **+ 2ab** + b²\n2. (a − b)² = a² **− 2ab** + b²\n3. (a + b)(a − b) = a² − b²\nBeispiel: (x + 3)² = x² + 6x + 9\nHäufiger Fehler: (x + 3)² ist **nicht** x² + 9 – das Mittelglied fehlt!"
+      },
+      {
+        "titel": "Ausklammern",
+        "text": "Ausklammern ist die Umkehrung des Ausmultiplizierens: Suche einen **gemeinsamen Faktor**.\n12x + 18 = 6 · (2x + 3)\nProbe: Ausmultiplizieren muss wieder den ursprünglichen Term ergeben."
+      }
+    ]
+  },
+  "musterbeispiele": [
+    {
+      "titel": "Minusklammer",
+      "aufgabe": "Vereinfache 7a − (2a − 9) + 3.",
+      "schritte": [
+        {
+          "schritt": "7a − 2a + 9 + 3",
+          "begruendung": "Minus vor der Klammer: Vorzeichen umdrehen."
+        },
+        {
+          "schritt": "5a + 12",
+          "begruendung": "Zusammenfassen."
+        }
+      ],
+      "ergebnis": "5a + 12"
+    },
+    {
+      "titel": "Binomische Formel",
+      "aufgabe": "Multipliziere aus: (y − 4)²",
+      "schritte": [
+        {
+          "schritt": "y² − 2 · y · 4 + 4²",
+          "begruendung": "2. binomische Formel."
+        },
+        {
+          "schritt": "y² − 8y + 16",
+          "begruendung": "Ausrechnen."
+        }
+      ],
+      "ergebnis": "y² − 8y + 16"
+    }
+  ],
+  "ueben": {
+    "grundlagen": [
+      {
+        "vorlage": "zusammenfassen",
+        "anzahl": 3
+      },
+      {
+        "vorlage": "minus-klammer",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "ausmultiplizieren",
+        "anzahl": 2
+      },
+      {
+        "id": "g-gleichartig",
+        "typ": "auswahl",
+        "frage": "Welche Terme kann man zusammenfassen?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "4x und −7x"
+          },
+          {
+            "id": "b",
+            "text": "4x und 4x²"
+          },
+          {
+            "id": "c",
+            "text": "4x und 4"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS3-VF-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Gleiche Variable, gleiche Hochzahl.",
+          "x und x."
+        ],
+        "loesungsweg": "4x und −7x sind gleichartig: 4x − 7x = −3x."
+      }
+    ],
+    "standard": [
+      {
+        "vorlage": "summen-mal",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "binom-plus",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "binom-minus",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "binom-drei",
+        "anzahl": 1
+      },
+      {
+        "id": "s-binom-fehler",
+        "typ": "auswahl",
+        "frage": "Welche Umformung ist **richtig**?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "(x + 5)² = x² + 25"
+          },
+          {
+            "id": "b",
+            "text": "(x + 5)² = x² + 10x + 25"
+          },
+          {
+            "id": "c",
+            "text": "(x + 5)² = x² + 5x + 25"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS3-VF-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "1. binomische Formel.",
+          "Mittelglied 2 · x · 5."
+        ],
+        "loesungsweg": "(x + 5)² = x² + 10x + 25"
+      },
+      {
+        "id": "s-rechnen",
+        "typ": "zahl",
+        "frage": "Berechne geschickt mit der 3. binomischen Formel: 21 · 19",
+        "antwort": "399",
+        "kompetenz": "MS3-VF-01",
+        "handlungsbereich": "Operieren",
+        "hilfen": [
+          "21 · 19 = (20 + 1)(20 − 1).",
+          "20² − 1²."
+        ],
+        "loesungsweg": "(20 + 1)(20 − 1) = 400 − 1 = 399"
+      }
+    ],
+    "standardAHS": [
+      {
+        "vorlage": "termwert-negativ",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "ausklammern",
+        "anzahl": 2
+      },
+      {
+        "id": "a-beweis",
+        "typ": "auswahl",
+        "frage": "Die Summe von drei aufeinanderfolgenden Zahlen n, n + 1, n + 2 ist immer …",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "gerade"
+          },
+          {
+            "id": "b",
+            "text": "durch 3 teilbar"
+          },
+          {
+            "id": "c",
+            "text": "eine Quadratzahl"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS3-VF-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Fasse zusammen: n + (n + 1) + (n + 2).",
+          "3n + 3 = 3 · (n + 1)."
+        ],
+        "loesungsweg": "n + n + 1 + n + 2 = 3n + 3 = 3 · (n + 1): immer durch 3 teilbar."
+      },
+      {
+        "id": "a-flaeche",
+        "typ": "zahl",
+        "frage": "Ein Quadrat hat die Seitenlänge (x + 3) cm. Um wie viel cm² ist es größer als ein Quadrat mit der Seite x cm? Gib den Wert für **x = 5** an.",
+        "antwort": "39",
+        "einheit": "cm²",
+        "textaufgabe": true,
+        "kompetenz": "MS3-VF-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "(x + 3)² − x² = 6x + 9.",
+          "Für x = 5: 6 · 5 + 9."
+        ],
+        "loesungsweg": "(x + 3)² − x² = 6x + 9 = 39 cm² für x = 5."
+      }
+    ]
+  },
+  "vorlagen": [
+    {
+      "id": "zusammenfassen",
+      "beschreibung": "Gleichartige Terme mit Minus zusammenfassen.",
+      "parameter": {
+        "v": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "v": "x"
+            },
+            {
+              "v": "y"
+            },
+            {
+              "v": "a"
+            },
+            {
+              "v": "b"
+            },
+            {
+              "v": "z"
+            }
+          ]
+        },
+        "p": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        },
+        "q": {
+          "art": "ganz",
+          "min": 2,
+          "max": 15
+        },
+        "r": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        }
+      },
+      "aufgabe": {
+        "id": "zusammenfassen-aufgabe",
+        "typ": "zahl",
+        "frage": "Fasse zusammen: **{p}{v.v} − {q}{v.v} + {r}{v.v} = ☐{v.v}**",
+        "antwort": "{p-q+r}",
+        "kompetenz": "MS3-VF-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "alles-addiert"
+        ],
+        "hilfen": [
+          "Rechne nur mit den Zahlen vor {v.v}: {p} − {q} + {r}.",
+          "Achte auf die Rechenzeichen!"
+        ],
+        "loesungsweg": "{p} − {q} + {r} = {neg: p-q+r}, also {neg: p-q+r}{v.v}"
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "p",
+            "q",
+            "r"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "minus-klammer",
+      "beschreibung": "Minus vor der Klammer.",
+      "parameter": {
+        "v": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "v": "x"
+            },
+            {
+              "v": "y"
+            },
+            {
+              "v": "a"
+            },
+            {
+              "v": "b"
+            },
+            {
+              "v": "z"
+            }
+          ]
+        },
+        "a": {
+          "art": "ganz",
+          "min": 5,
+          "max": 15
+        },
+        "b": {
+          "art": "ganz",
+          "min": 1,
+          "max": 4
+        },
+        "c": {
+          "art": "ganz",
+          "min": 2,
+          "max": 12
+        }
+      },
+      "aufgabe": {
+        "id": "minus-klammer-aufgabe",
+        "typ": "zahl",
+        "frage": "Löse die Klammer auf und fasse zusammen: **{a}{v.v} − ({b}{v.v} − {c}) = {a-b}{v.v} + ☐**",
+        "antwort": "{c}",
+        "kompetenz": "MS3-VF-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "minus-klammer-vergessen"
+        ],
+        "hilfen": [
+          "Ein **Minus vor der Klammer** dreht alle Vorzeichen in der Klammer um.",
+          "− ({b}{v.v} − {c}) = − {b}{v.v} + {c}"
+        ],
+        "loesungsweg": "{a}{v.v} − {b}{v.v} + {c} = {a-b}{v.v} + {c}"
+      }
+    },
+    {
+      "id": "ausmultiplizieren",
+      "beschreibung": "Klammer mit negativem Faktor ausmultiplizieren.",
+      "parameter": {
+        "v": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "v": "x"
+            },
+            {
+              "v": "y"
+            },
+            {
+              "v": "a"
+            },
+            {
+              "v": "b"
+            },
+            {
+              "v": "z"
+            }
+          ]
+        },
+        "k": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        },
+        "c": {
+          "art": "ganz",
+          "min": 2,
+          "max": 12
+        }
+      },
+      "aufgabe": {
+        "id": "ausmultiplizieren-aufgabe",
+        "typ": "zahl",
+        "frage": "Multipliziere aus: **−{k} · ({v.v} − {c}) = −{k}{v.v} + ☐**",
+        "antwort": "{k*c}",
+        "kompetenz": "MS3-VF-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "minus-mal-minus-term"
+        ],
+        "hilfen": [
+          "Multipliziere **jeden** Summanden in der Klammer mit −{k}.",
+          "(−{k}) · (−{c}) = ?"
+        ],
+        "loesungsweg": "(−{k}) · {v.v} = −{k}{v.v}, (−{k}) · (−{c}) = +{k*c}"
+      }
+    },
+    {
+      "id": "summen-mal",
+      "beschreibung": "Zwei Summen multiplizieren.",
+      "parameter": {
+        "v": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "v": "x"
+            },
+            {
+              "v": "y"
+            },
+            {
+              "v": "a"
+            },
+            {
+              "v": "b"
+            },
+            {
+              "v": "z"
+            }
+          ]
+        },
+        "a": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        },
+        "b": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        }
+      },
+      "aufgabe": {
+        "id": "summen-mal-aufgabe",
+        "typ": "zahl",
+        "frage": "Multipliziere aus: **({v.v} + {a}) · ({v.v} + {b}) = {v.v}² + ☐{v.v} + {a*b}**",
+        "antwort": "{a+b}",
+        "kompetenz": "MS3-VF-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "nur-aussen-innen"
+        ],
+        "hilfen": [
+          "**Jeder** Summand der ersten Klammer wird mit **jedem** der zweiten multipliziert.",
+          "{v.v} · {b} + {a} · {v.v} = ?"
+        ],
+        "loesungsweg": "{v.v} · {v.v} + {v.v} · {b} + {a} · {v.v} + {a} · {b} = {v.v}² + {a+b}{v.v} + {a*b}"
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "binom-plus",
+      "beschreibung": "1. binomische Formel: Mittelglied.",
+      "parameter": {
+        "v": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "v": "x"
+            },
+            {
+              "v": "y"
+            },
+            {
+              "v": "a"
+            },
+            {
+              "v": "b"
+            },
+            {
+              "v": "z"
+            }
+          ]
+        },
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 12
+        }
+      },
+      "aufgabe": {
+        "id": "binom-plus-aufgabe",
+        "typ": "zahl",
+        "frage": "Ergänze: **({v.v} + {a})² = {v.v}² + ☐{v.v} + {a^2}**",
+        "antwort": "{2*a}",
+        "kompetenz": "MS3-VF-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "nicht-verdoppelt"
+        ],
+        "hilfen": [
+          "(a + b)² = a² + **2ab** + b²",
+          "Das Mittelglied ist 2 · {v.v} · {a}."
+        ],
+        "loesungsweg": "({v.v} + {a})² = {v.v}² + 2 · {a} · {v.v} + {a}² = {v.v}² + {2*a}{v.v} + {a^2}"
+      }
+    },
+    {
+      "id": "binom-minus",
+      "beschreibung": "2. binomische Formel: Mittelglied mit Vorzeichen.",
+      "parameter": {
+        "v": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "v": "x"
+            },
+            {
+              "v": "y"
+            },
+            {
+              "v": "a"
+            },
+            {
+              "v": "b"
+            },
+            {
+              "v": "z"
+            }
+          ]
+        },
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 12
+        }
+      },
+      "aufgabe": {
+        "id": "binom-minus-aufgabe",
+        "typ": "zahl",
+        "frage": "Ergänze: **({v.v} − {a})² = {v.v}² + ☐{v.v} + {a^2}**  (Achte auf das Vorzeichen!)",
+        "antwort": "{0-2*a}",
+        "kompetenz": "MS3-VF-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "binom-vorzeichen",
+          "nicht-verdoppelt-minus"
+        ],
+        "hilfen": [
+          "(a − b)² = a² **− 2ab** + b²",
+          "Das Mittelglied ist negativ."
+        ],
+        "loesungsweg": "({v.v} − {a})² = {v.v}² − {2*a}{v.v} + {a^2}, also ☐ = {neg: 0-2*a}"
+      }
+    },
+    {
+      "id": "binom-drei",
+      "beschreibung": "3. binomische Formel.",
+      "parameter": {
+        "v": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "v": "x"
+            },
+            {
+              "v": "y"
+            },
+            {
+              "v": "a"
+            },
+            {
+              "v": "b"
+            },
+            {
+              "v": "z"
+            }
+          ]
+        },
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 15
+        }
+      },
+      "aufgabe": {
+        "id": "binom-drei-aufgabe",
+        "typ": "zahl",
+        "frage": "Ergänze: **({v.v} + {a}) · ({v.v} − {a}) = {v.v}² − ☐**",
+        "antwort": "{a^2}",
+        "kompetenz": "MS3-VF-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "drei-verdoppelt"
+        ],
+        "hilfen": [
+          "(a + b)(a − b) = a² − b²",
+          "Die Mittelglieder heben sich auf: +{a}{v.v} − {a}{v.v} = 0."
+        ],
+        "loesungsweg": "({v.v} + {a})({v.v} − {a}) = {v.v}² − {a}² = {v.v}² − {a^2}"
+      }
+    },
+    {
+      "id": "termwert-negativ",
+      "beschreibung": "Termwert mit negativer Einsetzung. (Standard AHS)",
+      "parameter": {
+        "p": {
+          "art": "ganz",
+          "min": 2,
+          "max": 5
+        },
+        "q": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        },
+        "x": {
+          "art": "ganz",
+          "min": 1,
+          "max": 6
+        }
+      },
+      "aufgabe": {
+        "id": "termwert-negativ-aufgabe",
+        "typ": "zahl",
+        "frage": "Berechne den Wert von **{p}x² − {q}x** für **x = {neg: 0-x}**.",
+        "antwort": "{p*x*x+q*x}",
+        "kompetenz": "MS3-VF-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "quadrat-negativ"
+        ],
+        "hilfen": [
+          "Setze {kl: 0-x} ein: {p} · {kl: 0-x}² − {q} · {kl: 0-x}",
+          "{kl: 0-x}² = {x*x} (positiv!)"
+        ],
+        "loesungsweg": "{p} · {x*x} − {q} · {kl: 0-x} = {p*x*x} + {q*x} = {p*x*x+q*x}"
+      }
+    },
+    {
+      "id": "ausklammern",
+      "beschreibung": "Gemeinsamen Faktor ausklammern. (Standard AHS)",
+      "parameter": {
+        "v": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "v": "x"
+            },
+            {
+              "v": "y"
+            },
+            {
+              "v": "a"
+            },
+            {
+              "v": "b"
+            },
+            {
+              "v": "z"
+            }
+          ]
+        },
+        "k": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        },
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        },
+        "b": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        }
+      },
+      "aufgabe": {
+        "id": "ausklammern-aufgabe",
+        "typ": "zahl",
+        "frage": "Klammere aus: **{k*a}{v.v} + {k*b} = {k} · (☐{v.v} + {b})**",
+        "antwort": "{a}",
+        "kompetenz": "MS3-VF-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "fehler": [
+          "nicht-geteilt-ausklammern"
+        ],
+        "hilfen": [
+          "Ausklammern ist das Gegenteil von Ausmultiplizieren.",
+          "{k} · ? = {k*a}"
+        ],
+        "loesungsweg": "{k*a}{v.v} + {k*b} = {k} · ({a}{v.v} + {b}), Probe: {k} · {a}{v.v} = {k*a}{v.v} ✓"
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "k",
+            "a"
+          ]
+        }
+      ]
+    }
+  ],
+  "fehlerkatalog": [
+    {
+      "id": "alles-addiert",
+      "beschreibung": "Alles addiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{p+q+r}"
+      },
+      "rueckmeldung": "Vor {q}{v.v} steht ein **Minus**: {p} **−** {q} + {r}."
+    },
+    {
+      "id": "minus-klammer-vergessen",
+      "beschreibung": "Vorzeichen in der Klammer nicht umgedreht.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{0-c}"
+      },
+      "rueckmeldung": "Bei einem **Minus vor der Klammer** drehen sich **alle** Vorzeichen um: − (… − {c}) = … **+** {c}."
+    },
+    {
+      "id": "minus-mal-minus-term",
+      "beschreibung": "Vorzeichen falsch.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{0-k*c}"
+      },
+      "rueckmeldung": "(−{k}) · (−{c}): **Minus mal Minus ergibt Plus.**"
+    },
+    {
+      "id": "nur-aussen-innen",
+      "beschreibung": "Statt Summe das Produkt genommen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a*b}"
+      },
+      "rueckmeldung": "{a*b} ist das letzte Glied ({a} · {b}). Vor {v.v} steht die **Summe** {v.v} · {b} + {a} · {v.v}."
+    },
+    {
+      "id": "nicht-verdoppelt",
+      "beschreibung": "Mittelglied nicht verdoppelt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a}"
+      },
+      "rueckmeldung": "Das Mittelglied ist **2** · {v.v} · {a}. Vergiss den Faktor 2 nicht."
+    },
+    {
+      "id": "binom-vorzeichen",
+      "beschreibung": "Vorzeichen vergessen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{2*a}"
+      },
+      "rueckmeldung": "Bei (a **−** b)² ist das Mittelglied **negativ**: − 2ab."
+    },
+    {
+      "id": "nicht-verdoppelt-minus",
+      "beschreibung": "Mittelglied nicht verdoppelt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{0-a}"
+      },
+      "rueckmeldung": "Das Mittelglied ist − **2** · {v.v} · {a}. Vergiss den Faktor 2 nicht."
+    },
+    {
+      "id": "drei-verdoppelt",
+      "beschreibung": "2 · a statt a² genommen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{2*a}"
+      },
+      "rueckmeldung": "Hinten steht **{a}²** = {a} · {a}, nicht 2 · {a}."
+    },
+    {
+      "id": "quadrat-negativ",
+      "beschreibung": "(−x)² negativ gerechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{q*x-p*x*x}"
+      },
+      "rueckmeldung": "{kl: 0-x}² = {kl: 0-x} · {kl: 0-x} = **+{x*x}**. Das Quadrat einer negativen Zahl ist positiv."
+    },
+    {
+      "id": "nicht-geteilt-ausklammern",
+      "beschreibung": "Nicht durch den Faktor geteilt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{k*a}"
+      },
+      "rueckmeldung": "In der Klammer steht, was **übrig bleibt**, wenn du {k*a}{v.v} durch {k} teilst."
+    }
+  ],
+  "hausuebung": {
+    "einleitung": "Deine Hausübung: Achte auf die Vorzeichen und auf das Mittelglied bei den binomischen Formeln.",
+    "aufgaben": [
+      {
+        "vorlage": "zusammenfassen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "minus-klammer",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "binom-plus",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "binom-drei",
+        "anzahl": 1
+      },
+      {
+        "id": "h-quadrat",
+        "typ": "zahl",
+        "frage": "Berechne geschickt mit der 1. binomischen Formel: 31²",
+        "antwort": "961",
+        "kompetenz": "MS3-VF-01",
+        "handlungsbereich": "Operieren",
+        "hilfen": [
+          "31 = 30 + 1.",
+          "900 + 60 + 1."
+        ],
+        "loesungsweg": "(30 + 1)² = 900 + 60 + 1 = 961"
+      },
+      {
+        "id": "h-garten",
+        "typ": "zahl",
+        "frage": "Ein quadratischer Garten hat die Seitenlänge **x m**. Beide Seiten werden um **2 m** verlängert. Um wie viel m² wird der Garten größer, wenn **x = 10** ist? (Tipp: (x + 2)² − x²)",
+        "antwort": "44",
+        "einheit": "m²",
+        "textaufgabe": true,
+        "kompetenz": "MS3-VF-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "(x + 2)² − x² = x² + 4x + 4 − x² = 4x + 4.",
+          "Für x = 10: 4 · 10 + 4."
+        ],
+        "loesungsweg": "(x + 2)² − x² = 4x + 4 = 44 m²"
+      }
+    ]
+  },
+  "wiederholung": {
+    "abstaendeTage": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "aufgaben": [
+      {
+        "vorlage": "zusammenfassen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "minus-klammer",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "ausmultiplizieren",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "binom-plus",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "binom-minus",
+        "anzahl": 1
+      }
+    ]
+  },
+  "lernzielkontrolle": {
+    "einleitung": "Jetzt kannst du zeigen, was du gelernt hast – wie bei einer kleinen Schularbeit. Es gibt keine Tipps und du hast pro Aufgabe einen Versuch. Am Ende siehst du, was du schon sicher kannst und was du noch üben solltest.",
+    "aufgaben": [
+      {
+        "vorlage": "zusammenfassen",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "minus-klammer",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "ausmultiplizieren",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "summen-mal",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "binom-plus",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "binom-minus",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "binom-drei",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "termwert-negativ",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "ausklammern",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "termwert-negativ",
+        "niveau": "standardAHS"
+      }
+    ]
+  }
+}
