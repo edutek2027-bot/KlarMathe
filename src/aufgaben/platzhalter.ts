@@ -167,6 +167,14 @@ export function platzhalterText(inhalt: string, kontext: Kontext): string {
     if (b.nenner !== 1) throw new PlatzhalterFehler(`„{${inhalt}}“ ist keine ganze Zahl.`);
     return mitTausendern(b.zaehler);
   }
+  // money: {eur: k*1.03} -> "1 030,00" (two places, groups of three; must be whole cents)
+  const eur = inhalt.trim().match(/^eur:\s*(.+)$/);
+  if (eur) {
+    const c = rechne(eur[1], kontext).mal(Bruch.von(100, 1));
+    if (!c.istGanz()) throw new PlatzhalterFehler(`„{${inhalt}}“ ist kein Betrag in ganzen Cent.`);
+    const z = Math.abs(c.zaehler);
+    return `${c.zaehler < 0 ? "−" : ""}${mitTausendern(Math.floor(z / 100))},${String(z % 100).padStart(2, "0")}`;
+  }
   const dez = inhalt.trim().match(/^dez:\s*(.+)$/);
   if (dez) {
     const d = bruchAlsDezimal(rechne(dez[1], kontext));

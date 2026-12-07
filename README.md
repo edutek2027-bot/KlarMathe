@@ -397,6 +397,18 @@ Dosya: `inhalte/lernpakete/4-klasse/wurzeln-und-reelle-zahlen.json` (yetkinlik `
   negatif çözümü unutmak, ondalık kökte virgülü yanlış koymak
 - **Lernzielkontrolle:** 10 soru, üç seviyeden
 
+### 7.4b 4. Klasse – Zinsen und Zinseszins
+Dosya: `inhalte/lernpakete/4-klasse/zinsen-und-zinseszins.json` (yetkinlik `MS4-ZM-02`)
+
+- **Erklärung:** 5 bölüm: kavramlar (sermaye, faiz oranı, faiz), bir yıl sonra ve faiz çarpanı (1,03),
+  aylık faiz, KESt (Avusturya'da faizden %25 vergi), bileşik faiz (Kₙ = K₀ · qⁿ)
+- **Üben:** 7 şablon (yıllık faiz, bir yıl sonraki bakiye, aylık faiz, KESt sonrası faiz, faiz oranını bulma;
+  AHS'de iki yıllık bileşik faiz ve başlangıç sermayesini geri hesaplama)
+- **Fehlerkatalog:** 9 tipik hata, ör. faiz yerine toplam bakiyeyi vermek, aylık yerine yıllık faiz,
+  KESt'i düşmemek, bileşik faizde ikinci yılı basit faizle hesaplamak
+- **Yeni yer tutucu:** `{eur: …}` para tutarını iki ondalıkla ve binlik boşlukla yazar (ör. "2 652,25")
+- **Lernzielkontrolle:** 10 soru, üç seviyeden
+
 ### 7.0 İlk ünite: Bruchzahlen darstellen und vergleichen
 Dosya: `inhalte/lernpakete/1-klasse/bruchzahlen-darstellen-vergleichen.json`
 
@@ -771,6 +783,7 @@ Alıştırma listesinde kullanımı: `{ "vorlage": "vergleich-zufall", "anzahl":
 | `{kl: a-b}` | negatifse parantez içinde, örn. `(−3)`; pozitifse sadece `3` (örn. `5 − {kl: 0-a}`) |
 | `{a^n}` | üs alma (tam sayı üs, en çok 30), örn. `{10^n}`, `{(0-a)^3}` |
 | `{hoch: n}` | üst simge olarak yazar, örn. `10{hoch: n}` → `10⁶` |
+| `{eur: …}` | para tutarı: iki ondalık ve binlik boşluk, örn. `2 652,25` (tam sente denk gelmeli) |
 | `{vz: c}` | işaret ve değer: `+ 3` ya da `− 3`, örn. `5x {vz: c} = 12` |
 | `{tsd: a*1000}` | tam sayı binlik boşluklarla yazılır, örn. `12 345` (satır sonunda bölünmez) |
 | `{a.n*k}`, `{a+b}`, `{1-a}` | küçük hesaplar (+ − · : ve parantez), sonuç sadeleştirilmiş |

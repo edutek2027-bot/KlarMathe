@@ -87,3 +87,16 @@ describe("{vz: …}", () => {
     expect(ersetzePlatzhalter("3x {vz: b-a} = 0", k)).toBe("3x + 3 = 0");
   });
 });
+
+describe("Geldbeträge: {eur: …}", () => {
+  const k = { k: { art: "ganz" as const, wert: 2500 }, p: { art: "ganz" as const, wert: 3 } };
+  it("zeigt zwei Nachkommastellen und Tausender", () => {
+    expect(ersetzePlatzhalter("{eur: k*(100+p)/100}", k)).toBe("2\u00a0575,00");
+    expect(ersetzePlatzhalter("{eur: k*((100+p)/100)^2}", k)).toBe("2\u00a0652,25");
+    expect(ersetzePlatzhalter("{eur: p/10}", k)).toBe("0,30");
+    expect(ersetzePlatzhalter("{eur: 0-k}", k)).toBe("−2\u00a0500,00");
+  });
+  it("lehnt Bruchteile von Cent ab", () => {
+    expect(() => ersetzePlatzhalter("{eur: p/1000}", k)).toThrow();
+  });
+});

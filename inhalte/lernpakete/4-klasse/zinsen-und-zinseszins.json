@@ -1,0 +1,790 @@
+{
+  "$schema": "../../../schema/lernpaket.schema.json",
+  "status": "fertig",
+  "id": "zinsen-und-zinseszins",
+  "titel": "Zinsen und Zinseszins",
+  "version": 1,
+  "kurzbeschreibung": "Du berechnest Zinsen für Jahre und Monate, berücksichtigst die KESt, findest den Zinssatz und rechnest mit Zinseszins.",
+  "lehrplanBezug": {
+    "klasse": 4,
+    "kompetenzbereich": "Zahlen und Maße",
+    "kompetenzen": [
+      "MS4-ZM-02"
+    ],
+    "handlungsbereiche": [
+      "Darstellen und Interpretieren",
+      "Operieren",
+      "Vermuten und Begründen",
+      "Modellieren und Problemlösen"
+    ]
+  },
+  "vorwissenCheck": {
+    "einleitung": "Bevor wir starten: Prozentrechnung.",
+    "aufgaben": [
+      {
+        "id": "vw-prozent",
+        "typ": "zahl",
+        "frage": "Wie viel sind 3 % von 500 €?",
+        "antwort": "15",
+        "einheit": "€",
+        "kompetenz": "MS3-ZM-04",
+        "hilfen": [
+          "1 % = 5 €.",
+          "3 · 5."
+        ],
+        "loesungsweg": "15 €"
+      },
+      {
+        "id": "vw-faktor",
+        "typ": "zahl",
+        "frage": "Mit welcher Zahl multiplizierst du, um 20 % dazuzurechnen?",
+        "antwort": "1,2",
+        "format": "dezimal",
+        "kompetenz": "MS3-ZM-04",
+        "hilfen": [
+          "100 % + 20 % = 120 %.",
+          "120 % = 1,2."
+        ],
+        "loesungsweg": "1,2"
+      },
+      {
+        "id": "vw-satz",
+        "typ": "zahl",
+        "frage": "12 von 400 sind wie viel Prozent?",
+        "antwort": "3",
+        "einheit": "%",
+        "kompetenz": "MS3-ZM-04",
+        "hilfen": [
+          "1 % = 4.",
+          "12 : 4."
+        ],
+        "loesungsweg": "3 %"
+      },
+      {
+        "id": "vw-quadrat",
+        "typ": "zahl",
+        "frage": "Berechne: 1,1²",
+        "antwort": "1,21",
+        "format": "dezimal",
+        "kompetenz": "MS3-ZM-03",
+        "hilfen": [
+          "1,1 · 1,1.",
+          "11 · 11 = 121."
+        ],
+        "loesungsweg": "1,21"
+      },
+      {
+        "id": "vw-grund",
+        "typ": "zahl",
+        "frage": "40 % sind 60 €. Wie viel sind 100 %?",
+        "antwort": "150",
+        "einheit": "€",
+        "kompetenz": "MS3-ZM-04",
+        "hilfen": [
+          "10 % = 15 €.",
+          "· 10."
+        ],
+        "loesungsweg": "150 €"
+      }
+    ],
+    "bestehensgrenze": 0.6,
+    "beiNichtBestehen": {
+      "text": "Einige Grundlagen sitzen noch nicht ganz. Wiederhole zuerst die **Prozentrechnung**. Du kannst aber auch gleich weitermachen.",
+      "empfehlung": [
+        "MS3-ZM-04"
+      ]
+    }
+  },
+  "erklaerung": {
+    "einleitung": "Wer Geld auf die Bank legt, bekommt Zinsen. Wer einen Kredit nimmt, zahlt Zinsen. Zinsrechnung ist Prozentrechnung mit eigenen Namen.",
+    "abschnitte": [
+      {
+        "titel": "Die Begriffe",
+        "text": "**Kapital K**: das Geld am Konto (Grundwert)\n**Zinssatz p %**: wie viel Prozent es pro Jahr gibt\n**Zinsen Z**: der Betrag in Euro (Prozentwert)\n**Z = K · p : 100**"
+      },
+      {
+        "titel": "Nach einem Jahr",
+        "text": "2 000 € mit 3 % Zinsen:\nZ = 2 000 € · 0,03 = 60 €\nK₁ = 2 000 € + 60 € = 2 060 €\nKürzer: K₁ = 2 000 € · **1,03** (Zinsfaktor)"
+      },
+      {
+        "titel": "Monate und Tage",
+        "text": "Liegt das Geld nur einen Teil des Jahres, gibt es nur einen Teil der Zinsen.\n**Z = Jahreszinsen · m : 12**\n(m = Anzahl der Monate)\nBeispiel: 2 400 € mit 5 % für 3 Monate:\n120 € · [[3/12]] = 30 €"
+      },
+      {
+        "titel": "KESt",
+        "text": "In Österreich behält die Bank von den Zinsen **25 % Kapitalertragsteuer** (KESt) ein.\nVon 60 € Zinsen bleiben dir 60 € · 0,75 = **45 €**."
+      },
+      {
+        "titel": "Zinseszins",
+        "text": "Bleiben die Zinsen am Konto, werden sie im nächsten Jahr **mitverzinst**.\n2 000 € mit 3 %:\n1. Jahr: 2 000 € → 2 060 €\n2. Jahr: 2 060 € → 2 121,80 €\n(jedes Jahr · 1,03)\nAllgemein: **Kₙ = K₀ · qⁿ**\nq ist der Zinsfaktor, z. B. 1,03."
+      }
+    ]
+  },
+  "musterbeispiele": [
+    {
+      "titel": "Zinseszins",
+      "aufgabe": "5 000 € werden 2 Jahre mit 2 % verzinst. Wie viel Geld ist dann am Konto?",
+      "schritte": [
+        {
+          "schritt": "q = 1,02",
+          "begruendung": "Zinsfaktor: 100 % + 2 %."
+        },
+        {
+          "schritt": "K₁ = 5 000 € · 1,02 = 5 100 €",
+          "begruendung": "Erstes Jahr."
+        },
+        {
+          "schritt": "K₂ = 5 100 € · 1,02 = 5 202 €",
+          "begruendung": "Zweites Jahr: auch die 100 € Zinsen werden verzinst."
+        }
+      ],
+      "ergebnis": "5 202 €"
+    },
+    {
+      "titel": "Zinssatz gesucht",
+      "aufgabe": "3 500 € bringen in einem Jahr 105 € Zinsen. Wie hoch ist der Zinssatz?",
+      "schritte": [
+        {
+          "schritt": "1 % = 35 €",
+          "begruendung": "3 500 € : 100"
+        },
+        {
+          "schritt": "105 € : 35 € = 3",
+          "begruendung": "Wie oft passt 1 % hinein?"
+        }
+      ],
+      "ergebnis": "p = 3 %"
+    }
+  ],
+  "ueben": {
+    "grundlagen": [
+      {
+        "vorlage": "jahreszinsen",
+        "anzahl": 3
+      },
+      {
+        "vorlage": "endkapital",
+        "anzahl": 3
+      },
+      {
+        "id": "g-faktor",
+        "typ": "zahl",
+        "frage": "Wie heißt der Zinsfaktor bei **4 %** Zinsen?",
+        "antwort": "1,04",
+        "format": "dezimal",
+        "kompetenz": "MS4-ZM-02",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "100 % + 4 % = 104 %.",
+          "104 % als Dezimalzahl."
+        ],
+        "loesungsweg": "q = 1,04"
+      }
+    ],
+    "standard": [
+      {
+        "vorlage": "monatszinsen",
+        "anzahl": 2
+      },
+      {
+        "id": "s-kreditzins",
+        "typ": "zahl",
+        "frage": "Ein Kredit über **4 500 €** kostet **8 %** Zinsen pro Jahr. Wie viel Euro Zinsen sind nach einem Jahr zu zahlen?",
+        "antwort": "360",
+        "einheit": "€",
+        "textaufgabe": true,
+        "kompetenz": "MS4-ZM-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "1 % = 45 €.",
+          "8 · 45."
+        ],
+        "loesungsweg": "4 500 € · 0,08 = 360 €"
+      },
+      {
+        "vorlage": "kest",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "zinssatz",
+        "anzahl": 2
+      },
+      {
+        "id": "s-kredit",
+        "typ": "auswahl",
+        "frage": "Ein Kredit über 10 000 € kostet 6 % Zinsen pro Jahr. Was stimmt?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Man zahlt 600 € Zinsen pro Jahr."
+          },
+          {
+            "id": "b",
+            "text": "Man zahlt 60 € Zinsen pro Jahr."
+          },
+          {
+            "id": "c",
+            "text": "Man bekommt 600 € geschenkt."
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS4-ZM-02",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "1 % von 10 000 € = 100 €.",
+          "Bei einem Kredit **zahlst** du die Zinsen."
+        ],
+        "loesungsweg": "6 % von 10 000 € = 600 €, die man der Bank zahlt."
+      }
+    ],
+    "standardAHS": [
+      {
+        "vorlage": "zinseszins",
+        "anzahl": 3
+      },
+      {
+        "id": "a-drei",
+        "typ": "zahl",
+        "frage": "**1 000 €** werden **3 Jahre** mit **10 %** verzinst. Die Zinsen bleiben am Konto. Wie viel Euro sind dann am Konto?",
+        "antwort": "1331",
+        "einheit": "€",
+        "textaufgabe": true,
+        "kompetenz": "MS4-ZM-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "q = 1,1.",
+          "1 000 · 1,1 · 1,1 · 1,1."
+        ],
+        "loesungsweg": "1 000 € · 1,1³ = 1 100 € → 1 210 € → 1 331 €"
+      },
+      {
+        "vorlage": "rueckwaerts",
+        "anzahl": 2
+      },
+      {
+        "id": "a-vergleich",
+        "typ": "auswahl",
+        "frage": "Welches Angebot bringt nach 2 Jahren **mehr**, wenn die Zinsen am Konto bleiben?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "2 Jahre je 3 %"
+          },
+          {
+            "id": "b",
+            "text": "1 Jahr 6 %, dann 0 %"
+          },
+          {
+            "id": "c",
+            "text": "beide gleich viel"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS4-ZM-02",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Rechne mit 100 €.",
+          "100 · 1,03 · 1,03 = 106,09; 100 · 1,06 = 106."
+        ],
+        "loesungsweg": "Beim Zinseszins werden im 2. Jahr auch die Zinsen verzinst: 106,09 € > 106 €."
+      }
+    ]
+  },
+  "vorlagen": [
+    {
+      "id": "jahreszinsen",
+      "beschreibung": "Jahreszinsen berechnen.",
+      "parameter": {
+        "k": {
+          "art": "ganz",
+          "min": 5,
+          "max": 80
+        },
+        "p": {
+          "art": "ganz",
+          "werte": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "jahreszinsen-aufgabe",
+        "typ": "zahl",
+        "frage": "Lisa legt **{tsd: 100*k} €** ein. Die Bank zahlt **{p} %** Zinsen pro Jahr. Wie viel Euro Zinsen bekommt sie nach einem Jahr?",
+        "antwort": "{k*p}",
+        "einheit": "€",
+        "textaufgabe": true,
+        "kompetenz": "MS4-ZM-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "endkapital-statt-zinsen"
+        ],
+        "hilfen": [
+          "Zinsen = Kapital · Zinssatz.",
+          "1 % von {tsd: 100*k} € sind {k} €."
+        ],
+        "loesungsweg": "Z = {tsd: 100*k} € · {p} : 100 = {tsd: k*p} €"
+      }
+    },
+    {
+      "id": "endkapital",
+      "beschreibung": "Kapital nach einem Jahr.",
+      "parameter": {
+        "k": {
+          "art": "ganz",
+          "min": 5,
+          "max": 80
+        },
+        "p": {
+          "art": "ganz",
+          "werte": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "endkapital-aufgabe",
+        "typ": "zahl",
+        "frage": "Auf einem Sparbuch liegen **{tsd: 100*k} €**, Zinssatz **{p} %** pro Jahr. Wie viel Geld ist nach einem Jahr am Sparbuch?",
+        "antwort": "{k*(100+p)}",
+        "einheit": "€",
+        "textaufgabe": true,
+        "kompetenz": "MS4-ZM-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "nur-zinsen"
+        ],
+        "hilfen": [
+          "Kapital plus Zinsen.",
+          "Oder: {tsd: 100*k} € · {dez: (100+p)/100}"
+        ],
+        "loesungsweg": "K₁ = {tsd: 100*k} € · {dez: (100+p)/100} = {tsd: k*(100+p)} €"
+      }
+    },
+    {
+      "id": "monatszinsen",
+      "beschreibung": "Zinsen für einige Monate.",
+      "parameter": {
+        "j": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        },
+        "p": {
+          "art": "ganz",
+          "werte": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        "m": {
+          "art": "ganz",
+          "werte": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "monatszinsen-aufgabe",
+        "typ": "zahl",
+        "frage": "**{tsd: 1200*j} €** liegen **{m} Monate** lang auf einem Konto mit **{p} %** Zinsen pro Jahr. Wie viel Euro Zinsen gibt es?",
+        "antwort": "{j*p*m}",
+        "einheit": "€",
+        "textaufgabe": true,
+        "kompetenz": "MS4-ZM-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "ganzes-jahr"
+        ],
+        "hilfen": [
+          "Jahreszinsen: {tsd: 1200*j} € · {p} : 100 = {12*j*p} €.",
+          "Ein Monat ist [[1/12]] Jahr."
+        ],
+        "loesungsweg": "Z = {12*j*p} € · [[{m}/12]] = {j*p*m} €"
+      }
+    },
+    {
+      "id": "kest",
+      "beschreibung": "Zinsen nach Abzug der KESt (25 %).",
+      "parameter": {
+        "k": {
+          "art": "ganz",
+          "min": 2,
+          "max": 25
+        },
+        "p": {
+          "art": "ganz",
+          "werte": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "kest-aufgabe",
+        "typ": "zahl",
+        "frage": "**{tsd: 400*k} €** bringen **{p} %** Zinsen pro Jahr. Davon werden **25 % KESt** (Kapitalertragsteuer) abgezogen. Wie viel Euro Zinsen bleiben?",
+        "antwort": "{3*k*p}",
+        "einheit": "€",
+        "textaufgabe": true,
+        "kompetenz": "MS4-ZM-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "brutto-zinsen",
+          "nur-kest"
+        ],
+        "hilfen": [
+          "Zuerst die Zinsen: {tsd: 400*k} € · {p} : 100 = {4*k*p} €.",
+          "Es bleiben 75 % der Zinsen."
+        ],
+        "loesungsweg": "Z = {4*k*p} €, KESt = {k*p} €, es bleiben {3*k*p} €"
+      }
+    },
+    {
+      "id": "zinssatz",
+      "beschreibung": "Zinssatz berechnen.",
+      "parameter": {
+        "k": {
+          "art": "ganz",
+          "min": 5,
+          "max": 60
+        },
+        "p": {
+          "art": "ganz",
+          "werte": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "zinssatz-aufgabe",
+        "typ": "zahl",
+        "frage": "Für **{tsd: 100*k} €** bekommt Tom nach einem Jahr **{k*p} €** Zinsen. Wie hoch ist der Zinssatz in Prozent?",
+        "antwort": "{p}",
+        "einheit": "%",
+        "textaufgabe": true,
+        "kompetenz": "MS4-ZM-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "anteil-statt-prozent"
+        ],
+        "hilfen": [
+          "Wie viele Euro sind 1 % von {tsd: 100*k} €?",
+          "1 % = {k} €."
+        ],
+        "loesungsweg": "p = {k*p} : {k} = {p} %"
+      }
+    },
+    {
+      "id": "zinseszins",
+      "beschreibung": "Zinseszins über zwei Jahre. (Standard AHS)",
+      "parameter": {
+        "k": {
+          "art": "ganz",
+          "min": 10,
+          "max": 90
+        },
+        "p": {
+          "art": "ganz",
+          "werte": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "zinseszins-aufgabe",
+        "typ": "zahl",
+        "frage": "**{tsd: 100*k} €** werden **2 Jahre** lang mit **{p} %** pro Jahr verzinst. Die Zinsen bleiben am Konto. Wie viel Geld ist nach 2 Jahren am Konto?",
+        "antwort": "{dez: k*(100+p)^2/100}",
+        "format": "dezimal",
+        "einheit": "€",
+        "textaufgabe": true,
+        "kompetenz": "MS4-ZM-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "einfache-zinsen",
+          "nur-ein-jahr"
+        ],
+        "hilfen": [
+          "Jedes Jahr wird mit {dez: (100+p)/100} multipliziert.",
+          "K₂ = {tsd: 100*k} € · {dez: (100+p)/100}²"
+        ],
+        "loesungsweg": "K₁ = {eur: k*(100+p)} €\nK₂ = {eur: k*(100+p)} € · {dez: (100+p)/100} = {eur: k*(100+p)^2/100} €"
+      }
+    },
+    {
+      "id": "rueckwaerts",
+      "beschreibung": "Anfangskapital zurückrechnen. (Standard AHS)",
+      "parameter": {
+        "k": {
+          "art": "ganz",
+          "min": 5,
+          "max": 90
+        },
+        "p": {
+          "art": "ganz",
+          "werte": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "rueckwaerts-aufgabe",
+        "typ": "zahl",
+        "frage": "Nach einem Jahr mit **{p} %** Zinsen sind **{tsd: k*(100+p)} €** am Konto. Wie viel Euro wurden eingezahlt?",
+        "antwort": "{100*k}",
+        "einheit": "€",
+        "textaufgabe": true,
+        "kompetenz": "MS4-ZM-02",
+        "handlungsbereich": "Vermuten und Begründen",
+        "fehler": [
+          "prozent-abgezogen"
+        ],
+        "hilfen": [
+          "{tsd: k*(100+p)} € sind **{100+p} %** des Anfangskapitals.",
+          "Dividiere durch {dez: (100+p)/100}."
+        ],
+        "loesungsweg": "K₀ = {tsd: k*(100+p)} € : {dez: (100+p)/100} = {tsd: 100*k} €"
+      }
+    }
+  ],
+  "fehlerkatalog": [
+    {
+      "id": "endkapital-statt-zinsen",
+      "beschreibung": "Kapital plus Zinsen angegeben.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{k*(100+p)}"
+      },
+      "rueckmeldung": "Das ist das **ganze Guthaben**. Gefragt sind nur die **Zinsen**."
+    },
+    {
+      "id": "nur-zinsen",
+      "beschreibung": "Nur die Zinsen angegeben.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{k*p}"
+      },
+      "rueckmeldung": "Das sind nur die **Zinsen**. Zähle das Kapital dazu."
+    },
+    {
+      "id": "ganzes-jahr",
+      "beschreibung": "Zinsen für ein ganzes Jahr.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{12*j*p}"
+      },
+      "rueckmeldung": "Das sind die Zinsen für ein **ganzes Jahr**. Das Geld liegt nur {m} Monate."
+    },
+    {
+      "id": "brutto-zinsen",
+      "beschreibung": "KESt nicht abgezogen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{4*k*p}"
+      },
+      "rueckmeldung": "Das sind die Zinsen **vor** der Steuer. Zieh noch 25 % KESt ab."
+    },
+    {
+      "id": "nur-kest",
+      "beschreibung": "Nur die Steuer angegeben.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{k*p}"
+      },
+      "rueckmeldung": "Das ist die **Steuer**. Gefragt ist, was dir bleibt."
+    },
+    {
+      "id": "anteil-statt-prozent",
+      "beschreibung": "Als Dezimalzahl angegeben.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{dez: p/100}"
+      },
+      "rueckmeldung": "Das ist der Anteil als Dezimalzahl. Gib den Zinssatz in **Prozent** an."
+    },
+    {
+      "id": "einfache-zinsen",
+      "beschreibung": "Zinsen nicht mitverzinst.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{dez: k*(100+2*p)}"
+      },
+      "rueckmeldung": "Im 2. Jahr bekommst du auch Zinsen **für die Zinsen** (Zinseszins). Rechne Jahr für Jahr."
+    },
+    {
+      "id": "nur-ein-jahr",
+      "beschreibung": "Nur ein Jahr gerechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{k*(100+p)}"
+      },
+      "rueckmeldung": "Das ist der Stand nach **einem** Jahr. Rechne noch ein Jahr weiter."
+    },
+    {
+      "id": "prozent-abgezogen",
+      "beschreibung": "Prozent vom Endwert abgezogen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{dez: k*(100+p)*(100-p)/100}"
+      },
+      "rueckmeldung": "Die {p} % beziehen sich auf das **Anfangskapital**, nicht auf den Endwert. Dividiere durch {dez: (100+p)/100}."
+    }
+  ],
+  "hausuebung": {
+    "einleitung": "Deine Hausübung: Rechne wie eine Bank.",
+    "aufgaben": [
+      {
+        "vorlage": "jahreszinsen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "monatszinsen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "kest",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "zinseszins",
+        "anzahl": 1
+      },
+      {
+        "id": "h-sparen",
+        "typ": "zahl",
+        "frage": "Mia hat **800 €** gespart. Bei 2 % Zinsen: Wie viel Euro hat sie nach einem Jahr?",
+        "antwort": "816",
+        "einheit": "€",
+        "textaufgabe": true,
+        "kompetenz": "MS4-ZM-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "2 % von 800 € = 16 €.",
+          "800 + 16."
+        ],
+        "loesungsweg": "800 € · 1,02 = 816 €"
+      }
+    ]
+  },
+  "wiederholung": {
+    "abstaendeTage": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "aufgaben": [
+      {
+        "vorlage": "jahreszinsen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "endkapital",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "monatszinsen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "zinssatz",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "zinseszins",
+        "anzahl": 1
+      }
+    ]
+  },
+  "lernzielkontrolle": {
+    "einleitung": "Jetzt kannst du zeigen, was du gelernt hast – wie bei einer kleinen Schularbeit. Es gibt keine Tipps und du hast pro Aufgabe einen Versuch. Am Ende siehst du, was du schon sicher kannst und was du noch üben solltest.",
+    "aufgaben": [
+      {
+        "vorlage": "jahreszinsen",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "endkapital",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "jahreszinsen",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "monatszinsen",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "kest",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "zinssatz",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "kest",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "zinseszins",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "rueckwaerts",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "zinseszins",
+        "niveau": "standardAHS"
+      }
+    ]
+  }
+}
