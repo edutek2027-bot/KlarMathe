@@ -421,6 +421,19 @@ Dosya: `inhalte/lernpakete/4-klasse/formeln-umformen.json` (yetkinlik `MS4-VF-01
   (ekran okuyucu "g · h durch 2" diye okur)
 - **Lernzielkontrolle:** 10 soru, üç seviyeden
 
+### 7.4d 4. Klasse – Lineare Funktionen
+Dosya: `inhalte/lernpakete/4-klasse/lineare-funktionen.json` (yetkinlik `MS4-VF-02`)
+
+- **Erklärung:** 5 bölüm (grafikli): f(x) = k · x + d, grafik bir doğru (d = y eksenini kestiği yer,
+  k = eğim), k > 0 artan / k < 0 azalan, iki noktadan eğim (Δy : Δx), sıfır noktası, günlük hayattan tarife örneği
+- **Üben:** 8 şablon (fonksiyon değeri, grafikten d ve eğim üçgeniyle k okuma, iki noktadan k, sıfır noktası,
+  taksi/scooter tarifesi; AHS'de bir nokta ve k'dan d bulma, eriyen mum)
+- **Fehlerkatalog:** 13 tipik hata, ör. d yerine x eksenini kestiği yeri okumak, k'nın işaretini ters almak,
+  Δx : Δy hesaplamak, sabit ücreti unutmak
+- **Kod:** koordinat sistemine `ursprung` seçeneği eklendi: eksenler kesişim noktası kaydırılabiliyor,
+  böylece negatif x ve y değerleri de gösteriliyor (ör. `"ursprung": [6, 5]` → x: −6…6, y: −5…5)
+- **Lernzielkontrolle:** 10 soru, üç seviyeden
+
 ### 7.0 İlk ünite: Bruchzahlen darstellen und vergleichen
 Dosya: `inhalte/lernpakete/1-klasse/bruchzahlen-darstellen-vergleichen.json`
 

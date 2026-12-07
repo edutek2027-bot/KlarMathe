@@ -316,6 +316,10 @@ export function pruefeLernpaket(daten: unknown, lehrplan?: Lehrplan): Pruefergeb
         fehler(`${pfad}.${feld}`, `Der Punkt (${p[0]}|${p[1]}) liegt außerhalb der Zeichenfläche (${b.breite} × ${b.hoehe} Kästchen).`);
       }
     };
+    if (b.ursprung && (b.ursprung[0] > b.breite || b.ursprung[1] > b.hoehe)) {
+      fehler(`${pfad}.ursprung`, "Der Ursprung liegt außerhalb der Zeichenfläche.");
+    }
+    if (b.ursprung && b.hintergrund !== "koordinaten") fehler(`${pfad}.ursprung`, "Einen Ursprung gibt es nur beim Hintergrund „koordinaten“.");
     const gleich = (p: readonly [number | string, number | string], q: readonly [number | string, number | string]) =>
       zahl(p[0]) !== null && p[0] === q[0] && p[1] === q[1];
     b.elemente.forEach((e, i) => {

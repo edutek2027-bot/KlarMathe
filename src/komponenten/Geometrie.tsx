@@ -26,13 +26,14 @@ function abschnitt(p: [number, number], d: [number, number], b: number, h: numbe
   return [lo, hi];
 }
 
-export function Geometrie({ breite, hoehe, hintergrund, elemente, beschreibung, beschriftung }: GeometrieDaten) {
+export function Geometrie({ breite, hoehe, hintergrund, ursprung, elemente, beschreibung, beschriftung }: GeometrieDaten) {
   const X = (x: number) => RAND + x * U;
   const Y = (y: number) => RAND + (hoehe - y) * U;
   const pt = (q: P): [number, number] => [n(q[0]), n(q[1])];
   const W = breite * U + 2 * RAND;
   const H = hoehe * U + 2 * RAND;
   const koordinaten = hintergrund === "koordinaten";
+  const [ox, oy] = ursprung ?? [0, 0];
 
   const linie = (a: [number, number], d: [number, number], vorwaerts: boolean) => {
     const [lo, hi] = abschnitt(a, d, breite, hoehe, vorwaerts);
@@ -60,14 +61,17 @@ export function Geometrie({ breite, hoehe, hintergrund, elemente, beschreibung, 
         )}
         {koordinaten && (
           <g className="geo-achsen">
-            <line x1={X(0)} y1={Y(0)} x2={X(breite) + 14} y2={Y(0)} />
-            <line x1={X(0)} y1={Y(0)} x2={X(0)} y2={Y(hoehe) - 14} />
-            <path d={`M${X(breite) + 18} ${Y(0)} l-10 -5 v10 Z`} />
-            <path d={`M${X(0)} ${Y(hoehe) - 18} l-5 10 h10 Z`} />
-            {Array.from({ length: breite + 1 }, (_, i) => <text key={`x${i}`} x={X(i)} y={Y(0) + 20} textAnchor="middle">{i}</text>)}
-            {Array.from({ length: hoehe }, (_, i) => <text key={`y${i}`} x={X(0) - 9} y={Y(i + 1) + 5} textAnchor="end">{i + 1}</text>)}
-            <text x={X(breite) + 8} y={Y(0) - 10} className="geo-achsname">x</text>
-            <text x={X(0) + 10} y={Y(hoehe) - 6} className="geo-achsname">y</text>
+            <line x1={X(0)} y1={Y(oy)} x2={X(breite) + 14} y2={Y(oy)} />
+            <line x1={X(ox)} y1={Y(0)} x2={X(ox)} y2={Y(hoehe) - 14} />
+            <path d={`M${X(breite) + 18} ${Y(oy)} l-10 -5 v10 Z`} />
+            <path d={`M${X(ox)} ${Y(hoehe) - 18} l-5 10 h10 Z`} />
+            {Array.from({ length: breite + 1 }, (_, i) => (i === ox && (ox > 0 || oy > 0) ? null :
+              <text key={`x${i}`} x={X(i)} y={Y(oy) + 20} textAnchor="middle">{String(i - ox).replace("-", "−")}</text>))}
+            {Array.from({ length: hoehe + 1 }, (_, i) => (i === oy ? null :
+              <text key={`y${i}`} x={X(ox) - 9} y={Y(i) + 5} textAnchor="end">{String(i - oy).replace("-", "−")}</text>))}
+            {(ox > 0 || oy > 0) && <text x={X(ox) - 9} y={Y(oy) + 20} textAnchor="end">0</text>}
+            <text x={X(breite) + 8} y={Y(oy) - 10} className="geo-achsname">x</text>
+            <text x={X(ox) + 10} y={Y(hoehe) - 6} className="geo-achsname">y</text>
           </g>
         )}
         {elemente.map((e, i) => {

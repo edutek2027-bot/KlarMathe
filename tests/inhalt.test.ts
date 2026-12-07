@@ -131,6 +131,12 @@ describe("inhaltliche Prüfungen", () => {
   it("Bild: mehr gefärbt als Teile", () => {
     expect(texte(mitAenderung((lp) => (lp.ueben.grundlagen[0].bilder = [{ art: "streifen", teile: 4, gefaerbt: 5 }])))).toMatch(/nicht 5 von 4 Teilen/);
   });
+  it("Koordinatensystem: Ursprung außerhalb oder ohne Achsen", () => {
+    const bild = (u: number[], hintergrund = "koordinaten") => ({ art: "geometrie", breite: 8, hoehe: 6, hintergrund, ursprung: u, beschreibung: "Achsen", elemente: [{ typ: "punkt", bei: [1, 1] }] });
+    expect(texte(mitAenderung((lp) => (lp.ueben.grundlagen[0].bilder = [bild([4, 3])])))).toBe("");
+    expect(texte(mitAenderung((lp) => (lp.ueben.grundlagen[0].bilder = [bild([9, 3])])))).toMatch(/Ursprung liegt außerhalb/);
+    expect(texte(mitAenderung((lp) => (lp.ueben.grundlagen[0].bilder = [bild([4, 3], "raster")])))).toMatch(/nur beim Hintergrund/);
+  });
   it("Vorlage: unbekannter Platzhalter", () => {
     expect(texte(mitAenderung((lp) => (lp.vorlagen[0].aufgabe.frage = "Vergleiche {a} und {c}.")))).toMatch(/Parameter „c“ ist nicht definiert/);
   });

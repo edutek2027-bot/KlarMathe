@@ -114,6 +114,9 @@ const geometrieBild = z.strictObject({
   breite: z.number().int().min(2).max(16),
   hoehe: z.number().int().min(2).max(12),
   hintergrund: z.enum(["raster", "koordinaten", "leer"]).default("raster"),
+  /** with "koordinaten": the square where the axes cross, e.g. [6, 4] shows x from −6 and y from −4.
+   *  Element coordinates stay counted in squares from the bottom left corner. */
+  ursprung: z.tuple([z.number().int().min(0), z.number().int().min(0)]).optional(),
   elemente: z
     .array(
       z.discriminatedUnion("typ", [

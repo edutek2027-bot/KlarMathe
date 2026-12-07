@@ -318,6 +318,24 @@
                                 "leer"
                               ]
                             },
+                            "ursprung": {
+                              "type": "array",
+                              "prefixItems": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 0,
+                                  "maximum": 9007199254740991
+                                },
+                                {
+                                  "type": "integer",
+                                  "minimum": 0,
+                                  "maximum": 9007199254740991
+                                }
+                              ],
+                              "items": false,
+                              "minItems": 2,
+                              "maxItems": 2
+                            },
                             "elemente": {
                               "minItems": 1,
                               "maxItems": 24,
@@ -1595,6 +1613,24 @@
                                 "leer"
                               ]
                             },
+                            "ursprung": {
+                              "type": "array",
+                              "prefixItems": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 0,
+                                  "maximum": 9007199254740991
+                                },
+                                {
+                                  "type": "integer",
+                                  "minimum": 0,
+                                  "maximum": 9007199254740991
+                                }
+                              ],
+                              "items": false,
+                              "minItems": 2,
+                              "maxItems": 2
+                            },
                             "elemente": {
                               "minItems": 1,
                               "maxItems": 24,
@@ -2850,6 +2886,24 @@
                                 "leer"
                               ]
                             },
+                            "ursprung": {
+                              "type": "array",
+                              "prefixItems": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 0,
+                                  "maximum": 9007199254740991
+                                },
+                                {
+                                  "type": "integer",
+                                  "minimum": 0,
+                                  "maximum": 9007199254740991
+                                }
+                              ],
+                              "items": false,
+                              "minItems": 2,
+                              "maxItems": 2
+                            },
                             "elemente": {
                               "minItems": 1,
                               "maxItems": 24,
@@ -4086,6 +4140,24 @@
                                     "leer"
                                   ]
                                 },
+                                "ursprung": {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    },
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    }
+                                  ],
+                                  "items": false,
+                                  "minItems": 2,
+                                  "maxItems": 2
+                                },
                                 "elemente": {
                                   "minItems": 1,
                                   "maxItems": 24,
@@ -5302,6 +5374,24 @@
                                 "koordinaten",
                                 "leer"
                               ]
+                            },
+                            "ursprung": {
+                              "type": "array",
+                              "prefixItems": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 0,
+                                  "maximum": 9007199254740991
+                                },
+                                {
+                                  "type": "integer",
+                                  "minimum": 0,
+                                  "maximum": 9007199254740991
+                                }
+                              ],
+                              "items": false,
+                              "minItems": 2,
+                              "maxItems": 2
                             },
                             "elemente": {
                               "minItems": 1,
@@ -6565,6 +6655,24 @@
                                 "koordinaten",
                                 "leer"
                               ]
+                            },
+                            "ursprung": {
+                              "type": "array",
+                              "prefixItems": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 0,
+                                  "maximum": 9007199254740991
+                                },
+                                {
+                                  "type": "integer",
+                                  "minimum": 0,
+                                  "maximum": 9007199254740991
+                                }
+                              ],
+                              "items": false,
+                              "minItems": 2,
+                              "maxItems": 2
                             },
                             "elemente": {
                               "minItems": 1,
@@ -7839,6 +7947,24 @@
                                 "koordinaten",
                                 "leer"
                               ]
+                            },
+                            "ursprung": {
+                              "type": "array",
+                              "prefixItems": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 0,
+                                  "maximum": 9007199254740991
+                                },
+                                {
+                                  "type": "integer",
+                                  "minimum": 0,
+                                  "maximum": 9007199254740991
+                                }
+                              ],
+                              "items": false,
+                              "minItems": 2,
+                              "maxItems": 2
                             },
                             "elemente": {
                               "minItems": 1,
@@ -9162,6 +9288,24 @@
                             "leer"
                           ]
                         },
+                        "ursprung": {
+                          "type": "array",
+                          "prefixItems": [
+                            {
+                              "type": "integer",
+                              "minimum": 0,
+                              "maximum": 9007199254740991
+                            },
+                            {
+                              "type": "integer",
+                              "minimum": 0,
+                              "maximum": 9007199254740991
+                            }
+                          ],
+                          "items": false,
+                          "minItems": 2,
+                          "maxItems": 2
+                        },
                         "elemente": {
                           "minItems": 1,
                           "maxItems": 24,
@@ -10370,6 +10514,24 @@
                         "koordinaten",
                         "leer"
                       ]
+                    },
+                    "ursprung": {
+                      "type": "array",
+                      "prefixItems": [
+                        {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 9007199254740991
+                        },
+                        {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 9007199254740991
+                        }
+                      ],
+                      "items": false,
+                      "minItems": 2,
+                      "maxItems": 2
                     },
                     "elemente": {
                       "minItems": 1,
@@ -11630,6 +11792,24 @@
                                     "koordinaten",
                                     "leer"
                                   ]
+                                },
+                                "ursprung": {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    },
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    }
+                                  ],
+                                  "items": false,
+                                  "minItems": 2,
+                                  "maxItems": 2
                                 },
                                 "elemente": {
                                   "minItems": 1,
@@ -12908,6 +13088,24 @@
                                     "leer"
                                   ]
                                 },
+                                "ursprung": {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    },
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    }
+                                  ],
+                                  "items": false,
+                                  "minItems": 2,
+                                  "maxItems": 2
+                                },
                                 "elemente": {
                                   "minItems": 1,
                                   "maxItems": 24,
@@ -14163,6 +14361,24 @@
                                     "leer"
                                   ]
                                 },
+                                "ursprung": {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    },
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    }
+                                  ],
+                                  "items": false,
+                                  "minItems": 2,
+                                  "maxItems": 2
+                                },
                                 "elemente": {
                                   "minItems": 1,
                                   "maxItems": 24,
@@ -15399,6 +15615,24 @@
                                         "leer"
                                       ]
                                     },
+                                    "ursprung": {
+                                      "type": "array",
+                                      "prefixItems": [
+                                        {
+                                          "type": "integer",
+                                          "minimum": 0,
+                                          "maximum": 9007199254740991
+                                        },
+                                        {
+                                          "type": "integer",
+                                          "minimum": 0,
+                                          "maximum": 9007199254740991
+                                        }
+                                      ],
+                                      "items": false,
+                                      "minItems": 2,
+                                      "maxItems": 2
+                                    },
                                     "elemente": {
                                       "minItems": 1,
                                       "maxItems": 24,
@@ -16615,6 +16849,24 @@
                                     "koordinaten",
                                     "leer"
                                   ]
+                                },
+                                "ursprung": {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    },
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    }
+                                  ],
+                                  "items": false,
+                                  "minItems": 2,
+                                  "maxItems": 2
                                 },
                                 "elemente": {
                                   "minItems": 1,
@@ -17878,6 +18130,24 @@
                                     "koordinaten",
                                     "leer"
                                   ]
+                                },
+                                "ursprung": {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    },
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    }
+                                  ],
+                                  "items": false,
+                                  "minItems": 2,
+                                  "maxItems": 2
                                 },
                                 "elemente": {
                                   "minItems": 1,
@@ -19152,6 +19422,24 @@
                                     "koordinaten",
                                     "leer"
                                   ]
+                                },
+                                "ursprung": {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    },
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    }
+                                  ],
+                                  "items": false,
+                                  "minItems": 2,
+                                  "maxItems": 2
                                 },
                                 "elemente": {
                                   "minItems": 1,
@@ -20465,6 +20753,24 @@
                                     "leer"
                                   ]
                                 },
+                                "ursprung": {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    },
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    }
+                                  ],
+                                  "items": false,
+                                  "minItems": 2,
+                                  "maxItems": 2
+                                },
                                 "elemente": {
                                   "minItems": 1,
                                   "maxItems": 24,
@@ -21742,6 +22048,24 @@
                                     "leer"
                                   ]
                                 },
+                                "ursprung": {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    },
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    }
+                                  ],
+                                  "items": false,
+                                  "minItems": 2,
+                                  "maxItems": 2
+                                },
                                 "elemente": {
                                   "minItems": 1,
                                   "maxItems": 24,
@@ -22997,6 +23321,24 @@
                                     "leer"
                                   ]
                                 },
+                                "ursprung": {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    },
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    }
+                                  ],
+                                  "items": false,
+                                  "minItems": 2,
+                                  "maxItems": 2
+                                },
                                 "elemente": {
                                   "minItems": 1,
                                   "maxItems": 24,
@@ -24233,6 +24575,24 @@
                                         "leer"
                                       ]
                                     },
+                                    "ursprung": {
+                                      "type": "array",
+                                      "prefixItems": [
+                                        {
+                                          "type": "integer",
+                                          "minimum": 0,
+                                          "maximum": 9007199254740991
+                                        },
+                                        {
+                                          "type": "integer",
+                                          "minimum": 0,
+                                          "maximum": 9007199254740991
+                                        }
+                                      ],
+                                      "items": false,
+                                      "minItems": 2,
+                                      "maxItems": 2
+                                    },
                                     "elemente": {
                                       "minItems": 1,
                                       "maxItems": 24,
@@ -25449,6 +25809,24 @@
                                     "koordinaten",
                                     "leer"
                                   ]
+                                },
+                                "ursprung": {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    },
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    }
+                                  ],
+                                  "items": false,
+                                  "minItems": 2,
+                                  "maxItems": 2
                                 },
                                 "elemente": {
                                   "minItems": 1,
@@ -26712,6 +27090,24 @@
                                     "koordinaten",
                                     "leer"
                                   ]
+                                },
+                                "ursprung": {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    },
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    }
+                                  ],
+                                  "items": false,
+                                  "minItems": 2,
+                                  "maxItems": 2
                                 },
                                 "elemente": {
                                   "minItems": 1,
@@ -27986,6 +28382,24 @@
                                     "koordinaten",
                                     "leer"
                                   ]
+                                },
+                                "ursprung": {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    },
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    }
+                                  ],
+                                  "items": false,
+                                  "minItems": 2,
+                                  "maxItems": 2
                                 },
                                 "elemente": {
                                   "minItems": 1,
@@ -29299,6 +29713,24 @@
                                     "leer"
                                   ]
                                 },
+                                "ursprung": {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    },
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    }
+                                  ],
+                                  "items": false,
+                                  "minItems": 2,
+                                  "maxItems": 2
+                                },
                                 "elemente": {
                                   "minItems": 1,
                                   "maxItems": 24,
@@ -30576,6 +31008,24 @@
                                     "leer"
                                   ]
                                 },
+                                "ursprung": {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    },
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    }
+                                  ],
+                                  "items": false,
+                                  "minItems": 2,
+                                  "maxItems": 2
+                                },
                                 "elemente": {
                                   "minItems": 1,
                                   "maxItems": 24,
@@ -31831,6 +32281,24 @@
                                     "leer"
                                   ]
                                 },
+                                "ursprung": {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    },
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    }
+                                  ],
+                                  "items": false,
+                                  "minItems": 2,
+                                  "maxItems": 2
+                                },
                                 "elemente": {
                                   "minItems": 1,
                                   "maxItems": 24,
@@ -33067,6 +33535,24 @@
                                         "leer"
                                       ]
                                     },
+                                    "ursprung": {
+                                      "type": "array",
+                                      "prefixItems": [
+                                        {
+                                          "type": "integer",
+                                          "minimum": 0,
+                                          "maximum": 9007199254740991
+                                        },
+                                        {
+                                          "type": "integer",
+                                          "minimum": 0,
+                                          "maximum": 9007199254740991
+                                        }
+                                      ],
+                                      "items": false,
+                                      "minItems": 2,
+                                      "maxItems": 2
+                                    },
                                     "elemente": {
                                       "minItems": 1,
                                       "maxItems": 24,
@@ -34283,6 +34769,24 @@
                                     "koordinaten",
                                     "leer"
                                   ]
+                                },
+                                "ursprung": {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    },
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    }
+                                  ],
+                                  "items": false,
+                                  "minItems": 2,
+                                  "maxItems": 2
                                 },
                                 "elemente": {
                                   "minItems": 1,
@@ -35546,6 +36050,24 @@
                                     "koordinaten",
                                     "leer"
                                   ]
+                                },
+                                "ursprung": {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    },
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    }
+                                  ],
+                                  "items": false,
+                                  "minItems": 2,
+                                  "maxItems": 2
                                 },
                                 "elemente": {
                                   "minItems": 1,
@@ -36820,6 +37342,24 @@
                                     "koordinaten",
                                     "leer"
                                   ]
+                                },
+                                "ursprung": {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    },
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    }
+                                  ],
+                                  "items": false,
+                                  "minItems": 2,
+                                  "maxItems": 2
                                 },
                                 "elemente": {
                                   "minItems": 1,
@@ -38370,6 +38910,24 @@
                                 "leer"
                               ]
                             },
+                            "ursprung": {
+                              "type": "array",
+                              "prefixItems": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 0,
+                                  "maximum": 9007199254740991
+                                },
+                                {
+                                  "type": "integer",
+                                  "minimum": 0,
+                                  "maximum": 9007199254740991
+                                }
+                              ],
+                              "items": false,
+                              "minItems": 2,
+                              "maxItems": 2
+                            },
                             "elemente": {
                               "minItems": 1,
                               "maxItems": 24,
@@ -39647,6 +40205,24 @@
                                 "leer"
                               ]
                             },
+                            "ursprung": {
+                              "type": "array",
+                              "prefixItems": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 0,
+                                  "maximum": 9007199254740991
+                                },
+                                {
+                                  "type": "integer",
+                                  "minimum": 0,
+                                  "maximum": 9007199254740991
+                                }
+                              ],
+                              "items": false,
+                              "minItems": 2,
+                              "maxItems": 2
+                            },
                             "elemente": {
                               "minItems": 1,
                               "maxItems": 24,
@@ -40902,6 +41478,24 @@
                                 "leer"
                               ]
                             },
+                            "ursprung": {
+                              "type": "array",
+                              "prefixItems": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 0,
+                                  "maximum": 9007199254740991
+                                },
+                                {
+                                  "type": "integer",
+                                  "minimum": 0,
+                                  "maximum": 9007199254740991
+                                }
+                              ],
+                              "items": false,
+                              "minItems": 2,
+                              "maxItems": 2
+                            },
                             "elemente": {
                               "minItems": 1,
                               "maxItems": 24,
@@ -42138,6 +42732,24 @@
                                     "leer"
                                   ]
                                 },
+                                "ursprung": {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    },
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    }
+                                  ],
+                                  "items": false,
+                                  "minItems": 2,
+                                  "maxItems": 2
+                                },
                                 "elemente": {
                                   "minItems": 1,
                                   "maxItems": 24,
@@ -43354,6 +43966,24 @@
                                 "koordinaten",
                                 "leer"
                               ]
+                            },
+                            "ursprung": {
+                              "type": "array",
+                              "prefixItems": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 0,
+                                  "maximum": 9007199254740991
+                                },
+                                {
+                                  "type": "integer",
+                                  "minimum": 0,
+                                  "maximum": 9007199254740991
+                                }
+                              ],
+                              "items": false,
+                              "minItems": 2,
+                              "maxItems": 2
                             },
                             "elemente": {
                               "minItems": 1,
@@ -44617,6 +45247,24 @@
                                 "koordinaten",
                                 "leer"
                               ]
+                            },
+                            "ursprung": {
+                              "type": "array",
+                              "prefixItems": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 0,
+                                  "maximum": 9007199254740991
+                                },
+                                {
+                                  "type": "integer",
+                                  "minimum": 0,
+                                  "maximum": 9007199254740991
+                                }
+                              ],
+                              "items": false,
+                              "minItems": 2,
+                              "maxItems": 2
                             },
                             "elemente": {
                               "minItems": 1,
@@ -45891,6 +46539,24 @@
                                 "koordinaten",
                                 "leer"
                               ]
+                            },
+                            "ursprung": {
+                              "type": "array",
+                              "prefixItems": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 0,
+                                  "maximum": 9007199254740991
+                                },
+                                {
+                                  "type": "integer",
+                                  "minimum": 0,
+                                  "maximum": 9007199254740991
+                                }
+                              ],
+                              "items": false,
+                              "minItems": 2,
+                              "maxItems": 2
                             },
                             "elemente": {
                               "minItems": 1,
@@ -47276,6 +47942,24 @@
                                     "leer"
                                   ]
                                 },
+                                "ursprung": {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    },
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    }
+                                  ],
+                                  "items": false,
+                                  "minItems": 2,
+                                  "maxItems": 2
+                                },
                                 "elemente": {
                                   "minItems": 1,
                                   "maxItems": 24,
@@ -48553,6 +49237,24 @@
                                     "leer"
                                   ]
                                 },
+                                "ursprung": {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    },
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    }
+                                  ],
+                                  "items": false,
+                                  "minItems": 2,
+                                  "maxItems": 2
+                                },
                                 "elemente": {
                                   "minItems": 1,
                                   "maxItems": 24,
@@ -49808,6 +50510,24 @@
                                     "leer"
                                   ]
                                 },
+                                "ursprung": {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    },
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    }
+                                  ],
+                                  "items": false,
+                                  "minItems": 2,
+                                  "maxItems": 2
+                                },
                                 "elemente": {
                                   "minItems": 1,
                                   "maxItems": 24,
@@ -51044,6 +51764,24 @@
                                         "leer"
                                       ]
                                     },
+                                    "ursprung": {
+                                      "type": "array",
+                                      "prefixItems": [
+                                        {
+                                          "type": "integer",
+                                          "minimum": 0,
+                                          "maximum": 9007199254740991
+                                        },
+                                        {
+                                          "type": "integer",
+                                          "minimum": 0,
+                                          "maximum": 9007199254740991
+                                        }
+                                      ],
+                                      "items": false,
+                                      "minItems": 2,
+                                      "maxItems": 2
+                                    },
                                     "elemente": {
                                       "minItems": 1,
                                       "maxItems": 24,
@@ -52260,6 +52998,24 @@
                                     "koordinaten",
                                     "leer"
                                   ]
+                                },
+                                "ursprung": {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    },
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    }
+                                  ],
+                                  "items": false,
+                                  "minItems": 2,
+                                  "maxItems": 2
                                 },
                                 "elemente": {
                                   "minItems": 1,
@@ -53523,6 +54279,24 @@
                                     "koordinaten",
                                     "leer"
                                   ]
+                                },
+                                "ursprung": {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    },
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    }
+                                  ],
+                                  "items": false,
+                                  "minItems": 2,
+                                  "maxItems": 2
                                 },
                                 "elemente": {
                                   "minItems": 1,
@@ -54797,6 +55571,24 @@
                                     "koordinaten",
                                     "leer"
                                   ]
+                                },
+                                "ursprung": {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    },
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    }
+                                  ],
+                                  "items": false,
+                                  "minItems": 2,
+                                  "maxItems": 2
                                 },
                                 "elemente": {
                                   "minItems": 1,
@@ -56129,6 +56921,24 @@
                                     "leer"
                                   ]
                                 },
+                                "ursprung": {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    },
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    }
+                                  ],
+                                  "items": false,
+                                  "minItems": 2,
+                                  "maxItems": 2
+                                },
                                 "elemente": {
                                   "minItems": 1,
                                   "maxItems": 24,
@@ -57406,6 +58216,24 @@
                                     "leer"
                                   ]
                                 },
+                                "ursprung": {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    },
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    }
+                                  ],
+                                  "items": false,
+                                  "minItems": 2,
+                                  "maxItems": 2
+                                },
                                 "elemente": {
                                   "minItems": 1,
                                   "maxItems": 24,
@@ -58661,6 +59489,24 @@
                                     "leer"
                                   ]
                                 },
+                                "ursprung": {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    },
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    }
+                                  ],
+                                  "items": false,
+                                  "minItems": 2,
+                                  "maxItems": 2
+                                },
                                 "elemente": {
                                   "minItems": 1,
                                   "maxItems": 24,
@@ -59897,6 +60743,24 @@
                                         "leer"
                                       ]
                                     },
+                                    "ursprung": {
+                                      "type": "array",
+                                      "prefixItems": [
+                                        {
+                                          "type": "integer",
+                                          "minimum": 0,
+                                          "maximum": 9007199254740991
+                                        },
+                                        {
+                                          "type": "integer",
+                                          "minimum": 0,
+                                          "maximum": 9007199254740991
+                                        }
+                                      ],
+                                      "items": false,
+                                      "minItems": 2,
+                                      "maxItems": 2
+                                    },
                                     "elemente": {
                                       "minItems": 1,
                                       "maxItems": 24,
@@ -61113,6 +61977,24 @@
                                     "koordinaten",
                                     "leer"
                                   ]
+                                },
+                                "ursprung": {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    },
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    }
+                                  ],
+                                  "items": false,
+                                  "minItems": 2,
+                                  "maxItems": 2
                                 },
                                 "elemente": {
                                   "minItems": 1,
@@ -62376,6 +63258,24 @@
                                     "koordinaten",
                                     "leer"
                                   ]
+                                },
+                                "ursprung": {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    },
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    }
+                                  ],
+                                  "items": false,
+                                  "minItems": 2,
+                                  "maxItems": 2
                                 },
                                 "elemente": {
                                   "minItems": 1,
@@ -63650,6 +64550,24 @@
                                     "koordinaten",
                                     "leer"
                                   ]
+                                },
+                                "ursprung": {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    },
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    }
+                                  ],
+                                  "items": false,
+                                  "minItems": 2,
+                                  "maxItems": 2
                                 },
                                 "elemente": {
                                   "minItems": 1,
@@ -64978,6 +65896,24 @@
                                     "leer"
                                   ]
                                 },
+                                "ursprung": {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    },
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    }
+                                  ],
+                                  "items": false,
+                                  "minItems": 2,
+                                  "maxItems": 2
+                                },
                                 "elemente": {
                                   "minItems": 1,
                                   "maxItems": 24,
@@ -66255,6 +67191,24 @@
                                     "leer"
                                   ]
                                 },
+                                "ursprung": {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    },
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    }
+                                  ],
+                                  "items": false,
+                                  "minItems": 2,
+                                  "maxItems": 2
+                                },
                                 "elemente": {
                                   "minItems": 1,
                                   "maxItems": 24,
@@ -67510,6 +68464,24 @@
                                     "leer"
                                   ]
                                 },
+                                "ursprung": {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    },
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    }
+                                  ],
+                                  "items": false,
+                                  "minItems": 2,
+                                  "maxItems": 2
+                                },
                                 "elemente": {
                                   "minItems": 1,
                                   "maxItems": 24,
@@ -68746,6 +69718,24 @@
                                         "leer"
                                       ]
                                     },
+                                    "ursprung": {
+                                      "type": "array",
+                                      "prefixItems": [
+                                        {
+                                          "type": "integer",
+                                          "minimum": 0,
+                                          "maximum": 9007199254740991
+                                        },
+                                        {
+                                          "type": "integer",
+                                          "minimum": 0,
+                                          "maximum": 9007199254740991
+                                        }
+                                      ],
+                                      "items": false,
+                                      "minItems": 2,
+                                      "maxItems": 2
+                                    },
                                     "elemente": {
                                       "minItems": 1,
                                       "maxItems": 24,
@@ -69962,6 +70952,24 @@
                                     "koordinaten",
                                     "leer"
                                   ]
+                                },
+                                "ursprung": {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    },
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    }
+                                  ],
+                                  "items": false,
+                                  "minItems": 2,
+                                  "maxItems": 2
                                 },
                                 "elemente": {
                                   "minItems": 1,
@@ -71225,6 +72233,24 @@
                                     "koordinaten",
                                     "leer"
                                   ]
+                                },
+                                "ursprung": {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    },
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    }
+                                  ],
+                                  "items": false,
+                                  "minItems": 2,
+                                  "maxItems": 2
                                 },
                                 "elemente": {
                                   "minItems": 1,
@@ -72499,6 +73525,24 @@
                                     "koordinaten",
                                     "leer"
                                   ]
+                                },
+                                "ursprung": {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    },
+                                    {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 9007199254740991
+                                    }
+                                  ],
+                                  "items": false,
+                                  "minItems": 2,
+                                  "maxItems": 2
                                 },
                                 "elemente": {
                                   "minItems": 1,

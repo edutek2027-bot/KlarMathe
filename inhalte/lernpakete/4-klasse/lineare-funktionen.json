@@ -1,0 +1,1399 @@
+{
+  "$schema": "../../../schema/lernpaket.schema.json",
+  "status": "fertig",
+  "id": "lineare-funktionen",
+  "titel": "Lineare Funktionen",
+  "version": 1,
+  "kurzbeschreibung": "Du berechnest Funktionswerte, liest k und d am Graphen ab, bestimmst Steigung und Nullstelle und löst Sachaufgaben.",
+  "lehrplanBezug": {
+    "klasse": 4,
+    "kompetenzbereich": "Variablen und Funktionen",
+    "kompetenzen": [
+      "MS4-VF-02"
+    ],
+    "handlungsbereiche": [
+      "Darstellen und Interpretieren",
+      "Operieren",
+      "Vermuten und Begründen",
+      "Modellieren und Problemlösen"
+    ]
+  },
+  "vorwissenCheck": {
+    "einleitung": "Bevor wir starten: Koordinaten, negative Zahlen und Gleichungen.",
+    "aufgaben": [
+      {
+        "id": "vw-neg1",
+        "typ": "zahl",
+        "frage": "Berechne: (−3) · 4 + 5",
+        "antwort": "-7",
+        "kompetenz": "MS3-ZM-02",
+        "hilfen": [
+          "(−3) · 4 = −12.",
+          "−12 + 5."
+        ],
+        "loesungsweg": "−7"
+      },
+      {
+        "id": "vw-neg2",
+        "typ": "zahl",
+        "frage": "Berechne: 2 · (−5) − 1",
+        "antwort": "-11",
+        "kompetenz": "MS3-ZM-02",
+        "hilfen": [
+          "2 · (−5) = −10.",
+          "−10 − 1."
+        ],
+        "loesungsweg": "−11"
+      },
+      {
+        "id": "vw-gl",
+        "typ": "zahl",
+        "frage": "Löse die Gleichung:\n**3x − 6 = 0**",
+        "antwort": "2",
+        "kompetenz": "MS3-VF-02",
+        "hilfen": [
+          "+ 6.",
+          "3x = 6."
+        ],
+        "loesungsweg": "x = 2"
+      },
+      {
+        "id": "vw-zuord",
+        "typ": "zahl",
+        "frage": "1 kg Äpfel kostet 3 €. Wie viel kosten 4 kg?",
+        "antwort": "12",
+        "einheit": "€",
+        "kompetenz": "MS2-VF-02",
+        "hilfen": [
+          "Direkt proportional.",
+          "4 · 3."
+        ],
+        "loesungsweg": "12 €"
+      },
+      {
+        "id": "vw-koord",
+        "typ": "zahl",
+        "frage": "Der Punkt P(4 | 7): Wie groß ist die **y-Koordinate**?",
+        "antwort": "7",
+        "kompetenz": "MS1-FK-01",
+        "hilfen": [
+          "P(x | y).",
+          "Die zweite Zahl."
+        ],
+        "loesungsweg": "y = 7"
+      }
+    ],
+    "bestehensgrenze": 0.6,
+    "beiNichtBestehen": {
+      "text": "Einige Grundlagen sitzen noch nicht ganz. Wiederhole zuerst **Zuordnungen** und **lineare Gleichungen**. Du kannst aber auch gleich weitermachen.",
+      "empfehlung": [
+        "MS2-VF-02",
+        "MS3-VF-02"
+      ]
+    }
+  },
+  "erklaerung": {
+    "einleitung": "Taxi, Handytarif, abbrennende Kerze: Oft wächst oder fällt eine Größe gleichmäßig. Das beschreibt eine lineare Funktion.",
+    "abschnitte": [
+      {
+        "titel": "Die Funktionsgleichung",
+        "text": "**f(x) = k · x + d**\nJedem x wird genau ein y = f(x) zugeordnet.\nBeispiel: f(x) = 2x + 1\nf(3) = 2 · 3 + 1 = 7\nf(−2) = 2 · (−2) + 1 = −3"
+      },
+      {
+        "titel": "Der Graph",
+        "text": "Der Graph einer linearen Funktion ist eine **Gerade**.\n**d** ist der Schnittpunkt mit der **y-Achse**: Punkt (0 | d).\n**k** ist die **Steigung**: Gehst du 1 nach rechts, geht es k nach oben.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 12,
+            "hoehe": 10,
+            "hintergrund": "koordinaten",
+            "elemente": [
+              {
+                "typ": "gerade",
+                "durch": [
+                  [
+                    6,
+                    6
+                  ],
+                  [
+                    8,
+                    10
+                  ]
+                ]
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  6,
+                  6
+                ],
+                "bis": [
+                  7,
+                  6
+                ],
+                "endpunkte": false,
+                "gestrichelt": true
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  7,
+                  6
+                ],
+                "bis": [
+                  7,
+                  8
+                ],
+                "endpunkte": false,
+                "gestrichelt": true
+              },
+              {
+                "typ": "punkt",
+                "bei": [
+                  6,
+                  6
+                ]
+              },
+              {
+                "typ": "punkt",
+                "bei": [
+                  7,
+                  8
+                ]
+              }
+            ],
+            "beschreibung": "Graph von f(x) = 2x + 1: eine steigende Gerade. Sie schneidet die y-Achse bei 1. Ein Steigungsdreieck zeigt: 1 nach rechts, 2 nach oben.",
+            "ursprung": [
+              6,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "titel": "Steigung k",
+        "text": "**k > 0**: die Gerade steigt\n**k < 0**: die Gerade fällt\n**k = 0**: waagrecht\nAus zwei Punkten: **k = [[Δy/Δx]]**\n(Änderung von y durch Änderung von x)"
+      },
+      {
+        "titel": "Nullstelle",
+        "text": "Wo schneidet der Graph die **x-Achse**? Dort ist f(x) = 0.\nf(x) = 2x − 6\n2x − 6 = 0 → x = 3"
+      },
+      {
+        "titel": "Im Alltag",
+        "text": "Taxi: 4 € Grundgebühr + 1,50 € pro km\n**y = 1,5 · x + 4**\nd = 4 (Grundgebühr), k = 1,5 (Preis pro km)\nFür 10 km: 1,5 · 10 + 4 = 19 €"
+      }
+    ]
+  },
+  "musterbeispiele": [
+    {
+      "titel": "Steigung aus zwei Punkten",
+      "aufgabe": "Eine Gerade geht durch A(1 | 2) und B(4 | 8). Wie groß ist k?",
+      "schritte": [
+        {
+          "schritt": "Δy = 8 − 2 = 6",
+          "begruendung": "Änderung von y."
+        },
+        {
+          "schritt": "Δx = 4 − 1 = 3",
+          "begruendung": "Änderung von x."
+        },
+        {
+          "schritt": "k = 6 : 3 = 2",
+          "begruendung": "Δy : Δx"
+        }
+      ],
+      "ergebnis": "k = 2"
+    },
+    {
+      "titel": "Gleichung aufstellen",
+      "aufgabe": "k = 3, die Gerade geht durch P(2 | 5). Wie lautet f(x)?",
+      "schritte": [
+        {
+          "schritt": "5 = 3 · 2 + d",
+          "begruendung": "P einsetzen."
+        },
+        {
+          "schritt": "d = 5 − 6 = −1",
+          "begruendung": "Nach d umformen."
+        }
+      ],
+      "ergebnis": "f(x) = 3x − 1"
+    }
+  ],
+  "ueben": {
+    "grundlagen": [
+      {
+        "vorlage": "wert",
+        "anzahl": 3
+      },
+      {
+        "id": "g-null",
+        "typ": "zahl",
+        "frage": "Gegeben ist **f(x) = 4x − 7**. Berechne **f(0)**.",
+        "antwort": "-7",
+        "kompetenz": "MS4-VF-02",
+        "handlungsbereich": "Operieren",
+        "hilfen": [
+          "4 · 0 = 0.",
+          "0 − 7."
+        ],
+        "loesungsweg": "f(0) = −7 – das ist genau d."
+      },
+      {
+        "vorlage": "d-ablesen",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "k-ablesen",
+        "anzahl": 2
+      },
+      {
+        "id": "g-steigt",
+        "typ": "auswahl",
+        "frage": "Welche Funktion hat einen **fallenden** Graphen?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "f(x) = 3x − 2"
+          },
+          {
+            "id": "b",
+            "text": "f(x) = −2x + 5"
+          },
+          {
+            "id": "c",
+            "text": "f(x) = x + 4"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS4-VF-02",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Schau auf k.",
+          "k < 0 → fällt."
+        ],
+        "loesungsweg": "Bei f(x) = −2x + 5 ist k = −2 < 0: der Graph fällt."
+      }
+    ],
+    "standard": [
+      {
+        "vorlage": "zwei-punkte",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "nullstelle",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "tarif",
+        "anzahl": 2
+      },
+      {
+        "id": "s-d",
+        "typ": "auswahl",
+        "frage": "Bei welcher Funktion schneidet der Graph die y-Achse bei **−3**?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "f(x) = −3x + 2"
+          },
+          {
+            "id": "b",
+            "text": "f(x) = 2x − 3"
+          },
+          {
+            "id": "c",
+            "text": "f(x) = 3x"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS4-VF-02",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Der Schnitt mit der y-Achse ist d.",
+          "Setze x = 0 ein."
+        ],
+        "loesungsweg": "f(0) = 2 · 0 − 3 = −3"
+      },
+      {
+        "id": "s-punkt",
+        "typ": "zahl",
+        "frage": "Liegt der Punkt P(3 | 10) auf dem Graphen von f(x) = 3x + 1? Berechne f(3).",
+        "antwort": "10",
+        "kompetenz": "MS4-VF-02",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Setze x = 3 ein.",
+          "3 · 3 + 1."
+        ],
+        "loesungsweg": "f(3) = 10 → ja, P liegt auf dem Graphen."
+      }
+    ],
+    "standardAHS": [
+      {
+        "vorlage": "aufstellen",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "kerze",
+        "anzahl": 2
+      },
+      {
+        "id": "a-vergleich",
+        "typ": "auswahl",
+        "frage": "Tarif A: 10 € + 2 € pro Stunde. Tarif B: 4 € pro Stunde. Ab wann ist **A** billiger?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "ab mehr als 5 Stunden"
+          },
+          {
+            "id": "b",
+            "text": "immer"
+          },
+          {
+            "id": "c",
+            "text": "nie"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS4-VF-02",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Wann gilt 10 + 2x = 4x?",
+          "x = 5."
+        ],
+        "loesungsweg": "Bei 5 Stunden kosten beide 20 €. Danach ist A billiger."
+      }
+    ]
+  },
+  "vorlagen": [
+    {
+      "id": "wert",
+      "beschreibung": "Funktionswert berechnen.",
+      "parameter": {
+        "k": {
+          "art": "ganz",
+          "werte": [
+            -4,
+            -3,
+            -2,
+            2,
+            3,
+            4
+          ]
+        },
+        "d": {
+          "art": "ganz",
+          "werte": [
+            -9,
+            -8,
+            -7,
+            -6,
+            -5,
+            -4,
+            -3,
+            -2,
+            -1,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "x": {
+          "art": "ganz",
+          "werte": [
+            -5,
+            -4,
+            -3,
+            -2,
+            -1,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "wert-aufgabe",
+        "typ": "zahl",
+        "frage": "Gegeben ist die Funktion\n**f(x) = {neg: k}x {vz: d}**\nBerechne **f({neg: x})**.",
+        "antwort": "{k*x+d}",
+        "kompetenz": "MS4-VF-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "vorzeichen-kx",
+          "d-vergessen"
+        ],
+        "hilfen": [
+          "Setze {neg: x} für x ein.",
+          "{neg: k} · {kl: x} {vz: d}"
+        ],
+        "loesungsweg": "f({neg: x}) = {neg: k} · {kl: x} {vz: d} = {neg: k*x} {vz: d} = {neg: k*x+d}"
+      }
+    },
+    {
+      "id": "d-ablesen",
+      "beschreibung": "Achsenabschnitt d am Graphen ablesen.",
+      "parameter": {
+        "e": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "s": -4,
+              "d": 1
+            },
+            {
+              "s": -4,
+              "d": 2
+            },
+            {
+              "s": -4,
+              "d": 3
+            },
+            {
+              "s": -2,
+              "d": -2
+            },
+            {
+              "s": -2,
+              "d": -1
+            },
+            {
+              "s": -2,
+              "d": 1
+            },
+            {
+              "s": -2,
+              "d": 2
+            },
+            {
+              "s": -2,
+              "d": 3
+            },
+            {
+              "s": -1,
+              "d": -3
+            },
+            {
+              "s": -1,
+              "d": -2
+            },
+            {
+              "s": -1,
+              "d": -1
+            },
+            {
+              "s": -1,
+              "d": 1
+            },
+            {
+              "s": -1,
+              "d": 2
+            },
+            {
+              "s": -1,
+              "d": 3
+            },
+            {
+              "s": 1,
+              "d": -3
+            },
+            {
+              "s": 1,
+              "d": -2
+            },
+            {
+              "s": 1,
+              "d": -1
+            },
+            {
+              "s": 1,
+              "d": 1
+            },
+            {
+              "s": 1,
+              "d": 2
+            },
+            {
+              "s": 1,
+              "d": 3
+            },
+            {
+              "s": 2,
+              "d": -3
+            },
+            {
+              "s": 2,
+              "d": -2
+            },
+            {
+              "s": 2,
+              "d": -1
+            },
+            {
+              "s": 2,
+              "d": 1
+            },
+            {
+              "s": 2,
+              "d": 2
+            },
+            {
+              "s": 4,
+              "d": -3
+            },
+            {
+              "s": 4,
+              "d": -2
+            },
+            {
+              "s": 4,
+              "d": -1
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "d-ablesen-aufgabe",
+        "typ": "zahl",
+        "frage": "Der Graph zeigt eine lineare Funktion **f(x) = k · x + d**. Lies **d** ab.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 12,
+            "hoehe": 10,
+            "hintergrund": "koordinaten",
+            "elemente": [
+              {
+                "typ": "gerade",
+                "durch": [
+                  [
+                    6,
+                    "{5+e.d}"
+                  ],
+                  [
+                    8,
+                    "{5+e.d+e.s}"
+                  ]
+                ]
+              },
+              {
+                "typ": "punkt",
+                "bei": [
+                  6,
+                  "{5+e.d}"
+                ]
+              }
+            ],
+            "beschreibung": "Koordinatensystem mit einer Geraden. Sie schneidet die y-Achse bei {neg: e.d} und geht durch den Punkt (2 | {neg: e.d+e.s}).",
+            "ursprung": [
+              6,
+              5
+            ]
+          }
+        ],
+        "antwort": "{e.d}",
+        "kompetenz": "MS4-VF-02",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "fehler": [
+          "nullstelle-abgelesen"
+        ],
+        "hilfen": [
+          "d ist der Wert, bei dem der Graph die **y-Achse** schneidet.",
+          "Schau bei x = 0."
+        ],
+        "loesungsweg": "Der Graph schneidet die y-Achse bei y = {neg: e.d}, also d = {neg: e.d}."
+      }
+    },
+    {
+      "id": "k-ablesen",
+      "beschreibung": "Steigung k mit dem Steigungsdreieck ablesen.",
+      "parameter": {
+        "e": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "k": -3,
+              "d": -1
+            },
+            {
+              "k": -3,
+              "d": 0
+            },
+            {
+              "k": -3,
+              "d": 1
+            },
+            {
+              "k": -3,
+              "d": 2
+            },
+            {
+              "k": -3,
+              "d": 3
+            },
+            {
+              "k": -2,
+              "d": -2
+            },
+            {
+              "k": -2,
+              "d": -1
+            },
+            {
+              "k": -2,
+              "d": 0
+            },
+            {
+              "k": -2,
+              "d": 1
+            },
+            {
+              "k": -2,
+              "d": 2
+            },
+            {
+              "k": -2,
+              "d": 3
+            },
+            {
+              "k": -1,
+              "d": -3
+            },
+            {
+              "k": -1,
+              "d": -2
+            },
+            {
+              "k": -1,
+              "d": -1
+            },
+            {
+              "k": -1,
+              "d": 0
+            },
+            {
+              "k": -1,
+              "d": 1
+            },
+            {
+              "k": -1,
+              "d": 2
+            },
+            {
+              "k": -1,
+              "d": 3
+            },
+            {
+              "k": 1,
+              "d": -3
+            },
+            {
+              "k": 1,
+              "d": -2
+            },
+            {
+              "k": 1,
+              "d": -1
+            },
+            {
+              "k": 1,
+              "d": 0
+            },
+            {
+              "k": 1,
+              "d": 1
+            },
+            {
+              "k": 1,
+              "d": 2
+            },
+            {
+              "k": 1,
+              "d": 3
+            },
+            {
+              "k": 2,
+              "d": -3
+            },
+            {
+              "k": 2,
+              "d": -2
+            },
+            {
+              "k": 2,
+              "d": -1
+            },
+            {
+              "k": 2,
+              "d": 0
+            },
+            {
+              "k": 2,
+              "d": 1
+            },
+            {
+              "k": 2,
+              "d": 2
+            },
+            {
+              "k": 3,
+              "d": -3
+            },
+            {
+              "k": 3,
+              "d": -2
+            },
+            {
+              "k": 3,
+              "d": -1
+            },
+            {
+              "k": 3,
+              "d": 0
+            },
+            {
+              "k": 3,
+              "d": 1
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "k-ablesen-aufgabe",
+        "typ": "zahl",
+        "frage": "Der Graph zeigt eine lineare Funktion. Lies mit dem Steigungsdreieck die **Steigung k** ab.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 12,
+            "hoehe": 10,
+            "hintergrund": "koordinaten",
+            "elemente": [
+              {
+                "typ": "gerade",
+                "durch": [
+                  [
+                    6,
+                    "{5+e.d}"
+                  ],
+                  [
+                    7,
+                    "{5+e.d+e.k}"
+                  ]
+                ]
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  6,
+                  "{5+e.d}"
+                ],
+                "bis": [
+                  7,
+                  "{5+e.d}"
+                ],
+                "endpunkte": false,
+                "gestrichelt": true
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  7,
+                  "{5+e.d}"
+                ],
+                "bis": [
+                  7,
+                  "{5+e.d+e.k}"
+                ],
+                "endpunkte": false,
+                "gestrichelt": true
+              },
+              {
+                "typ": "punkt",
+                "bei": [
+                  6,
+                  "{5+e.d}"
+                ]
+              },
+              {
+                "typ": "punkt",
+                "bei": [
+                  7,
+                  "{5+e.d+e.k}"
+                ]
+              }
+            ],
+            "beschreibung": "Koordinatensystem mit einer Geraden durch (0 | {neg: e.d}) und (1 | {neg: e.d+e.k}). Ein Steigungsdreieck ist gestrichelt eingezeichnet.",
+            "ursprung": [
+              6,
+              5
+            ]
+          }
+        ],
+        "antwort": "{e.k}",
+        "kompetenz": "MS4-VF-02",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "fehler": [
+          "d-statt-k",
+          "vorzeichen-k"
+        ],
+        "hilfen": [
+          "Geh vom Punkt auf der y-Achse **1 nach rechts**.",
+          "Wie viel geht es dann hinauf (+) oder hinunter (−)?"
+        ],
+        "loesungsweg": "Vom Punkt (0 | {neg: e.d}) geht man 1 nach rechts und {neg: e.k} nach oben (negativ: nach unten). Also k = {neg: e.k}."
+      }
+    },
+    {
+      "id": "zwei-punkte",
+      "beschreibung": "Steigung aus zwei Punkten.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": -4,
+          "max": 3
+        },
+        "b": {
+          "art": "ganz",
+          "min": -6,
+          "max": 6
+        },
+        "r": {
+          "art": "ganz",
+          "min": 1,
+          "max": 4
+        },
+        "k": {
+          "art": "ganz",
+          "werte": [
+            -4,
+            -3,
+            -2,
+            -1,
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "zwei-punkte-aufgabe",
+        "typ": "zahl",
+        "frage": "Eine Gerade geht durch **A({neg: a} | {neg: b})** und **B({neg: a+r} | {neg: b+k*r})**. Berechne die **Steigung k**.",
+        "antwort": "{k}",
+        "kompetenz": "MS4-VF-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "nur-dy",
+          "kehrwert"
+        ],
+        "hilfen": [
+          "k = Änderung von y : Änderung von x",
+          "Δy = {neg: b+k*r} − {kl: b}, Δx = {neg: a+r} − {kl: a}"
+        ],
+        "loesungsweg": "k = ({neg: b+k*r} − {kl: b}) : ({neg: a+r} − {kl: a}) = {neg: k*r} : {r} = {neg: k}"
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "r",
+            "k"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nullstelle",
+      "beschreibung": "Nullstelle berechnen.",
+      "parameter": {
+        "k": {
+          "art": "ganz",
+          "werte": [
+            -5,
+            -4,
+            -3,
+            -2,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "n": {
+          "art": "ganz",
+          "werte": [
+            -6,
+            -5,
+            -4,
+            -3,
+            -2,
+            -1,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "nullstelle-aufgabe",
+        "typ": "zahl",
+        "frage": "Bei welchem x schneidet der Graph von\n**f(x) = {neg: k}x {vz: 0-k*n}**\ndie **x-Achse**?",
+        "antwort": "{n}",
+        "kompetenz": "MS4-VF-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "vorzeichen-n",
+          "d-als-nullstelle"
+        ],
+        "hilfen": [
+          "Dort ist f(x) = 0.",
+          "Löse {neg: k}x {vz: 0-k*n} = 0."
+        ],
+        "loesungsweg": "{neg: k}x {vz: 0-k*n} = 0 → {neg: k}x = {neg: k*n} → x = {neg: n}"
+      }
+    },
+    {
+      "id": "tarif",
+      "beschreibung": "Sachaufgabe: Grundgebühr und Preis pro Einheit.",
+      "parameter": {
+        "t": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "w": "Ein Taxi",
+              "e": "km",
+              "z": "gefahrenen Kilometer"
+            },
+            {
+              "w": "Ein E-Scooter",
+              "e": "Minute",
+              "z": "Minuten"
+            },
+            {
+              "w": "Ein Leihrad",
+              "e": "Stunde",
+              "z": "Stunden"
+            },
+            {
+              "w": "Ein Tretboot",
+              "e": "Stunde",
+              "z": "Stunden"
+            }
+          ]
+        },
+        "g": {
+          "art": "ganz",
+          "min": 2,
+          "max": 6
+        },
+        "p": {
+          "art": "ganz",
+          "werte": [
+            2,
+            4,
+            5,
+            6,
+            8,
+            12,
+            15,
+            20,
+            25
+          ]
+        },
+        "x": {
+          "art": "ganz",
+          "min": 3,
+          "max": 12
+        }
+      },
+      "aufgabe": {
+        "id": "tarif-aufgabe",
+        "typ": "zahl",
+        "frage": "{t.w} kostet **{g} €** Grundgebühr und **{dez: p/10} €** pro {t.e}.\nDer Preis ist **y = {dez: p/10} · x + {g}** (x = Anzahl der {t.z}).\nWie viel kosten **{x} {t.z}**?",
+        "antwort": "{dez: p*x/10+g}",
+        "format": "dezimal",
+        "einheit": "€",
+        "textaufgabe": true,
+        "kompetenz": "MS4-VF-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "grundgebuehr-vergessen"
+        ],
+        "hilfen": [
+          "Setze x = {x} ein.",
+          "{dez: p/10} · {x} + {g}"
+        ],
+        "loesungsweg": "y = {dez: p/10} · {x} + {g} = {dez: p*x/10} + {g} = {dez: p*x/10+g} €"
+      }
+    },
+    {
+      "id": "aufstellen",
+      "beschreibung": "d aus Steigung und einem Punkt bestimmen. (Standard AHS)",
+      "parameter": {
+        "k": {
+          "art": "ganz",
+          "werte": [
+            -4,
+            -3,
+            -2,
+            2,
+            3,
+            4
+          ]
+        },
+        "x": {
+          "art": "ganz",
+          "werte": [
+            -4,
+            -3,
+            -2,
+            -1,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "d": {
+          "art": "ganz",
+          "werte": [
+            -8,
+            -7,
+            -6,
+            -5,
+            -4,
+            -3,
+            -2,
+            -1,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "aufstellen-aufgabe",
+        "typ": "zahl",
+        "frage": "Eine lineare Funktion hat die Steigung **k = {neg: k}** und geht durch den Punkt **P({neg: x} | {neg: k*x+d})**. Berechne **d**.",
+        "antwort": "{d}",
+        "kompetenz": "MS4-VF-02",
+        "handlungsbereich": "Vermuten und Begründen",
+        "fehler": [
+          "addiert-statt-subtrahiert"
+        ],
+        "hilfen": [
+          "Setze in y = k · x + d ein: {neg: k*x+d} = {neg: k} · {kl: x} + d",
+          "{neg: k} · {kl: x} = {neg: k*x}"
+        ],
+        "loesungsweg": "{neg: k*x+d} = {neg: k*x} + d → d = {neg: k*x+d} − {kl: k*x} = {neg: d}"
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "d",
+            "k"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kerze",
+      "beschreibung": "Fallende lineare Funktion im Sachzusammenhang. (Standard AHS)",
+      "parameter": {
+        "h": {
+          "art": "ganz",
+          "min": 15,
+          "max": 30
+        },
+        "k": {
+          "art": "ganz",
+          "min": 1,
+          "max": 3
+        },
+        "r": {
+          "art": "ganz",
+          "min": 2,
+          "max": 6
+        }
+      },
+      "aufgabe": {
+        "id": "kerze-aufgabe",
+        "typ": "zahl",
+        "frage": "Eine Kerze ist **{h*k} cm** hoch. Sie wird pro Stunde **{k} cm** kürzer: **h = {h*k} − {k} · t**.\nNach wie vielen Stunden ist sie nur noch **{r*k} cm** hoch?",
+        "antwort": "{h-r}",
+        "einheit": "h",
+        "textaufgabe": true,
+        "kompetenz": "MS4-VF-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "ganz-abgebrannt",
+          "rest-vergessen"
+        ],
+        "hilfen": [
+          "Setze h = {r*k}: {r*k} = {h*k} − {k} · t",
+          "{k} · t = {h*k} − {r*k}"
+        ],
+        "loesungsweg": "{k} · t = {h*k-r*k} → t = {h-r} Stunden"
+      }
+    }
+  ],
+  "fehlerkatalog": [
+    {
+      "id": "vorzeichen-kx",
+      "beschreibung": "Vorzeichen von x übersehen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{d-k*x}"
+      },
+      "rueckmeldung": "Achte auf das **Vorzeichen** von x: {neg: k} · {kl: x} = {neg: k*x}."
+    },
+    {
+      "id": "d-vergessen",
+      "beschreibung": "d vergessen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{k*x}"
+      },
+      "rueckmeldung": "Das ist nur k · x. Rechne noch **{vz: d}**."
+    },
+    {
+      "id": "nullstelle-abgelesen",
+      "beschreibung": "Schnittpunkt mit der x-Achse abgelesen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{0-2*e.d/e.s}"
+      },
+      "rueckmeldung": "Das ist der Schnittpunkt mit der **x-Achse**. d liest du an der **y-Achse** ab."
+    },
+    {
+      "id": "d-statt-k",
+      "beschreibung": "d statt k abgelesen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{e.d}"
+      },
+      "rueckmeldung": "Das ist **d** (Schnitt mit der y-Achse). k ist die **Steigung**: 1 nach rechts – wie weit hinauf?"
+    },
+    {
+      "id": "vorzeichen-k",
+      "beschreibung": "Vorzeichen falsch.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{0-e.k}"
+      },
+      "rueckmeldung": "Prüfe das **Vorzeichen**: Steigt die Gerade nach rechts, ist k positiv; fällt sie, ist k negativ."
+    },
+    {
+      "id": "nur-dy",
+      "beschreibung": "Nicht durch Δx dividiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{k*r}"
+      },
+      "rueckmeldung": "Das ist nur die Änderung von y. Dividiere noch durch die Änderung von x ({r})."
+    },
+    {
+      "id": "kehrwert",
+      "beschreibung": "Δx : Δy gerechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{1/k}"
+      },
+      "rueckmeldung": "Umgekehrt! k = Δy **:** Δx (hinauf durch nach rechts)."
+    },
+    {
+      "id": "vorzeichen-n",
+      "beschreibung": "Vorzeichen falsch.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{0-n}"
+      },
+      "rueckmeldung": "Probe: Setze dein x ein – f(x) muss 0 ergeben."
+    },
+    {
+      "id": "d-als-nullstelle",
+      "beschreibung": "d angegeben.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{0-k*n}"
+      },
+      "rueckmeldung": "Das ist **d**, der Schnitt mit der y-Achse. Gesucht ist x mit f(x) = 0."
+    },
+    {
+      "id": "grundgebuehr-vergessen",
+      "beschreibung": "Grundgebühr vergessen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{dez: p*x/10}"
+      },
+      "rueckmeldung": "Vergiss die **Grundgebühr** von {g} € nicht."
+    },
+    {
+      "id": "addiert-statt-subtrahiert",
+      "beschreibung": "k · x addiert statt subtrahiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{k*x+d+k*x}"
+      },
+      "rueckmeldung": "Um d zu bekommen, **subtrahierst** du k · x = {neg: k*x}."
+    },
+    {
+      "id": "ganz-abgebrannt",
+      "beschreibung": "Bis 0 cm gerechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{h}"
+      },
+      "rueckmeldung": "Das ist die Zeit, bis die Kerze **ganz** abgebrannt ist. Sie soll noch {r*k} cm hoch sein."
+    },
+    {
+      "id": "rest-vergessen",
+      "beschreibung": "Rest nicht abgezogen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{r}"
+      },
+      "rueckmeldung": "Das ist die Zeit für die **restlichen** {r*k} cm. Gesucht ist, wann **nur noch** {r*k} cm übrig sind."
+    }
+  ],
+  "hausuebung": {
+    "einleitung": "Deine Hausübung: k sagt, wie steil – d sagt, wo es losgeht.",
+    "aufgaben": [
+      {
+        "vorlage": "wert",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "k-ablesen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "nullstelle",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "tarif",
+        "anzahl": 1
+      },
+      {
+        "id": "h-tank",
+        "typ": "zahl",
+        "frage": "In einem Tank sind 60 ℓ Wasser. Pro Minute fließen 4 ℓ ab. Nach wie vielen Minuten ist er leer?",
+        "antwort": "15",
+        "einheit": "min",
+        "textaufgabe": true,
+        "kompetenz": "MS4-VF-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "y = 60 − 4x.",
+          "60 − 4x = 0."
+        ],
+        "loesungsweg": "x = 60 : 4 = 15 Minuten"
+      }
+    ]
+  },
+  "wiederholung": {
+    "abstaendeTage": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "aufgaben": [
+      {
+        "vorlage": "wert",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "d-ablesen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "k-ablesen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "zwei-punkte",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "nullstelle",
+        "anzahl": 1
+      }
+    ]
+  },
+  "lernzielkontrolle": {
+    "einleitung": "Jetzt kannst du zeigen, was du gelernt hast – wie bei einer kleinen Schularbeit. Es gibt keine Tipps und du hast pro Aufgabe einen Versuch. Am Ende siehst du, was du schon sicher kannst und was du noch üben solltest.",
+    "aufgaben": [
+      {
+        "vorlage": "wert",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "d-ablesen",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "k-ablesen",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "zwei-punkte",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "nullstelle",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "tarif",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "zwei-punkte",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "aufstellen",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "kerze",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "aufstellen",
+        "niveau": "standardAHS"
+      }
+    ]
+  }
+}
