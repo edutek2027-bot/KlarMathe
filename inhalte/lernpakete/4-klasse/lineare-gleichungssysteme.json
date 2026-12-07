@@ -1,0 +1,1243 @@
+{
+  "$schema": "../../../schema/lernpaket.schema.json",
+  "status": "fertig",
+  "id": "lineare-gleichungssysteme",
+  "titel": "Lineare Gleichungssysteme",
+  "version": 1,
+  "kurzbeschreibung": "Du löst Systeme aus zwei Gleichungen mit Gleichsetzen, Einsetzen und Addieren, liest Lösungen am Graphen ab und löst Sachaufgaben.",
+  "lehrplanBezug": {
+    "klasse": 4,
+    "kompetenzbereich": "Variablen und Funktionen",
+    "kompetenzen": [
+      "MS4-VF-03"
+    ],
+    "handlungsbereiche": [
+      "Darstellen und Interpretieren",
+      "Operieren",
+      "Vermuten und Begründen",
+      "Modellieren und Problemlösen"
+    ]
+  },
+  "vorwissenCheck": {
+    "einleitung": "Bevor wir starten: Gleichungen und lineare Funktionen.",
+    "aufgaben": [
+      {
+        "id": "vw-gl1",
+        "typ": "zahl",
+        "frage": "Löse die Gleichung:\n**5x − 3 = 2x + 9**",
+        "antwort": "4",
+        "kompetenz": "MS3-VF-02",
+        "hilfen": [
+          "− 2x, + 3.",
+          "3x = 12."
+        ],
+        "loesungsweg": "x = 4"
+      },
+      {
+        "id": "vw-gl2",
+        "typ": "zahl",
+        "frage": "Löse die Gleichung:\n**2 · (x + 3) = 16**",
+        "antwort": "5",
+        "kompetenz": "MS3-VF-02",
+        "hilfen": [
+          "Klammer auflösen: 2x + 6.",
+          "2x = 10."
+        ],
+        "loesungsweg": "x = 5"
+      },
+      {
+        "id": "vw-einsetzen",
+        "typ": "zahl",
+        "frage": "Berechne **3x − 2y** für x = 4 und y = −1.",
+        "antwort": "14",
+        "kompetenz": "MS3-VF-01",
+        "hilfen": [
+          "3 · 4 = 12.",
+          "−2 · (−1) = +2."
+        ],
+        "loesungsweg": "12 + 2 = 14"
+      },
+      {
+        "id": "vw-f",
+        "typ": "zahl",
+        "frage": "f(x) = 2x − 5. Berechne f(4).",
+        "antwort": "3",
+        "kompetenz": "MS4-VF-02",
+        "hilfen": [
+          "2 · 4 = 8.",
+          "8 − 5."
+        ],
+        "loesungsweg": "f(4) = 3"
+      },
+      {
+        "id": "vw-text",
+        "typ": "zahl",
+        "frage": "Das Doppelte einer Zahl plus 7 ergibt 31. Wie heißt die Zahl?",
+        "antwort": "12",
+        "kompetenz": "MS3-VF-02",
+        "hilfen": [
+          "2x + 7 = 31.",
+          "2x = 24."
+        ],
+        "loesungsweg": "x = 12"
+      }
+    ],
+    "bestehensgrenze": 0.6,
+    "beiNichtBestehen": {
+      "text": "Einige Grundlagen sitzen noch nicht ganz. Wiederhole zuerst **lineare Gleichungen** und **lineare Funktionen**. Du kannst aber auch gleich weitermachen.",
+      "empfehlung": [
+        "MS3-VF-02",
+        "MS4-VF-02"
+      ]
+    }
+  },
+  "erklaerung": {
+    "einleitung": "Zwei Unbekannte brauchen zwei Gleichungen. Gemeinsam bilden sie ein Gleichungssystem. Gesucht ist das Zahlenpaar (x | y), das beide erfüllt.",
+    "abschnitte": [
+      {
+        "titel": "Was ist die Lösung?",
+        "text": "x + y = 10\nx − y = 4\nLösung: **x = 7, y = 3**, denn 7 + 3 = 10 und 7 − 3 = 4.\nProbe immer in **beiden** Gleichungen!"
+      },
+      {
+        "titel": "Gleichsetzen",
+        "text": "Stehen beide Gleichungen als „y = …“ da:\ny = 2x + 1\ny = −x + 4\n2x + 1 = −x + 4 → 3x = 3 → **x = 1**\ny = 2 · 1 + 1 = **3**"
+      },
+      {
+        "titel": "Einsetzen",
+        "text": "Ist eine Gleichung nach y aufgelöst, setze sie in die andere ein:\ny = x + 2\n3x + y = 14\n3x + (x + 2) = 14 → 4x = 12 → **x = 3**, y = 5"
+      },
+      {
+        "titel": "Addieren",
+        "text": "Stehen vor y Gegenzahlen, addiere die Gleichungen:\n2x + 3y = 12\n4x − 3y = 6\n6x = 18 → **x = 3**\n2 · 3 + 3y = 12 → **y = 2**"
+      },
+      {
+        "titel": "Graphisch",
+        "text": "Jede Gleichung ist eine **Gerade**. Die Lösung ist ihr **Schnittpunkt**.\nParallele Geraden: **keine** Lösung.\nGleiche Geraden: **unendlich viele** Lösungen.\nIm Bild: S(1 | 3) ist die Lösung von y = 2x + 1 und y = −x + 4.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 12,
+            "hoehe": 10,
+            "hintergrund": "koordinaten",
+            "elemente": [
+              {
+                "typ": "gerade",
+                "durch": [
+                  [
+                    6,
+                    6
+                  ],
+                  [
+                    8,
+                    10
+                  ]
+                ]
+              },
+              {
+                "typ": "gerade",
+                "durch": [
+                  [
+                    6,
+                    9
+                  ],
+                  [
+                    8,
+                    7
+                  ]
+                ]
+              },
+              {
+                "typ": "punkt",
+                "bei": [
+                  7,
+                  8
+                ]
+              }
+            ],
+            "beschreibung": "Zwei Geraden y = 2x + 1 und y = −x + 4. Sie schneiden sich im Punkt S(1 | 3), markiert mit einem Kreuz.",
+            "ursprung": [
+              6,
+              5
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "musterbeispiele": [
+    {
+      "titel": "Sachaufgabe",
+      "aufgabe": "3 Hefte und 2 Stifte kosten 7 €. 1 Heft und 2 Stifte kosten 3 €. Was kostet ein Heft?",
+      "schritte": [
+        {
+          "schritt": "3h + 2s = 7 und h + 2s = 3",
+          "begruendung": "Zwei Gleichungen aufstellen."
+        },
+        {
+          "schritt": "2h = 4",
+          "begruendung": "Zweite von der ersten subtrahieren: 2s fällt weg."
+        },
+        {
+          "schritt": "h = 2, s = 0,5",
+          "begruendung": "Durch 2, dann einsetzen."
+        }
+      ],
+      "ergebnis": "Ein Heft kostet 2 €."
+    },
+    {
+      "titel": "Gleichsetzen",
+      "aufgabe": "y = 3x − 1 und y = x + 5",
+      "schritte": [
+        {
+          "schritt": "3x − 1 = x + 5",
+          "begruendung": "Rechte Seiten gleichsetzen."
+        },
+        {
+          "schritt": "2x = 6 → x = 3",
+          "begruendung": "Umformen."
+        },
+        {
+          "schritt": "y = 3 + 5 = 8",
+          "begruendung": "In eine Gleichung einsetzen."
+        }
+      ],
+      "ergebnis": "x = 3, y = 8"
+    }
+  ],
+  "ueben": {
+    "grundlagen": [
+      {
+        "vorlage": "addieren",
+        "anzahl": 3
+      },
+      {
+        "vorlage": "gleichsetzen",
+        "anzahl": 3
+      },
+      {
+        "id": "g-probe",
+        "typ": "auswahl",
+        "frage": "Welches Zahlenpaar löst **x + y = 9** und **x − y = 1**?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "x = 5, y = 4"
+          },
+          {
+            "id": "b",
+            "text": "x = 4, y = 5"
+          },
+          {
+            "id": "c",
+            "text": "x = 9, y = 0"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS4-VF-03",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Mach die Probe in **beiden** Gleichungen.",
+          "5 + 4 = 9 und 5 − 4 = 1."
+        ],
+        "loesungsweg": "x = 5, y = 4 erfüllt beide Gleichungen."
+      },
+      {
+        "id": "g-y",
+        "typ": "zahl",
+        "frage": "Es gilt **x = 3** und **x + y = 11**. Wie groß ist y?",
+        "antwort": "8",
+        "kompetenz": "MS4-VF-03",
+        "handlungsbereich": "Operieren",
+        "hilfen": [
+          "3 + y = 11.",
+          "11 − 3."
+        ],
+        "loesungsweg": "y = 8"
+      }
+    ],
+    "standard": [
+      {
+        "vorlage": "einsetzen",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "addieren2",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "kino",
+        "anzahl": 2
+      },
+      {
+        "id": "s-raetsel",
+        "typ": "zahl",
+        "frage": "Die Summe zweier Zahlen ist **50**, ihre Differenz **14**. Wie heißt die **größere** Zahl?",
+        "antwort": "32",
+        "textaufgabe": true,
+        "kompetenz": "MS4-VF-03",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "x + y = 50, x − y = 14.",
+          "Addieren: 2x = 64."
+        ],
+        "loesungsweg": "x = 32, y = 18"
+      }
+    ],
+    "standardAHS": [
+      {
+        "vorlage": "graphisch",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "tiere",
+        "anzahl": 2
+      },
+      {
+        "id": "a-parallel",
+        "typ": "auswahl",
+        "frage": "Wie viele Lösungen hat das System **y = 2x + 1** und **y = 2x − 3**?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "keine"
+          },
+          {
+            "id": "b",
+            "text": "genau eine"
+          },
+          {
+            "id": "c",
+            "text": "unendlich viele"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS4-VF-03",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Vergleiche die Steigungen.",
+          "Gleiche Steigung, verschiedenes d: parallel."
+        ],
+        "loesungsweg": "Beide Geraden haben k = 2, aber verschiedene d: sie sind parallel und schneiden sich nie."
+      },
+      {
+        "id": "a-mischung",
+        "typ": "zahl",
+        "frage": "Ein Saft kostet **2 €**, ein Wasser **1 €**. Für **10 Getränke** zahlt eine Gruppe **16 €**. Wie viele **Säfte** sind es?",
+        "antwort": "6",
+        "textaufgabe": true,
+        "kompetenz": "MS4-VF-03",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "s + w = 10, 2s + w = 16.",
+          "Subtrahieren: s = 6."
+        ],
+        "loesungsweg": "s = 6, w = 4"
+      }
+    ]
+  },
+  "vorlagen": [
+    {
+      "id": "gleichsetzen",
+      "beschreibung": "Gleichsetzungsverfahren.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "werte": [
+            -3,
+            -2,
+            2,
+            3,
+            4
+          ]
+        },
+        "c": {
+          "art": "ganz",
+          "werte": [
+            -3,
+            -2,
+            2,
+            3,
+            4
+          ]
+        },
+        "x": {
+          "art": "ganz",
+          "werte": [
+            -5,
+            -4,
+            -3,
+            -2,
+            -1,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "q": {
+          "art": "ganz",
+          "min": -8,
+          "max": 8
+        }
+      },
+      "aufgabe": {
+        "id": "gleichsetzen-aufgabe",
+        "typ": "zahl",
+        "frage": "Löse das Gleichungssystem:\n**y = {neg: a}x {vz: q-a*x}**\n**y = {neg: c}x {vz: q-c*x}**\nGib **x** an.",
+        "antwort": "{x}",
+        "kompetenz": "MS4-VF-03",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "y-statt-x"
+        ],
+        "hilfen": [
+          "Beide Gleichungen sagen „y = …“. Setze die rechten Seiten gleich.",
+          "{neg: a}x {vz: q-a*x} = {neg: c}x {vz: q-c*x}"
+        ],
+        "loesungsweg": "{neg: a}x {vz: q-a*x} = {neg: c}x {vz: q-c*x}\n{neg: a-c}x = {neg: (a-c)*x} → x = {neg: x}\n(y = {neg: q})"
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "a",
+            "c"
+          ]
+        },
+        {
+          "art": "nichtNull",
+          "parameter": [
+            "q-a*x",
+            "q-c*x"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "einsetzen",
+      "beschreibung": "Einsetzungsverfahren.",
+      "parameter": {
+        "k": {
+          "art": "ganz",
+          "werte": [
+            -3,
+            -2,
+            2,
+            3,
+            4
+          ]
+        },
+        "x": {
+          "art": "ganz",
+          "werte": [
+            -4,
+            -3,
+            -2,
+            -1,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "q": {
+          "art": "ganz",
+          "werte": [
+            -8,
+            -7,
+            -6,
+            -5,
+            -4,
+            -3,
+            -2,
+            -1,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        "m": {
+          "art": "ganz",
+          "min": 2,
+          "max": 5
+        },
+        "n": {
+          "art": "ganz",
+          "min": 2,
+          "max": 5
+        }
+      },
+      "aufgabe": {
+        "id": "einsetzen-aufgabe",
+        "typ": "zahl",
+        "frage": "Löse das Gleichungssystem:\n**y = {neg: k}x {vz: q-k*x}**\n**{m}x + {n}y = {neg: m*x+n*q}**\nGib **x** an.",
+        "antwort": "{x}",
+        "kompetenz": "MS4-VF-03",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "y-statt-x"
+        ],
+        "hilfen": [
+          "Setze den Term für y in die zweite Gleichung ein.",
+          "{m}x + {n} · ({neg: k}x {vz: q-k*x}) = {neg: m*x+n*q}"
+        ],
+        "loesungsweg": "{m}x + {n} · ({neg: k}x {vz: q-k*x}) = {neg: m*x+n*q}\n{neg: m+n*k}x {vz: n*(q-k*x)} = {neg: m*x+n*q}\nx = {neg: x}, y = {neg: q}"
+      },
+      "bedingungen": [
+        {
+          "art": "nichtNull",
+          "parameter": [
+            "q-k*x",
+            "m+n*k"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "addieren",
+      "beschreibung": "Additionsverfahren (einfach).",
+      "parameter": {
+        "x": {
+          "art": "ganz",
+          "min": 1,
+          "max": 15
+        },
+        "q": {
+          "art": "ganz",
+          "min": 1,
+          "max": 15
+        }
+      },
+      "aufgabe": {
+        "id": "addieren-aufgabe",
+        "typ": "zahl",
+        "frage": "Löse das Gleichungssystem:\n**x + y = {x+q}**\n**x − y = {neg: x-q}**\nGib **x** an.",
+        "antwort": "{x}",
+        "kompetenz": "MS4-VF-03",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "nicht-halbiert",
+          "y-statt-x"
+        ],
+        "hilfen": [
+          "Addiere die beiden Gleichungen: y fällt weg.",
+          "2x = {x+q} + {kl: x-q}"
+        ],
+        "loesungsweg": "2x = {2*x} → x = {x}\n(y = {q})"
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "x",
+            "q"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "addieren2",
+      "beschreibung": "Additionsverfahren mit Koeffizienten.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 5
+        },
+        "c": {
+          "art": "ganz",
+          "min": 1,
+          "max": 4
+        },
+        "b": {
+          "art": "ganz",
+          "min": 2,
+          "max": 5
+        },
+        "x": {
+          "art": "ganz",
+          "min": 1,
+          "max": 8
+        },
+        "q": {
+          "art": "ganz",
+          "min": 1,
+          "max": 8
+        }
+      },
+      "aufgabe": {
+        "id": "addieren2-aufgabe",
+        "typ": "zahl",
+        "frage": "Löse das Gleichungssystem:\n**{a}x + {b}y = {a*x+b*q}**\n**{c}x − {b}y = {neg: c*x-b*q}**\nGib **y** an.",
+        "antwort": "{q}",
+        "kompetenz": "MS4-VF-03",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "x-statt-y"
+        ],
+        "hilfen": [
+          "Addiere: +{b}y und −{b}y fallen weg.",
+          "{a+c}x = {(a+c)*x} → x = {x}. Setze x dann ein."
+        ],
+        "loesungsweg": "{a+c}x = {(a+c)*x} → x = {x}\n{a} · {x} + {b}y = {a*x+b*q} → {b}y = {b*q} → y = {q}"
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "x",
+            "q"
+          ]
+        },
+        {
+          "art": "nichtNull",
+          "parameter": [
+            "c*x-b*q"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kino",
+      "beschreibung": "Sachaufgabe: Eintrittskarten.",
+      "parameter": {
+        "c": {
+          "art": "ganz",
+          "min": 2,
+          "max": 12
+        },
+        "w": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        },
+        "e": {
+          "art": "ganz",
+          "werte": [
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ]
+        },
+        "k": {
+          "art": "ganz",
+          "werte": [
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        "t": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "o": "ins Kino"
+            },
+            {
+              "o": "ins Theater"
+            },
+            {
+              "o": "in den Zoo"
+            },
+            {
+              "o": "ins Museum"
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "kino-aufgabe",
+        "typ": "zahl",
+        "frage": "**{c+w} Personen** gehen {t.o}. Erwachsene zahlen **{e} €**, Kinder **{k} €**. Zusammen zahlen sie **{e*w+k*c} €**. Wie viele **Kinder** sind dabei?",
+        "antwort": "{c}",
+        "textaufgabe": true,
+        "kompetenz": "MS4-VF-03",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "erwachsene-statt-kinder"
+        ],
+        "hilfen": [
+          "E = Erwachsene, K = Kinder:\nE + K = {c+w} und {e}E + {k}K = {e*w+k*c}",
+          "Setze E = {c+w} − K ein."
+        ],
+        "loesungsweg": "{e} · ({c+w} − K) + {k}K = {e*w+k*c}\n{e*(c+w)} − {e-k}K = {e*w+k*c} → K = {c}"
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "c",
+            "w"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "graphisch",
+      "beschreibung": "Lösung als Schnittpunkt ablesen. (Standard AHS)",
+      "parameter": {
+        "e": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "x": -2,
+              "y": -1,
+              "s": -1,
+              "t": 2
+            },
+            {
+              "x": -2,
+              "y": 3,
+              "s": -1,
+              "t": -3
+            },
+            {
+              "x": -4,
+              "y": 3,
+              "s": 2,
+              "t": -2
+            },
+            {
+              "x": 3,
+              "y": -1,
+              "s": 2,
+              "t": -3
+            },
+            {
+              "x": -1,
+              "y": 3,
+              "s": -1,
+              "t": 1
+            },
+            {
+              "x": 0,
+              "y": 2,
+              "s": -1,
+              "t": -3
+            },
+            {
+              "x": -3,
+              "y": 0,
+              "s": 3,
+              "t": -1
+            },
+            {
+              "x": -4,
+              "y": 2,
+              "s": 3,
+              "t": -3
+            },
+            {
+              "x": -4,
+              "y": 1,
+              "s": 2,
+              "t": -1
+            },
+            {
+              "x": -4,
+              "y": -2,
+              "s": 3,
+              "t": -3
+            },
+            {
+              "x": -1,
+              "y": 3,
+              "s": -3,
+              "t": 2
+            },
+            {
+              "x": 1,
+              "y": 0,
+              "s": 2,
+              "t": -3
+            },
+            {
+              "x": -2,
+              "y": 2,
+              "s": -1,
+              "t": -3
+            },
+            {
+              "x": 4,
+              "y": -2,
+              "s": 2,
+              "t": -1
+            },
+            {
+              "x": 3,
+              "y": 1,
+              "s": -2,
+              "t": 2
+            },
+            {
+              "x": -4,
+              "y": 0,
+              "s": -2,
+              "t": 1
+            },
+            {
+              "x": -2,
+              "y": -3,
+              "s": -1,
+              "t": 2
+            },
+            {
+              "x": 1,
+              "y": -2,
+              "s": -1,
+              "t": 2
+            },
+            {
+              "x": 1,
+              "y": -1,
+              "s": -1,
+              "t": 1
+            },
+            {
+              "x": -1,
+              "y": 1,
+              "s": 2,
+              "t": -3
+            },
+            {
+              "x": -2,
+              "y": 1,
+              "s": -3,
+              "t": -1
+            },
+            {
+              "x": 3,
+              "y": 2,
+              "s": -1,
+              "t": 2
+            },
+            {
+              "x": -3,
+              "y": 1,
+              "s": 3,
+              "t": -1
+            },
+            {
+              "x": 4,
+              "y": -1,
+              "s": -1,
+              "t": -3
+            },
+            {
+              "x": -4,
+              "y": 3,
+              "s": -1,
+              "t": 2
+            },
+            {
+              "x": -2,
+              "y": 1,
+              "s": 1,
+              "t": -3
+            },
+            {
+              "x": -2,
+              "y": -3,
+              "s": 1,
+              "t": -1
+            },
+            {
+              "x": -4,
+              "y": -2,
+              "s": -3,
+              "t": 1
+            },
+            {
+              "x": 4,
+              "y": -1,
+              "s": -2,
+              "t": 2
+            },
+            {
+              "x": 2,
+              "y": 0,
+              "s": 1,
+              "t": -3
+            },
+            {
+              "x": 4,
+              "y": -2,
+              "s": -1,
+              "t": 1
+            },
+            {
+              "x": -2,
+              "y": 1,
+              "s": 1,
+              "t": -1
+            },
+            {
+              "x": -2,
+              "y": 1,
+              "s": -1,
+              "t": -3
+            },
+            {
+              "x": -3,
+              "y": 2,
+              "s": -1,
+              "t": 2
+            },
+            {
+              "x": -3,
+              "y": 0,
+              "s": -3,
+              "t": -1
+            },
+            {
+              "x": -1,
+              "y": -3,
+              "s": 1,
+              "t": -2
+            },
+            {
+              "x": 2,
+              "y": -1,
+              "s": 3,
+              "t": 1
+            },
+            {
+              "x": 4,
+              "y": 2,
+              "s": 1,
+              "t": -1
+            },
+            {
+              "x": 3,
+              "y": -1,
+              "s": -3,
+              "t": 2
+            },
+            {
+              "x": 4,
+              "y": 1,
+              "s": 2,
+              "t": -3
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "graphisch-aufgabe",
+        "typ": "zahl",
+        "frage": "Die beiden Geraden gehören zu einem Gleichungssystem. Die Lösung ist ihr **Schnittpunkt**. Gib die **x-Koordinate** der Lösung an.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 12,
+            "hoehe": 10,
+            "hintergrund": "koordinaten",
+            "elemente": [
+              {
+                "typ": "gerade",
+                "durch": [
+                  [
+                    "{6+e.x}",
+                    "{5+e.y}"
+                  ],
+                  [
+                    "{6+e.x+1}",
+                    "{5+e.y+e.s}"
+                  ]
+                ]
+              },
+              {
+                "typ": "gerade",
+                "durch": [
+                  [
+                    "{6+e.x}",
+                    "{5+e.y}"
+                  ],
+                  [
+                    "{6+e.x+1}",
+                    "{5+e.y+e.t}"
+                  ]
+                ]
+              }
+            ],
+            "beschreibung": "Koordinatensystem mit zwei Geraden. Sie schneiden sich im Punkt ({neg: e.x} | {neg: e.y}).",
+            "ursprung": [
+              6,
+              5
+            ]
+          }
+        ],
+        "antwort": "{e.x}",
+        "kompetenz": "MS4-VF-03",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "fehler": [
+          "y-abgelesen"
+        ],
+        "hilfen": [
+          "Wo kreuzen sich die beiden Geraden?",
+          "Lies den Wert auf der x-Achse ab."
+        ],
+        "loesungsweg": "Schnittpunkt S({neg: e.x} | {neg: e.y}), also x = {neg: e.x}"
+      }
+    },
+    {
+      "id": "tiere",
+      "beschreibung": "Köpfe und Beine. (Standard AHS)",
+      "parameter": {
+        "h": {
+          "art": "ganz",
+          "min": 3,
+          "max": 20
+        },
+        "r": {
+          "art": "ganz",
+          "min": 2,
+          "max": 15
+        },
+        "t": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "a": "Hühner",
+              "b": "Kaninchen",
+              "c": "Kaninchen"
+            },
+            {
+              "a": "Gänse",
+              "b": "Ziegen",
+              "c": "Ziegen"
+            },
+            {
+              "a": "Enten",
+              "b": "Schafe",
+              "c": "Schafe"
+            },
+            {
+              "a": "Hühner",
+              "b": "Schweine",
+              "c": "Schweine"
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "tiere-aufgabe",
+        "typ": "zahl",
+        "frage": "Auf einem Bauernhof gibt es {t.a} und {t.b}. Zusammen haben sie **{h+r} Köpfe** und **{2*h+4*r} Beine**. Wie viele **{t.c}** sind es?",
+        "antwort": "{r}",
+        "textaufgabe": true,
+        "kompetenz": "MS4-VF-03",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "zweibeiner",
+          "beine-durch-vier"
+        ],
+        "hilfen": [
+          "x + y = {h+r} (Köpfe) und 2x + 4y = {2*h+4*r} (Beine)",
+          "Hätten alle 2 Beine: {2*(h+r)} Beine. Jedes Tier mit 4 Beinen bringt 2 mehr."
+        ],
+        "loesungsweg": "x + y = {h+r} und 2x + 4y = {2*h+4*r}\n2y = {2*h+4*r} − {2*(h+r)} = {2*r} → y = {r}"
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "h",
+            "r"
+          ]
+        }
+      ]
+    }
+  ],
+  "fehlerkatalog": [
+    {
+      "id": "y-statt-x",
+      "beschreibung": "y statt x angegeben.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{q}"
+      },
+      "rueckmeldung": "Das ist **y**. Gefragt ist **x**."
+    },
+    {
+      "id": "x-statt-y",
+      "beschreibung": "x statt y angegeben.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{x}"
+      },
+      "rueckmeldung": "Das ist **x**. Gefragt ist **y** – setze x in eine Gleichung ein."
+    },
+    {
+      "id": "nicht-halbiert",
+      "beschreibung": "Nicht durch 2 dividiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{2*x}"
+      },
+      "rueckmeldung": "Das ist **2x**. Dividiere noch durch 2."
+    },
+    {
+      "id": "erwachsene-statt-kinder",
+      "beschreibung": "Anzahl der Erwachsenen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{w}"
+      },
+      "rueckmeldung": "Das ist die Zahl der **Erwachsenen**. Gefragt sind die Kinder."
+    },
+    {
+      "id": "y-abgelesen",
+      "beschreibung": "y-Koordinate abgelesen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{e.y}"
+      },
+      "rueckmeldung": "Das ist die **y-Koordinate**. Gefragt ist x: Schau nach unten auf die x-Achse."
+    },
+    {
+      "id": "zweibeiner",
+      "beschreibung": "Andere Tierart angegeben.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{h}"
+      },
+      "rueckmeldung": "Das ist die Zahl der {t.a} (2 Beine). Gefragt sind die {t.c}."
+    },
+    {
+      "id": "beine-durch-vier",
+      "beschreibung": "Beine durch 4 dividiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{(2*h+4*r)/4}"
+      },
+      "rueckmeldung": "Nicht alle Tiere haben 4 Beine. Stell zwei Gleichungen auf: Köpfe und Beine."
+    }
+  ],
+  "hausuebung": {
+    "einleitung": "Deine Hausübung: Zwei Gleichungen, zwei Unbekannte – und immer die Probe.",
+    "aufgaben": [
+      {
+        "vorlage": "addieren",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "gleichsetzen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "einsetzen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "kino",
+        "anzahl": 1
+      },
+      {
+        "id": "h-alter",
+        "typ": "zahl",
+        "frage": "Anna ist **4 Jahre älter** als Ben. Zusammen sind sie **30 Jahre** alt. Wie alt ist **Anna**?",
+        "antwort": "17",
+        "einheit": "Jahre",
+        "textaufgabe": true,
+        "kompetenz": "MS4-VF-03",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "a = b + 4 und a + b = 30.",
+          "(b + 4) + b = 30."
+        ],
+        "loesungsweg": "b = 13, a = 17"
+      }
+    ]
+  },
+  "wiederholung": {
+    "abstaendeTage": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "aufgaben": [
+      {
+        "vorlage": "addieren",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "gleichsetzen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "einsetzen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "addieren2",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "kino",
+        "anzahl": 1
+      }
+    ]
+  },
+  "lernzielkontrolle": {
+    "einleitung": "Jetzt kannst du zeigen, was du gelernt hast – wie bei einer kleinen Schularbeit. Es gibt keine Tipps und du hast pro Aufgabe einen Versuch. Am Ende siehst du, was du schon sicher kannst und was du noch üben solltest.",
+    "aufgaben": [
+      {
+        "vorlage": "addieren",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "gleichsetzen",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "addieren",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "einsetzen",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "addieren2",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "kino",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "einsetzen",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "graphisch",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "tiere",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "graphisch",
+        "niveau": "standardAHS"
+      }
+    ]
+  }
+}

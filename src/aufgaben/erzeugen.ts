@@ -4,7 +4,7 @@
 import { ggT } from "../mathe/bruch";
 import { leseEingabe } from "../mathe/eingabe";
 import type { Aufgabe, AufgabenEintrag, Vorlage } from "../inhalt/schema";
-import { ersetzeUeberall, type Kontext, type Parameterwert } from "./platzhalter";
+import { ersetzeUeberall, rechne, type Kontext, type Parameterwert } from "./platzhalter";
 import { Zufall } from "./zufall";
 
 export class VorlagenFehler extends Error {}
@@ -58,6 +58,7 @@ function wert(p: Parameterwert): [number, number] {
 }
 
 function bedingungErfuellt(b: Vorlage["bedingungen"][number], kontext: Kontext, vorlageId: string): boolean {
+  if (b.art === "nichtNull") return b.parameter.every((a) => rechne(a, kontext).zaehler !== 0);
   const werte = b.parameter.map((name) => {
     const p = kontext[name];
     if (!p) throw new VorlagenFehler(`Vorlage „${vorlageId}“: Parameter „${name}“ ist nicht definiert.`);

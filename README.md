@@ -434,6 +434,19 @@ Dosya: `inhalte/lernpakete/4-klasse/lineare-funktionen.json` (yetkinlik `MS4-VF-
   böylece negatif x ve y değerleri de gösteriliyor (ör. `"ursprung": [6, 5]` → x: −6…6, y: −5…5)
 - **Lernzielkontrolle:** 10 soru, üç seviyeden
 
+### 7.4e 4. Klasse – Lineare Gleichungssysteme
+Dosya: `inhalte/lernpakete/4-klasse/lineare-gleichungssysteme.json` (yetkinlik `MS4-VF-03`)
+
+- **Erklärung:** 5 bölüm: çözüm nedir (iki denklemde de sağlama), eşitleme, yerine koyma, toplama yöntemi,
+  grafik çözüm (kesişim noktası; paralel → çözüm yok, çakışık → sonsuz çözüm; grafikli)
+- **Üben:** 7 şablon (eşitleme, yerine koyma, basit ve katsayılı toplama yöntemi, sinema biletleri;
+  AHS'de grafikten kesişim okuma ve "kafa ve bacak" problemi)
+- **Fehlerkatalog:** 7 tipik hata, ör. x yerine y'yi vermek, 2x'i 2'ye bölmeyi unutmak, yetişkin sayısını vermek,
+  bacakları 4'e bölmek
+- **Kod:** şablonlara yeni koşul `nichtNull`: verilen hesaplar asla 0 olmaz (ör. denklemde "+ 0" çıkmasın diye):
+  `{"art": "nichtNull", "parameter": ["q-a*x"]}`
+- **Lernzielkontrolle:** 10 soru, üç seviyeden
+
 ### 7.0 İlk ünite: Bruchzahlen darstellen und vergleichen
 Dosya: `inhalte/lernpakete/1-klasse/bruchzahlen-darstellen-vergleichen.json`
 
@@ -788,6 +801,7 @@ Alıştırma listesinde kullanımı: `{ "vorlage": "vergleich-zufall", "anzahl":
 (değerleri farklı), `gleicherNenner`, `verschiedenerNenner`, `gleicherZaehler`, `verschiedenerZaehler`; ondalık sayılar için ayrıca
 `aufsteigend` / `absteigend` (değerler bu sırayla, kesin büyür/küçülür) ve `gleicheGanze`
 (tam kısımlar aynı, örn. 3,4 ve 3,15).
+`nichtNull`: `parameter` listesindeki her hesap (ör. `"q-a*x"`) 0 olmamalı.
 
 **Yer tutucular**
 

@@ -587,6 +587,15 @@ export function pruefeLernpaket(daten: unknown, lehrplan?: Lehrplan): Pruefergeb
       }
     }
     v.bedingungen.forEach((b, j) => {
+      if (b.art === "nichtNull") {
+        for (const a of b.parameter) {
+          for (const n of a.match(/(?<![.\w])[a-z](?![\w])/g) ?? []) {
+            if (!(n in v.parameter)) fehler(`${pfad}.bedingungen[${j}]`, `In „${a}“: Parameter „${n}“ ist nicht definiert.`);
+          }
+        }
+        return;
+      }
+      if (b.parameter.length < 2) fehler(`${pfad}.bedingungen[${j}]`, `Die Bedingung „${b.art}“ braucht mindestens zwei Parameter.`);
       b.parameter.forEach((name) => {
         if (!(name in v.parameter)) fehler(`${pfad}.bedingungen[${j}]`, `Parameter „${name}“ ist nicht definiert.`);
       });

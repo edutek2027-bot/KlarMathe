@@ -38661,11 +38661,12 @@
                     "verschiedenerZaehler",
                     "aufsteigend",
                     "absteigend",
-                    "gleicheGanze"
+                    "gleicheGanze",
+                    "nichtNull"
                   ]
                 },
                 "parameter": {
-                  "minItems": 2,
+                  "minItems": 1,
                   "type": "array",
                   "items": {
                     "type": "string"

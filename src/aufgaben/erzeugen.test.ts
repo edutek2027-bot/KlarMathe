@@ -87,6 +87,20 @@ describe(`erzeugeAusVorlage – Regeln werden eingehalten (${N} Aufgaben je Test
     }
   });
 
+  it("Bedingung nichtNull: Rechnungen ergeben nie 0", () => {
+    const v = vorlage({
+      id: "nn",
+      parameter: { a: { art: "ganz", min: -3, max: 3 }, x: { art: "ganz", min: -3, max: 3 } },
+      bedingungen: [{ art: "nichtNull", parameter: ["a", "a*x-2"] }],
+      aufgabe: { id: "n", typ: "zahl", frage: "y = {a}x {vz: a*x-2}", hilfen, loesungsweg: "x", antwort: "{a}" },
+    });
+    for (let seed = 0; seed < N; seed++) {
+      const { a, x } = erzeugeAusVorlage(v, seed).kontext! as any;
+      expect(a.wert).not.toBe(0);
+      expect(a.wert * x.wert - 2).not.toBe(0);
+    }
+  });
+
   it("Markieren: Teile als Platzhalter werden zur Zahl", () => {
     const v = vorlage({
       id: "markieren",

@@ -339,8 +339,9 @@ const bedingung = z.strictObject({
     "aufsteigend", // a < b < c … in the order given
     "absteigend", // a > b > c … in the order given
     "gleicheGanze", // same whole-number part (e.g. 0,3 and 0,25)
+    "nichtNull", // each entry is a calculation like "b-a*x" that must not be 0 (avoids "+ 0" in equations)
   ]),
-  parameter: z.array(z.string()).min(2),
+  parameter: z.array(z.string()).min(1),
 });
 
 export const vorlage = z.strictObject({

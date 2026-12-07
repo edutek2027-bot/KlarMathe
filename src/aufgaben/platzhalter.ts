@@ -69,7 +69,7 @@ function zerlege(ausdruck: string): Token[] {
   return tokens;
 }
 
-function rechne(ausdruck: string, kontext: Kontext): Bruch {
+export function rechne(ausdruck: string, kontext: Kontext): Bruch {
   const tokens = zerlege(ausdruck);
   let i = 0;
   const fehler = () => new PlatzhalterFehler(`Unverständlicher Platzhalter „{${ausdruck}}“.`);
