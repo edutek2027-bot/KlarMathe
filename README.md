@@ -4,10 +4,13 @@ Avusturya'daki Mittelschule öğrencileri için, özel ders (Nachhilfe) alıyorm
 başına matematik çalışılabilecek bir web uygulaması. Uygulamanın tamamı Almanca
 (Avusturya Almancası) hazırlanır.
 
-> **Durum:** Pilot tamam (9 adım). On dört ünite baştan sona çalışılabiliyor (1. Klasse):
-> "Natürliche Zahlen darstellen und ordnen", "Mit natürlichen Zahlen rechnen", "Teiler und Vielfache", "Geometrische Grundbegriffe", "Winkel", "Rechteck und Quadrat", "Quader und Würfel", "Daten erheben und darstellen", "Bruchzahlen darstellen und vergleichen", "Dezimalzahlen darstellen und vergleichen",
-> "Mit Dezimalzahlen rechnen", "Größen und Maßeinheiten" "Variablen als Platzhalter verwenden" ve
-> "Zuordnungen in Tabellen darstellen". Her ünitede açıklama, alıştırma, Hausübung, test,
+> **Durum:** Pilot tamam (9 adım). Yirmi dört ünite baştan sona çalışılabiliyor.
+> **1. Klasse (14):** "Natürliche Zahlen darstellen und ordnen", "Mit natürlichen Zahlen rechnen", "Teiler und Vielfache", "Geometrische Grundbegriffe", "Winkel", "Rechteck und Quadrat", "Quader und Würfel", "Daten erheben und darstellen", "Bruchzahlen darstellen und vergleichen", "Dezimalzahlen darstellen und vergleichen",
+> "Mit Dezimalzahlen rechnen", "Größen und Maßeinheiten", "Variablen als Platzhalter verwenden", "Zuordnungen in Tabellen darstellen".
+> **2. Klasse (10):** "Brüche addieren und subtrahieren", "Brüche multiplizieren und dividieren", "Prozent: Grundbegriffe",
+> "Terme und einfache Gleichungen", "Direkte und indirekte Proportionalität", "Dreiecke", "Vierecke und Symmetrie",
+> "Flächeninhalt von Dreieck, Parallelogramm und Trapez", "Prismen: Oberfläche und Volumen", "Mittelwert und relative Häufigkeit".
+> Her ünitede açıklama, alıştırma, Hausübung, test,
 > sonuç, aralıklı tekrar ve öğrenci/veli ilerleme sayfası var. Uygulama, öğrencinin kendi başına
 > (gerekirse Claude gibi bir yapay zekâ yardımıyla) çalışması için tasarlandı.
 >
@@ -253,6 +256,18 @@ Dosya: `inhalte/lernpakete/2-klasse/prismen.json` (yetkinlik `MS2-FK-04`)
   AHS'de yamuk kesitli su kanalı (litre) ve hacimden yükseklik) + sabit sorular (altıgen prizma, çadır)
 - **Fehlerkatalog:** 7 tipik hata, ör. üçgen tabanı 2'ye bölmemek, tabanı bir kez saymak, sadece yanal alanı almak
 - **Lernzielkontrolle:** 10 soru, üç seviyeden
+
+### 7.2j 2. Klasse – Mittelwert und relative Häufigkeit
+Dosya: `inhalte/lernpakete/2-klasse/mittelwert-relative-haeufigkeit.json` (yetkinlik `MS2-DZ-01`)
+
+- **Erklärung:** 5 bölüm: ortalama (toplam : adet, sütun grafiğiyle), "eşitleme" fikri, açıklık (en büyük − en küçük),
+  mutlak ve bağıl sıklık (kesir, ondalık, yüzde), farklı büyüklükteki grupları karşılaştırma
+- **Üben:** 7 şablon (beş değerin ortalaması, grafikten ortalama, açıklık, bağıl sıklık kesir/yüzde olarak;
+  AHS'de ortalamadan eksik değeri bulma ve farklı büyüklükteki iki sınıfın ortak ortalaması)
+- **Fehlerkatalog:** 9 tipik hata, ör. toplamı bölmeyi unutmak, yanlış adede bölmek, mutlak sıklığı vermek,
+  kesri ters yazmak, iki ortalamanın düz ortalamasını almak
+- **Lernzielkontrolle:** 10 soru, üç seviyeden
+- Kod: sütun grafiğinde değerler gösterildiğinde en üstteki sayı artık eksen başlığıyla çakışmıyor.
 
 ### 7.0 İlk ünite: Bruchzahlen darstellen und vergleichen
 Dosya: `inhalte/lernpakete/1-klasse/bruchzahlen-darstellen-vergleichen.json`

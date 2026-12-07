@@ -1,0 +1,961 @@
+{
+  "$schema": "../../../schema/lernpaket.schema.json",
+  "status": "fertig",
+  "id": "mittelwert-relative-haeufigkeit",
+  "titel": "Mittelwert und relative Häufigkeit",
+  "version": 1,
+  "kurzbeschreibung": "Du berechnest Mittelwert und Spannweite, liest sie aus Diagrammen ab und vergleichst Gruppen mit relativen Häufigkeiten (Bruch und Prozent).",
+  "lehrplanBezug": {
+    "klasse": 2,
+    "kompetenzbereich": "Daten und Zufall",
+    "kompetenzen": [
+      "MS2-DZ-01"
+    ],
+    "handlungsbereiche": [
+      "Darstellen und Interpretieren",
+      "Operieren",
+      "Vermuten und Begründen",
+      "Modellieren und Problemlösen"
+    ]
+  },
+  "vorwissenCheck": {
+    "einleitung": "Bevor wir starten: Diagramme lesen, Brüche kürzen und Prozent.",
+    "aufgaben": [
+      {
+        "id": "vw-summe",
+        "typ": "zahl",
+        "frage": "Berechne: 12 + 8 + 15 + 5",
+        "antwort": "40",
+        "kompetenz": "MS1-ZM-01",
+        "hilfen": [
+          "Schrittweise addieren.",
+          "12 + 8 = 20."
+        ],
+        "loesungsweg": "40"
+      },
+      {
+        "id": "vw-teilen",
+        "typ": "zahl",
+        "frage": "Berechne: 45 : 5",
+        "antwort": "9",
+        "kompetenz": "MS1-ZM-01",
+        "hilfen": [
+          "Einmaleins mit 5.",
+          "5 · 9."
+        ],
+        "loesungsweg": "9"
+      },
+      {
+        "id": "vw-kuerzen",
+        "typ": "zahl",
+        "frage": "Kürze vollständig: [[6/24]]",
+        "antwort": "1/4",
+        "format": "gekuerzt",
+        "kompetenz": "MS1-ZM-04",
+        "hilfen": [
+          "Durch 6.",
+          "[[1/4]]"
+        ],
+        "loesungsweg": "[[6/24]] = [[1/4]]"
+      },
+      {
+        "id": "vw-prozent",
+        "typ": "zahl",
+        "frage": "Wie viel Prozent sind [[3/4]]?",
+        "antwort": "75",
+        "einheit": "%",
+        "kompetenz": "MS2-ZM-03",
+        "hilfen": [
+          "[[3/4]] = [[75/100]].",
+          "75 %."
+        ],
+        "loesungsweg": "75 %"
+      },
+      {
+        "id": "vw-diagramm",
+        "typ": "auswahl",
+        "frage": "In einem Säulendiagramm ist die Säule für „Fußball“ am höchsten. Was bedeutet das?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Fußball wurde am häufigsten genannt."
+          },
+          {
+            "id": "b",
+            "text": "Fußball wurde am seltensten genannt."
+          },
+          {
+            "id": "c",
+            "text": "Man kann nichts sagen."
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS1-DZ-01",
+        "hilfen": [
+          "Höhe = Anzahl.",
+          "Höchste Säule."
+        ],
+        "loesungsweg": "Die höchste Säule gehört zum häufigsten Wert."
+      }
+    ],
+    "bestehensgrenze": 0.6,
+    "beiNichtBestehen": {
+      "text": "Einige Grundlagen sitzen noch nicht ganz. Wiederhole zuerst **Daten erheben und darstellen** und **Prozent: Grundbegriffe**. Du kannst aber auch gleich weitermachen.",
+      "empfehlung": [
+        "MS1-DZ-01",
+        "MS2-ZM-03"
+      ]
+    }
+  },
+  "erklaerung": {
+    "einleitung": "Mit einer einzigen Zahl eine ganze Datenreihe beschreiben – und Anteile vergleichen, auch wenn die Gruppen verschieden groß sind.",
+    "abschnitte": [
+      {
+        "titel": "Der Mittelwert",
+        "text": "Der **Mittelwert** (Durchschnitt, arithmetisches Mittel) ist der Wert, den jeder hätte, wenn man **gerecht verteilt**:\n**Mittelwert = Summe aller Werte : Anzahl der Werte**\nBeispiel: 6, 2, 5, 3 Kuchen → (6 + 2 + 5 + 3) : 4 = 16 : 4 = **4 Kuchen** pro Tag.",
+        "bilder": [
+          {
+            "art": "diagramm",
+            "form": "saeulen",
+            "kategorien": [
+              {
+                "name": "Mo",
+                "wert": 6
+              },
+              {
+                "name": "Di",
+                "wert": 2
+              },
+              {
+                "name": "Mi",
+                "wert": 5
+              },
+              {
+                "name": "Do",
+                "wert": 3
+              }
+            ],
+            "achse": "verkaufte Kuchen",
+            "werteZeigen": true
+          }
+        ]
+      },
+      {
+        "titel": "Ausgleichen",
+        "text": "Im Diagramm kannst du dir vorstellen: Von den hohen Säulen nimmst du etwas weg und füllst die niedrigen auf, bis alle **gleich hoch** sind. Diese Höhe ist der Mittelwert.\nDer Mittelwert muss **nicht** in der Liste vorkommen und muss keine ganze Zahl sein."
+      },
+      {
+        "titel": "Die Spannweite",
+        "text": "Die **Spannweite** zeigt, wie weit die Werte auseinanderliegen:\n**Spannweite = größter Wert − kleinster Wert**\nBeispiel: 6, 2, 5, 3 → 6 − 2 = 4."
+      },
+      {
+        "titel": "Absolute und relative Häufigkeit",
+        "text": "**Absolute Häufigkeit:** die **Anzahl** (z. B. 6 von 24 Kindern haben einen Hund → 6).\n**Relative Häufigkeit:** der **Anteil** an allen:\n**relative Häufigkeit = Anzahl : Gesamtzahl**\n[[6/24]] = [[1/4]] = 0,25 = 25 %"
+      },
+      {
+        "titel": "Warum relativ?",
+        "text": "Mit relativen Häufigkeiten kannst du **verschieden große** Gruppen vergleichen.\nKlasse A: 6 von 20 Kindern fahren Rad → 30 %.\nKlasse B: 8 von 32 Kindern → 25 %.\nIn B fahren **mehr** Kinder Rad, aber in A ist der **Anteil** größer."
+      }
+    ]
+  },
+  "musterbeispiele": [
+    {
+      "titel": "Mittelwert",
+      "aufgabe": "Temperaturen um 12 Uhr an fünf Tagen: 14 °C, 18 °C, 15 °C, 11 °C, 17 °C. Berechne den Mittelwert.",
+      "schritte": [
+        {
+          "schritt": "14 + 18 + 15 + 11 + 17 = 75",
+          "begruendung": "Alle Werte addieren."
+        },
+        {
+          "schritt": "75 : 5 = 15",
+          "begruendung": "Durch die Anzahl (5) teilen."
+        }
+      ],
+      "ergebnis": "Mittelwert: 15 °C."
+    },
+    {
+      "titel": "Relative Häufigkeit",
+      "aufgabe": "Bei 40 Würfen kam 10-mal eine Sechs. Gib die relative Häufigkeit als Bruch und in Prozent an.",
+      "schritte": [
+        {
+          "schritt": "[[10/40]] = [[1/4]]",
+          "begruendung": "Anzahl : Gesamtzahl, dann kürzen."
+        },
+        {
+          "schritt": "[[1/4]] = [[25/100]] = 25 %",
+          "begruendung": "Auf Hundertstel erweitern."
+        }
+      ],
+      "ergebnis": "[[1/4]] bzw. 25 %."
+    }
+  ],
+  "ueben": {
+    "grundlagen": [
+      {
+        "vorlage": "mittelwert",
+        "anzahl": 3
+      },
+      {
+        "vorlage": "spannweite",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "relativ-bruch",
+        "anzahl": 2
+      },
+      {
+        "id": "g-absolut",
+        "typ": "auswahl",
+        "frage": "6 von 30 Kindern spielen ein Instrument. Was ist die **relative** Häufigkeit?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "6"
+          },
+          {
+            "id": "b",
+            "text": "[[1/5]]"
+          },
+          {
+            "id": "c",
+            "text": "30"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS2-DZ-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Anteil = Anzahl : Gesamtzahl.",
+          "[[6/30]] kürzen."
+        ],
+        "loesungsweg": "[[6/30]] = [[1/5]]."
+      }
+    ],
+    "standard": [
+      {
+        "vorlage": "mittelwert-diagramm",
+        "anzahl": 3
+      },
+      {
+        "vorlage": "relativ-prozent",
+        "anzahl": 3
+      },
+      {
+        "vorlage": "mittelwert",
+        "anzahl": 1
+      },
+      {
+        "id": "s-vergleich",
+        "typ": "auswahl",
+        "frage": "Klasse A: 9 von 20 Kindern haben ein Handy-Verbot am Abend. Klasse B: 10 von 25 Kindern. Wo ist der **Anteil** größer?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Klasse A"
+          },
+          {
+            "id": "b",
+            "text": "Klasse B"
+          },
+          {
+            "id": "c",
+            "text": "gleich groß"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS2-DZ-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Rechne beide in Prozent um.",
+          "A: 45 %, B: 40 %."
+        ],
+        "loesungsweg": "A: [[9/20]] = 45 %, B: [[10/25]] = 40 %. In Klasse A ist der Anteil größer."
+      },
+      {
+        "id": "s-mittel-dezimal",
+        "typ": "zahl",
+        "frage": "Berechne den Mittelwert von 3, 4, 4 und 5,5. (Dezimalzahl)",
+        "antwort": "4,125",
+        "format": "dezimal",
+        "kompetenz": "MS2-DZ-01",
+        "handlungsbereich": "Operieren",
+        "hilfen": [
+          "Summe: 16,5.",
+          "16,5 : 4."
+        ],
+        "loesungsweg": "16,5 : 4 = 4,125"
+      }
+    ],
+    "standardAHS": [
+      {
+        "vorlage": "fehlender-wert",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "gesamtmittel",
+        "anzahl": 2
+      },
+      {
+        "id": "a-plus",
+        "typ": "auswahl",
+        "frage": "Jeder Wert einer Datenreihe wird um 3 größer. Was passiert mit dem Mittelwert?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Er bleibt gleich."
+          },
+          {
+            "id": "b",
+            "text": "Er wird um 3 größer."
+          },
+          {
+            "id": "c",
+            "text": "Er wird dreimal so groß."
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS2-DZ-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Die Summe wird um 3 · Anzahl größer.",
+          "Geteilt durch die Anzahl …"
+        ],
+        "loesungsweg": "Die Summe wächst um 3 · n, geteilt durch n: Der Mittelwert wird um 3 größer."
+      }
+    ]
+  },
+  "vorlagen": [
+    {
+      "id": "mittelwert",
+      "beschreibung": "Arithmetisches Mittel von fünf Werten.",
+      "parameter": {
+        "z": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "satz": "An fünf Tagen fiel so viel Regen (in mm):",
+              "frage": "Wie viele mm Regen fielen **durchschnittlich** pro Tag?"
+            },
+            {
+              "satz": "Mia hat bei fünf Spielen so viele Punkte erzielt:",
+              "frage": "Wie viele Punkte hat Mia **im Durchschnitt** pro Spiel erzielt?"
+            },
+            {
+              "satz": "Ein Bäcker hat an fünf Tagen so viele Torten verkauft:",
+              "frage": "Wie viele Torten waren es **im Durchschnitt** pro Tag?"
+            },
+            {
+              "satz": "Fünf Kinder haben gezählt, wie viele Bücher sie im Jahr gelesen haben:",
+              "frage": "Wie viele Bücher hat ein Kind **im Durchschnitt** gelesen?"
+            },
+            {
+              "satz": "Tom ist an fünf Tagen so viele Minuten gelaufen:",
+              "frage": "Wie viele Minuten ist er **im Durchschnitt** pro Tag gelaufen?"
+            }
+          ]
+        },
+        "m": {
+          "art": "ganz",
+          "min": 5,
+          "max": 20
+        },
+        "p": {
+          "art": "ganz",
+          "min": 1,
+          "max": 4
+        },
+        "q": {
+          "art": "ganz",
+          "min": 1,
+          "max": 4
+        },
+        "r": {
+          "art": "ganz",
+          "min": 1,
+          "max": 4
+        }
+      },
+      "aufgabe": {
+        "id": "mittelwert-aufgabe",
+        "typ": "zahl",
+        "frage": "{z.satz}\n**{m+p}, {m-q}, {m+q-p}, {m+r}, {m-r}**\n{z.frage}",
+        "antwort": "{m}",
+        "kompetenz": "MS2-DZ-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "nicht-geteilt",
+          "durch-vier"
+        ],
+        "hilfen": [
+          "Zähle alle Werte zusammen und teile durch die **Anzahl** der Werte.",
+          "Summe : 5"
+        ],
+        "loesungsweg": "Summe: {m+p} + {m-q} + {m+q-p} + {m+r} + {m-r} = {5*m}\nMittelwert: {5*m} : 5 = {m}"
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "p",
+            "q"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mittelwert-diagramm",
+      "beschreibung": "Mittelwert aus einem Säulendiagramm ablesen und berechnen.",
+      "parameter": {
+        "m": {
+          "art": "ganz",
+          "min": 4,
+          "max": 10
+        },
+        "p": {
+          "art": "ganz",
+          "min": 1,
+          "max": 3
+        },
+        "q": {
+          "art": "ganz",
+          "min": 0,
+          "max": 3
+        }
+      },
+      "aufgabe": {
+        "id": "mittelwert-diagramm-aufgabe",
+        "typ": "zahl",
+        "frage": "Das Diagramm zeigt, wie viele Kuchen eine Konditorei an vier Tagen verkauft hat. Wie viele Kuchen waren es **im Durchschnitt** pro Tag?",
+        "bilder": [
+          {
+            "art": "diagramm",
+            "form": "saeulen",
+            "kategorien": [
+              {
+                "name": "Mo",
+                "wert": "{m+p}"
+              },
+              {
+                "name": "Di",
+                "wert": "{m-p}"
+              },
+              {
+                "name": "Mi",
+                "wert": "{m+q}"
+              },
+              {
+                "name": "Do",
+                "wert": "{m-q}"
+              }
+            ],
+            "achse": "verkaufte Kuchen"
+          }
+        ],
+        "antwort": "{m}",
+        "kompetenz": "MS2-DZ-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "fehler": [
+          "diagramm-nicht-geteilt"
+        ],
+        "hilfen": [
+          "Lies die vier Werte ab und addiere sie.",
+          "Summe : 4"
+        ],
+        "loesungsweg": "{m+p} + {m-p} + {m+q} + {m-q} = {4*m}\n{4*m} : 4 = {m}"
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "p",
+            "q"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spannweite",
+      "beschreibung": "Spannweite (größter minus kleinster Wert).",
+      "parameter": {
+        "m": {
+          "art": "ganz",
+          "min": 10,
+          "max": 30
+        },
+        "p": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        },
+        "q": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        },
+        "r": {
+          "art": "ganz",
+          "min": 1,
+          "max": 8
+        },
+        "s": {
+          "art": "ganz",
+          "min": 1,
+          "max": 8
+        }
+      },
+      "aufgabe": {
+        "id": "spannweite-aufgabe",
+        "typ": "zahl",
+        "frage": "So viele Millimeter sind fünf Pflanzen in einer Woche gewachsen:\n**{m+r}, {m-q}, {m}, {m+p}, {m-s}**\nWie groß ist die **Spannweite**?",
+        "antwort": "{p+q}",
+        "einheit": "mm",
+        "kompetenz": "MS2-DZ-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "nur-maximum"
+        ],
+        "hilfen": [
+          "Spannweite = größter Wert − kleinster Wert.",
+          "Größter: {m+p}, kleinster: {m-q}."
+        ],
+        "loesungsweg": "{m+p} − {m-q} = {p+q} mm"
+      },
+      "bedingungen": [
+        {
+          "art": "aufsteigend",
+          "parameter": [
+            "r",
+            "p"
+          ]
+        },
+        {
+          "art": "aufsteigend",
+          "parameter": [
+            "s",
+            "q"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "relativ-bruch",
+      "beschreibung": "Relative Häufigkeit als Bruch.",
+      "parameter": {
+        "w": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "wer": "Kindern",
+              "was": "fahren mit dem Rad zur Schule"
+            },
+            {
+              "wer": "Kindern",
+              "was": "haben ein Haustier"
+            },
+            {
+              "wer": "Würfen",
+              "was": "zeigten eine Sechs"
+            },
+            {
+              "wer": "Besuchern",
+              "was": "kamen mit dem Bus"
+            },
+            {
+              "wer": "Losen",
+              "was": "waren Gewinne"
+            }
+          ]
+        },
+        "n": {
+          "art": "ganz",
+          "werte": [
+            10,
+            12,
+            15,
+            16,
+            18,
+            20,
+            24,
+            25,
+            30
+          ]
+        },
+        "k": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        }
+      },
+      "aufgabe": {
+        "id": "relativ-bruch-aufgabe",
+        "typ": "zahl",
+        "frage": "**{k}** von **{n}** {w.wer} {w.was}.\nWie groß ist die **relative Häufigkeit**? Gib sie als gekürzten Bruch an.",
+        "antwort": "{k/n}",
+        "format": "gekuerzt",
+        "kompetenz": "MS2-DZ-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "fehler": [
+          "absolut",
+          "umgedreht"
+        ],
+        "hilfen": [
+          "Relative Häufigkeit = Anzahl : Gesamtzahl.",
+          "[[{k}/{n}]] – kann man kürzen?"
+        ],
+        "loesungsweg": "[[{k}/{n}]] = [[{k/n}]]"
+      }
+    },
+    {
+      "id": "relativ-prozent",
+      "beschreibung": "Relative Häufigkeit in Prozent.",
+      "parameter": {
+        "w": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "wer": "Kindern",
+              "was": "fahren mit dem Rad zur Schule"
+            },
+            {
+              "wer": "Kindern",
+              "was": "haben ein Haustier"
+            },
+            {
+              "wer": "Würfen",
+              "was": "zeigten eine Sechs"
+            },
+            {
+              "wer": "Besuchern",
+              "was": "kamen mit dem Bus"
+            },
+            {
+              "wer": "Losen",
+              "was": "waren Gewinne"
+            }
+          ]
+        },
+        "n": {
+          "art": "ganz",
+          "werte": [
+            20,
+            25,
+            50
+          ]
+        },
+        "k": {
+          "art": "ganz",
+          "min": 2,
+          "max": 19
+        }
+      },
+      "aufgabe": {
+        "id": "relativ-prozent-aufgabe",
+        "typ": "zahl",
+        "frage": "**{k}** von **{n}** {w.wer} {w.was}.\nWie viel **Prozent** sind das?",
+        "antwort": "{100*k/n}",
+        "einheit": "%",
+        "kompetenz": "MS2-DZ-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "absolut-prozent"
+        ],
+        "hilfen": [
+          "Bruch: [[{k}/{n}]]. Erweitere auf Hundertstel.",
+          "[[{k}/{n}]] = [[{100*k/n}/100]]"
+        ],
+        "loesungsweg": "[[{k}/{n}]] = [[{100*k/n}/100]] = {100*k/n} %"
+      }
+    },
+    {
+      "id": "fehlender-wert",
+      "beschreibung": "Fehlender Wert bei gegebenem Mittelwert. (Standard AHS)",
+      "parameter": {
+        "m": {
+          "art": "ganz",
+          "min": 6,
+          "max": 15
+        },
+        "p": {
+          "art": "ganz",
+          "min": 1,
+          "max": 3
+        },
+        "q": {
+          "art": "ganz",
+          "min": 1,
+          "max": 3
+        },
+        "r": {
+          "art": "ganz",
+          "min": 1,
+          "max": 3
+        }
+      },
+      "aufgabe": {
+        "id": "fehlender-wert-aufgabe",
+        "typ": "zahl",
+        "frage": "Lena hatte bei drei Tests **{m+p}**, **{m-q}** und **{m+r}** Punkte. Nach dem vierten Test ist ihr Durchschnitt genau **{m} Punkte**. Wie viele Punkte hatte sie beim vierten Test?",
+        "antwort": "{m-p+q-r}",
+        "textaufgabe": true,
+        "kompetenz": "MS2-DZ-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "mittelwert-selbst"
+        ],
+        "hilfen": [
+          "Bei 4 Tests mit Durchschnitt {m} ist die Summe 4 · {m} = {4*m}.",
+          "Ziehe die drei bekannten Werte ab."
+        ],
+        "loesungsweg": "Summe: 4 · {m} = {4*m}. Bisher: {m+p} + {m-q} + {m+r} = {3*m+p-q+r}. Vierter Test: {4*m} − {3*m+p-q+r} = {m-p+q-r} Punkte."
+      }
+    },
+    {
+      "id": "gesamtmittel",
+      "beschreibung": "Gemeinsamer Mittelwert zweier Gruppen verschiedener Größe. (Standard AHS)",
+      "parameter": {
+        "x": {
+          "art": "ganz",
+          "min": 5,
+          "max": 20
+        },
+        "w": {
+          "art": "ganz",
+          "min": 1,
+          "max": 3
+        }
+      },
+      "aufgabe": {
+        "id": "gesamtmittel-aufgabe",
+        "typ": "zahl",
+        "frage": "In der 2a brauchen die **10 Kinder** im Durchschnitt **{x+5*w} Minuten** für den Schulweg, in der 2b brauchen die **15 Kinder** im Durchschnitt **{x} Minuten**. Wie lange brauchen alle 25 Kinder **im Durchschnitt**?",
+        "antwort": "{x+2*w}",
+        "einheit": "Minuten",
+        "textaufgabe": true,
+        "kompetenz": "MS2-DZ-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "fehler": [
+          "ungewichtet"
+        ],
+        "hilfen": [
+          "Berechne zuerst die **Gesamtzeit** jeder Klasse: Anzahl · Durchschnitt.",
+          "Gesamtzeit beider Klassen : 25"
+        ],
+        "loesungsweg": "2a: 10 · {x+5*w} = {10*x+50*w}. 2b: 15 · {x} = {15*x}. Zusammen: {25*x+50*w} Minuten. {25*x+50*w} : 25 = {x+2*w} Minuten."
+      }
+    }
+  ],
+  "fehlerkatalog": [
+    {
+      "id": "nicht-geteilt",
+      "beschreibung": "Nur die Summe berechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{5*m}"
+      },
+      "rueckmeldung": "Das ist die **Summe**. Für den Mittelwert teilst du noch durch die **Anzahl** der Werte (5)."
+    },
+    {
+      "id": "durch-vier",
+      "beschreibung": "Durch die falsche Anzahl geteilt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{5*m/4}"
+      },
+      "rueckmeldung": "Zähle nach: Es sind **5** Werte, also durch 5 teilen."
+    },
+    {
+      "id": "diagramm-nicht-geteilt",
+      "beschreibung": "Nur die Summe berechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{4*m}"
+      },
+      "rueckmeldung": "Das ist die Summe aller Tage. Teile noch durch die **Anzahl der Tage** (4)."
+    },
+    {
+      "id": "nur-maximum",
+      "beschreibung": "Größten Wert angegeben.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{m+p}"
+      },
+      "rueckmeldung": "Das ist der größte Wert. Die Spannweite ist der **Abstand** zwischen größtem und kleinstem Wert."
+    },
+    {
+      "id": "absolut",
+      "beschreibung": "Absolute statt relative Häufigkeit.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{k}"
+      },
+      "rueckmeldung": "Das ist die **absolute** Häufigkeit (die Anzahl). Die relative Häufigkeit ist der **Anteil**: Anzahl : Gesamtzahl."
+    },
+    {
+      "id": "umgedreht",
+      "beschreibung": "Bruch umgedreht.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{n/k}"
+      },
+      "rueckmeldung": "Der Bruch ist umgedreht. Oben steht die **Anzahl**, unten die **Gesamtzahl**."
+    },
+    {
+      "id": "absolut-prozent",
+      "beschreibung": "Anzahl statt Prozent.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{k}"
+      },
+      "rueckmeldung": "Das ist die **Anzahl**, nicht der Prozentsatz. Rechne den Anteil [[{k}/{n}]] in Hundertstel um."
+    },
+    {
+      "id": "mittelwert-selbst",
+      "beschreibung": "Einfach den Durchschnitt angegeben.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{m}"
+      },
+      "rueckmeldung": "Der vierte Test muss die Abweichungen der anderen **ausgleichen**. Rechne mit der Summe: 4 · {m} minus die drei bekannten Werte."
+    },
+    {
+      "id": "ungewichtet",
+      "beschreibung": "Die beiden Durchschnitte einfach gemittelt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{x+5*w/2}"
+      },
+      "rueckmeldung": "Die Klassen sind **verschieden groß**. Du darfst die beiden Durchschnitte nicht einfach mitteln – rechne mit den **Gesamtzeiten**."
+    }
+  ],
+  "hausuebung": {
+    "einleitung": "Deine Hausübung: Mittelwert = Summe : Anzahl, relative Häufigkeit = Anzahl : Gesamtzahl.",
+    "aufgaben": [
+      {
+        "vorlage": "mittelwert",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "relativ-bruch",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "relativ-prozent",
+        "anzahl": 1
+      },
+      {
+        "id": "h-taschengeld",
+        "typ": "zahl",
+        "frage": "Vier Geschwister bekommen 8 €, 10 €, 12 € und 14 € Taschengeld. Wie viel ist das im Durchschnitt?",
+        "antwort": "11",
+        "einheit": "€",
+        "textaufgabe": true,
+        "kompetenz": "MS2-DZ-01",
+        "handlungsbereich": "Operieren",
+        "hilfen": [
+          "Summe: 44 €.",
+          "44 : 4."
+        ],
+        "loesungsweg": "44 : 4 = 11 €."
+      },
+      {
+        "id": "h-umfrage",
+        "typ": "zahl",
+        "frage": "In einer Umfrage haben 50 Kinder abgestimmt, 18 davon für den Zoo-Ausflug. Wie viel Prozent sind das?",
+        "antwort": "36",
+        "einheit": "%",
+        "textaufgabe": true,
+        "kompetenz": "MS2-DZ-01",
+        "handlungsbereich": "Operieren",
+        "hilfen": [
+          "[[18/50]] = [[36/100]].",
+          "36 %."
+        ],
+        "loesungsweg": "[[18/50]] = [[36/100]] = 36 %."
+      }
+    ]
+  },
+  "wiederholung": {
+    "abstaendeTage": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "aufgaben": [
+      {
+        "vorlage": "mittelwert",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "mittelwert-diagramm",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "spannweite",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "relativ-bruch",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "relativ-prozent",
+        "anzahl": 1
+      }
+    ]
+  },
+  "lernzielkontrolle": {
+    "einleitung": "Jetzt kannst du zeigen, was du gelernt hast – wie bei einer kleinen Schularbeit. Es gibt keine Tipps und du hast pro Aufgabe einen Versuch. Am Ende siehst du, was du schon sicher kannst und was du noch üben solltest.",
+    "aufgaben": [
+      {
+        "vorlage": "mittelwert",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "spannweite",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "relativ-bruch",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "mittelwert-diagramm",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "relativ-prozent",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "relativ-prozent",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "mittelwert",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "fehlender-wert",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "gesamtmittel",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "fehlender-wert",
+        "niveau": "standardAHS"
+      }
+    ]
+  }
+}

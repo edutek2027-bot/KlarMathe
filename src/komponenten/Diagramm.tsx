@@ -63,7 +63,7 @@ function Strichliste({ kategorien, werteZeigen, achse }: { kategorien: Kategorie
 function Saeulen({ kategorien, skala, achse, werteZeigen }: { kategorien: Kategorie[]; skala: number; achse?: string; werteZeigen: boolean }) {
   const max = Math.max(...kategorien.map((k) => k.wert), 1);
   const oben = Math.max(skala, Math.ceil(max / skala) * skala);
-  const L = 18 + String(oben).length * 9, T = achse ? 30 : 14, PH = 190, SLOT = 64, SB = 36, B = 40;
+  const L = 18 + String(oben).length * 9, T = (achse ? 30 : 14) + (werteZeigen ? 14 : 0), PH = 190, SLOT = 64, SB = 36, B = 40;
   const W = L + kategorien.length * SLOT + 10, H = T + PH + B;
   const y = (v: number) => T + PH - (v / oben) * PH;
   const linien = Array.from({ length: oben / skala + 1 }, (_, i) => i * skala);
