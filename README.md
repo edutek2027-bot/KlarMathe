@@ -386,6 +386,17 @@ Dosya: `inhalte/lernpakete/3-klasse/zufall-und-wahrscheinlichkeit.json` (yetkinl
   yol boyunca toplamak, geri koymadan çekmeyi geri koyarak hesaplamak
 - **Lernzielkontrolle:** 10 soru, üç seviyeden
 
+### 7.4a 4. Klasse – Quadratwurzeln und reelle Zahlen
+Dosya: `inhalte/lernpakete/4-klasse/wurzeln-und-reelle-zahlen.json` (yetkinlik `MS4-ZM-01`)
+
+- **Erklärung:** 5 bölüm: kökü iki tam sayı arasına sıkıştırma, rasyonel/irrasyonel/reel sayılar,
+  kurallar (√a · √b = √(a · b), ama √a + √b ≠ √(a + b)), kısmen kök alma (√50 = 5√2), x² = a'nın iki çözümü
+- **Üben:** 6 şablon (kökü tahmin etme, kök çarpma, kısmen kök alma, ondalık sayının kökü;
+  AHS'de kök toplamı ve x² = n'nin negatif çözümü)
+- **Fehlerkatalog:** 7 tipik hata, ör. √a + √b'yi √(a + b) gibi hesaplamak, kökü "yarısı" sanmak,
+  negatif çözümü unutmak, ondalık kökte virgülü yanlış koymak
+- **Lernzielkontrolle:** 10 soru, üç seviyeden
+
 ### 7.0 İlk ünite: Bruchzahlen darstellen und vergleichen
 Dosya: `inhalte/lernpakete/1-klasse/bruchzahlen-darstellen-vergleichen.json`
 

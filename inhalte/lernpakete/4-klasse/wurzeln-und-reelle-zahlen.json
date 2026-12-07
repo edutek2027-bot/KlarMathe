@@ -1,0 +1,796 @@
+{
+  "$schema": "../../../schema/lernpaket.schema.json",
+  "status": "fertig",
+  "id": "wurzeln-und-reelle-zahlen",
+  "titel": "Quadratwurzeln und reelle Zahlen",
+  "version": 1,
+  "kurzbeschreibung": "Du schachtelst Wurzeln ein, unterscheidest rationale und irrationale Zahlen, rechnest mit Wurzeln und ziehst teilweise die Wurzel.",
+  "lehrplanBezug": {
+    "klasse": 4,
+    "kompetenzbereich": "Zahlen und Maße",
+    "kompetenzen": [
+      "MS4-ZM-01"
+    ],
+    "handlungsbereiche": [
+      "Darstellen und Interpretieren",
+      "Operieren",
+      "Vermuten und Begründen",
+      "Modellieren und Problemlösen"
+    ]
+  },
+  "vorwissenCheck": {
+    "einleitung": "Bevor wir starten: Quadratzahlen, Wurzeln und Brüche.",
+    "aufgaben": [
+      {
+        "id": "vw-quadrat",
+        "typ": "zahl",
+        "frage": "Berechne: 15²",
+        "antwort": "225",
+        "kompetenz": "MS3-ZM-03",
+        "hilfen": [
+          "15 · 15.",
+          "150 + 75."
+        ],
+        "loesungsweg": "225"
+      },
+      {
+        "id": "vw-wurzel",
+        "typ": "zahl",
+        "frage": "Berechne: √196",
+        "antwort": "14",
+        "kompetenz": "MS3-ZM-03",
+        "hilfen": [
+          "14 · 14 = ?",
+          "196."
+        ],
+        "loesungsweg": "14"
+      },
+      {
+        "id": "vw-neg",
+        "typ": "zahl",
+        "frage": "Berechne: (−6)²",
+        "antwort": "36",
+        "kompetenz": "MS3-ZM-03",
+        "hilfen": [
+          "(−6) · (−6).",
+          "Positiv."
+        ],
+        "loesungsweg": "36"
+      },
+      {
+        "id": "vw-dez",
+        "typ": "zahl",
+        "frage": "Berechne: 0,3 · 0,3",
+        "antwort": "0,09",
+        "format": "dezimal",
+        "kompetenz": "MS1-ZM-06",
+        "hilfen": [
+          "3 · 3 = 9.",
+          "Zwei Nachkommastellen."
+        ],
+        "loesungsweg": "0,09"
+      },
+      {
+        "id": "vw-bruch",
+        "typ": "zahl",
+        "frage": "Schreib [[1/4]] als Dezimalzahl.",
+        "antwort": "0,25",
+        "format": "dezimal",
+        "kompetenz": "MS1-ZM-05",
+        "hilfen": [
+          "1 : 4.",
+          "0,25."
+        ],
+        "loesungsweg": "0,25"
+      }
+    ],
+    "bestehensgrenze": 0.6,
+    "beiNichtBestehen": {
+      "text": "Einige Grundlagen sitzen noch nicht ganz. Wiederhole zuerst **Potenzen, Zehnerpotenzen und Quadratwurzeln**. Du kannst aber auch gleich weitermachen.",
+      "empfehlung": [
+        "MS3-ZM-03"
+      ]
+    }
+  },
+  "erklaerung": {
+    "einleitung": "Nicht jede Wurzel geht auf: √2 ist eine Zahl mit unendlich vielen Nachkommastellen ohne Muster. Solche Zahlen erweitern unsere Zahlenwelt.",
+    "abschnitte": [
+      {
+        "titel": "Wurzeln einschachteln",
+        "text": "√50 ist keine ganze Zahl. Aber: 7² = 49 und 8² = 64.\nAlso liegt √50 zwischen **7 und 8** – sehr nahe bei 7.\nMit dem Taschenrechner: √50 = 7,0710…"
+      },
+      {
+        "titel": "Irrationale Zahlen",
+        "text": "**Rationale Zahlen** kann man als Bruch schreiben: 0,75 = [[3/4]], 0,333… = [[1/3]].\n√2 = 1,41421356… hat unendlich viele Nachkommastellen **ohne Periode**. Sie ist **irrational**. Auch π ist irrational.\nRationale und irrationale Zahlen zusammen heißen **reelle Zahlen** (ℝ)."
+      },
+      {
+        "titel": "Rechenregeln",
+        "text": "**√a · √b = √(a · b)**\nBeispiel: √2 · √8 = √16 = 4\n**√a : √b = √(a : b)**\nBeispiel: √50 : √2 = √25 = 5\nAber: **√a + √b ≠ √(a + b)**!\n√9 + √16 = 3 + 4 = 7\n√(9 + 16) = √25 = 5"
+      },
+      {
+        "titel": "Teilweise Wurzel ziehen",
+        "text": "Suche in der Zahl unter der Wurzel eine **Quadratzahl als Faktor**:\n√50 = √(25 · 2) = √25 · √2 = **5√2**\n√12 = √(4 · 3) = 2√3"
+      },
+      {
+        "titel": "Gleichungen x² = a",
+        "text": "x² = 49 hat **zwei** Lösungen: x = 7 und x = −7, denn auch (−7)² = 49.\nx² = −4 hat **keine** reelle Lösung – kein Quadrat ist negativ."
+      }
+    ]
+  },
+  "musterbeispiele": [
+    {
+      "titel": "Vereinfachen",
+      "aufgabe": "Vereinfache √72.",
+      "schritte": [
+        {
+          "schritt": "72 = 36 · 2",
+          "begruendung": "Größte Quadratzahl als Faktor suchen."
+        },
+        {
+          "schritt": "√72 = √36 · √2 = 6√2",
+          "begruendung": "Teilweise Wurzel ziehen."
+        }
+      ],
+      "ergebnis": "6√2"
+    },
+    {
+      "titel": "Einschachteln",
+      "aufgabe": "Zwischen welchen ganzen Zahlen liegt √130?",
+      "schritte": [
+        {
+          "schritt": "11² = 121, 12² = 144",
+          "begruendung": "Quadratzahlen in der Nähe."
+        },
+        {
+          "schritt": "121 < 130 < 144",
+          "begruendung": "Vergleichen."
+        }
+      ],
+      "ergebnis": "11 < √130 < 12"
+    }
+  ],
+  "ueben": {
+    "grundlagen": [
+      {
+        "vorlage": "schaetzen",
+        "anzahl": 3
+      },
+      {
+        "vorlage": "dezimal",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "produkt",
+        "anzahl": 2
+      },
+      {
+        "id": "g-irrational",
+        "typ": "auswahl",
+        "frage": "Welche Zahl ist **irrational**?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "√49"
+          },
+          {
+            "id": "b",
+            "text": "√7"
+          },
+          {
+            "id": "c",
+            "text": "0,5"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS4-ZM-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Geht die Wurzel auf?",
+          "7 ist keine Quadratzahl."
+        ],
+        "loesungsweg": "√7 geht nicht auf: unendlich viele Nachkommastellen ohne Periode."
+      }
+    ],
+    "standard": [
+      {
+        "vorlage": "teilweise",
+        "anzahl": 3
+      },
+      {
+        "vorlage": "produkt",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "schaetzen",
+        "anzahl": 1
+      },
+      {
+        "id": "s-quotient",
+        "typ": "zahl",
+        "frage": "Berechne: √98 : √2",
+        "antwort": "7",
+        "kompetenz": "MS4-ZM-01",
+        "handlungsbereich": "Operieren",
+        "hilfen": [
+          "√(98 : 2).",
+          "√49."
+        ],
+        "loesungsweg": "√49 = 7"
+      },
+      {
+        "id": "s-menge",
+        "typ": "auswahl",
+        "frage": "Zu welcher Zahlenmenge gehört **−0,25** **nicht**?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "rationale Zahlen ℚ"
+          },
+          {
+            "id": "b",
+            "text": "reelle Zahlen ℝ"
+          },
+          {
+            "id": "c",
+            "text": "natürliche Zahlen ℕ"
+          }
+        ],
+        "richtig": [
+          "c"
+        ],
+        "kompetenz": "MS4-ZM-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "−0,25 = −[[1/4]].",
+          "Natürliche Zahlen: 0, 1, 2, …"
+        ],
+        "loesungsweg": "−0,25 ist keine natürliche Zahl, aber rational und reell."
+      }
+    ],
+    "standardAHS": [
+      {
+        "vorlage": "summe",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "gleichung",
+        "anzahl": 2
+      },
+      {
+        "id": "a-quadrat",
+        "typ": "zahl",
+        "frage": "Ein Quadrat hat den Flächeninhalt **50 cm²**. Wie lang ist seine Diagonale? (Tipp: d = a · √2)",
+        "antwort": "10",
+        "einheit": "cm",
+        "textaufgabe": true,
+        "kompetenz": "MS4-ZM-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "a = √50.",
+          "d = √50 · √2 = √100."
+        ],
+        "loesungsweg": "d = √50 · √2 = √100 = 10 cm"
+      }
+    ]
+  },
+  "vorlagen": [
+    {
+      "id": "schaetzen",
+      "beschreibung": "Wurzel zwischen zwei ganzen Zahlen einschachteln.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 3,
+          "max": 15
+        },
+        "s": {
+          "art": "ganz",
+          "min": 1,
+          "max": 6
+        }
+      },
+      "aufgabe": {
+        "id": "schaetzen-aufgabe",
+        "typ": "zahl",
+        "frage": "Zwischen welchen zwei **aufeinanderfolgenden ganzen Zahlen** liegt **√{a*a+s}**? Gib die **kleinere** der beiden an.",
+        "antwort": "{a}",
+        "kompetenz": "MS4-ZM-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "fehler": [
+          "groessere-zahl",
+          "halbiert"
+        ],
+        "hilfen": [
+          "Suche die Quadratzahlen links und rechts von {a*a+s}.",
+          "{a}² = {a*a} und {a+1}² = {(a+1)^2}."
+        ],
+        "loesungsweg": "{a*a} < {a*a+s} < {(a+1)^2}, also {a} < √{a*a+s} < {a+1}"
+      }
+    },
+    {
+      "id": "produkt",
+      "beschreibung": "Wurzeln multiplizieren.",
+      "parameter": {
+        "k": {
+          "art": "ganz",
+          "werte": [
+            2,
+            3,
+            5,
+            6,
+            7
+          ]
+        },
+        "s": {
+          "art": "ganz",
+          "min": 1,
+          "max": 3
+        },
+        "t": {
+          "art": "ganz",
+          "min": 1,
+          "max": 4
+        }
+      },
+      "aufgabe": {
+        "id": "produkt-aufgabe",
+        "typ": "zahl",
+        "frage": "Berechne: **√{k*s*s} · √{k*t*t}**",
+        "antwort": "{k*s*t}",
+        "kompetenz": "MS4-ZM-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "produkt-ohne-wurzel"
+        ],
+        "hilfen": [
+          "Es gilt √a · √b = √(a · b).",
+          "√({k*s*s} · {k*t*t}) = √{k*k*s*s*t*t}"
+        ],
+        "loesungsweg": "√{k*s*s} · √{k*t*t} = √{k*k*s*s*t*t} = {k*s*t}"
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "s",
+            "t"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "teilweise",
+      "beschreibung": "Teilweise Wurzel ziehen.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        },
+        "b": {
+          "art": "ganz",
+          "werte": [
+            2,
+            3,
+            5,
+            6,
+            7
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "teilweise-aufgabe",
+        "typ": "zahl",
+        "frage": "Vereinfache: **√{a*a*b} = ☐ · √{b}**",
+        "antwort": "{a}",
+        "kompetenz": "MS4-ZM-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "quadrat-gelassen"
+        ],
+        "hilfen": [
+          "Zerlege {a*a*b} = {a*a} · {b}. {a*a} ist eine Quadratzahl.",
+          "√({a*a} · {b}) = √{a*a} · √{b}"
+        ],
+        "loesungsweg": "√{a*a*b} = √{a*a} · √{b} = {a} · √{b}"
+      }
+    },
+    {
+      "id": "dezimal",
+      "beschreibung": "Wurzel aus einer Dezimalzahl.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "werte": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "dezimal-aufgabe",
+        "typ": "zahl",
+        "frage": "Berechne: **√{dez: a*a/100}**",
+        "antwort": "{dez: a/10}",
+        "format": "dezimal",
+        "kompetenz": "MS4-ZM-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "komma-falsch"
+        ],
+        "hilfen": [
+          "{dez: a*a/100} = [[{a*a}/100]]",
+          "√{a*a} = {a} und √100 = 10."
+        ],
+        "loesungsweg": "√{dez: a*a/100} = √{a*a} : √100 = {a} : 10 = {dez: a/10}"
+      }
+    },
+    {
+      "id": "summe",
+      "beschreibung": "Wurzel aus einer Summe ist nicht die Summe der Wurzeln. (Standard AHS)",
+      "parameter": {
+        "t": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "a": 3,
+              "b": 4,
+              "c": 5
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "c": 10
+            },
+            {
+              "a": 5,
+              "b": 12,
+              "c": 13
+            },
+            {
+              "a": 8,
+              "b": 15,
+              "c": 17
+            },
+            {
+              "a": 9,
+              "b": 12,
+              "c": 15
+            },
+            {
+              "a": 12,
+              "b": 16,
+              "c": 20
+            },
+            {
+              "a": 7,
+              "b": 24,
+              "c": 25
+            },
+            {
+              "a": 15,
+              "b": 20,
+              "c": 25
+            },
+            {
+              "a": 20,
+              "b": 21,
+              "c": 29
+            },
+            {
+              "a": 10,
+              "b": 24,
+              "c": 26
+            },
+            {
+              "a": 12,
+              "b": 35,
+              "c": 37
+            },
+            {
+              "a": 9,
+              "b": 40,
+              "c": 41
+            },
+            {
+              "a": 16,
+              "b": 30,
+              "c": 34
+            },
+            {
+              "a": 18,
+              "b": 24,
+              "c": 30
+            },
+            {
+              "a": 24,
+              "b": 32,
+              "c": 40
+            },
+            {
+              "a": 21,
+              "b": 28,
+              "c": 35
+            },
+            {
+              "a": 15,
+              "b": 36,
+              "c": 39
+            },
+            {
+              "a": 24,
+              "b": 45,
+              "c": 51
+            },
+            {
+              "a": 30,
+              "b": 40,
+              "c": 50
+            },
+            {
+              "a": 14,
+              "b": 48,
+              "c": 50
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "summe-aufgabe",
+        "typ": "zahl",
+        "frage": "Berechne: **√{t.a*t.a} + √{t.b*t.b}**",
+        "antwort": "{t.a+t.b}",
+        "kompetenz": "MS4-ZM-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "fehler": [
+          "summe-zusammengefasst"
+        ],
+        "hilfen": [
+          "Zieh jede Wurzel **einzeln**.",
+          "√{t.a*t.a} = {t.a}"
+        ],
+        "loesungsweg": "√{t.a*t.a} + √{t.b*t.b} = {t.a} + {t.b} = {t.a+t.b}"
+      }
+    },
+    {
+      "id": "gleichung",
+      "beschreibung": "Quadratische Gleichung x² = n: negative Lösung. (Standard AHS)",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 21
+        }
+      },
+      "aufgabe": {
+        "id": "gleichung-aufgabe",
+        "typ": "zahl",
+        "frage": "Die Gleichung **x² = {a*a}** hat zwei Lösungen. Gib die **negative** Lösung an.",
+        "antwort": "{0-a}",
+        "kompetenz": "MS4-ZM-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "fehler": [
+          "nur-positiv"
+        ],
+        "hilfen": [
+          "Welche Zahlen ergeben quadriert {a*a}?",
+          "Auch (−{a})² = {a*a}."
+        ],
+        "loesungsweg": "x = {a} oder x = −{a}, denn (−{a})² = {a*a}"
+      }
+    }
+  ],
+  "fehlerkatalog": [
+    {
+      "id": "groessere-zahl",
+      "beschreibung": "Größere Zahl angegeben.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a+1}"
+      },
+      "rueckmeldung": "Das ist die **größere** Zahl. Gesucht ist die kleinere."
+    },
+    {
+      "id": "halbiert",
+      "beschreibung": "Durch 2 geteilt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{(a*a+s)/2}"
+      },
+      "rueckmeldung": "Die Wurzel ist **nicht** die Hälfte. Suche Quadratzahlen in der Nähe."
+    },
+    {
+      "id": "produkt-ohne-wurzel",
+      "beschreibung": "Wurzel vergessen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{k*k*s*s*t*t}"
+      },
+      "rueckmeldung": "Das ist das Produkt **unter** der Wurzel. Zieh noch die Wurzel."
+    },
+    {
+      "id": "quadrat-gelassen",
+      "beschreibung": "Quadratzahl nicht gewurzelt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a*a}"
+      },
+      "rueckmeldung": "Vor die Wurzel kommt **√{a*a} = {a}**, nicht {a*a}."
+    },
+    {
+      "id": "komma-falsch",
+      "beschreibung": "Komma falsch gesetzt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{dez: a/100}"
+      },
+      "rueckmeldung": "Probe: {dez: a/100} · {dez: a/100} ist viel kleiner als {dez: a*a/100}. √100 = **10**, also durch 10."
+    },
+    {
+      "id": "summe-zusammengefasst",
+      "beschreibung": "Erst addiert, dann gewurzelt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{t.c}"
+      },
+      "rueckmeldung": "√a + √b ist **nicht** √(a + b)! Zieh jede Wurzel einzeln."
+    },
+    {
+      "id": "nur-positiv",
+      "beschreibung": "Positive Lösung angegeben.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a}"
+      },
+      "rueckmeldung": "Das ist die **positive** Lösung. Auch eine negative Zahl ergibt quadriert {a*a}."
+    }
+  ],
+  "hausuebung": {
+    "einleitung": "Deine Hausübung: Suche Quadratzahlen – zum Einschachteln und zum Vereinfachen.",
+    "aufgaben": [
+      {
+        "vorlage": "schaetzen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "teilweise",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "produkt",
+        "anzahl": 1
+      },
+      {
+        "id": "h-feld",
+        "typ": "zahl",
+        "frage": "Ein quadratisches Feld hat **1 600 m²**. Wie viele Meter Zaun braucht man rundherum?",
+        "antwort": "160",
+        "einheit": "m",
+        "textaufgabe": true,
+        "kompetenz": "MS4-ZM-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "a = √1 600 = 40 m.",
+          "u = 4 · a."
+        ],
+        "loesungsweg": "a = 40 m, u = 160 m"
+      },
+      {
+        "id": "h-fall",
+        "typ": "zahl",
+        "frage": "Ein Stein braucht für h Meter Fall etwa **t = √(h : 5)** Sekunden. Wie lange fällt er von einem **80 m** hohen Turm?",
+        "antwort": "4",
+        "einheit": "s",
+        "textaufgabe": true,
+        "kompetenz": "MS4-ZM-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "80 : 5 = 16.",
+          "√16."
+        ],
+        "loesungsweg": "t = √16 = 4 s"
+      }
+    ]
+  },
+  "wiederholung": {
+    "abstaendeTage": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "aufgaben": [
+      {
+        "vorlage": "schaetzen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "produkt",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "teilweise",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "dezimal",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "summe",
+        "anzahl": 1
+      }
+    ]
+  },
+  "lernzielkontrolle": {
+    "einleitung": "Jetzt kannst du zeigen, was du gelernt hast – wie bei einer kleinen Schularbeit. Es gibt keine Tipps und du hast pro Aufgabe einen Versuch. Am Ende siehst du, was du schon sicher kannst und was du noch üben solltest.",
+    "aufgaben": [
+      {
+        "vorlage": "schaetzen",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "dezimal",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "produkt",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "teilweise",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "produkt",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "teilweise",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "schaetzen",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "summe",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "gleichung",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "summe",
+        "niveau": "standardAHS"
+      }
+    ]
+  }
+}

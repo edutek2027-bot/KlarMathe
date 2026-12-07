@@ -2,7 +2,7 @@
   "$schema": "../../schema/lehrplan.schema.json",
   "schulart": "Mittelschule",
   "quelle": "PRÜFEN: Fundstelle im RIS eintragen (Lehrplan der Mittelschule, Unterrichtsgegenstand Mathematik)",
-  "hinweis": "Die Arbeitstitel und die Einteilung der 1. bis 3. Klasse sind ein Vorschlag von KlarMathe und keine offiziellen Formulierungen. Die offiziellen Texte bitte aus dem RIS in das Feld „lehrplantext“ kopieren und die Einteilung dabei überprüfen.",
+  "hinweis": "Die Arbeitstitel und die Einteilung der 1. bis 4. Klasse sind ein Vorschlag von KlarMathe und keine offiziellen Formulierungen. Die offiziellen Texte bitte aus dem RIS in das Feld „lehrplantext“ kopieren und die Einteilung dabei überprüfen.",
   "kompetenzen": [
     {
       "code": "MS1-ZM-01",
@@ -353,6 +353,113 @@
       "lehrplantext": "PRÜFEN: Text aus RIS übernehmen",
       "voraussetzungen": [
         "MS2-DZ-01"
+      ]
+    },
+    {
+      "code": "MS4-ZM-01",
+      "klasse": 4,
+      "kompetenzbereich": "Zahlen und Maße",
+      "arbeitstitel": "Quadratwurzeln und reelle Zahlen",
+      "lehrplantext": "PRÜFEN: Text aus RIS übernehmen",
+      "voraussetzungen": [
+        "MS3-ZM-03"
+      ]
+    },
+    {
+      "code": "MS4-ZM-02",
+      "klasse": 4,
+      "kompetenzbereich": "Zahlen und Maße",
+      "arbeitstitel": "Zinsen und Zinseszins",
+      "lehrplantext": "PRÜFEN: Text aus RIS übernehmen",
+      "voraussetzungen": [
+        "MS3-ZM-04",
+        "MS3-ZM-03"
+      ]
+    },
+    {
+      "code": "MS4-VF-01",
+      "klasse": 4,
+      "kompetenzbereich": "Variablen und Funktionen",
+      "arbeitstitel": "Formeln umformen",
+      "lehrplantext": "PRÜFEN: Text aus RIS übernehmen",
+      "voraussetzungen": [
+        "MS3-VF-02"
+      ]
+    },
+    {
+      "code": "MS4-VF-02",
+      "klasse": 4,
+      "kompetenzbereich": "Variablen und Funktionen",
+      "arbeitstitel": "Lineare Funktionen",
+      "lehrplantext": "PRÜFEN: Text aus RIS übernehmen",
+      "voraussetzungen": [
+        "MS2-VF-02",
+        "MS3-VF-02"
+      ]
+    },
+    {
+      "code": "MS4-VF-03",
+      "klasse": 4,
+      "kompetenzbereich": "Variablen und Funktionen",
+      "arbeitstitel": "Lineare Gleichungssysteme",
+      "lehrplantext": "PRÜFEN: Text aus RIS übernehmen",
+      "voraussetzungen": [
+        "MS4-VF-02",
+        "MS3-VF-02"
+      ]
+    },
+    {
+      "code": "MS4-FK-01",
+      "klasse": 4,
+      "kompetenzbereich": "Figuren und Körper",
+      "arbeitstitel": "Zylinder: Oberfläche und Volumen",
+      "lehrplantext": "PRÜFEN: Text aus RIS übernehmen",
+      "voraussetzungen": [
+        "MS3-FK-02",
+        "MS2-FK-04"
+      ]
+    },
+    {
+      "code": "MS4-FK-02",
+      "klasse": 4,
+      "kompetenzbereich": "Figuren und Körper",
+      "arbeitstitel": "Pyramide und Kegel",
+      "lehrplantext": "PRÜFEN: Text aus RIS übernehmen",
+      "voraussetzungen": [
+        "MS4-FK-01",
+        "MS3-FK-01"
+      ]
+    },
+    {
+      "code": "MS4-FK-03",
+      "klasse": 4,
+      "kompetenzbereich": "Figuren und Körper",
+      "arbeitstitel": "Kugel",
+      "lehrplantext": "PRÜFEN: Text aus RIS übernehmen",
+      "voraussetzungen": [
+        "MS4-FK-01",
+        "MS3-ZM-03"
+      ]
+    },
+    {
+      "code": "MS4-DZ-01",
+      "klasse": 4,
+      "kompetenzbereich": "Daten und Zufall",
+      "arbeitstitel": "Median, Quartile und Boxplot",
+      "lehrplantext": "PRÜFEN: Text aus RIS übernehmen",
+      "voraussetzungen": [
+        "MS2-DZ-01"
+      ]
+    },
+    {
+      "code": "MS4-DZ-02",
+      "klasse": 4,
+      "kompetenzbereich": "Daten und Zufall",
+      "arbeitstitel": "Kreisdiagramme und Diagramme kritisch lesen",
+      "lehrplantext": "PRÜFEN: Text aus RIS übernehmen",
+      "voraussetzungen": [
+        "MS3-ZM-04",
+        "MS4-DZ-01"
       ]
     }
   ]
