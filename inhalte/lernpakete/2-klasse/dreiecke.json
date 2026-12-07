@@ -1,0 +1,1226 @@
+{
+  "$schema": "../../../schema/lernpaket.schema.json",
+  "status": "fertig",
+  "id": "dreiecke",
+  "titel": "Dreiecke",
+  "version": 1,
+  "kurzbeschreibung": "Du benennst Ecken, Seiten und Winkel, nutzt die Winkelsumme 180°, unterscheidest Dreiecksarten, berechnest Umfänge und prüfst, ob ein Dreieck möglich ist.",
+  "lehrplanBezug": {
+    "klasse": 2,
+    "kompetenzbereich": "Figuren und Körper",
+    "kompetenzen": [
+      "MS2-FK-01"
+    ],
+    "handlungsbereiche": [
+      "Darstellen und Interpretieren",
+      "Operieren",
+      "Vermuten und Begründen",
+      "Modellieren und Problemlösen"
+    ]
+  },
+  "vorwissenCheck": {
+    "einleitung": "Bevor wir starten: Winkel aus der 1. Klasse.",
+    "aufgaben": [
+      {
+        "id": "vw-gerade",
+        "typ": "zahl",
+        "frage": "Zwei Winkel bilden zusammen einen gestreckten Winkel. Einer ist 65°. Wie groß ist der andere?",
+        "antwort": "115",
+        "einheit": "°",
+        "kompetenz": "MS1-FK-02",
+        "hilfen": [
+          "Ein gestreckter Winkel hat 180°.",
+          "180 − 65."
+        ],
+        "loesungsweg": "180° − 65° = 115°."
+      },
+      {
+        "id": "vw-stumpf",
+        "typ": "auswahl",
+        "frage": "Wie heißt ein Winkel mit **120°**?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "spitzer Winkel"
+          },
+          {
+            "id": "b",
+            "text": "rechter Winkel"
+          },
+          {
+            "id": "c",
+            "text": "stumpfer Winkel"
+          }
+        ],
+        "richtig": [
+          "c"
+        ],
+        "kompetenz": "MS1-FK-02",
+        "hilfen": [
+          "Größer als 90°, kleiner als 180°.",
+          "Stumpf."
+        ],
+        "loesungsweg": "120° ist ein stumpfer Winkel."
+      },
+      {
+        "id": "vw-rechter",
+        "typ": "zahl",
+        "frage": "Wie viel Grad hat ein rechter Winkel?",
+        "antwort": "90",
+        "einheit": "°",
+        "kompetenz": "MS1-FK-02",
+        "hilfen": [
+          "Heftecke.",
+          "90°."
+        ],
+        "loesungsweg": "90°."
+      },
+      {
+        "id": "vw-rechnen",
+        "typ": "zahl",
+        "frage": "Rechne: 180 − 47 − 68",
+        "antwort": "65",
+        "kompetenz": "MS1-ZM-02",
+        "hilfen": [
+          "180 − 47 = 133.",
+          "133 − 68."
+        ],
+        "loesungsweg": "65."
+      },
+      {
+        "id": "vw-umfang",
+        "typ": "zahl",
+        "frage": "Ein Quadrat hat 5 cm Seitenlänge. Wie groß ist der Umfang?",
+        "antwort": "20",
+        "einheit": "cm",
+        "kompetenz": "MS1-FK-03",
+        "hilfen": [
+          "4 Seiten.",
+          "4 · 5."
+        ],
+        "loesungsweg": "20 cm."
+      }
+    ],
+    "bestehensgrenze": 0.6,
+    "beiNichtBestehen": {
+      "text": "Einige Grundlagen sitzen noch nicht ganz. Wiederhole zuerst **Winkel**. Du kannst aber auch gleich weitermachen.",
+      "empfehlung": [
+        "MS1-FK-02"
+      ]
+    }
+  },
+  "erklaerung": {
+    "einleitung": "Dreiecke sind die einfachsten Vielecke – und sehr stabil. Darum stecken sie in Brücken, Dachstühlen und Strommasten.",
+    "abschnitte": [
+      {
+        "titel": "Bezeichnungen",
+        "text": "Die Ecken heißen **A, B, C** (gegen den Uhrzeigersinn).\nDie Seiten heißen **a, b, c** – jede liegt **gegenüber** der Ecke mit demselben Buchstaben.\nDie Winkel heißen **α** (Alpha) bei A, **β** (Beta) bei B, **γ** (Gamma) bei C.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 12,
+            "hoehe": 7,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    10,
+                    1
+                  ],
+                  [
+                    7,
+                    6
+                  ]
+                ]
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  10,
+                  1
+                ],
+                "bis": [
+                  1,
+                  1
+                ],
+                "name": "c",
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  7,
+                  6
+                ],
+                "bis": [
+                  10,
+                  1
+                ],
+                "name": "a",
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  1,
+                  1
+                ],
+                "bis": [
+                  7,
+                  6
+                ],
+                "name": "b",
+                "endpunkte": false
+              },
+              {
+                "typ": "punkt",
+                "bei": [
+                  1,
+                  1
+                ],
+                "name": "A",
+                "namenSeite": "unten-links"
+              },
+              {
+                "typ": "punkt",
+                "bei": [
+                  10,
+                  1
+                ],
+                "name": "B",
+                "namenSeite": "unten-rechts"
+              },
+              {
+                "typ": "punkt",
+                "bei": [
+                  7,
+                  6
+                ],
+                "name": "C"
+              },
+              {
+                "typ": "winkel",
+                "bei": [
+                  1,
+                  1
+                ],
+                "a": [
+                  10,
+                  1
+                ],
+                "b": [
+                  7,
+                  6
+                ],
+                "schenkel": false,
+                "name": "α"
+              },
+              {
+                "typ": "winkel",
+                "bei": [
+                  10,
+                  1
+                ],
+                "a": [
+                  7,
+                  6
+                ],
+                "b": [
+                  1,
+                  1
+                ],
+                "schenkel": false,
+                "name": "β"
+              },
+              {
+                "typ": "winkel",
+                "bei": [
+                  7,
+                  6
+                ],
+                "a": [
+                  1,
+                  1
+                ],
+                "b": [
+                  10,
+                  1
+                ],
+                "schenkel": false,
+                "name": "γ"
+              }
+            ],
+            "beschreibung": "Ein Dreieck ABC. Die Seite c liegt gegenüber von C, a gegenüber von A, b gegenüber von B. Die Winkel heißen α bei A, β bei B und γ bei C."
+          }
+        ]
+      },
+      {
+        "titel": "Die Winkelsumme",
+        "text": "Die drei Winkel eines Dreiecks ergeben zusammen **immer 180°**:\n**α + β + γ = 180°**\nProbiere es aus: Reiß die drei Ecken eines Papierdreiecks ab und lege sie aneinander – sie bilden einen gestreckten Winkel."
+      },
+      {
+        "titel": "Arten nach den Seiten",
+        "text": "**gleichseitig:** alle drei Seiten gleich lang (alle Winkel 60°)\n**gleichschenklig:** zwei Seiten (Schenkel) gleich lang; die dritte heißt **Basis**. Die beiden **Basiswinkel** sind gleich groß.\n**ungleichseitig (allgemein):** alle Seiten verschieden lang",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 8,
+            "hoehe": 7,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    7,
+                    1
+                  ],
+                  [
+                    4,
+                    6
+                  ]
+                ]
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  7,
+                  1
+                ],
+                "bis": [
+                  1,
+                  1
+                ],
+                "name": "Basis",
+                "endpunkte": false
+              },
+              {
+                "typ": "winkel",
+                "bei": [
+                  1,
+                  1
+                ],
+                "a": [
+                  7,
+                  1
+                ],
+                "b": [
+                  4,
+                  6
+                ],
+                "schenkel": false
+              },
+              {
+                "typ": "winkel",
+                "bei": [
+                  7,
+                  1
+                ],
+                "a": [
+                  4,
+                  6
+                ],
+                "b": [
+                  1,
+                  1
+                ],
+                "schenkel": false
+              }
+            ],
+            "beschreibung": "Ein gleichschenkliges Dreieck: zwei gleich lange Schenkel, die Basiswinkel unten sind gleich groß."
+          }
+        ]
+      },
+      {
+        "titel": "Arten nach den Winkeln",
+        "text": "**spitzwinklig:** alle Winkel kleiner als 90°\n**rechtwinklig:** ein Winkel ist genau 90°\n**stumpfwinklig:** ein Winkel ist größer als 90°\nEin Dreieck kann höchstens **einen** rechten oder stumpfen Winkel haben.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 8,
+            "hoehe": 7,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    7,
+                    1
+                  ],
+                  [
+                    1,
+                    6
+                  ]
+                ]
+              },
+              {
+                "typ": "rechterWinkel",
+                "bei": [
+                  1,
+                  1
+                ],
+                "a": [
+                  2,
+                  1
+                ],
+                "b": [
+                  1,
+                  2
+                ]
+              }
+            ],
+            "beschreibung": "Ein rechtwinkliges Dreieck mit einem rechten Winkel unten links."
+          },
+          {
+            "art": "geometrie",
+            "breite": 10,
+            "hoehe": 5,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    9,
+                    1
+                  ],
+                  [
+                    3,
+                    3
+                  ]
+                ]
+              },
+              {
+                "typ": "winkel",
+                "bei": [
+                  3,
+                  3
+                ],
+                "a": [
+                  1,
+                  1
+                ],
+                "b": [
+                  9,
+                  1
+                ],
+                "schenkel": false
+              }
+            ],
+            "beschreibung": "Ein stumpfwinkliges Dreieck: Der Winkel oben ist größer als 90°."
+          }
+        ]
+      },
+      {
+        "titel": "Umfang",
+        "text": "Der Umfang ist die Summe aller Seiten: **u = a + b + c**\nGleichschenklig: u = Basis + 2 · Schenkel\nGleichseitig: u = 3 · a"
+      },
+      {
+        "titel": "Wann gibt es ein Dreieck?",
+        "text": "Die beiden kürzeren Seiten müssen zusammen **länger** sein als die längste Seite (**Dreiecksungleichung**).\n3 cm, 4 cm, 6 cm: 3 + 4 = 7 > 6 → möglich.\n2 cm, 3 cm, 7 cm: 2 + 3 = 5 < 7 → **nicht** möglich."
+      },
+      {
+        "titel": "Konstruieren (SSS)",
+        "text": "Sind alle drei Seiten gegeben (z. B. c = 6 cm, a = 4 cm, b = 5 cm):\n1. Zeichne die Seite c = AB.\n2. Kreisbogen um A mit Radius b.\n3. Kreisbogen um B mit Radius a.\n4. Der Schnittpunkt ist C. Verbinde."
+      }
+    ]
+  },
+  "musterbeispiele": [
+    {
+      "titel": "Dritten Winkel berechnen",
+      "aufgabe": "α = 48°, β = 75°. Berechne γ und bestimme die Dreiecksart.",
+      "schritte": [
+        {
+          "schritt": "γ = 180° − 48° − 75° = 57°",
+          "begruendung": "Winkelsumme 180°."
+        },
+        {
+          "schritt": "48°, 75°, 57° – alle kleiner als 90°",
+          "begruendung": "Winkel prüfen."
+        }
+      ],
+      "ergebnis": "γ = 57°, das Dreieck ist spitzwinklig."
+    },
+    {
+      "titel": "Gleichschenkliges Dreieck",
+      "aufgabe": "Ein gleichschenkliges Dreieck hat an der Spitze 40°. Wie groß sind die Basiswinkel?",
+      "schritte": [
+        {
+          "schritt": "180° − 40° = 140°",
+          "begruendung": "Für beide Basiswinkel zusammen."
+        },
+        {
+          "schritt": "140° : 2 = 70°",
+          "begruendung": "Die Basiswinkel sind gleich groß."
+        }
+      ],
+      "ergebnis": "Jeder Basiswinkel hat 70°."
+    }
+  ],
+  "ueben": {
+    "grundlagen": [
+      {
+        "vorlage": "dritter-winkel",
+        "anzahl": 3
+      },
+      {
+        "vorlage": "umfang-gleichschenklig",
+        "anzahl": 2
+      },
+      {
+        "id": "g-seiten",
+        "typ": "auswahl",
+        "frage": "Ein Dreieck hat die Seiten 5 cm, 5 cm und 5 cm. Wie heißt es?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "gleichseitig"
+          },
+          {
+            "id": "b",
+            "text": "gleichschenklig, aber nicht gleichseitig"
+          },
+          {
+            "id": "c",
+            "text": "ungleichseitig"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS2-FK-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Wie viele Seiten sind gleich lang?",
+          "Alle drei."
+        ],
+        "loesungsweg": "Alle Seiten gleich lang: gleichseitig."
+      },
+      {
+        "id": "g-zwei-rechte",
+        "typ": "auswahl",
+        "frage": "Kann ein Dreieck **zwei rechte Winkel** haben?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Ja"
+          },
+          {
+            "id": "b",
+            "text": "Nein"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS2-FK-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "90° + 90° = ?",
+          "Dann bleibt für den dritten Winkel nichts übrig."
+        ],
+        "loesungsweg": "90° + 90° = 180° – für den dritten Winkel bliebe 0°. Unmöglich."
+      }
+    ],
+    "standard": [
+      {
+        "vorlage": "basiswinkel",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "spitzenwinkel",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "art-recht",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "art-stumpf",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "art-spitz",
+        "anzahl": 1
+      },
+      {
+        "id": "s-gleichseitig",
+        "typ": "zahl",
+        "frage": "Wie groß ist jeder Winkel in einem **gleichseitigen** Dreieck?",
+        "antwort": "60",
+        "einheit": "°",
+        "kompetenz": "MS2-FK-01",
+        "handlungsbereich": "Operieren",
+        "hilfen": [
+          "Alle drei Winkel sind gleich groß.",
+          "180 : 3."
+        ],
+        "loesungsweg": "180° : 3 = 60°."
+      }
+    ],
+    "standardAHS": [
+      {
+        "id": "a-aussen",
+        "typ": "zahl",
+        "frage": "In einem Dreieck ist α = 50° und β = 60°. Wie groß ist der **Nebenwinkel** von γ (er ergänzt γ zu 180°)?",
+        "antwort": "110",
+        "einheit": "°",
+        "kompetenz": "MS2-FK-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Berechne zuerst γ.",
+          "γ = 70°. Nebenwinkel: 180° − 70°."
+        ],
+        "loesungsweg": "γ = 70°, Nebenwinkel = 110° (= α + β!)."
+      },
+      {
+        "vorlage": "schenkel-aus-umfang",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "moeglich-ja",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "moeglich-nein",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "verhaeltnis",
+        "anzahl": 2
+      }
+    ]
+  },
+  "vorlagen": [
+    {
+      "id": "dritter-winkel",
+      "beschreibung": "Den dritten Winkel mit der Winkelsumme berechnen.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 25,
+          "max": 95
+        },
+        "b": {
+          "art": "ganz",
+          "min": 20,
+          "max": 70
+        }
+      },
+      "aufgabe": {
+        "id": "dritter-winkel-aufgabe",
+        "typ": "zahl",
+        "frage": "In einem Dreieck ist **α = {a}°** und **β = {b}°**. Wie groß ist **γ**?",
+        "antwort": "{180-a-b}",
+        "einheit": "°",
+        "kompetenz": "MS2-FK-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "von-360",
+          "nur-summe"
+        ],
+        "hilfen": [
+          "Die drei Winkel eines Dreiecks ergeben zusammen **180°**.",
+          "γ = 180° − {a}° − {b}°"
+        ],
+        "loesungsweg": "γ = 180° − {a}° − {b}° = {180-a-b}°"
+      }
+    },
+    {
+      "id": "basiswinkel",
+      "beschreibung": "Basiswinkel im gleichschenkligen Dreieck aus dem Winkel an der Spitze.",
+      "parameter": {
+        "h": {
+          "art": "ganz",
+          "min": 10,
+          "max": 70
+        }
+      },
+      "aufgabe": {
+        "id": "basiswinkel-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein **gleichschenkliges** Dreieck hat an der Spitze den Winkel **γ = {2*h}°**. Wie groß ist jeder der beiden **Basiswinkel**?",
+        "antwort": "{90-h}",
+        "einheit": "°",
+        "kompetenz": "MS2-FK-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "nicht-halbiert"
+        ],
+        "hilfen": [
+          "Die beiden Basiswinkel sind **gleich groß**.",
+          "180° − {2*h}° = {180-2*h}°. Das teilen sich zwei Winkel."
+        ],
+        "loesungsweg": "180° − {2*h}° = {180-2*h}°. {180-2*h}° : 2 = {90-h}°."
+      }
+    },
+    {
+      "id": "spitzenwinkel",
+      "beschreibung": "Winkel an der Spitze aus dem Basiswinkel.",
+      "parameter": {
+        "b": {
+          "art": "ganz",
+          "min": 35,
+          "max": 85
+        }
+      },
+      "aufgabe": {
+        "id": "spitzenwinkel-aufgabe",
+        "typ": "zahl",
+        "frage": "In einem **gleichschenkligen** Dreieck ist ein **Basiswinkel {b}°** groß. Wie groß ist der Winkel an der **Spitze**?",
+        "antwort": "{180-2*b}",
+        "einheit": "°",
+        "kompetenz": "MS2-FK-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "nur-ein-basiswinkel"
+        ],
+        "hilfen": [
+          "Der zweite Basiswinkel ist **auch** {b}°.",
+          "180° − {b}° − {b}°"
+        ],
+        "loesungsweg": "180° − 2 · {b}° = {180-2*b}°"
+      }
+    },
+    {
+      "id": "art-recht",
+      "beschreibung": "Dreiecksart erkennen: rechtwinklig.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 20,
+          "max": 70
+        }
+      },
+      "aufgabe": {
+        "id": "art-recht-aufgabe",
+        "typ": "auswahl",
+        "frage": "In einem Dreieck ist **α = {a}°** und **β = {90-a}°**. Welche Art von Dreieck ist es?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "spitzwinklig"
+          },
+          {
+            "id": "b",
+            "text": "rechtwinklig"
+          },
+          {
+            "id": "c",
+            "text": "stumpfwinklig"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS2-FK-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Berechne zuerst den dritten Winkel: γ = 180° − {a}° − {90-a}°.",
+          "Ist ein Winkel genau 90°, größer als 90° – oder sind alle kleiner als 90°?"
+        ],
+        "loesungsweg": "γ = 180° − {a}° − {90-a}° = {180-a-(90-a)}°. Ein Winkel ist 90°: rechtwinklig."
+      }
+    },
+    {
+      "id": "art-stumpf",
+      "beschreibung": "Dreiecksart erkennen: stumpfwinklig.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 10,
+          "max": 40
+        },
+        "b": {
+          "art": "ganz",
+          "min": 10,
+          "max": 40
+        }
+      },
+      "aufgabe": {
+        "id": "art-stumpf-aufgabe",
+        "typ": "auswahl",
+        "frage": "In einem Dreieck ist **α = {a}°** und **β = {b}°**. Welche Art von Dreieck ist es?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "spitzwinklig"
+          },
+          {
+            "id": "b",
+            "text": "rechtwinklig"
+          },
+          {
+            "id": "c",
+            "text": "stumpfwinklig"
+          }
+        ],
+        "richtig": [
+          "c"
+        ],
+        "kompetenz": "MS2-FK-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Berechne zuerst den dritten Winkel: γ = 180° − {a}° − {b}°.",
+          "Ist ein Winkel genau 90°, größer als 90° – oder sind alle kleiner als 90°?"
+        ],
+        "loesungsweg": "γ = 180° − {a}° − {b}° = {180-a-(b)}°. Ein Winkel ist größer als 90°: stumpfwinklig."
+      }
+    },
+    {
+      "id": "art-spitz",
+      "beschreibung": "Dreiecksart erkennen: spitzwinklig.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 50,
+          "max": 80
+        },
+        "b": {
+          "art": "ganz",
+          "min": 50,
+          "max": 80
+        }
+      },
+      "aufgabe": {
+        "id": "art-spitz-aufgabe",
+        "typ": "auswahl",
+        "frage": "In einem Dreieck ist **α = {a}°** und **β = {b}°**. Welche Art von Dreieck ist es?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "spitzwinklig"
+          },
+          {
+            "id": "b",
+            "text": "rechtwinklig"
+          },
+          {
+            "id": "c",
+            "text": "stumpfwinklig"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS2-FK-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Berechne zuerst den dritten Winkel: γ = 180° − {a}° − {b}°.",
+          "Ist ein Winkel genau 90°, größer als 90° – oder sind alle kleiner als 90°?"
+        ],
+        "loesungsweg": "γ = 180° − {a}° − {b}° = {180-a-(b)}°. Alle drei Winkel sind kleiner als 90°: spitzwinklig."
+      }
+    },
+    {
+      "id": "umfang-gleichschenklig",
+      "beschreibung": "Umfang eines gleichschenkligen Dreiecks.",
+      "parameter": {
+        "c": {
+          "art": "ganz",
+          "min": 3,
+          "max": 12
+        },
+        "a": {
+          "art": "ganz",
+          "min": 4,
+          "max": 15
+        }
+      },
+      "aufgabe": {
+        "id": "umfang-gleichschenklig-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein **gleichschenkliges** Dreieck hat die Basis **c = {c} cm** und die Schenkel **a = b = {a} cm**. Wie groß ist der Umfang?",
+        "antwort": "{c+2*a}",
+        "einheit": "cm",
+        "kompetenz": "MS2-FK-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "ein-schenkel"
+        ],
+        "hilfen": [
+          "Der Umfang ist die Summe **aller drei** Seiten.",
+          "Zwei Seiten sind {a} cm lang."
+        ],
+        "loesungsweg": "u = {c} + {a} + {a} = {c+2*a} cm"
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "a",
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "schenkel-aus-umfang",
+      "beschreibung": "Schenkellänge aus dem Umfang. (Standard AHS)",
+      "parameter": {
+        "c": {
+          "art": "ganz",
+          "min": 3,
+          "max": 12
+        },
+        "a": {
+          "art": "ganz",
+          "min": 4,
+          "max": 15
+        }
+      },
+      "aufgabe": {
+        "id": "schenkel-aus-umfang-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein gleichschenkliges Dreieck hat den Umfang **{c+2*a} cm** und die Basis **{c} cm**. Wie lang ist ein Schenkel?",
+        "antwort": "{a}",
+        "einheit": "cm",
+        "kompetenz": "MS2-FK-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "fehler": [
+          "schenkel-nicht-halbiert"
+        ],
+        "hilfen": [
+          "Zieh zuerst die Basis vom Umfang ab.",
+          "Was übrig bleibt, gehört zu **zwei** gleich langen Schenkeln."
+        ],
+        "loesungsweg": "{c+2*a} − {c} = {2*a} cm. {2*a} : 2 = {a} cm."
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "a",
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moeglich-ja",
+      "beschreibung": "Dreiecksungleichung: Dreieck möglich. (Standard AHS)",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 3,
+          "max": 9
+        },
+        "b": {
+          "art": "ganz",
+          "min": 3,
+          "max": 9
+        },
+        "d": {
+          "art": "ganz",
+          "min": 1,
+          "max": 2
+        }
+      },
+      "aufgabe": {
+        "id": "moeglich-ja-aufgabe",
+        "typ": "auswahl",
+        "frage": "Kann man aus drei Stäben mit **{a} cm**, **{b} cm** und **{a+b-d} cm** ein Dreieck legen?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Ja"
+          },
+          {
+            "id": "b",
+            "text": "Nein"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS2-FK-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Die zwei kürzeren Seiten müssen zusammen **länger** sein als die längste.",
+          "Vergleiche: Sind {a} + {b} = {a+b} mehr als {a+b-d}?"
+        ],
+        "loesungsweg": "{a} + {b} = {a+b} > {a+b-d}: Die Stäbe reichen, das Dreieck ist möglich."
+      }
+    },
+    {
+      "id": "moeglich-nein",
+      "beschreibung": "Dreiecksungleichung: Dreieck nicht möglich. (Standard AHS)",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 7
+        },
+        "b": {
+          "art": "ganz",
+          "min": 2,
+          "max": 7
+        },
+        "d": {
+          "art": "ganz",
+          "min": 1,
+          "max": 4
+        }
+      },
+      "aufgabe": {
+        "id": "moeglich-nein-aufgabe",
+        "typ": "auswahl",
+        "frage": "Kann man aus drei Stäben mit **{a} cm**, **{b} cm** und **{a+b+d} cm** ein Dreieck legen?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Ja"
+          },
+          {
+            "id": "b",
+            "text": "Nein"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS2-FK-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Die zwei kürzeren Seiten müssen zusammen **länger** sein als die längste.",
+          "Vergleiche: {a} + {b} = {a+b} – reicht das für {a+b+d}?"
+        ],
+        "loesungsweg": "{a} + {b} = {a+b} < {a+b+d}: Die zwei kurzen Stäbe treffen sich nicht. Kein Dreieck möglich."
+      }
+    },
+    {
+      "id": "verhaeltnis",
+      "beschreibung": "Winkel mit Beziehung „doppelt so groß“. (Standard AHS)",
+      "parameter": {
+        "x": {
+          "art": "ganz",
+          "min": 15,
+          "max": 50
+        }
+      },
+      "aufgabe": {
+        "id": "verhaeltnis-aufgabe",
+        "typ": "zahl",
+        "frage": "In einem Dreieck ist **β doppelt so groß wie α**, und **γ = {180-3*x}°**. Wie groß ist **α**?",
+        "antwort": "{x}",
+        "einheit": "°",
+        "kompetenz": "MS2-FK-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "durch-zwei"
+        ],
+        "hilfen": [
+          "α + β = 180° − {180-3*x}° = {3*x}°.",
+          "β = 2 · α, also α + 2 · α = 3 · α = {3*x}°."
+        ],
+        "loesungsweg": "α + β = {3*x}°, und α + 2α = 3α = {3*x}°, also α = {x}° (und β = {2*x}°)."
+      }
+    }
+  ],
+  "fehlerkatalog": [
+    {
+      "id": "von-360",
+      "beschreibung": "Von 360° statt 180° abgezogen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{360-a-b}"
+      },
+      "rueckmeldung": "Die Winkelsumme im **Dreieck** ist **180°** (360° gilt für das Viereck)."
+    },
+    {
+      "id": "nur-summe",
+      "beschreibung": "Nur α + β gerechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a+b}"
+      },
+      "rueckmeldung": "Das ist α + β. Gesucht ist γ: Zieh diese Summe von 180° ab."
+    },
+    {
+      "id": "nicht-halbiert",
+      "beschreibung": "Nicht durch 2 geteilt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{180-2*h}"
+      },
+      "rueckmeldung": "Das sind **beide** Basiswinkel zusammen. Jeder einzelne ist die Hälfte."
+    },
+    {
+      "id": "nur-ein-basiswinkel",
+      "beschreibung": "Nur einen Basiswinkel abgezogen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{180-b}"
+      },
+      "rueckmeldung": "Ein gleichschenkliges Dreieck hat **zwei** gleich große Basiswinkel. Zieh {b}° zweimal ab."
+    },
+    {
+      "id": "ein-schenkel",
+      "beschreibung": "Nur einen Schenkel gezählt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{c+a}"
+      },
+      "rueckmeldung": "Ein Dreieck hat **drei** Seiten – beim gleichschenkligen sind zwei davon {a} cm lang."
+    },
+    {
+      "id": "schenkel-nicht-halbiert",
+      "beschreibung": "Nicht durch 2 geteilt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{2*a}"
+      },
+      "rueckmeldung": "Das sind **beide** Schenkel zusammen. Ein Schenkel ist die Hälfte."
+    },
+    {
+      "id": "durch-zwei",
+      "beschreibung": "Durch 2 statt durch 3 geteilt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{3*x/2}"
+      },
+      "rueckmeldung": "α + β sind **drei** gleiche Teile (α + 2α). Teile durch 3."
+    }
+  ],
+  "hausuebung": {
+    "einleitung": "Deine Hausübung: Denk an die Winkelsumme 180°!",
+    "aufgaben": [
+      {
+        "vorlage": "dritter-winkel",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "basiswinkel",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "art-stumpf",
+        "anzahl": 1
+      },
+      {
+        "id": "h-dach",
+        "typ": "zahl",
+        "frage": "Ein Hausdach ist von vorne ein gleichschenkliges Dreieck. Die Dachneigung (Basiswinkel) ist **35°**. Wie groß ist der Winkel am First (oben)?",
+        "antwort": "110",
+        "einheit": "°",
+        "textaufgabe": true,
+        "kompetenz": "MS2-FK-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Zwei Basiswinkel zu je 35°.",
+          "180 − 70."
+        ],
+        "loesungsweg": "180° − 2 · 35° = 110°."
+      },
+      {
+        "id": "h-zaun",
+        "typ": "zahl",
+        "frage": "Ein dreieckiges Beet hat die Seiten 4 m, 5 m und 6 m. Wie viele Meter Zaun braucht man rundherum?",
+        "antwort": "15",
+        "einheit": "m",
+        "textaufgabe": true,
+        "kompetenz": "MS2-FK-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Umfang: alle Seiten.",
+          "4 + 5 + 6."
+        ],
+        "loesungsweg": "u = 15 m."
+      }
+    ]
+  },
+  "wiederholung": {
+    "abstaendeTage": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "aufgaben": [
+      {
+        "vorlage": "dritter-winkel",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "basiswinkel",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "spitzenwinkel",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "art-recht",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "umfang-gleichschenklig",
+        "anzahl": 1
+      }
+    ]
+  },
+  "lernzielkontrolle": {
+    "einleitung": "Jetzt kannst du zeigen, was du gelernt hast – wie bei einer kleinen Schularbeit. Es gibt keine Tipps und du hast pro Aufgabe einen Versuch. Am Ende siehst du, was du schon sicher kannst und was du noch üben solltest.",
+    "aufgaben": [
+      {
+        "vorlage": "dritter-winkel",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "dritter-winkel",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "umfang-gleichschenklig",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "basiswinkel",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "spitzenwinkel",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "art-stumpf",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "art-spitz",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "schenkel-aus-umfang",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "moeglich-nein",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "verhaeltnis",
+        "niveau": "standardAHS"
+      }
+    ]
+  }
+}

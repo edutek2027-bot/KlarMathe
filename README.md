@@ -210,6 +210,17 @@ Dosya: `inhalte/lernpakete/2-klasse/direkte-indirekte-proportionalitaet.json` (y
   yeni gelen hayvanlarla tek başına hesaplamak
 - **Lernzielkontrolle:** 10 soru, üç seviyeden
 
+### 7.2f 2. Klasse – Dreiecke
+Dosya: `inhalte/lernpakete/2-klasse/dreiecke.json` (yetkinlik `MS2-FK-01`)
+
+- **Erklärung:** 7 bölüm (çizimli): köşe/kenar/açı adları (A, B, C – a, b, c – α, β, γ), iç açılar toplamı 180°,
+  kenarlarına göre türler (eşkenar, ikizkenar, çeşitkenar), açılarına göre türler (dar, dik, geniş açılı),
+  çevre, üçgen eşitsizliği, üç kenarı verilen üçgenin çizimi (SSS)
+- **Üben:** 11 şablon (üçüncü açı, taban açıları, tepe açısı, üçgen türünü bulma, çevre; AHS'de çevreden kenar,
+  "Bu çubuklarla üçgen olur mu?", "β, α'nın iki katı")
+- **Fehlerkatalog:** 7 tipik hata, ör. 180° yerine 360° kullanmak, ikiye bölmeyi unutmak, tek taban açısını çıkarmak
+- **Lernzielkontrolle:** 10 soru, üç seviyeden
+
 ### 7.0 İlk ünite: Bruchzahlen darstellen und vergleichen
 Dosya: `inhalte/lernpakete/1-klasse/bruchzahlen-darstellen-vergleichen.json`
 
