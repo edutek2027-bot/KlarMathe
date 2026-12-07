@@ -1,0 +1,834 @@
+{
+  "$schema": "../../../schema/lernpaket.schema.json",
+  "status": "fertig",
+  "id": "potenzen-und-wurzeln",
+  "titel": "Potenzen, Zehnerpotenzen und Quadratwurzeln",
+  "version": 1,
+  "kurzbeschreibung": "Du berechnest Potenzen (auch mit negativer Basis), schreibst große und kleine Zahlen mit Zehnerpotenzen und ziehst Quadratwurzeln.",
+  "lehrplanBezug": {
+    "klasse": 3,
+    "kompetenzbereich": "Zahlen und Maße",
+    "kompetenzen": [
+      "MS3-ZM-03"
+    ],
+    "handlungsbereiche": [
+      "Darstellen und Interpretieren",
+      "Operieren",
+      "Vermuten und Begründen",
+      "Modellieren und Problemlösen"
+    ]
+  },
+  "vorwissenCheck": {
+    "einleitung": "Bevor wir starten: Einmaleins, Multiplizieren mit 10, 100, 1000 und negative Zahlen.",
+    "aufgaben": [
+      {
+        "id": "vw-mal",
+        "typ": "zahl",
+        "frage": "Berechne: 6 · 6",
+        "antwort": "36",
+        "kompetenz": "MS1-ZM-02",
+        "hilfen": [
+          "Einmaleins.",
+          "6 · 6."
+        ],
+        "loesungsweg": "36"
+      },
+      {
+        "id": "vw-drei",
+        "typ": "zahl",
+        "frage": "Berechne: 2 · 2 · 2 · 2",
+        "antwort": "16",
+        "kompetenz": "MS1-ZM-02",
+        "hilfen": [
+          "Schritt für Schritt.",
+          "4 · 4."
+        ],
+        "loesungsweg": "16"
+      },
+      {
+        "id": "vw-tausend",
+        "typ": "zahl",
+        "frage": "Berechne: 35 · 1000",
+        "antwort": "35000",
+        "kompetenz": "MS1-ZM-02",
+        "hilfen": [
+          "An 35 drei Nullen anhängen.",
+          "35 000."
+        ],
+        "loesungsweg": "35 000"
+      },
+      {
+        "id": "vw-komma",
+        "typ": "zahl",
+        "frage": "Berechne: 4 : 100",
+        "antwort": "0,04",
+        "format": "dezimal",
+        "kompetenz": "MS1-ZM-05",
+        "hilfen": [
+          "Komma 2 Stellen nach links.",
+          "0,04."
+        ],
+        "loesungsweg": "0,04"
+      },
+      {
+        "id": "vw-neg",
+        "typ": "zahl",
+        "frage": "Berechne: (−3) · (−3)",
+        "antwort": "9",
+        "kompetenz": "MS3-ZM-02",
+        "hilfen": [
+          "Minus mal Minus.",
+          "3 · 3."
+        ],
+        "loesungsweg": "9"
+      }
+    ],
+    "bestehensgrenze": 0.6,
+    "beiNichtBestehen": {
+      "text": "Einige Grundlagen sitzen noch nicht ganz. Wiederhole zuerst **Mit natürlichen Zahlen rechnen** und **Rationale Zahlen multiplizieren und dividieren**. Du kannst aber auch gleich weitermachen.",
+      "empfehlung": [
+        "MS1-ZM-02",
+        "MS3-ZM-02"
+      ]
+    }
+  },
+  "erklaerung": {
+    "einleitung": "Potenzen sind eine Kurzschrift für wiederholtes Multiplizieren. Mit Zehnerpotenzen schreibt man sehr große und sehr kleine Zahlen übersichtlich.",
+    "abschnitte": [
+      {
+        "titel": "Was ist eine Potenz?",
+        "text": "2 · 2 · 2 · 2 · 2 = **2⁵** (sprich: „2 hoch 5“)\nDie **Basis** (2) wird so oft multipliziert, wie die **Hochzahl** (Exponent, 5) angibt.\n2⁵ = 32\nAchtung: 2⁵ ist **nicht** 2 · 5!"
+      },
+      {
+        "titel": "Quadrat und Kubik",
+        "text": "a² heißt „a **Quadrat**“ – wie die Fläche eines Quadrats: 7² = 49.\na³ heißt „a **hoch drei**“ – wie das Volumen eines Würfels: 4³ = 64.\nBesonderheiten: a¹ = a und a⁰ = 1."
+      },
+      {
+        "titel": "Negative Basis",
+        "text": "(−2)² = (−2) · (−2) = **4**\n(−2)³ = (−2) · (−2) · (−2) = **−8**\nGerade Hochzahl → positiv, ungerade Hochzahl → negativ.\nAber: −2² = −(2²) = −4 (ohne Klammer gehört das Minus nicht zur Basis)."
+      },
+      {
+        "titel": "Zehnerpotenzen",
+        "text": "10¹ = 10, 10² = 100, 10³ = 1 000, 10⁶ = 1 000 000\nDie Hochzahl sagt, wie viele **Nullen** die Zahl hat.\nGroße Zahlen: 3 000 000 = 3 · 10⁶, 4 500 000 = 4,5 · 10⁶ (**wissenschaftliche Schreibweise:** vor dem Komma steht genau **eine** Ziffer)\nKleine Zahlen: 10⁻¹ = 0,1, 10⁻² = 0,01, 10⁻³ = 0,001"
+      },
+      {
+        "titel": "Quadratwurzel",
+        "text": "Die **Quadratwurzel** √a ist die positive Zahl, die mit sich selbst multipliziert a ergibt.\n√49 = 7, denn 7 · 7 = 49.\nDas Wurzelziehen ist die Umkehrung des Quadrierens. Die Quadratzahlen bis 20² zu kennen, hilft sehr!"
+      },
+      {
+        "titel": "Rechenregel",
+        "text": "Potenzen mit **gleicher Basis** multipliziert man, indem man die Hochzahlen **addiert**:\n2³ · 2⁴ = (2 · 2 · 2) · (2 · 2 · 2 · 2) = 2⁷"
+      }
+    ]
+  },
+  "musterbeispiele": [
+    {
+      "titel": "Potenz berechnen",
+      "aufgabe": "Berechne 3⁴ und (−3)³.",
+      "schritte": [
+        {
+          "schritt": "3⁴ = 3 · 3 · 3 · 3 = 81",
+          "begruendung": "Vier Faktoren 3."
+        },
+        {
+          "schritt": "(−3)³ = (−3) · (−3) · (−3) = −27",
+          "begruendung": "Drei Minus → negativ."
+        }
+      ],
+      "ergebnis": "81 und −27"
+    },
+    {
+      "titel": "Wissenschaftliche Schreibweise",
+      "aufgabe": "Die Erde ist etwa 150 000 000 km von der Sonne entfernt. Schreib das als Zehnerpotenz.",
+      "schritte": [
+        {
+          "schritt": "150 000 000 = 1,5 · 100 000 000",
+          "begruendung": "Eine Ziffer vor dem Komma."
+        },
+        {
+          "schritt": "100 000 000 = 10⁸",
+          "begruendung": "8 Nullen."
+        }
+      ],
+      "ergebnis": "1,5 · 10⁸ km"
+    }
+  ],
+  "ueben": {
+    "grundlagen": [
+      {
+        "vorlage": "quadrat",
+        "anzahl": 3
+      },
+      {
+        "vorlage": "wurzel",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "zehnerpotenz",
+        "anzahl": 2
+      },
+      {
+        "id": "g-bedeutung",
+        "typ": "auswahl",
+        "frage": "Was bedeutet 5³?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "5 · 3"
+          },
+          {
+            "id": "b",
+            "text": "5 · 5 · 5"
+          },
+          {
+            "id": "c",
+            "text": "3 · 3 · 3 · 3 · 3"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS3-ZM-03",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Die Basis ist 5.",
+          "Die Hochzahl sagt, wie oft."
+        ],
+        "loesungsweg": "5³ = 5 · 5 · 5 = 125"
+      }
+    ],
+    "standard": [
+      {
+        "vorlage": "potenz",
+        "anzahl": 3
+      },
+      {
+        "vorlage": "negative-basis",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "hochzahl",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "wurzel",
+        "anzahl": 1
+      },
+      {
+        "id": "s-null",
+        "typ": "zahl",
+        "frage": "Berechne: 7⁰ + 7¹",
+        "antwort": "8",
+        "kompetenz": "MS3-ZM-03",
+        "handlungsbereich": "Operieren",
+        "hilfen": [
+          "a⁰ = 1, a¹ = a.",
+          "1 + 7."
+        ],
+        "loesungsweg": "7⁰ + 7¹ = 1 + 7 = 8"
+      },
+      {
+        "id": "s-minus",
+        "typ": "auswahl",
+        "frage": "Welche Rechnung ergibt eine **negative** Zahl?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "(−4)²"
+          },
+          {
+            "id": "b",
+            "text": "(−4)³"
+          },
+          {
+            "id": "c",
+            "text": "(−4)⁴"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS3-ZM-03",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Zähle die Faktoren.",
+          "Ungerade Hochzahl …"
+        ],
+        "loesungsweg": "(−4)³ = −64: ungerade Hochzahl → negativ."
+      }
+    ],
+    "standardAHS": [
+      {
+        "vorlage": "wissenschaftlich",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "klein",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "regel",
+        "anzahl": 2
+      },
+      {
+        "id": "a-licht",
+        "typ": "zahl",
+        "frage": "Licht legt in einer Sekunde etwa **3 · 10⁵ km** zurück. Wie viele km sind das in **100 Sekunden**? Gib die Hochzahl n in 3 · 10ⁿ an.",
+        "antwort": "7",
+        "textaufgabe": true,
+        "kompetenz": "MS3-ZM-03",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "100 = 10².",
+          "10⁵ · 10² = 10^?"
+        ],
+        "loesungsweg": "3 · 10⁵ · 10² = 3 · 10⁷ km"
+      }
+    ]
+  },
+  "vorlagen": [
+    {
+      "id": "quadrat",
+      "beschreibung": "Quadratzahl berechnen.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 21
+        }
+      },
+      "aufgabe": {
+        "id": "quadrat-aufgabe",
+        "typ": "zahl",
+        "frage": "Berechne: **{a}²**",
+        "antwort": "{a^2}",
+        "kompetenz": "MS3-ZM-03",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "mal-zwei"
+        ],
+        "hilfen": [
+          "{a}² bedeutet {a} · {a}.",
+          "Die Hochzahl sagt, **wie oft** die Basis mit sich selbst multipliziert wird."
+        ],
+        "loesungsweg": "{a}² = {a} · {a} = {a^2}"
+      }
+    },
+    {
+      "id": "potenz",
+      "beschreibung": "Potenz mit natürlicher Hochzahl berechnen.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 6
+        },
+        "n": {
+          "art": "ganz",
+          "min": 2,
+          "max": 5
+        }
+      },
+      "aufgabe": {
+        "id": "potenz-aufgabe",
+        "typ": "zahl",
+        "frage": "Berechne: **{a}{hoch: n}**",
+        "antwort": "{a^n}",
+        "kompetenz": "MS3-ZM-03",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "basis-mal-hochzahl"
+        ],
+        "hilfen": [
+          "{a}{hoch: n} heißt: {n}-mal die {a} als Faktor.",
+          "Multipliziere Schritt für Schritt: {a} · {a} = {a^2}, …"
+        ],
+        "loesungsweg": "{a}{hoch: n} = {a^n}"
+      }
+    },
+    {
+      "id": "negative-basis",
+      "beschreibung": "Potenz mit negativer Basis.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 11
+        },
+        "n": {
+          "art": "ganz",
+          "min": 2,
+          "max": 3
+        }
+      },
+      "aufgabe": {
+        "id": "negative-basis-aufgabe",
+        "typ": "zahl",
+        "frage": "Berechne: **{kl: 0-a}{hoch: n}**",
+        "antwort": "{(0-a)^n}",
+        "kompetenz": "MS3-ZM-03",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "neg-vorzeichen"
+        ],
+        "hilfen": [
+          "Die Klammer gehört dazu: {n}-mal der Faktor {kl: 0-a}.",
+          "Gerade Hochzahl → positiv, ungerade Hochzahl → negativ."
+        ],
+        "loesungsweg": "{kl: 0-a}{hoch: n} = {neg: (0-a)^n}"
+      }
+    },
+    {
+      "id": "zehnerpotenz",
+      "beschreibung": "Zahl mit Zehnerpotenz ausschreiben.",
+      "parameter": {
+        "z": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        },
+        "n": {
+          "art": "ganz",
+          "min": 2,
+          "max": 7
+        }
+      },
+      "aufgabe": {
+        "id": "zehnerpotenz-aufgabe",
+        "typ": "zahl",
+        "frage": "Schreib als Zahl ohne Potenz: **{z} · 10{hoch: n}**",
+        "antwort": "{z*10^n}",
+        "kompetenz": "MS3-ZM-03",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "fehler": [
+          "null-zu-wenig",
+          "null-zu-viel"
+        ],
+        "hilfen": [
+          "10{hoch: n} ist eine 1 mit **{n} Nullen**.",
+          "{z} · 10{hoch: n}: an {z} hängst du {n} Nullen an."
+        ],
+        "loesungsweg": "10{hoch: n} = {tsd: 10^n}. {z} · {tsd: 10^n} = {tsd: z*10^n}"
+      }
+    },
+    {
+      "id": "hochzahl",
+      "beschreibung": "Große Zahl als z · 10ⁿ schreiben: Hochzahl bestimmen.",
+      "parameter": {
+        "z": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        },
+        "n": {
+          "art": "ganz",
+          "min": 3,
+          "max": 8
+        }
+      },
+      "aufgabe": {
+        "id": "hochzahl-aufgabe",
+        "typ": "zahl",
+        "frage": "Schreib **{tsd: z*10^n}** in der Form **{z} · 10ⁿ**. Wie groß ist die Hochzahl n?",
+        "antwort": "{n}",
+        "kompetenz": "MS3-ZM-03",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "fehler": [
+          "stellen-gezaehlt"
+        ],
+        "hilfen": [
+          "Zähle die **Nullen** nach der {z}.",
+          "Jede Null ist ein Faktor 10."
+        ],
+        "loesungsweg": "{tsd: z*10^n} = {z} · 10{hoch: n}, also n = {n}"
+      }
+    },
+    {
+      "id": "wurzel",
+      "beschreibung": "Quadratwurzel aus einer Quadratzahl.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 25
+        }
+      },
+      "aufgabe": {
+        "id": "wurzel-aufgabe",
+        "typ": "zahl",
+        "frage": "Berechne: **√{a^2}**",
+        "antwort": "{a}",
+        "kompetenz": "MS3-ZM-03",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "wurzel-halbiert"
+        ],
+        "hilfen": [
+          "Welche Zahl mal sich selbst ergibt {a^2}?",
+          "Probiere: ? · ? = {a^2}"
+        ],
+        "loesungsweg": "√{a^2} = {a}, denn {a} · {a} = {a^2}"
+      }
+    },
+    {
+      "id": "wissenschaftlich",
+      "beschreibung": "Wissenschaftliche Schreibweise mit Dezimalzahl. (Standard AHS)",
+      "parameter": {
+        "m": {
+          "art": "ganz",
+          "min": 11,
+          "max": 99
+        },
+        "n": {
+          "art": "ganz",
+          "min": 4,
+          "max": 9
+        },
+        "w": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "was": "Einwohner hat ein Land"
+            },
+            {
+              "was": "Kilometer ist ein Planet von der Sonne entfernt"
+            },
+            {
+              "was": "Liter Wasser fasst ein Speicher"
+            },
+            {
+              "was": "Euro kostet ein Bauprojekt"
+            },
+            {
+              "was": "Besucher hatte ein Museum in zehn Jahren"
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "wissenschaftlich-aufgabe",
+        "typ": "zahl",
+        "frage": "Etwa **{tsd: m*10^(n-1)}** {w.was}. Schreib die Zahl als **{dez: m/10} · 10ⁿ**. Wie groß ist n?",
+        "antwort": "{n}",
+        "textaufgabe": true,
+        "kompetenz": "MS3-ZM-03",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "fehler": [
+          "nullen-gezaehlt",
+          "ziffern-gezaehlt"
+        ],
+        "hilfen": [
+          "Das Komma wandert von ganz rechts nach links, bis nur noch **eine** Ziffer davor steht.",
+          "Zähle, um wie viele Stellen es wandert."
+        ],
+        "loesungsweg": "{tsd: m*10^(n-1)} = {dez: m/10} · 10{hoch: n} (das Komma wandert {n} Stellen)"
+      }
+    },
+    {
+      "id": "klein",
+      "beschreibung": "Negative Hochzahl: Zehnerpotenz als Dezimalzahl. (Standard AHS)",
+      "parameter": {
+        "z": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        },
+        "n": {
+          "art": "ganz",
+          "min": 1,
+          "max": 4
+        }
+      },
+      "aufgabe": {
+        "id": "klein-aufgabe",
+        "typ": "zahl",
+        "frage": "Schreib als Dezimalzahl: **{z} · 10{hoch: 0-n}**",
+        "antwort": "{dez: z*10^(0-n)}",
+        "format": "dezimal",
+        "kompetenz": "MS3-ZM-03",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "fehler": [
+          "klein-eine-stelle"
+        ],
+        "hilfen": [
+          "10{hoch: 0-n} = 1 : 10{hoch: n} = {dez: 10^(0-n)}",
+          "Das Komma wandert {n} Stellen nach **links**."
+        ],
+        "loesungsweg": "{z} · 10{hoch: 0-n} = {z} : {tsd: 10^n} = {dez: z*10^(0-n)}"
+      }
+    },
+    {
+      "id": "regel",
+      "beschreibung": "Potenzen mit gleicher Basis multiplizieren. (Standard AHS)",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        },
+        "m": {
+          "art": "ganz",
+          "min": 2,
+          "max": 7
+        },
+        "n": {
+          "art": "ganz",
+          "min": 2,
+          "max": 7
+        }
+      },
+      "aufgabe": {
+        "id": "regel-aufgabe",
+        "typ": "zahl",
+        "frage": "Ergänze die Hochzahl: **{a}{hoch: m} · {a}{hoch: n} = {a}^?**",
+        "antwort": "{m+n}",
+        "kompetenz": "MS3-ZM-03",
+        "handlungsbereich": "Vermuten und Begründen",
+        "fehler": [
+          "hochzahlen-mal"
+        ],
+        "hilfen": [
+          "Schreib es aus: {m} Faktoren {a} mal {n} Faktoren {a}.",
+          "Wie viele Faktoren {a} sind es zusammen?"
+        ],
+        "loesungsweg": "{a}{hoch: m} · {a}{hoch: n} = {a}{hoch: m+n} (Hochzahlen addieren: {m} + {n} = {m+n})"
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "m",
+            "n"
+          ]
+        }
+      ]
+    }
+  ],
+  "fehlerkatalog": [
+    {
+      "id": "mal-zwei",
+      "beschreibung": "Basis mal 2.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{2*a}"
+      },
+      "rueckmeldung": "{a}² heißt **nicht** {a} · 2, sondern {a} · {a}."
+    },
+    {
+      "id": "basis-mal-hochzahl",
+      "beschreibung": "Basis mal Hochzahl.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a*n}"
+      },
+      "rueckmeldung": "Du hast {a} · {n} gerechnet. Die Hochzahl sagt, **wie oft** {a} als Faktor vorkommt: {a} · {a} · …"
+    },
+    {
+      "id": "neg-vorzeichen",
+      "beschreibung": "Vorzeichen falsch.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{0-(0-a)^n}"
+      },
+      "rueckmeldung": "Der Betrag stimmt. Zähle die Minus-Faktoren: Bei **gerader** Hochzahl ist das Ergebnis positiv, bei **ungerader** negativ."
+    },
+    {
+      "id": "null-zu-wenig",
+      "beschreibung": "Eine Null zu wenig.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{z*10^(n-1)}"
+      },
+      "rueckmeldung": "Da fehlt eine Null: 10{hoch: n} hat genau **{n} Nullen**."
+    },
+    {
+      "id": "null-zu-viel",
+      "beschreibung": "Eine Null zu viel.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{z*10^(n+1)}"
+      },
+      "rueckmeldung": "Da ist eine Null zu viel: 10{hoch: n} hat genau **{n} Nullen**."
+    },
+    {
+      "id": "stellen-gezaehlt",
+      "beschreibung": "Alle Ziffern gezählt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{n+1}"
+      },
+      "rueckmeldung": "Du hast **alle** Ziffern gezählt. Zähle nur die **Nullen** nach der {z}."
+    },
+    {
+      "id": "wurzel-halbiert",
+      "beschreibung": "Durch 2 geteilt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a^2/2}"
+      },
+      "rueckmeldung": "Die Wurzel ist **nicht** die Hälfte. Gesucht ist die Zahl, die **mit sich selbst** multipliziert {a^2} ergibt."
+    },
+    {
+      "id": "nullen-gezaehlt",
+      "beschreibung": "Nur die Nullen gezählt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{n-1}"
+      },
+      "rueckmeldung": "Das Komma steht am Ende der Zahl. Es wandert über **alle Ziffern außer der ersten** – nicht nur über die Nullen."
+    },
+    {
+      "id": "ziffern-gezaehlt",
+      "beschreibung": "Alle Ziffern gezählt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{n+1}"
+      },
+      "rueckmeldung": "Vor dem Komma bleibt **eine** Ziffer stehen. Zähle nur die Stellen danach."
+    },
+    {
+      "id": "klein-eine-stelle",
+      "beschreibung": "Komma um eine Stelle zu wenig verschoben.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{z*10^(1-n)}"
+      },
+      "rueckmeldung": "Das Komma muss **{n}** Stellen nach links wandern. Zähle nochmal."
+    },
+    {
+      "id": "hochzahlen-mal",
+      "beschreibung": "Hochzahlen multipliziert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{m*n}"
+      },
+      "rueckmeldung": "Beim Multiplizieren von Potenzen mit gleicher Basis werden die Hochzahlen **addiert**: Es sind {m} + {n} Faktoren."
+    }
+  ],
+  "hausuebung": {
+    "einleitung": "Deine Hausübung: Die Hochzahl sagt, wie oft multipliziert wird.",
+    "aufgaben": [
+      {
+        "vorlage": "quadrat",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "potenz",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "zehnerpotenz",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "wurzel",
+        "anzahl": 1
+      },
+      {
+        "id": "h-wuerfel",
+        "typ": "zahl",
+        "frage": "Ein Würfel hat die Kantenlänge **6 cm**. Wie groß ist sein Volumen?",
+        "antwort": "216",
+        "einheit": "cm³",
+        "textaufgabe": true,
+        "kompetenz": "MS3-ZM-03",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "V = a³.",
+          "6 · 6 · 6."
+        ],
+        "loesungsweg": "V = 6³ = 216 cm³"
+      },
+      {
+        "id": "h-quadrat",
+        "typ": "zahl",
+        "frage": "Ein quadratisches Beet hat **81 m²**. Wie lang ist eine Seite?",
+        "antwort": "9",
+        "einheit": "m",
+        "textaufgabe": true,
+        "kompetenz": "MS3-ZM-03",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "A = a². Gesucht ist a.",
+          "√81."
+        ],
+        "loesungsweg": "a = √81 = 9 m"
+      }
+    ]
+  },
+  "wiederholung": {
+    "abstaendeTage": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "aufgaben": [
+      {
+        "vorlage": "quadrat",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "potenz",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "negative-basis",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "zehnerpotenz",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "wurzel",
+        "anzahl": 1
+      }
+    ]
+  },
+  "lernzielkontrolle": {
+    "einleitung": "Jetzt kannst du zeigen, was du gelernt hast – wie bei einer kleinen Schularbeit. Es gibt keine Tipps und du hast pro Aufgabe einen Versuch. Am Ende siehst du, was du schon sicher kannst und was du noch üben solltest.",
+    "aufgaben": [
+      {
+        "vorlage": "quadrat",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "wurzel",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "zehnerpotenz",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "potenz",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "negative-basis",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "hochzahl",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "wurzel",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "wissenschaftlich",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "klein",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "regel",
+        "niveau": "standardAHS"
+      }
+    ]
+  }
+}

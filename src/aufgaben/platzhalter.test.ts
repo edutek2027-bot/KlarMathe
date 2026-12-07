@@ -58,3 +58,24 @@ describe("{neg: …} und {kl: …}", () => {
     expect(ersetzePlatzhalter("{kl: 0-a}", k)).toBe("(−2)");
   });
 });
+
+describe("Potenzen: ^ und {hoch: …}", () => {
+  const k = { a: { art: "ganz" as const, wert: 3 }, n: { art: "ganz" as const, wert: 4 } };
+  it("rechnet Potenzen", () => {
+    expect(ersetzePlatzhalter("{a^n}", k)).toBe("81");
+    expect(ersetzePlatzhalter("{2*a^2}", k)).toBe("18");
+    expect(ersetzePlatzhalter("{-a^2}", k)).toBe("-9");
+    expect(ersetzePlatzhalter("{(0-a)^2}", k)).toBe("9");
+    expect(ersetzePlatzhalter("{10^(0-2)}", k)).toBe("1/100");
+    expect(ersetzePlatzhalter("{2^3^2}", k)).toBe("512");
+    expect(ersetzePlatzhalter("{tsd: 10^n}", k)).toBe("10 000");
+  });
+  it("schreibt Hochzahlen hochgestellt", () => {
+    expect(ersetzePlatzhalter("10{hoch: n}", k)).toBe("10⁴");
+    expect(ersetzePlatzhalter("10{hoch: 0-n+1}", k)).toBe("10⁻³");
+    expect(ersetzePlatzhalter("a{hoch: 12}", k)).toBe("a¹²");
+  });
+  it("lehnt zu große Hochzahlen ab", () => {
+    expect(() => ersetzePlatzhalter("{2^31}", k)).toThrow(PlatzhalterFehler);
+  });
+});

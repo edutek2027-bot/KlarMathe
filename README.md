@@ -292,6 +292,18 @@ Dosya: `inhalte/lernpakete/3-klasse/rationale-zahlen-multiplizieren.json` (yetki
 - **Lernzielkontrolle:** 10 soru, üç seviyeden
 - Kod: kalın yazının (`**…**`) içindeki kesirler (`[[1/2]]`) artık da üst üste gösteriliyor (önceden düz metin olarak kalıyordu).
 
+### 7.3c 3. Klasse – Potenzen, Zehnerpotenzen und Quadratwurzeln
+Dosya: `inhalte/lernpakete/3-klasse/potenzen-und-wurzeln.json` (yetkinlik `MS3-ZM-03`)
+
+- **Erklärung:** 6 bölüm: üs nedir (taban, üs), kare ve küp, negatif taban, onun kuvvetleri ve bilimsel gösterim
+  (büyük ve küçük sayılar), karekök, aynı tabanlı kuvvetlerin çarpımı
+- **Üben:** 9 şablon (kare sayı, kuvvet, negatif taban, 10'un kuvvetini açık yazma, üssü bulma, karekök;
+  AHS'de ondalıklı bilimsel gösterim, negatif üs, üslerin toplanması kuralı)
+- **Fehlerkatalog:** 11 tipik hata, ör. 5³'ü 5 · 3 sanmak, sıfırları yanlış saymak, kökü sayının yarısı sanmak,
+  üsleri çarpmak
+- **Lernzielkontrolle:** 10 soru, üç seviyeden
+- Kod: formüllerde `^` (üs) ve üst simge için `{hoch: …}` eklendi.
+
 ### 7.0 İlk ünite: Bruchzahlen darstellen und vergleichen
 Dosya: `inhalte/lernpakete/1-klasse/bruchzahlen-darstellen-vergleichen.json`
 
@@ -664,6 +676,8 @@ Alıştırma listesinde kullanımı: `{ "vorlage": "vergleich-zufall", "anzahl":
 | `{gem: g+a+b}` | hesap sonucu tam sayılı kesir yazılır, örn. `1 1/4` |
 | `{neg: a-b}` | negatif sonuç gerçek eksi işaretiyle yazılır, örn. `−3` |
 | `{kl: a-b}` | negatifse parantez içinde, örn. `(−3)`; pozitifse sadece `3` (örn. `5 − {kl: 0-a}`) |
+| `{a^n}` | üs alma (tam sayı üs, en çok 30), örn. `{10^n}`, `{(0-a)^3}` |
+| `{hoch: n}` | üst simge olarak yazar, örn. `10{hoch: n}` → `10⁶` |
 | `{tsd: a*1000}` | tam sayı binlik boşluklarla yazılır, örn. `12 345` (satır sonunda bölünmez) |
 | `{a.n*k}`, `{a+b}`, `{1-a}` | küçük hesaplar (+ − · : ve parantez), sonuç sadeleştirilmiş |
 

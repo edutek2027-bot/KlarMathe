@@ -48,13 +48,13 @@ function holeParameter(name: string, kontext: Kontext): Parameterwert {
   return p;
 }
 
-// --- tiny expression parser (+ - * / and brackets on exact fractions) -------
+// --- tiny expression parser (+ - * / ^ and brackets on exact fractions) -----
 
 type Token = { art: "zahl"; wert: number } | { art: "name"; wert: string } | { art: "op"; wert: string };
 
 function zerlege(ausdruck: string): Token[] {
   const tokens: Token[] = [];
-  const re = /\s*(?:(\d+)|([a-z](?:\.[a-z]+)?)|([-+*/()]))/y;
+  const re = /\s*(?:(\d+)|([a-z](?:\.[a-z]+)?)|([-+*/()^]))/y;
   let pos = 0;
   while (pos < ausdruck.length) {
     if (/^\s+$/.test(ausdruck.slice(pos))) break;
@@ -91,7 +91,7 @@ function rechne(ausdruck: string, kontext: Kontext): Bruch {
       if (p.art === "ganz") throw new PlatzhalterFehler(`„${name}“ ist eine ganze Zahl und hat kein „.${teil}“.`);
       return Bruch.ganz(teil === "z" ? p.z : p.n);
     }
-    if (t.wert === "-") return Bruch.ganz(0).minus(faktor());
+    if (t.wert === "-") return Bruch.ganz(0).minus(potenz());
     if (t.wert === "(") {
       const w = summe();
       if (tokens[i++]?.wert !== ")") throw fehler();
@@ -99,11 +99,22 @@ function rechne(ausdruck: string, kontext: Kontext): Bruch {
     }
     throw fehler();
   };
+  // a^n with a whole exponent n (|n| ≤ 30); binds stronger than the sign: -a^2 = -(a^2)
+  const potenz = (): Bruch => {
+    const basis = faktor();
+    if (tokens[i]?.art !== "op" || tokens[i].wert !== "^") return basis;
+    i++;
+    const e = potenz();
+    if (!e.istGanz() || Math.abs(e.zaehler) > 30) throw new PlatzhalterFehler(`Hochzahl in „{${ausdruck}}“ muss eine ganze Zahl (höchstens 30) sein.`);
+    let w = Bruch.ganz(1);
+    for (let k = 0; k < Math.abs(e.zaehler); k++) w = w.mal(basis);
+    return e.zaehler < 0 ? Bruch.ganz(1).durch(w) : w;
+  };
   const produkt = (): Bruch => {
-    let w = faktor();
+    let w = potenz();
     while (tokens[i]?.art === "op" && (tokens[i].wert === "*" || tokens[i].wert === "/")) {
       const op = tokens[i++].wert;
-      w = op === "*" ? w.mal(faktor()) : w.durch(faktor());
+      w = op === "*" ? w.mal(potenz()) : w.durch(potenz());
     }
     return w;
   };
@@ -161,6 +172,13 @@ export function platzhalterText(inhalt: string, kontext: Kontext): string {
     const d = bruchAlsDezimal(rechne(dez[1], kontext));
     if (d === null) throw new PlatzhalterFehler(`„{${inhalt}}“ hat keine endliche Dezimaldarstellung.`);
     return d;
+  }
+  // superscript for exponents: 10{hoch: n} -> "10⁶"
+  const hoch = inhalt.trim().match(/^hoch:\s*(.+)$/);
+  if (hoch) {
+    const b = rechne(hoch[1], kontext);
+    if (!b.istGanz()) throw new PlatzhalterFehler(`„{${inhalt}}“ ist keine ganze Zahl.`);
+    return String(b.zaehler).replace(/[-0-9]/g, (c) => "⁻⁰¹²³⁴⁵⁶⁷⁸⁹"["-0123456789".indexOf(c)]);
   }
   // signed numbers for display: {neg: a-b} -> "−3", {kl: a-b} -> "(−3)" (positive numbers stay plain)
   const vz = inhalt.trim().match(/^(neg|kl):\s*(.+)$/);
