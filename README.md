@@ -177,6 +177,17 @@ Dosya: `inhalte/lernpakete/2-klasse/brueche-multiplizieren-dividieren.json` (yet
   bölmede ters kesir almamak veya yanlış kesri ters çevirmek, "kalanın" yerine "tamamın" kesrini almak
 - **Lernzielkontrolle:** 10 soru, üç seviyeden
 
+### 7.2c 2. Klasse – Prozent: Grundbegriffe
+Dosya: `inhalte/lernpakete/2-klasse/prozent-grundbegriffe.json` (yetkinlik `MS2-ZM-03`)
+
+- **Erklärung:** 6 bölüm: yüzde = yüzde bir (yüzlük karede gösterim), önemli yüzdeler tablosu, yüzde ↔ kesir ↔ ondalık,
+  yüzde değeri (Prozentwert), yüzde oranı (Prozentsatz), indirim ve ana değer (Grundwert)
+- **Üben:** 10 şablon (yüzlük kareden okuma, çevirmeler, "G'nin %p'si", "yüzde kaç?", indirim;
+  AHS'de ana değer ve kesir/yüzde karşılaştırma)
+- **Fehlerkatalog:** 10 tipik hata, ör. yüzdeyi onda bir sanmak, %20 indirimi "20 € indirim" sanmak,
+  sadece indirimi vermek, adedi doğrudan yüzde sanmak
+- **Lernzielkontrolle:** 10 soru, üç seviyeden
+
 ### 7.0 İlk ünite: Bruchzahlen darstellen und vergleichen
 Dosya: `inhalte/lernpakete/1-klasse/bruchzahlen-darstellen-vergleichen.json`
 

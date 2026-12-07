@@ -1,0 +1,1121 @@
+{
+  "$schema": "../../../schema/lernpaket.schema.json",
+  "status": "fertig",
+  "id": "prozent-grundbegriffe",
+  "titel": "Prozent: Grundbegriffe",
+  "version": 1,
+  "kurzbeschreibung": "Du verstehst Prozent als Hundertstel, wandelst zwischen Prozent, Bruch und Dezimalzahl um und berechnest Prozentwert, Prozentsatz und Rabatte.",
+  "lehrplanBezug": {
+    "klasse": 2,
+    "kompetenzbereich": "Zahlen und Maße",
+    "kompetenzen": [
+      "MS2-ZM-03"
+    ],
+    "handlungsbereiche": [
+      "Darstellen und Interpretieren",
+      "Operieren",
+      "Vermuten und Begründen",
+      "Modellieren und Problemlösen"
+    ]
+  },
+  "vorwissenCheck": {
+    "einleitung": "Bevor wir starten: Hundertstel, Brüche und Dezimalzahlen brauchst du gleich.",
+    "aufgaben": [
+      {
+        "id": "vw-hundertstel",
+        "typ": "zahl",
+        "frage": "Schreib [[7/100]] als Dezimalzahl.",
+        "antwort": "0,07",
+        "format": "dezimal",
+        "kompetenz": "MS1-ZM-05",
+        "hilfen": [
+          "Hundertstel: zwei Stellen nach dem Komma.",
+          "0,07."
+        ],
+        "loesungsweg": "[[7/100]] = 0,07"
+      },
+      {
+        "id": "vw-erweitern",
+        "typ": "zahl",
+        "frage": "Erweitere [[3/4]] auf den Nenner **100**.",
+        "antwort": "75/100",
+        "nenner": 100,
+        "kompetenz": "MS1-ZM-04",
+        "hilfen": [
+          "4 · 25 = 100.",
+          "3 · 25."
+        ],
+        "loesungsweg": "[[3/4]] = [[75/100]]"
+      },
+      {
+        "id": "vw-von",
+        "typ": "zahl",
+        "frage": "Wie viel sind [[1/4]] von 80?",
+        "antwort": "20",
+        "kompetenz": "MS2-ZM-02",
+        "hilfen": [
+          "80 : 4.",
+          "= 20."
+        ],
+        "loesungsweg": "80 : 4 = 20."
+      },
+      {
+        "id": "vw-durch100",
+        "typ": "zahl",
+        "frage": "Rechne: 600 : 100",
+        "antwort": "6",
+        "kompetenz": "MS1-ZM-02",
+        "hilfen": [
+          "Zwei Nullen weg.",
+          "6."
+        ],
+        "loesungsweg": "600 : 100 = 6."
+      },
+      {
+        "id": "vw-kuerzen",
+        "typ": "zahl",
+        "frage": "Kürze: [[20/100]]",
+        "antwort": "1/5",
+        "format": "gekuerzt",
+        "kompetenz": "MS1-ZM-04",
+        "hilfen": [
+          "Durch 20.",
+          "[[1/5]]."
+        ],
+        "loesungsweg": "[[20/100]] = [[1/5]]"
+      }
+    ],
+    "bestehensgrenze": 0.6,
+    "beiNichtBestehen": {
+      "text": "Einige Grundlagen sitzen noch nicht ganz. Wiederhole zuerst **Dezimalzahlen** und **Brüche multiplizieren**. Du kannst aber auch gleich weitermachen.",
+      "empfehlung": [
+        "MS1-ZM-05",
+        "MS2-ZM-02"
+      ]
+    }
+  },
+  "erklaerung": {
+    "einleitung": "„30 % Rabatt“, „Akku 80 %“, „50 % der Klasse“ – Prozent begegnet dir überall. Prozent ist nur eine andere Schreibweise für **Hundertstel**.",
+    "abschnitte": [
+      {
+        "titel": "Was heißt Prozent?",
+        "text": "**Prozent** (Zeichen **%**) heißt „von Hundert“.\n1 % = [[1/100]] = 0,01\n37 % = [[37/100]] = 0,37\n100 % sind das **Ganze**.",
+        "bilder": [
+          {
+            "art": "rechteck",
+            "teile": 100,
+            "gefaerbt": 37,
+            "beschriftung": "37 von 100 Kästchen = 37 %"
+          }
+        ]
+      },
+      {
+        "titel": "Wichtige Prozentsätze",
+        "text": "Diese Werte solltest du auswendig kennen. Außerdem: 1 % = [[1/100]] = 0,01 und 100 % = 1 (das Ganze).",
+        "bilder": [
+          {
+            "art": "tabelle",
+            "zeilen": [
+              {
+                "titel": "%",
+                "werte": [
+                  "10 %",
+                  "25 %",
+                  "50 %",
+                  "75 %"
+                ]
+              },
+              {
+                "titel": "Bruch",
+                "werte": [
+                  "[[1/10]]",
+                  "[[1/4]]",
+                  "[[1/2]]",
+                  "[[3/4]]"
+                ]
+              },
+              {
+                "titel": "Dezimal",
+                "werte": [
+                  "0,1",
+                  "0,25",
+                  "0,5",
+                  "0,75"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titel": "Umwandeln",
+        "text": "**Prozent → Bruch:** als Hundertstel schreiben und kürzen: 40 % = [[40/100]] = [[2/5]]\n**Prozent → Dezimalzahl:** durch 100 (Komma 2 Stellen nach links): 7 % = 0,07\n**Bruch → Prozent:** auf den Nenner 100 erweitern: [[3/20]] = [[15/100]] = 15 %"
+      },
+      {
+        "titel": "Prozentwert berechnen",
+        "text": "Wie viel sind 20 % von 60 €?\n**Weg 1:** 1 % = 60 € : 100 = 0,60 €. 20 % = 20 · 0,60 € = 12 €.\n**Weg 2:** 20 % = [[1/5]]. [[1/5]] von 60 € = 12 €.\nBegriffe: **Grundwert G** (das Ganze, 60 €), **Prozentsatz p** (20 %), **Prozentwert W** (der Teil, 12 €)."
+      },
+      {
+        "titel": "Prozentsatz berechnen",
+        "text": "6 von 25 Kindern spielen ein Instrument. Wie viel Prozent sind das?\nAnteil als Bruch: [[6/25]]. Auf 100 erweitern: [[24/100]] = **24 %**."
+      },
+      {
+        "titel": "Rabatt und Grundwert",
+        "text": "**Rabatt:** Preis 40 €, 25 % Rabatt. Rabatt = [[1/4]] von 40 € = 10 €. Neuer Preis: 40 € − 10 € = 30 €.\n**Grundwert:** 10 % sind 7 km. Dann sind 100 % zehnmal so viel: 70 km."
+      }
+    ]
+  },
+  "musterbeispiele": [
+    {
+      "titel": "Prozentwert",
+      "aufgabe": "In einer Schule mit 360 Kindern kommen 25 % mit dem Bus. Wie viele sind das?",
+      "schritte": [
+        {
+          "schritt": "25 % = [[1/4]]",
+          "begruendung": "Bekannter Prozentsatz."
+        },
+        {
+          "schritt": "360 : 4 = 90",
+          "begruendung": "Ein Viertel von 360."
+        }
+      ],
+      "ergebnis": "90 Kinder kommen mit dem Bus."
+    },
+    {
+      "titel": "Prozentsatz",
+      "aufgabe": "Bei einer Probe gibt es 50 Punkte. Tom hat 42 Punkte. Wie viel Prozent sind das?",
+      "schritte": [
+        {
+          "schritt": "[[42/50]]",
+          "begruendung": "Anteil als Bruch."
+        },
+        {
+          "schritt": "[[42/50]] = [[84/100]]",
+          "begruendung": "Mit 2 erweitert."
+        }
+      ],
+      "ergebnis": "Tom hat 84 % der Punkte."
+    },
+    {
+      "titel": "Rabatt",
+      "aufgabe": "Ein Fahrrad kostet 300 €. Es gibt 20 % Rabatt. Wie viel kostet es dann?",
+      "schritte": [
+        {
+          "schritt": "1 % = 3 €",
+          "begruendung": "300 € : 100."
+        },
+        {
+          "schritt": "20 % = 60 €",
+          "begruendung": "20 · 3 €."
+        },
+        {
+          "schritt": "300 € − 60 € = 240 €",
+          "begruendung": "Rabatt abziehen."
+        }
+      ],
+      "ergebnis": "Das Fahrrad kostet 240 €."
+    }
+  ],
+  "ueben": {
+    "grundlagen": [
+      {
+        "vorlage": "raster",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "als-bruch",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "als-dezimal",
+        "anzahl": 2
+      },
+      {
+        "id": "g-haelfte",
+        "typ": "auswahl",
+        "frage": "Welcher Prozentsatz ist die **Hälfte**?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "2 %"
+          },
+          {
+            "id": "b",
+            "text": "20 %"
+          },
+          {
+            "id": "c",
+            "text": "50 %"
+          },
+          {
+            "id": "d",
+            "text": "100 %"
+          }
+        ],
+        "richtig": [
+          "c"
+        ],
+        "kompetenz": "MS2-ZM-03",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Die Hälfte von 100.",
+          "100 : 2."
+        ],
+        "loesungsweg": "Die Hälfte sind 50 %."
+      },
+      {
+        "id": "g-ganz",
+        "typ": "zahl",
+        "frage": "Wie viel Prozent sind das **Ganze**?",
+        "antwort": "100",
+        "einheit": "%",
+        "kompetenz": "MS2-ZM-03",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Prozent heißt „von Hundert“.",
+          "Alle 100 von 100."
+        ],
+        "loesungsweg": "Das Ganze sind 100 %."
+      }
+    ],
+    "standard": [
+      {
+        "vorlage": "bruch-in-prozent",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "prozentwert",
+        "anzahl": 3
+      },
+      {
+        "vorlage": "prozentsatz",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "rabatt",
+        "anzahl": 2
+      },
+      {
+        "id": "s-akku",
+        "typ": "zahl",
+        "frage": "Ein Handy-Akku ist zu **35 %** geladen. Wie viel Prozent fehlen noch bis zur vollen Ladung?",
+        "antwort": "65",
+        "einheit": "%",
+        "kompetenz": "MS2-ZM-03",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Voll = 100 %.",
+          "100 − 35."
+        ],
+        "loesungsweg": "100 % − 35 % = 65 %."
+      }
+    ],
+    "standardAHS": [
+      {
+        "vorlage": "grundwert",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "vergleich-anteile",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "vergleich-anteile-2",
+        "anzahl": 1
+      },
+      {
+        "id": "a-angebot",
+        "typ": "auswahl",
+        "frage": "Welches Angebot ist billiger? Ein Spiel kostet überall 40 €.",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "25 % Rabatt"
+          },
+          {
+            "id": "b",
+            "text": "8 € Rabatt"
+          },
+          {
+            "id": "c",
+            "text": "Beide sind gleich."
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS2-ZM-03",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Rechne 25 % von 40 € aus.",
+          "[[1/4]] von 40 € = 10 €."
+        ],
+        "loesungsweg": "25 % von 40 € = 10 € Rabatt – mehr als 8 €."
+      }
+    ]
+  },
+  "vorlagen": [
+    {
+      "id": "raster",
+      "beschreibung": "Prozentsatz am Hunderterfeld ablesen.",
+      "parameter": {
+        "p": {
+          "art": "ganz",
+          "min": 3,
+          "max": 97
+        }
+      },
+      "aufgabe": {
+        "id": "raster-aufgabe",
+        "typ": "zahl",
+        "frage": "Wie viel **Prozent** des Quadrats sind gefärbt?",
+        "bilder": [
+          {
+            "art": "rechteck",
+            "teile": 100,
+            "gefaerbt": "{p}"
+          }
+        ],
+        "antwort": "{p}",
+        "einheit": "%",
+        "kompetenz": "MS2-ZM-03",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "fehler": [
+          "ungefaerbt"
+        ],
+        "hilfen": [
+          "Das Quadrat hat 100 Kästchen. Wie viele sind gefärbt?",
+          "{p} von 100 = {p} %."
+        ],
+        "loesungsweg": "{p} von 100 Kästchen sind gefärbt: [[{p}/100]] = {p} %."
+      }
+    },
+    {
+      "id": "als-bruch",
+      "beschreibung": "Prozent als gekürzter Bruch.",
+      "parameter": {
+        "p": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "p": 2
+            },
+            {
+              "p": 4
+            },
+            {
+              "p": 5
+            },
+            {
+              "p": 10
+            },
+            {
+              "p": 15
+            },
+            {
+              "p": 20
+            },
+            {
+              "p": 25
+            },
+            {
+              "p": 30
+            },
+            {
+              "p": 35
+            },
+            {
+              "p": 40
+            },
+            {
+              "p": 45
+            },
+            {
+              "p": 50
+            },
+            {
+              "p": 60
+            },
+            {
+              "p": 70
+            },
+            {
+              "p": 75
+            },
+            {
+              "p": 80
+            },
+            {
+              "p": 90
+            },
+            {
+              "p": 12
+            },
+            {
+              "p": 24
+            },
+            {
+              "p": 36
+            },
+            {
+              "p": 48
+            },
+            {
+              "p": 64
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "als-bruch-aufgabe",
+        "typ": "zahl",
+        "frage": "Schreib **{p.p} %** als gekürzten Bruch.",
+        "antwort": "{p.p/100}",
+        "format": "gekuerzt",
+        "kompetenz": "MS2-ZM-03",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "fehler": [
+          "zehntel"
+        ],
+        "hilfen": [
+          "Prozent heißt „von Hundert“: {p.p} % = [[{p.p}/100]].",
+          "Kürze so weit wie möglich."
+        ],
+        "loesungsweg": "{p.p} % = [[{p.p}/100]] = [[{p.p/100}]]"
+      }
+    },
+    {
+      "id": "als-dezimal",
+      "beschreibung": "Prozent als Dezimalzahl.",
+      "parameter": {
+        "p": {
+          "art": "ganz",
+          "min": 1,
+          "max": 99
+        }
+      },
+      "aufgabe": {
+        "id": "als-dezimal-aufgabe",
+        "typ": "zahl",
+        "frage": "Schreib **{p} %** als Dezimalzahl.",
+        "antwort": "{dez: p/100}",
+        "format": "dezimal",
+        "kompetenz": "MS2-ZM-03",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "fehler": [
+          "stellen"
+        ],
+        "hilfen": [
+          "{p} % = [[{p}/100]] = {p} Hundertstel.",
+          "Hundertstel stehen an der **zweiten** Stelle nach dem Komma."
+        ],
+        "loesungsweg": "{p} % = [[{p}/100]] = {dez: p/100}"
+      }
+    },
+    {
+      "id": "bruch-in-prozent",
+      "beschreibung": "Bruch in Prozent umwandeln.",
+      "parameter": {
+        "a": {
+          "art": "bruch",
+          "nenner": [
+            2,
+            4,
+            5,
+            10,
+            20,
+            25,
+            50
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "bruch-in-prozent-aufgabe",
+        "typ": "zahl",
+        "frage": "Wie viel **Prozent** sind [[{a}]]?",
+        "antwort": "{a*100}",
+        "einheit": "%",
+        "kompetenz": "MS2-ZM-03",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "zaehler-als-prozent"
+        ],
+        "hilfen": [
+          "Erweitere den Bruch auf den Nenner **100**.",
+          "[[{a}]] = [[{a*100}/100]]"
+        ],
+        "loesungsweg": "[[{a}]] = [[{a*100}/100]] = {a*100} %"
+      }
+    },
+    {
+      "id": "prozentwert",
+      "beschreibung": "Prozentwert berechnen (p % von G).",
+      "parameter": {
+        "q": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "p": 5
+            },
+            {
+              "p": 10
+            },
+            {
+              "p": 20
+            },
+            {
+              "p": 25
+            },
+            {
+              "p": 50
+            },
+            {
+              "p": 75
+            }
+          ]
+        },
+        "x": {
+          "art": "ganz",
+          "min": 2,
+          "max": 30
+        }
+      },
+      "aufgabe": {
+        "id": "prozentwert-aufgabe",
+        "typ": "zahl",
+        "frage": "Wie viel sind **{q.p} %** von **{20*x}**?",
+        "antwort": "{q.p*20*x/100}",
+        "kompetenz": "MS2-ZM-03",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "p-abgezogen",
+          "durch-p"
+        ],
+        "hilfen": [
+          "1 % ist der hundertste Teil: {20*x} : 100.",
+          "Einfacher: {q.p} % = [[{q.p/100}]]. Rechne also {20*x} · [[{q.p/100}]]."
+        ],
+        "loesungsweg": "{q.p} % von {20*x} = {20*x} · [[{q.p/100}]] = {q.p*20*x/100}"
+      }
+    },
+    {
+      "id": "prozentsatz",
+      "beschreibung": "Prozentsatz berechnen (Anteil von G in %).",
+      "parameter": {
+        "k": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        },
+        "e": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "g": 10,
+              "f": 10
+            },
+            {
+              "g": 20,
+              "f": 5
+            },
+            {
+              "g": 25,
+              "f": 4
+            },
+            {
+              "g": 50,
+              "f": 2
+            }
+          ]
+        },
+        "t": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "a": "Bei einem Test gibt es",
+              "b": "Punkte. Nina erreicht",
+              "c": "davon."
+            },
+            {
+              "a": "In einer Klasse sind",
+              "b": "Kinder.",
+              "c": "davon spielen Fußball."
+            },
+            {
+              "a": "In einer Lostrommel sind",
+              "b": "Lose.",
+              "c": "davon sind Gewinne."
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "prozentsatz-aufgabe",
+        "typ": "zahl",
+        "frage": "{t.a} **{e.g}** {t.b} **{k}** {t.c} Wie viel **Prozent** sind das?",
+        "antwort": "{k*e.f}",
+        "einheit": "%",
+        "textaufgabe": true,
+        "kompetenz": "MS2-ZM-03",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "anteil-als-prozent"
+        ],
+        "hilfen": [
+          "Schreib den Anteil als Bruch: [[{k}/{e.g}]].",
+          "Erweitere auf den Nenner 100: mal {e.f}."
+        ],
+        "loesungsweg": "[[{k}/{e.g}]] = [[{k*e.f}/100]] = {k*e.f} %"
+      }
+    },
+    {
+      "id": "rabatt",
+      "beschreibung": "Sachaufgabe: Preis nach einem Rabatt.",
+      "parameter": {
+        "q": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "p": 10
+            },
+            {
+              "p": 20
+            },
+            {
+              "p": 25
+            },
+            {
+              "p": 50
+            }
+          ]
+        },
+        "x": {
+          "art": "ganz",
+          "min": 2,
+          "max": 15
+        },
+        "o": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "o": "Eine Jacke"
+            },
+            {
+              "o": "Ein Rucksack"
+            },
+            {
+              "o": "Ein Paar Schuhe"
+            },
+            {
+              "o": "Ein Skateboard"
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "rabatt-aufgabe",
+        "typ": "zahl",
+        "frage": "{o.o} kostet **{20*x} €**. Im Abverkauf gibt es **{q.p} % Rabatt**. Wie viel kostet es jetzt?",
+        "antwort": "{(100-q.p)*20*x/100}",
+        "einheit": "€",
+        "textaufgabe": true,
+        "kompetenz": "MS2-ZM-03",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "nur-rabatt",
+          "prozent-als-euro"
+        ],
+        "hilfen": [
+          "Rechne zuerst, wie viel Euro der Rabatt ist: {q.p} % von {20*x} €.",
+          "Zieh den Rabatt vom alten Preis ab."
+        ],
+        "loesungsweg": "Rabatt: {q.p} % von {20*x} € = {q.p*20*x/100} €. Neuer Preis: {20*x} € − {q.p*20*x/100} € = {(100-q.p)*20*x/100} €."
+      }
+    },
+    {
+      "id": "grundwert",
+      "beschreibung": "Grundwert aus Prozentwert berechnen. (Standard AHS)",
+      "parameter": {
+        "q": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "p": 10
+            },
+            {
+              "p": 20
+            },
+            {
+              "p": 25
+            },
+            {
+              "p": 50
+            }
+          ]
+        },
+        "x": {
+          "art": "ganz",
+          "min": 2,
+          "max": 20
+        }
+      },
+      "aufgabe": {
+        "id": "grundwert-aufgabe",
+        "typ": "zahl",
+        "frage": "**{q.p} %** einer Strecke sind **{q.p*20*x/100} km**. Wie lang ist die ganze Strecke?",
+        "antwort": "{20*x}",
+        "einheit": "km",
+        "kompetenz": "MS2-ZM-03",
+        "handlungsbereich": "Vermuten und Begründen",
+        "fehler": [
+          "prozentwert-davon"
+        ],
+        "hilfen": [
+          "{q.p} % = [[{q.p/100}]]. Wie oft passt {q.p} % in 100 %?",
+          "100 : {q.p} = {100/q.p}. Also {q.p*20*x/100} · {100/q.p}."
+        ],
+        "loesungsweg": "{q.p} % ≙ {q.p*20*x/100} km. 100 % sind {100/q.p}-mal so viel: {q.p*20*x/100} · {100/q.p} = {20*x} km."
+      }
+    },
+    {
+      "id": "vergleich-anteile",
+      "beschreibung": "Anteile in verschiedener Form vergleichen (Bruch größer). (Standard AHS)",
+      "parameter": {
+        "a": {
+          "art": "bruch",
+          "nenner": [
+            4,
+            5,
+            10,
+            20,
+            25
+          ]
+        },
+        "p": {
+          "art": "bruch",
+          "nenner": [
+            100
+          ],
+          "zaehler": {
+            "min": 5,
+            "max": 95
+          }
+        }
+      },
+      "aufgabe": {
+        "id": "vergleich-anteile-aufgabe",
+        "typ": "auswahl",
+        "frage": "Was ist **mehr**: [[{a}]] oder {p.z} %?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "[[{a}]]"
+          },
+          {
+            "id": "b",
+            "text": "{p.z} %"
+          },
+          {
+            "id": "c",
+            "text": "Beide sind gleich viel."
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS2-ZM-03",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Verwandle den Bruch in Prozent: Erweitere auf den Nenner 100.",
+          "[[{a}]] = {a*100} %."
+        ],
+        "loesungsweg": "[[{a}]] = {a*100} % und {a*100} % > {p.z} %."
+      },
+      "bedingungen": [
+        {
+          "art": "absteigend",
+          "parameter": [
+            "a",
+            "p"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vergleich-anteile-2",
+      "beschreibung": "Anteile in verschiedener Form vergleichen (Prozent größer). (Standard AHS)",
+      "parameter": {
+        "a": {
+          "art": "bruch",
+          "nenner": [
+            4,
+            5,
+            10,
+            20,
+            25
+          ]
+        },
+        "p": {
+          "art": "bruch",
+          "nenner": [
+            100
+          ],
+          "zaehler": {
+            "min": 5,
+            "max": 95
+          }
+        }
+      },
+      "aufgabe": {
+        "id": "vergleich-anteile-2-aufgabe",
+        "typ": "auswahl",
+        "frage": "Was ist **mehr**: [[{a}]] oder {p.z} %?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "[[{a}]]"
+          },
+          {
+            "id": "b",
+            "text": "{p.z} %"
+          },
+          {
+            "id": "c",
+            "text": "Beide sind gleich viel."
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS2-ZM-03",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Verwandle den Bruch in Prozent: Erweitere auf den Nenner 100.",
+          "[[{a}]] = {a*100} %."
+        ],
+        "loesungsweg": "[[{a}]] = {a*100} % und {p.z} % > {a*100} %."
+      },
+      "bedingungen": [
+        {
+          "art": "absteigend",
+          "parameter": [
+            "p",
+            "a"
+          ]
+        }
+      ]
+    }
+  ],
+  "fehlerkatalog": [
+    {
+      "id": "ungefaerbt",
+      "beschreibung": "Die ungefärbten Kästchen gezählt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{100-p}"
+      },
+      "rueckmeldung": "Du hast die **weißen** Kästchen gezählt. Gefragt sind die **gefärbten**."
+    },
+    {
+      "id": "zehntel",
+      "beschreibung": "Als Zehntel statt Hundertstel geschrieben.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{p.p/10}"
+      },
+      "rueckmeldung": "Prozent heißt „von **Hundert**“, nicht von Zehn: {p.p} % = [[{p.p}/100]]."
+    },
+    {
+      "id": "stellen",
+      "beschreibung": "Komma an der falschen Stelle.",
+      "erkennung": {
+        "art": "stellenwertVerschoben"
+      },
+      "rueckmeldung": "Prüfe die Stelle: {p} % sind {p} **Hundertstel**. Hundertstel stehen an der zweiten Stelle nach dem Komma."
+    },
+    {
+      "id": "zaehler-als-prozent",
+      "beschreibung": "Den Zähler als Prozentzahl genommen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a.z}"
+      },
+      "rueckmeldung": "Der Zähler allein ist noch keine Prozentzahl. Erweitere zuerst auf den Nenner **100**."
+    },
+    {
+      "id": "p-abgezogen",
+      "beschreibung": "Die Prozentzahl abgezogen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{20*x-q.p}"
+      },
+      "rueckmeldung": "Prozent ist kein Abzug von Einheiten. {q.p} % heißt: [[{q.p}/100]] **von** {20*x}."
+    },
+    {
+      "id": "durch-p",
+      "beschreibung": "Durch die Prozentzahl geteilt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{20*x/q.p}"
+      },
+      "rueckmeldung": "Du hast durch {q.p} geteilt. {q.p} % = [[{q.p}/100]]: Teile durch 100 und multipliziere mit {q.p}."
+    },
+    {
+      "id": "anteil-als-prozent",
+      "beschreibung": "Den Anteil direkt als Prozent genommen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{k}"
+      },
+      "rueckmeldung": "{k} ist die **Anzahl**, noch nicht der Prozentsatz. Schreib [[{k}/{e.g}]] mit dem Nenner 100."
+    },
+    {
+      "id": "nur-rabatt",
+      "beschreibung": "Nur den Rabatt berechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{q.p*20*x/100}"
+      },
+      "rueckmeldung": "Das ist der **Rabatt** (wie viel man spart). Gefragt ist der **neue Preis**: alter Preis minus Rabatt."
+    },
+    {
+      "id": "prozent-als-euro",
+      "beschreibung": "Die Prozentzahl als Euro abgezogen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{20*x-q.p}"
+      },
+      "rueckmeldung": "{q.p} % sind nicht {q.p} €! Rechne zuerst {q.p} % von {20*x} € aus."
+    },
+    {
+      "id": "prozentwert-davon",
+      "beschreibung": "Prozent vom Prozentwert berechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{q.p*q.p*20*x/10000}"
+      },
+      "rueckmeldung": "Die {q.p*20*x/100} km sind schon der **Teil**. Gesucht ist das **Ganze** (100 %) – das muss größer sein."
+    }
+  ],
+  "hausuebung": {
+    "einleitung": "Deine Hausübung: Denk daran – Prozent heißt „von Hundert“.",
+    "aufgaben": [
+      {
+        "vorlage": "als-bruch",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "prozentwert",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "prozentsatz",
+        "anzahl": 1
+      },
+      {
+        "id": "h-klasse",
+        "typ": "zahl",
+        "frage": "In der 2a sind 24 Kinder. **75 %** davon haben ein Haustier. Wie viele Kinder sind das?",
+        "antwort": "18",
+        "textaufgabe": true,
+        "kompetenz": "MS2-ZM-03",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "75 % = [[3/4]].",
+          "24 : 4 · 3."
+        ],
+        "loesungsweg": "[[3/4]] von 24 = 18 Kinder."
+      },
+      {
+        "id": "h-preis",
+        "typ": "zahl",
+        "frage": "Ein T-Shirt kostet **16 €**. Es wird um **50 %** billiger. Wie viel kostet es dann?",
+        "antwort": "8",
+        "einheit": "€",
+        "textaufgabe": true,
+        "kompetenz": "MS2-ZM-03",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "50 % ist die Hälfte.",
+          "16 − 8."
+        ],
+        "loesungsweg": "50 % von 16 € = 8 €. 16 € − 8 € = 8 €."
+      }
+    ]
+  },
+  "wiederholung": {
+    "abstaendeTage": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "aufgaben": [
+      {
+        "vorlage": "als-bruch",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "als-dezimal",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "bruch-in-prozent",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "prozentwert",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "prozentsatz",
+        "anzahl": 1
+      }
+    ]
+  },
+  "lernzielkontrolle": {
+    "einleitung": "Jetzt kannst du zeigen, was du gelernt hast – wie bei einer kleinen Schularbeit. Es gibt keine Tipps und du hast pro Aufgabe einen Versuch. Am Ende siehst du, was du schon sicher kannst und was du noch üben solltest.",
+    "aufgaben": [
+      {
+        "vorlage": "raster",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "als-bruch",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "als-dezimal",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "bruch-in-prozent",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "prozentwert",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "prozentwert",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "prozentsatz",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "rabatt",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "grundwert",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "vergleich-anteile-2",
+        "niveau": "standardAHS"
+      }
+    ]
+  }
+}
