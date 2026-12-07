@@ -1,0 +1,1180 @@
+{
+  "$schema": "../../../schema/lernpaket.schema.json",
+  "status": "fertig",
+  "id": "kreisdiagramme-kritisch-lesen",
+  "titel": "Kreisdiagramme und Diagramme kritisch lesen",
+  "version": 1,
+  "kurzbeschreibung": "Du liest und erstellst Kreisdiagramme, rechnest zwischen Prozent, Winkel und Anzahl um und erkennst irreführende Diagramme.",
+  "lehrplanBezug": {
+    "klasse": 4,
+    "kompetenzbereich": "Daten und Zufall",
+    "kompetenzen": [
+      "MS4-DZ-02"
+    ],
+    "handlungsbereiche": [
+      "Darstellen und Interpretieren",
+      "Operieren",
+      "Vermuten und Begründen",
+      "Modellieren und Problemlösen"
+    ]
+  },
+  "vorwissenCheck": {
+    "einleitung": "Bevor wir starten: Prozentrechnung, Winkel und Diagramme.",
+    "aufgaben": [
+      {
+        "id": "vw-prozent",
+        "typ": "zahl",
+        "frage": "Wie viel sind 25 % von 80?",
+        "antwort": "20",
+        "kompetenz": "MS3-ZM-04",
+        "hilfen": [
+          "[[1/4]] von 80.",
+          "80 : 4."
+        ],
+        "loesungsweg": "20"
+      },
+      {
+        "id": "vw-satz",
+        "typ": "zahl",
+        "frage": "6 von 24 sind wie viel Prozent?",
+        "antwort": "25",
+        "einheit": "%",
+        "kompetenz": "MS3-ZM-04",
+        "hilfen": [
+          "[[6/24]] = [[1/4]].",
+          "25 %."
+        ],
+        "loesungsweg": "25 %"
+      },
+      {
+        "id": "vw-vollwinkel",
+        "typ": "zahl",
+        "frage": "Wie viel Grad hat ein voller Kreis?",
+        "antwort": "360",
+        "einheit": "°",
+        "kompetenz": "MS1-FK-02",
+        "hilfen": [
+          "Eine ganze Umdrehung.",
+          "360°."
+        ],
+        "loesungsweg": "360°"
+      },
+      {
+        "id": "vw-viertel",
+        "typ": "zahl",
+        "frage": "Wie viel Grad sind ein Viertel des Kreises?",
+        "antwort": "90",
+        "einheit": "°",
+        "kompetenz": "MS1-FK-02",
+        "hilfen": [
+          "360 : 4.",
+          "Ein rechter Winkel."
+        ],
+        "loesungsweg": "90°"
+      },
+      {
+        "id": "vw-median",
+        "typ": "zahl",
+        "frage": "Bestimme den Median: 4, 9, 2, 7, 5",
+        "antwort": "5",
+        "kompetenz": "MS4-DZ-01",
+        "hilfen": [
+          "Ordnen: 2, 4, 5, 7, 9.",
+          "Der mittlere Wert."
+        ],
+        "loesungsweg": "5"
+      }
+    ],
+    "bestehensgrenze": 0.6,
+    "beiNichtBestehen": {
+      "text": "Einige Grundlagen sitzen noch nicht ganz. Wiederhole zuerst die **Prozentrechnung**. Du kannst aber auch gleich weitermachen.",
+      "empfehlung": [
+        "MS3-ZM-04"
+      ]
+    }
+  },
+  "erklaerung": {
+    "einleitung": "Ein Kreisdiagramm zeigt Anteile an einem Ganzen. Diagramme können aber auch täuschen – dann hilft genaues Hinschauen.",
+    "abschnitte": [
+      {
+        "titel": "Kreisdiagramm",
+        "text": "Der ganze Kreis sind **100 %** aller Daten.\nJeder Sektor zeigt den **Anteil** einer Kategorie.\nUmfrage unter 24 Kindern: 9 fahren mit dem Bus → 9 : 24 = 37,5 %",
+        "bilder": [
+          {
+            "art": "diagramm",
+            "form": "kreis",
+            "kategorien": [
+              {
+                "name": "Bus",
+                "wert": 9
+              },
+              {
+                "name": "Rad",
+                "wert": 6
+              },
+              {
+                "name": "zu Fuß",
+                "wert": 3
+              },
+              {
+                "name": "Auto",
+                "wert": 6
+              }
+            ],
+            "werteZeigen": true
+          }
+        ]
+      },
+      {
+        "titel": "Winkel berechnen",
+        "text": "100 % = 360°, also **1 % = 3,6°**.\n25 % → 25 · 3,6° = 90°\nAus Anzahlen: 360° : Gesamtzahl pro Person.\n24 Kinder: 1 Kind = 15°, 9 Kinder = 135°"
+      },
+      {
+        "titel": "Welches Diagramm wofür?",
+        "text": "**Kreisdiagramm**: Anteile am Ganzen (zusammen 100 %).\n**Säulendiagramm**: Anzahlen vergleichen.\nDieselben Daten als Säulen:",
+        "bilder": [
+          {
+            "art": "diagramm",
+            "form": "saeulen",
+            "kategorien": [
+              {
+                "name": "Bus",
+                "wert": 9
+              },
+              {
+                "name": "Rad",
+                "wert": 6
+              },
+              {
+                "name": "zu Fuß",
+                "wert": 3
+              },
+              {
+                "name": "Auto",
+                "wert": 6
+              }
+            ],
+            "werteZeigen": true,
+            "achse": "Anzahl der Kinder"
+          }
+        ]
+      },
+      {
+        "titel": "Abgeschnittene Achse",
+        "text": "Beginnt die Achse nicht bei 0, wirken Unterschiede **viel größer**.\nBeispiel: 100 und 110, Achse ab 90: Die zweite Säule wirkt **doppelt so hoch** – der Wert ist aber nur um **10 %** größer.\nSchau immer, wo die Achse beginnt!"
+      },
+      {
+        "titel": "Prozente kritisch lesen",
+        "text": "„50 % mehr!“ – wovon? Prozente brauchen den **Grundwert**.\n20 % von 30 Kindern (6) sind mehr als 25 % von 20 Kindern (5).\nProzente verschieden großer Gruppen darf man **nicht** einfach addieren."
+      }
+    ]
+  },
+  "musterbeispiele": [
+    {
+      "titel": "Vom Säulen- zum Kreisdiagramm",
+      "aufgabe": "Von 40 Kindern spielen 10 Fußball. Wie groß ist der Sektor?",
+      "schritte": [
+        {
+          "schritt": "10 : 40 = 25 %",
+          "begruendung": "Anteil."
+        },
+        {
+          "schritt": "25 · 3,6° = 90°",
+          "begruendung": "1 % = 3,6°."
+        }
+      ],
+      "ergebnis": "90°"
+    },
+    {
+      "titel": "Täuschung erkennen",
+      "aufgabe": "Umsatz 200 und 220, Achse beginnt bei 180. Wie stark ist der Anstieg wirklich?",
+      "schritte": [
+        {
+          "schritt": "Optisch: 40 zu 20 → doppelt so hoch",
+          "begruendung": "Nur die Säulen über 180."
+        },
+        {
+          "schritt": "Wirklich: 20 : 200 = 10 %",
+          "begruendung": "Echte Werte vergleichen."
+        }
+      ],
+      "ergebnis": "+10 %"
+    }
+  ],
+  "ueben": {
+    "grundlagen": [
+      {
+        "vorlage": "winkel",
+        "anzahl": 3
+      },
+      {
+        "id": "g-viertel",
+        "typ": "zahl",
+        "frage": "Ein Sektor hat einen Winkel von **90°**. Wie viel Prozent sind das?",
+        "antwort": "25",
+        "einheit": "%",
+        "kompetenz": "MS4-DZ-02",
+        "handlungsbereich": "Operieren",
+        "hilfen": [
+          "90° ist ein Viertel von 360°.",
+          "[[1/4]] = 25 %."
+        ],
+        "loesungsweg": "90° : 3,6 = 25 %"
+      },
+      {
+        "vorlage": "prozent",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "anteil",
+        "anzahl": 2
+      },
+      {
+        "id": "g-halb",
+        "typ": "auswahl",
+        "frage": "Ein Sektor ist genau ein **halber Kreis**. Wie viel Prozent sind das?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "50 %"
+          },
+          {
+            "id": "b",
+            "text": "180 %"
+          },
+          {
+            "id": "c",
+            "text": "25 %"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS4-DZ-02",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Der ganze Kreis ist 100 %.",
+          "Die Hälfte davon."
+        ],
+        "loesungsweg": "Ein Halbkreis (180°) ist die Hälfte, also 50 %."
+      }
+    ],
+    "standard": [
+      {
+        "vorlage": "anzahl",
+        "anzahl": 3
+      },
+      {
+        "vorlage": "winkel-anzahl",
+        "anzahl": 3
+      },
+      {
+        "id": "s-passend",
+        "typ": "auswahl",
+        "frage": "Welche Daten passen in ein **Kreisdiagramm**?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Wie die 25 Kinder einer Klasse zur Schule kommen"
+          },
+          {
+            "id": "b",
+            "text": "Die Temperatur an jedem Tag einer Woche"
+          },
+          {
+            "id": "c",
+            "text": "Die Körpergröße von 5 Kindern"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS4-DZ-02",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Kreisdiagramme zeigen Teile **eines Ganzen**.",
+          "Ergeben die Teile zusammen 100 %?"
+        ],
+        "loesungsweg": "Nur die Schulweg-Daten teilen ein Ganzes (alle 25 Kinder) in Teile auf."
+      },
+      {
+        "id": "s-summe",
+        "typ": "zahl",
+        "frage": "In einem Kreisdiagramm haben drei Sektoren 40 %, 25 % und 20 %. Wie viel Prozent hat der vierte?",
+        "antwort": "15",
+        "einheit": "%",
+        "kompetenz": "MS4-DZ-02",
+        "handlungsbereich": "Operieren",
+        "hilfen": [
+          "Zusammen 100 %.",
+          "100 − 85."
+        ],
+        "loesungsweg": "100 − 40 − 25 − 20 = 15 %"
+      }
+    ],
+    "standardAHS": [
+      {
+        "vorlage": "abgeschnitten",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "zwei-gruppen",
+        "anzahl": 2
+      },
+      {
+        "id": "a-werbung",
+        "typ": "auswahl",
+        "frage": "Eine Werbung sagt: „**Doppelt so viele** Kunden wie letztes Jahr!“ Das Diagramm zeigt 5 000 und 5 500, die Achse beginnt bei 4 500. Was stimmt?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Es sind nur 10 % mehr Kunden."
+          },
+          {
+            "id": "b",
+            "text": "Es sind doppelt so viele Kunden."
+          },
+          {
+            "id": "c",
+            "text": "Es sind 500 % mehr Kunden."
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS4-DZ-02",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Vergleiche die echten Zahlen.",
+          "500 von 5 000."
+        ],
+        "loesungsweg": "Die Säulen über 4 500 sind 500 und 1 000 hoch – das sieht doppelt aus. Wirklich: +500 von 5 000 = +10 %."
+      }
+    ]
+  },
+  "vorlagen": [
+    {
+      "id": "winkel",
+      "beschreibung": "Mittelpunktswinkel zu einem Prozentsatz.",
+      "parameter": {
+        "p": {
+          "art": "ganz",
+          "werte": [
+            5,
+            10,
+            15,
+            20,
+            25,
+            30,
+            35,
+            40,
+            45,
+            55,
+            60,
+            65,
+            70,
+            75,
+            80,
+            85,
+            90,
+            95
+          ]
+        },
+        "t": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "p": "Bus",
+              "q": "Rad",
+              "r": "zu Fuß",
+              "s": "Auto",
+              "f": "fahren mit dem Bus",
+              "o": "Schulweg"
+            },
+            {
+              "p": "Fußball",
+              "q": "Tennis",
+              "r": "Schwimmen",
+              "s": "Turnen",
+              "f": "nennen Fußball",
+              "o": "Lieblingssport"
+            },
+            {
+              "p": "Hund",
+              "q": "Katze",
+              "r": "Fische",
+              "s": "keines",
+              "f": "haben einen Hund",
+              "o": "Haustier"
+            },
+            {
+              "p": "Musik",
+              "q": "Sport",
+              "r": "Lesen",
+              "s": "Gaming",
+              "f": "nennen Musik",
+              "o": "Lieblingshobby"
+            },
+            {
+              "p": "Pizza",
+              "q": "Nudeln",
+              "r": "Schnitzel",
+              "s": "Salat",
+              "f": "nennen Pizza",
+              "o": "Lieblingsessen"
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "winkel-aufgabe",
+        "typ": "zahl",
+        "frage": "In einem Kreisdiagramm zum Thema {t.o} steht „{t.p}“ für **{p} %**. Wie groß ist der Winkel dieses Sektors?",
+        "antwort": "{18*p/5}",
+        "einheit": "°",
+        "kompetenz": "MS4-DZ-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "prozent-als-grad"
+        ],
+        "hilfen": [
+          "Der ganze Kreis hat 360° = 100 %.",
+          "1 % entspricht 3,6°."
+        ],
+        "loesungsweg": "{p} · 3,6° = {18*p/5}°"
+      }
+    },
+    {
+      "id": "prozent",
+      "beschreibung": "Prozentsatz aus dem Winkel.",
+      "parameter": {
+        "w": {
+          "art": "ganz",
+          "werte": [
+            18,
+            36,
+            54,
+            72,
+            90,
+            108,
+            126,
+            144,
+            162,
+            198,
+            216,
+            234,
+            252,
+            270,
+            288,
+            306,
+            324,
+            342
+          ]
+        },
+        "t": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "p": "Bus",
+              "q": "Rad",
+              "r": "zu Fuß",
+              "s": "Auto",
+              "f": "fahren mit dem Bus",
+              "o": "Schulweg"
+            },
+            {
+              "p": "Fußball",
+              "q": "Tennis",
+              "r": "Schwimmen",
+              "s": "Turnen",
+              "f": "nennen Fußball",
+              "o": "Lieblingssport"
+            },
+            {
+              "p": "Hund",
+              "q": "Katze",
+              "r": "Fische",
+              "s": "keines",
+              "f": "haben einen Hund",
+              "o": "Haustier"
+            },
+            {
+              "p": "Musik",
+              "q": "Sport",
+              "r": "Lesen",
+              "s": "Gaming",
+              "f": "nennen Musik",
+              "o": "Lieblingshobby"
+            },
+            {
+              "p": "Pizza",
+              "q": "Nudeln",
+              "r": "Schnitzel",
+              "s": "Salat",
+              "f": "nennen Pizza",
+              "o": "Lieblingsessen"
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "prozent-aufgabe",
+        "typ": "zahl",
+        "frage": "In einem Kreisdiagramm zum Thema {t.o} hat der Sektor „{t.p}“ einen Winkel von **{w}°**. Wie viel Prozent sind das?",
+        "antwort": "{5*w/18}",
+        "einheit": "%",
+        "kompetenz": "MS4-DZ-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "grad-als-prozent"
+        ],
+        "hilfen": [
+          "360° sind 100 %.",
+          "{w} : 3,6"
+        ],
+        "loesungsweg": "{w}° : 3,6 = {5*w/18} %"
+      }
+    },
+    {
+      "id": "anzahl",
+      "beschreibung": "Anzahl aus einem Kreisdiagramm mit Prozenten.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 7
+        },
+        "b": {
+          "art": "ganz",
+          "min": 2,
+          "max": 6
+        },
+        "c": {
+          "art": "ganz",
+          "min": 1,
+          "max": 4
+        },
+        "f": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        },
+        "t": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "p": "Bus",
+              "q": "Rad",
+              "r": "zu Fuß",
+              "s": "Auto",
+              "f": "fahren mit dem Bus",
+              "o": "Schulweg"
+            },
+            {
+              "p": "Fußball",
+              "q": "Tennis",
+              "r": "Schwimmen",
+              "s": "Turnen",
+              "f": "nennen Fußball",
+              "o": "Lieblingssport"
+            },
+            {
+              "p": "Hund",
+              "q": "Katze",
+              "r": "Fische",
+              "s": "keines",
+              "f": "haben einen Hund",
+              "o": "Haustier"
+            },
+            {
+              "p": "Musik",
+              "q": "Sport",
+              "r": "Lesen",
+              "s": "Gaming",
+              "f": "nennen Musik",
+              "o": "Lieblingshobby"
+            },
+            {
+              "p": "Pizza",
+              "q": "Nudeln",
+              "r": "Schnitzel",
+              "s": "Salat",
+              "f": "nennen Pizza",
+              "o": "Lieblingsessen"
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "anzahl-aufgabe",
+        "typ": "zahl",
+        "frage": "Das Kreisdiagramm zeigt eine Umfrage zum Thema {t.o}. Es wurden **{20*f} Kinder** befragt. Wie viele {t.f}?",
+        "bilder": [
+          {
+            "art": "diagramm",
+            "form": "kreis",
+            "kategorien": [
+              {
+                "name": "{t.p}",
+                "wert": "{a}"
+              },
+              {
+                "name": "{t.q}",
+                "wert": "{b}"
+              },
+              {
+                "name": "{t.r}",
+                "wert": "{c}"
+              },
+              {
+                "name": "{t.s}",
+                "wert": "{20-a-b-c}"
+              }
+            ],
+            "werteZeigen": true
+          }
+        ],
+        "antwort": "{a*f}",
+        "textaufgabe": true,
+        "kompetenz": "MS4-DZ-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "prozent-statt-anzahl"
+        ],
+        "hilfen": [
+          "Lies den Prozentsatz für „{t.p}“ ab: {5*a} %.",
+          "Rechne {20*f} · {5*a} : 100."
+        ],
+        "loesungsweg": "{5*a} % von {20*f} = {20*f} · {5*a} : 100 = {a*f} Kinder"
+      }
+    },
+    {
+      "id": "anteil",
+      "beschreibung": "Prozentsatz aus einem Säulendiagramm berechnen.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 7
+        },
+        "b": {
+          "art": "ganz",
+          "min": 2,
+          "max": 6
+        },
+        "c": {
+          "art": "ganz",
+          "min": 1,
+          "max": 4
+        },
+        "t": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "p": "Bus",
+              "q": "Rad",
+              "r": "zu Fuß",
+              "s": "Auto",
+              "f": "fahren mit dem Bus",
+              "o": "Schulweg"
+            },
+            {
+              "p": "Fußball",
+              "q": "Tennis",
+              "r": "Schwimmen",
+              "s": "Turnen",
+              "f": "nennen Fußball",
+              "o": "Lieblingssport"
+            },
+            {
+              "p": "Hund",
+              "q": "Katze",
+              "r": "Fische",
+              "s": "keines",
+              "f": "haben einen Hund",
+              "o": "Haustier"
+            },
+            {
+              "p": "Musik",
+              "q": "Sport",
+              "r": "Lesen",
+              "s": "Gaming",
+              "f": "nennen Musik",
+              "o": "Lieblingshobby"
+            },
+            {
+              "p": "Pizza",
+              "q": "Nudeln",
+              "r": "Schnitzel",
+              "s": "Salat",
+              "f": "nennen Pizza",
+              "o": "Lieblingsessen"
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "anteil-aufgabe",
+        "typ": "zahl",
+        "frage": "Das Säulendiagramm zeigt eine Umfrage unter **20 Kindern** zum Thema {t.o}. Wie viel Prozent nennen „{t.p}“? (So groß wäre der Sektor im Kreisdiagramm.)",
+        "bilder": [
+          {
+            "art": "diagramm",
+            "form": "saeulen",
+            "kategorien": [
+              {
+                "name": "{t.p}",
+                "wert": "{a}"
+              },
+              {
+                "name": "{t.q}",
+                "wert": "{b}"
+              },
+              {
+                "name": "{t.r}",
+                "wert": "{c}"
+              },
+              {
+                "name": "{t.s}",
+                "wert": "{20-a-b-c}"
+              }
+            ],
+            "achse": "Anzahl der Kinder",
+            "werteZeigen": true
+          }
+        ],
+        "antwort": "{5*a}",
+        "einheit": "%",
+        "kompetenz": "MS4-DZ-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "anzahl-statt-prozent"
+        ],
+        "hilfen": [
+          "Anteil = {a} von 20",
+          "[[{a}/20]] = [[{5*a}/100]]"
+        ],
+        "loesungsweg": "{a} : 20 = {dez: a/20} = {5*a} %"
+      }
+    },
+    {
+      "id": "winkel-anzahl",
+      "beschreibung": "Winkel aus einer Anzahl.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 7
+        },
+        "b": {
+          "art": "ganz",
+          "min": 2,
+          "max": 6
+        },
+        "c": {
+          "art": "ganz",
+          "min": 1,
+          "max": 4
+        },
+        "t": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "p": "Bus",
+              "q": "Rad",
+              "r": "zu Fuß",
+              "s": "Auto",
+              "f": "fahren mit dem Bus",
+              "o": "Schulweg"
+            },
+            {
+              "p": "Fußball",
+              "q": "Tennis",
+              "r": "Schwimmen",
+              "s": "Turnen",
+              "f": "nennen Fußball",
+              "o": "Lieblingssport"
+            },
+            {
+              "p": "Hund",
+              "q": "Katze",
+              "r": "Fische",
+              "s": "keines",
+              "f": "haben einen Hund",
+              "o": "Haustier"
+            },
+            {
+              "p": "Musik",
+              "q": "Sport",
+              "r": "Lesen",
+              "s": "Gaming",
+              "f": "nennen Musik",
+              "o": "Lieblingshobby"
+            },
+            {
+              "p": "Pizza",
+              "q": "Nudeln",
+              "r": "Schnitzel",
+              "s": "Salat",
+              "f": "nennen Pizza",
+              "o": "Lieblingsessen"
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "winkel-anzahl-aufgabe",
+        "typ": "zahl",
+        "frage": "Das Säulendiagramm zeigt eine Umfrage unter **20 Kindern** zum Thema {t.o}. Du zeichnest daraus ein Kreisdiagramm. Wie groß wird der Winkel für „{t.p}“?",
+        "bilder": [
+          {
+            "art": "diagramm",
+            "form": "saeulen",
+            "kategorien": [
+              {
+                "name": "{t.p}",
+                "wert": "{a}"
+              },
+              {
+                "name": "{t.q}",
+                "wert": "{b}"
+              },
+              {
+                "name": "{t.r}",
+                "wert": "{c}"
+              },
+              {
+                "name": "{t.s}",
+                "wert": "{20-a-b-c}"
+              }
+            ],
+            "achse": "Anzahl der Kinder",
+            "werteZeigen": true
+          }
+        ],
+        "antwort": "{18*a}",
+        "einheit": "°",
+        "kompetenz": "MS4-DZ-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "prozent-statt-winkel"
+        ],
+        "hilfen": [
+          "Ein Kind von 20 entspricht 360° : 20 = 18°.",
+          "{a} Kinder: {a} · 18°"
+        ],
+        "loesungsweg": "{a} · 18° = {18*a}°"
+      }
+    },
+    {
+      "id": "abgeschnitten",
+      "beschreibung": "Abgeschnittene Achse durchschauen. (Standard AHS)",
+      "parameter": {
+        "u": {
+          "art": "ganz",
+          "min": 1,
+          "max": 9
+        },
+        "p": {
+          "art": "ganz",
+          "werte": [
+            10,
+            20,
+            30,
+            40,
+            50
+          ]
+        },
+        "k": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "k": 2,
+              "d": 1
+            },
+            {
+              "k": 3,
+              "d": 2
+            }
+          ]
+        },
+        "t": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "w": "Besucherzahl eines Museums"
+            },
+            {
+              "w": "Zahl der Mitglieder eines Vereins"
+            },
+            {
+              "w": "verkauften Eintrittskarten"
+            },
+            {
+              "w": "Zahl der Downloads einer App"
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "abgeschnitten-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein Säulendiagramm zeigt die {t.w}: **{tsd: 100*u}** im Jahr 2024 und **{tsd: u*(100+p)}** im Jahr 2025. Die Achse beginnt erst bei **{tsd: 100*u-u*p/k.d}**. Dadurch wirkt die Säule für 2025 **{k.k}-mal so hoch**. Um wie viel Prozent ist der Wert **wirklich** gestiegen?",
+        "antwort": "{p}",
+        "einheit": "%",
+        "textaufgabe": true,
+        "kompetenz": "MS4-DZ-02",
+        "handlungsbereich": "Vermuten und Begründen",
+        "fehler": [
+          "optischer-eindruck"
+        ],
+        "hilfen": [
+          "Vergleiche die echten Zahlen, nicht die Säulenhöhen.",
+          "Zunahme: {tsd: u*p} von {tsd: 100*u}"
+        ],
+        "loesungsweg": "{tsd: u*p} : {tsd: 100*u} = {dez: p/100} = {p} %"
+      }
+    },
+    {
+      "id": "zwei-gruppen",
+      "beschreibung": "Prozentangaben verschiedener Gruppen zusammenführen. (Standard AHS)",
+      "parameter": {
+        "m": {
+          "art": "ganz",
+          "min": 1,
+          "max": 3
+        },
+        "n": {
+          "art": "ganz",
+          "min": 1,
+          "max": 3
+        },
+        "p": {
+          "art": "ganz",
+          "werte": [
+            10,
+            15,
+            20,
+            25,
+            30,
+            35,
+            40,
+            45,
+            50
+          ]
+        },
+        "q": {
+          "art": "ganz",
+          "werte": [
+            8,
+            12,
+            16,
+            20,
+            24,
+            28,
+            32,
+            36,
+            40
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "zwei-gruppen-aufgabe",
+        "typ": "zahl",
+        "frage": "Zwei Kreisdiagramme: In Schule A ({20*m} Kinder) fahren **{p} %** mit dem Rad, in Schule B ({25*n} Kinder) **{q} %**. Wie viele Kinder fahren insgesamt mit dem Rad?",
+        "antwort": "{m*p/5+n*q/4}",
+        "textaufgabe": true,
+        "kompetenz": "MS4-DZ-02",
+        "handlungsbereich": "Vermuten und Begründen",
+        "fehler": [
+          "prozente-addiert"
+        ],
+        "hilfen": [
+          "Rechne für jede Schule die **Anzahl** aus.",
+          "A: {20*m} · {p} : 100, B: {25*n} · {q} : 100"
+        ],
+        "loesungsweg": "A: {m*p/5} Kinder, B: {n*q/4} Kinder\nZusammen: {m*p/5+n*q/4} Kinder"
+      },
+      "bedingungen": [
+        {
+          "art": "nichtNull",
+          "parameter": [
+            "m*p/5+n*q/4-p-q"
+          ]
+        }
+      ]
+    }
+  ],
+  "fehlerkatalog": [
+    {
+      "id": "prozent-als-grad",
+      "beschreibung": "Prozent als Grad übernommen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{p}"
+      },
+      "rueckmeldung": "{p} % sind **nicht** {p}°. Der ganze Kreis (100 %) hat 360°, also 1 % = 3,6°."
+    },
+    {
+      "id": "grad-als-prozent",
+      "beschreibung": "Grad als Prozent übernommen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{w}"
+      },
+      "rueckmeldung": "{w}° sind **nicht** {w} %. 360° sind 100 % – dividiere durch 3,6."
+    },
+    {
+      "id": "prozent-statt-anzahl",
+      "beschreibung": "Prozentsatz angegeben.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{5*a}"
+      },
+      "rueckmeldung": "Das ist der **Prozentsatz**. Gefragt ist die **Anzahl** der Kinder: {5*a} % von {20*f}."
+    },
+    {
+      "id": "anzahl-statt-prozent",
+      "beschreibung": "Anzahl angegeben.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a}"
+      },
+      "rueckmeldung": "Das ist die **Anzahl**. Gefragt ist der Anteil in **Prozent**: {a} von 20."
+    },
+    {
+      "id": "prozent-statt-winkel",
+      "beschreibung": "Prozent statt Winkel.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{5*a}"
+      },
+      "rueckmeldung": "Das ist der Anteil in **Prozent**. Für den Winkel: 1 Kind = 18°."
+    },
+    {
+      "id": "optischer-eindruck",
+      "beschreibung": "Säulenhöhe verglichen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{100*k.k-100}"
+      },
+      "rueckmeldung": "Das ist nur der **optische Eindruck**: Die Achse beginnt nicht bei 0. Vergleiche die echten Zahlen."
+    },
+    {
+      "id": "prozente-addiert",
+      "beschreibung": "Prozentsätze addiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{p+q}"
+      },
+      "rueckmeldung": "Prozente verschieden großer Gruppen darf man nicht addieren. Rechne zuerst die **Anzahlen** aus."
+    }
+  ],
+  "hausuebung": {
+    "einleitung": "Deine Hausübung: Kreise lesen – und Diagrammen nicht alles glauben.",
+    "aufgaben": [
+      {
+        "vorlage": "winkel",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "anzahl",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "winkel-anzahl",
+        "anzahl": 1
+      },
+      {
+        "id": "h-taschengeld",
+        "typ": "zahl",
+        "frage": "Lena gibt **30 %** ihres Taschengelds für Kino aus. In ihrem Kreisdiagramm: Wie groß ist dieser Sektor?",
+        "antwort": "108",
+        "einheit": "°",
+        "textaufgabe": true,
+        "kompetenz": "MS4-DZ-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "1 % = 3,6°.",
+          "30 · 3,6."
+        ],
+        "loesungsweg": "30 · 3,6° = 108°"
+      }
+    ]
+  },
+  "wiederholung": {
+    "abstaendeTage": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "aufgaben": [
+      {
+        "vorlage": "winkel",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "prozent",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "anzahl",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "anteil",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "winkel-anzahl",
+        "anzahl": 1
+      }
+    ]
+  },
+  "lernzielkontrolle": {
+    "einleitung": "Jetzt kannst du zeigen, was du gelernt hast – wie bei einer kleinen Schularbeit. Es gibt keine Tipps und du hast pro Aufgabe einen Versuch. Am Ende siehst du, was du schon sicher kannst und was du noch üben solltest.",
+    "aufgaben": [
+      {
+        "vorlage": "winkel",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "prozent",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "anteil",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "anzahl",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "winkel-anzahl",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "anzahl",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "winkel-anzahl",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "abgeschnitten",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "zwei-gruppen",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "abgeschnitten",
+        "niveau": "standardAHS"
+      }
+    ]
+  }
+}

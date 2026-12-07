@@ -4,7 +4,7 @@ Avusturya'daki Mittelschule öğrencileri için, özel ders (Nachhilfe) alıyorm
 başına matematik çalışılabilecek bir web uygulaması. Uygulamanın tamamı Almanca
 (Avusturya Almancası) hazırlanır.
 
-> **Durum:** Pilot tamam (9 adım). Otuz dört ünite baştan sona çalışılabiliyor.
+> **Durum:** Pilot tamam (9 adım). Kırk dört ünite baştan sona çalışılabiliyor.
 > **1. Klasse (14):** "Natürliche Zahlen darstellen und ordnen", "Mit natürlichen Zahlen rechnen", "Teiler und Vielfache", "Geometrische Grundbegriffe", "Winkel", "Rechteck und Quadrat", "Quader und Würfel", "Daten erheben und darstellen", "Bruchzahlen darstellen und vergleichen", "Dezimalzahlen darstellen und vergleichen",
 > "Mit Dezimalzahlen rechnen", "Größen und Maßeinheiten", "Variablen als Platzhalter verwenden", "Zuordnungen in Tabellen darstellen".
 > **2. Klasse (10):** "Brüche addieren und subtrahieren", "Brüche multiplizieren und dividieren", "Prozent: Grundbegriffe",
@@ -13,6 +13,9 @@ başına matematik çalışılabilecek bir web uygulaması. Uygulamanın tamamı
 > **3. Klasse (10):** "Negative Zahlen", "Rationale Zahlen multiplizieren und dividieren", "Potenzen, Zehnerpotenzen und Quadratwurzeln",
 > "Prozentrechnung", "Terme umformen", "Lineare Gleichungen lösen", "Der Satz des Pythagoras", "Kreis: Umfang und Flächeninhalt",
 > "Ähnlichkeit und Maßstab", "Zufall und Wahrscheinlichkeit".
+> **4. Klasse (10):** "Quadratwurzeln und reelle Zahlen", "Zinsen und Zinseszins", "Formeln umformen", "Lineare Funktionen",
+> "Lineare Gleichungssysteme", "Zylinder: Oberfläche und Volumen", "Pyramide und Kegel", "Kugel",
+> "Median, Quartile und Boxplot", "Kreisdiagramme und Diagramme kritisch lesen".
 > Her ünitede açıklama, alıştırma, Hausübung, test,
 > sonuç, aralıklı tekrar ve öğrenci/veli ilerleme sayfası var. Uygulama, öğrencinin kendi başına
 > (gerekirse Claude gibi bir yapay zekâ yardımıyla) çalışması için tasarlandı.
@@ -492,6 +495,17 @@ Dosya: `inhalte/lernpakete/4-klasse/median-quartile-boxplot.json` (yetkinlik `MS
   kutunun kenarını medyan sanmak, açıklık ile çeyrekler açıklığını karıştırmak
 - **Kod:** yeni görsel türü `boxplot` (kutu grafiği, en fazla 3 tanesi karşılaştırmalı) ve diyagramda yeni biçim
   `kreis` (daire grafiği, yüzdeli)
+- **Lernzielkontrolle:** 10 soru, üç seviyeden
+
+### 7.4j 4. Klasse – Kreisdiagramme und Diagramme kritisch lesen
+Dosya: `inhalte/lernpakete/4-klasse/kreisdiagramme-kritisch-lesen.json` (yetkinlik `MS4-DZ-02`)
+
+- **Erklärung:** 5 bölüm (daire ve sütun grafikli): daire grafiği = %100, açı hesabı (%1 = 3,6°),
+  hangi veri için hangi grafik, kesik eksen (fark olduğundan büyük görünür), yüzdeleri eleştirel okuma
+- **Üben:** 7 şablon (yüzdeden açı, açıdan yüzde, daire grafiğinden kişi sayısı, sütun grafiğinden yüzde ve açı;
+  AHS'de kesik eksenli grafikte gerçek artış ve farklı büyüklükteki iki grubun toplamı)
+- **Fehlerkatalog:** 7 tipik hata, ör. yüzdeyi derece sanmak, sayı yerine yüzde vermek, sütun yüksekliğine aldanmak,
+  farklı grupların yüzdelerini toplamak
 - **Lernzielkontrolle:** 10 soru, üç seviyeden
 
 ### 7.0 İlk ünite: Bruchzahlen darstellen und vergleichen
