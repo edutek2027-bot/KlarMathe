@@ -361,6 +361,17 @@ Dosya: `inhalte/lernpakete/3-klasse/kreis.json` (yetkinlik `MS3-FK-02`)
 - **Lernzielkontrolle:** 10 soru, üç seviyeden
 - Kod: geometri çizimlerinde yeni öğe `kreis` (merkez, yarıçap; isteğe bağlı `ausschnitt` = dilim açısı, `leer` = içi boş).
 
+### 7.3i 3. Klasse – Ähnlichkeit und Maßstab
+Dosya: `inhalte/lernpakete/3-klasse/aehnlichkeit-und-massstab.json` (yetkinlik `MS3-FK-03`)
+
+- **Erklärung:** 5 bölüm (çizimli): benzer şekiller (aynı açılar, aynı çarpan), "toplama değil çarpma",
+  ölçek (1 : 25 000 ve 5 : 1), haritadan gerçeğe / gerçekten haritaya hesap, büyütmede alanın k² katı olması
+- **Üben:** 7 şablon (haritadan gerçek uzunluk, gerçekten harita uzunluğu, ölçeği bulma, benzer üçgende eksik kenar,
+  gölgeden yükseklik; AHS'de büyütmede alan ve plandan gerçek alan)
+- **Fehlerkatalog:** 8 tipik hata, ör. birimleri eşitlememek, cm→m'de 1000'e bölmek, benzer şekillerde farkı eklemek
+  (toplamsal düşünme), alanı sadece k ile çarpmak
+- **Lernzielkontrolle:** 10 soru, üç seviyeden
+
 ### 7.0 İlk ünite: Bruchzahlen darstellen und vergleichen
 Dosya: `inhalte/lernpakete/1-klasse/bruchzahlen-darstellen-vergleichen.json`
 

@@ -1,0 +1,932 @@
+{
+  "$schema": "../../../schema/lernpaket.schema.json",
+  "status": "fertig",
+  "id": "aehnlichkeit-und-massstab",
+  "titel": "Ähnlichkeit und Maßstab",
+  "version": 1,
+  "kurzbeschreibung": "Du erkennst ähnliche Figuren, rechnest mit dem Vergrößerungsfaktor und mit Maßstäben auf Karten und Plänen und weißt, wie sich Flächen verändern.",
+  "lehrplanBezug": {
+    "klasse": 3,
+    "kompetenzbereich": "Figuren und Körper",
+    "kompetenzen": [
+      "MS3-FK-03"
+    ],
+    "handlungsbereiche": [
+      "Darstellen und Interpretieren",
+      "Operieren",
+      "Vermuten und Begründen",
+      "Modellieren und Problemlösen"
+    ]
+  },
+  "vorwissenCheck": {
+    "einleitung": "Bevor wir starten: Längeneinheiten, Multiplizieren mit großen Zahlen und Proportionalität.",
+    "aufgaben": [
+      {
+        "id": "vw-m",
+        "typ": "zahl",
+        "frage": "Wie viele cm sind 25 m?",
+        "antwort": "2500",
+        "einheit": "cm",
+        "kompetenz": "MS1-FK-03",
+        "hilfen": [
+          "1 m = 100 cm.",
+          "25 · 100."
+        ],
+        "loesungsweg": "2 500 cm"
+      },
+      {
+        "id": "vw-km",
+        "typ": "zahl",
+        "frage": "Wie viele m sind 3,5 km?",
+        "antwort": "3500",
+        "einheit": "m",
+        "kompetenz": "MS1-ZM-06",
+        "hilfen": [
+          "1 km = 1 000 m.",
+          "3,5 · 1 000."
+        ],
+        "loesungsweg": "3 500 m"
+      },
+      {
+        "id": "vw-mal",
+        "typ": "zahl",
+        "frage": "Berechne: 4 · 25 000",
+        "antwort": "100000",
+        "kompetenz": "MS1-ZM-02",
+        "hilfen": [
+          "4 · 25 = 100.",
+          "Drei Nullen anhängen."
+        ],
+        "loesungsweg": "100 000"
+      },
+      {
+        "id": "vw-prop",
+        "typ": "zahl",
+        "frage": "3 Hefte kosten 6 €. Wie viel kosten 12 Hefte?",
+        "antwort": "24",
+        "einheit": "€",
+        "kompetenz": "MS2-VF-02",
+        "hilfen": [
+          "12 ist 4-mal so viel wie 3.",
+          "6 · 4."
+        ],
+        "loesungsweg": "24 €"
+      },
+      {
+        "id": "vw-flaeche",
+        "typ": "zahl",
+        "frage": "Ein Rechteck ist 4 m lang und 3 m breit. Wie groß ist es?",
+        "antwort": "12",
+        "einheit": "m²",
+        "kompetenz": "MS1-FK-03",
+        "hilfen": [
+          "A = a · b.",
+          "4 · 3."
+        ],
+        "loesungsweg": "12 m²"
+      }
+    ],
+    "bestehensgrenze": 0.6,
+    "beiNichtBestehen": {
+      "text": "Einige Grundlagen sitzen noch nicht ganz. Wiederhole zuerst **Größen und Maßeinheiten** und **Direkte und indirekte Proportionalität**. Du kannst aber auch gleich weitermachen.",
+      "empfehlung": [
+        "MS1-FK-03",
+        "MS2-VF-02"
+      ]
+    }
+  },
+  "erklaerung": {
+    "einleitung": "Landkarten, Modelle, Fotos: Figuren werden vergrößert oder verkleinert, ohne ihre **Form** zu ändern.",
+    "abschnitte": [
+      {
+        "titel": "Ähnliche Figuren",
+        "text": "Zwei Figuren sind **ähnlich**, wenn\n• alle **Winkel** gleich sind und\n• alle Seiten mit **demselben Faktor k** vergrößert oder verkleinert sind.\nk > 1: Vergrößerung, k < 1: Verkleinerung",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 16,
+            "hoehe": 8,
+            "hintergrund": "raster",
+            "elemente": [
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    5,
+                    1
+                  ],
+                  [
+                    1,
+                    4
+                  ]
+                ]
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  5,
+                  1
+                ],
+                "bis": [
+                  1,
+                  1
+                ],
+                "name": "4",
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  1,
+                  1
+                ],
+                "bis": [
+                  1,
+                  4
+                ],
+                "name": "3",
+                "endpunkte": false
+              },
+              {
+                "typ": "rechterWinkel",
+                "bei": [
+                  1,
+                  1
+                ],
+                "a": [
+                  2,
+                  1
+                ],
+                "b": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    7,
+                    1
+                  ],
+                  [
+                    15,
+                    1
+                  ],
+                  [
+                    7,
+                    7
+                  ]
+                ]
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  15,
+                  1
+                ],
+                "bis": [
+                  7,
+                  1
+                ],
+                "name": "8",
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  7,
+                  1
+                ],
+                "bis": [
+                  7,
+                  7
+                ],
+                "name": "6",
+                "endpunkte": false
+              },
+              {
+                "typ": "rechterWinkel",
+                "bei": [
+                  7,
+                  1
+                ],
+                "a": [
+                  8,
+                  1
+                ],
+                "b": [
+                  7,
+                  2
+                ]
+              }
+            ],
+            "beschreibung": "Zwei ähnliche rechtwinklige Dreiecke: das kleine mit den Seiten 3 und 4, das große mit den Seiten 6 und 8. Alle Seiten sind doppelt so lang, die Winkel gleich."
+          }
+        ]
+      },
+      {
+        "titel": "Mal, nicht plus!",
+        "text": "Häufiger Fehler: Wird eine Seite von 4 cm auf 8 cm vergrößert (+ 4 cm), wird eine Seite von 3 cm **nicht** 7 cm lang!\nDer Faktor ist 8 : 4 = 2 → 3 cm · 2 = **6 cm**."
+      },
+      {
+        "titel": "Der Maßstab",
+        "text": "Der **Maßstab** sagt, wie stark verkleinert (oder vergrößert) ist:\n**1 : 25 000** heißt: 1 cm auf der Karte ≙ 25 000 cm = 250 m in Wirklichkeit.\n**5 : 1** heißt: 5-fache Vergrößerung (z. B. bei kleinen Dingen).\nWichtig: Beide Längen in **derselben Einheit** vergleichen!"
+      },
+      {
+        "titel": "Rechnen mit dem Maßstab",
+        "text": "**Karte → Wirklichkeit:** mal Maßstabzahl\n6 cm · 25 000 = 150 000 cm = 1 500 m = 1,5 km\n**Wirklichkeit → Karte:** durch Maßstabzahl\n3 km = 300 000 cm, 300 000 : 25 000 = 12 cm"
+      },
+      {
+        "titel": "Flächen bei Vergrößerung",
+        "text": "Werden alle Längen **k-mal** so groß, wird der Flächeninhalt **k²-mal** so groß.\nSeiten doppelt (k = 2) → Fläche 4-mal so groß\nSeiten dreifach (k = 3) → Fläche 9-mal so groß"
+      }
+    ]
+  },
+  "musterbeispiele": [
+    {
+      "titel": "Maßstab",
+      "aufgabe": "Auf einer Wanderkarte (1 : 50 000) ist ein Weg 7 cm lang. Wie lang ist er wirklich?",
+      "schritte": [
+        {
+          "schritt": "7 · 50 000 = 350 000 cm",
+          "begruendung": "Karte → Wirklichkeit: mal Maßstabzahl."
+        },
+        {
+          "schritt": "350 000 cm = 3 500 m = 3,5 km",
+          "begruendung": "Umrechnen."
+        }
+      ],
+      "ergebnis": "3,5 km"
+    },
+    {
+      "titel": "Schatten",
+      "aufgabe": "Ein 1,8 m großer Mensch wirft einen 2,4 m langen Schatten, ein Turm gleichzeitig 32 m. Wie hoch ist der Turm?",
+      "schritte": [
+        {
+          "schritt": "k = 32 : 2,4 = 13,33…",
+          "begruendung": "Ähnliche Dreiecke."
+        },
+        {
+          "schritt": "Oder: Höhe : Schatten = 1,8 : 2,4 = 0,75",
+          "begruendung": "Verhältnis bleibt gleich."
+        },
+        {
+          "schritt": "32 · 0,75 = 24",
+          "begruendung": "Turmhöhe."
+        }
+      ],
+      "ergebnis": "Der Turm ist 24 m hoch."
+    }
+  ],
+  "ueben": {
+    "grundlagen": [
+      {
+        "vorlage": "massstab-wirklich",
+        "anzahl": 3
+      },
+      {
+        "vorlage": "aehnlich",
+        "anzahl": 2
+      },
+      {
+        "id": "g-aehnlich",
+        "typ": "auswahl",
+        "frage": "Welche Figuren sind **immer** ähnlich?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "zwei Rechtecke"
+          },
+          {
+            "id": "b",
+            "text": "zwei Quadrate"
+          },
+          {
+            "id": "c",
+            "text": "zwei Dreiecke"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS3-FK-03",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Gleiche Form, nur andere Größe?",
+          "Alle Winkel 90°, alle Seiten gleich lang."
+        ],
+        "loesungsweg": "Zwei Quadrate sind immer ähnlich – Rechtecke und Dreiecke nicht immer."
+      },
+      {
+        "id": "g-cm",
+        "typ": "zahl",
+        "frage": "Maßstab 1 : 100. Ein Zimmer ist auf dem Plan 4 cm breit. Wie viele m ist es wirklich breit?",
+        "antwort": "4",
+        "einheit": "m",
+        "kompetenz": "MS3-FK-03",
+        "handlungsbereich": "Operieren",
+        "hilfen": [
+          "1 cm ≙ 100 cm = 1 m.",
+          "4 · 1 m."
+        ],
+        "loesungsweg": "4 m"
+      }
+    ],
+    "standard": [
+      {
+        "vorlage": "massstab-karte",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "massstab-bestimmen",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "schatten",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "aehnlich",
+        "anzahl": 1
+      },
+      {
+        "id": "s-modell",
+        "typ": "zahl",
+        "frage": "Ein Modellauto ist im Maßstab **1 : 18** gebaut und **25 cm** lang. Wie lang ist das echte Auto in **m**?",
+        "antwort": "4,5",
+        "einheit": "m",
+        "textaufgabe": true,
+        "kompetenz": "MS3-FK-03",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "25 · 18 cm.",
+          "450 cm in m."
+        ],
+        "loesungsweg": "25 · 18 = 450 cm = 4,5 m"
+      }
+    ],
+    "standardAHS": [
+      {
+        "vorlage": "flaeche-faktor",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "massstab-flaeche",
+        "anzahl": 2
+      },
+      {
+        "id": "a-mikroskop",
+        "typ": "zahl",
+        "frage": "Unter dem Mikroskop (Vergrößerung **200 : 1**) ist eine Zelle **3 cm** groß. Wie groß ist sie wirklich in **mm**?",
+        "antwort": "0,15",
+        "einheit": "mm",
+        "textaufgabe": true,
+        "kompetenz": "MS3-FK-03",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "3 cm = 30 mm.",
+          "30 : 200."
+        ],
+        "loesungsweg": "30 mm : 200 = 0,15 mm"
+      }
+    ]
+  },
+  "vorlagen": [
+    {
+      "id": "massstab-wirklich",
+      "beschreibung": "Kartenstrecke in Wirklichkeit umrechnen.",
+      "parameter": {
+        "k": {
+          "art": "ganz",
+          "werte": [
+            1000,
+            2000,
+            5000,
+            10000,
+            25000,
+            50000,
+            100000
+          ]
+        },
+        "c": {
+          "art": "ganz",
+          "min": 2,
+          "max": 15
+        }
+      },
+      "aufgabe": {
+        "id": "massstab-wirklich-aufgabe",
+        "typ": "zahl",
+        "frage": "Auf einer Karte im Maßstab **1 : {tsd: k}** ist ein Weg **{c} cm** lang. Wie viele **Meter** ist er in Wirklichkeit lang?",
+        "antwort": "{c*k/100}",
+        "einheit": "m",
+        "kompetenz": "MS3-FK-03",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "nicht-in-meter",
+          "durch-tausend"
+        ],
+        "hilfen": [
+          "1 cm auf der Karte sind {tsd: k} cm in Wirklichkeit.",
+          "{c} · {tsd: k} cm = {tsd: c*k} cm. Dann in Meter umrechnen (: 100)."
+        ],
+        "loesungsweg": "{c} cm · {tsd: k} = {tsd: c*k} cm = {tsd: c*k/100} m"
+      }
+    },
+    {
+      "id": "massstab-karte",
+      "beschreibung": "Wirkliche Strecke auf die Karte übertragen.",
+      "parameter": {
+        "k": {
+          "art": "ganz",
+          "werte": [
+            10000,
+            25000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "c": {
+          "art": "ganz",
+          "min": 1,
+          "max": 20
+        }
+      },
+      "aufgabe": {
+        "id": "massstab-karte-aufgabe",
+        "typ": "zahl",
+        "frage": "Zwei Orte sind in Wirklichkeit **{dez: c*k/100000} km** voneinander entfernt. Wie viele **cm** sind es auf einer Karte im Maßstab **1 : {tsd: k}**?",
+        "antwort": "{c}",
+        "einheit": "cm",
+        "kompetenz": "MS3-FK-03",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "km-nicht-umgerechnet"
+        ],
+        "hilfen": [
+          "Rechne die Entfernung zuerst in cm um: {dez: c*k/100000} km = {tsd: c*k} cm.",
+          "Dann durch {tsd: k}."
+        ],
+        "loesungsweg": "{dez: c*k/100000} km = {tsd: c*k} cm\n{tsd: c*k} : {tsd: k} = {c} cm"
+      }
+    },
+    {
+      "id": "massstab-bestimmen",
+      "beschreibung": "Maßstab bestimmen.",
+      "parameter": {
+        "k": {
+          "art": "ganz",
+          "werte": [
+            1000,
+            2000,
+            5000,
+            10000,
+            25000,
+            50000,
+            100000
+          ]
+        },
+        "c": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        }
+      },
+      "aufgabe": {
+        "id": "massstab-bestimmen-aufgabe",
+        "typ": "zahl",
+        "frage": "Auf einem Plan sind **{c} cm** in Wirklichkeit **{tsd: c*k/100} m**. Bestimme den Maßstab **1 : ?**",
+        "antwort": "{k}",
+        "kompetenz": "MS3-FK-03",
+        "handlungsbereich": "Vermuten und Begründen",
+        "fehler": [
+          "massstab-in-meter"
+        ],
+        "hilfen": [
+          "Beide Längen müssen in **derselben Einheit** sein: {tsd: c*k/100} m = {tsd: c*k} cm.",
+          "{tsd: c*k} : {c}"
+        ],
+        "loesungsweg": "{tsd: c*k/100} m = {tsd: c*k} cm\n{tsd: c*k} : {c} = {tsd: k}, also 1 : {tsd: k}"
+      }
+    },
+    {
+      "id": "aehnlich",
+      "beschreibung": "Fehlende Seite in ähnlichen Dreiecken.",
+      "parameter": {
+        "f": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "p": 3,
+              "q": 2
+            },
+            {
+              "p": 5,
+              "q": 2
+            },
+            {
+              "p": 3,
+              "q": 4
+            },
+            {
+              "p": 2,
+              "q": 3
+            },
+            {
+              "p": 5,
+              "q": 3
+            },
+            {
+              "p": 4,
+              "q": 3
+            }
+          ]
+        },
+        "t": {
+          "art": "ganz",
+          "min": 1,
+          "max": 8
+        },
+        "u": {
+          "art": "ganz",
+          "min": 1,
+          "max": 8
+        }
+      },
+      "aufgabe": {
+        "id": "aehnlich-aufgabe",
+        "typ": "zahl",
+        "frage": "Zwei Dreiecke sind **ähnlich**. Im kleinen Dreieck ist eine Seite **{f.q*t} cm**, die entsprechende Seite im anderen Dreieck **{f.p*t} cm**. Eine zweite Seite im ersten Dreieck ist **{f.q*u} cm**. Wie lang ist die entsprechende Seite im zweiten Dreieck?",
+        "antwort": "{f.p*u}",
+        "einheit": "cm",
+        "kompetenz": "MS3-FK-03",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "additiv"
+        ],
+        "hilfen": [
+          "Bei ähnlichen Figuren werden alle Seiten mit **demselben Faktor** multipliziert.",
+          "Faktor k = {f.p*t} : {f.q*t} = [[{f.p}/{f.q}]]"
+        ],
+        "loesungsweg": "k = {f.p*t} : {f.q*t} = [[{f.p}/{f.q}]]\n{f.q*u} · [[{f.p}/{f.q}]] = {f.q*u} : {f.q} · {f.p} = {f.p*u} cm"
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "t",
+            "u"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "schatten",
+      "beschreibung": "Höhe aus Schattenlängen.",
+      "parameter": {
+        "f": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "p": 1,
+              "q": 2
+            },
+            {
+              "p": 2,
+              "q": 3
+            },
+            {
+              "p": 3,
+              "q": 2
+            },
+            {
+              "p": 4,
+              "q": 5
+            },
+            {
+              "p": 1,
+              "q": 3
+            },
+            {
+              "p": 3,
+              "q": 4
+            }
+          ]
+        },
+        "u": {
+          "art": "ganz",
+          "min": 3,
+          "max": 12
+        }
+      },
+      "aufgabe": {
+        "id": "schatten-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein **{f.p} m** hoher Stab wirft einen **{f.q} m** langen Schatten. Zur selben Zeit wirft ein Baum einen **{f.q*u} m** langen Schatten. Wie hoch ist der Baum?",
+        "antwort": "{f.p*u}",
+        "einheit": "m",
+        "textaufgabe": true,
+        "kompetenz": "MS3-FK-03",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "schatten-additiv"
+        ],
+        "hilfen": [
+          "Stab und Baum bilden mit ihren Schatten **ähnliche Dreiecke**.",
+          "Der Schatten des Baums ist {u}-mal so lang – also auch der Baum."
+        ],
+        "loesungsweg": "{f.q*u} : {f.q} = {u}\nHöhe: {f.p} · {u} = {f.p*u} m"
+      }
+    },
+    {
+      "id": "flaeche-faktor",
+      "beschreibung": "Flächeninhalt bei Vergrößerung. (Standard AHS)",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 30
+        },
+        "k": {
+          "art": "ganz",
+          "min": 2,
+          "max": 4
+        }
+      },
+      "aufgabe": {
+        "id": "flaeche-faktor-aufgabe",
+        "typ": "zahl",
+        "frage": "Eine Figur hat den Flächeninhalt **{a} cm²**. Sie wird so vergrößert, dass **alle Längen {k}-mal** so groß werden. Wie groß ist ihr neuer Flächeninhalt?",
+        "antwort": "{a*k*k}",
+        "einheit": "cm²",
+        "kompetenz": "MS3-FK-03",
+        "handlungsbereich": "Vermuten und Begründen",
+        "fehler": [
+          "flaeche-linear"
+        ],
+        "hilfen": [
+          "Denk an ein Quadrat mit Seite 1: Mit Seite {k} hat es die Fläche {k}².",
+          "Der Flächeninhalt wächst mit dem Faktor {k}² = {k*k}."
+        ],
+        "loesungsweg": "Flächenfaktor: {k}² = {k*k}. {a} · {k*k} = {a*k*k} cm²"
+      }
+    },
+    {
+      "id": "massstab-flaeche",
+      "beschreibung": "Wirkliche Fläche aus einem Plan. (Standard AHS)",
+      "parameter": {
+        "k": {
+          "art": "ganz",
+          "werte": [
+            100,
+            200,
+            500,
+            1000
+          ]
+        },
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 8
+        },
+        "b": {
+          "art": "ganz",
+          "min": 2,
+          "max": 6
+        }
+      },
+      "aufgabe": {
+        "id": "massstab-flaeche-aufgabe",
+        "typ": "zahl",
+        "frage": "Auf einem Plan im Maßstab **1 : {k}** ist ein rechteckiges Grundstück **{a} cm** lang und **{b} cm** breit. Wie viele **m²** hat das Grundstück in Wirklichkeit?",
+        "antwort": "{a*b*k*k/10000}",
+        "einheit": "m²",
+        "textaufgabe": true,
+        "kompetenz": "MS3-FK-03",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "flaeche-nur-einmal"
+        ],
+        "hilfen": [
+          "Rechne zuerst die **Seitenlängen** in Wirklichkeit aus: 1 cm ≙ {dez: k/100} m.",
+          "{dez: a*k/100} m · {dez: b*k/100} m"
+        ],
+        "loesungsweg": "Länge: {a} · {dez: k/100} = {dez: a*k/100} m, Breite: {b} · {dez: k/100} = {dez: b*k/100} m\nA = {dez: a*k/100} · {dez: b*k/100} = {tsd: a*b*k*k/10000} m²"
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        }
+      ]
+    }
+  ],
+  "fehlerkatalog": [
+    {
+      "id": "nicht-in-meter",
+      "beschreibung": "In cm statt m.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{c*k}"
+      },
+      "rueckmeldung": "Das Ergebnis ist in **cm**. Gefragt sind **Meter**: durch 100."
+    },
+    {
+      "id": "durch-tausend",
+      "beschreibung": "Durch 1 000 statt durch 100.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{c*k/1000}"
+      },
+      "rueckmeldung": "Von cm in m rechnest du **durch 100** (1 m = 100 cm)."
+    },
+    {
+      "id": "km-nicht-umgerechnet",
+      "beschreibung": "km nicht in cm umgerechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{c/100000}"
+      },
+      "rueckmeldung": "Beide Längen müssen in **cm** sein: 1 km = 100 000 cm."
+    },
+    {
+      "id": "massstab-in-meter",
+      "beschreibung": "Einheiten nicht angeglichen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{k/100}"
+      },
+      "rueckmeldung": "Plan in cm, Wirklichkeit in m – rechne zuerst beides in **cm** um."
+    },
+    {
+      "id": "additiv",
+      "beschreibung": "Differenz addiert statt Faktor.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{f.q*u+f.p*t-f.q*t}"
+      },
+      "rueckmeldung": "Bei ähnlichen Figuren wird nicht dieselbe Länge **addiert**, sondern mit demselben **Faktor multipliziert**."
+    },
+    {
+      "id": "schatten-additiv",
+      "beschreibung": "Differenz addiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{f.q*u-f.q+f.p}"
+      },
+      "rueckmeldung": "Der Baum ist nicht um dieselbe Länge größer, sondern um denselben **Faktor**. Wie oft passt der Stabschatten in den Baumschatten?"
+    },
+    {
+      "id": "flaeche-linear",
+      "beschreibung": "Fläche nur mit k multipliziert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a*k}"
+      },
+      "rueckmeldung": "Länge **und** Breite werden {k}-mal so groß – die Fläche also {k} · {k} = {k*k}-mal."
+    },
+    {
+      "id": "flaeche-nur-einmal",
+      "beschreibung": "Fläche nur einmal mit dem Maßstab umgerechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a*b*k/100}"
+      },
+      "rueckmeldung": "Du hast nur **einmal** umgerechnet. Rechne zuerst **beide Seiten** in Wirklichkeit aus, dann multipliziere."
+    }
+  ],
+  "hausuebung": {
+    "einleitung": "Deine Hausübung: Achte auf die Einheiten – und multipliziere mit dem Faktor, statt zu addieren.",
+    "aufgaben": [
+      {
+        "vorlage": "massstab-wirklich",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "massstab-karte",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "aehnlich",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "schatten",
+        "anzahl": 1
+      },
+      {
+        "id": "h-foto",
+        "typ": "zahl",
+        "frage": "Ein Foto ist **10 cm** breit und **15 cm** hoch. Es wird auf **40 cm** Breite vergrößert. Wie hoch wird es?",
+        "antwort": "60",
+        "einheit": "cm",
+        "textaufgabe": true,
+        "kompetenz": "MS3-FK-03",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Faktor: 40 : 10 = 4.",
+          "15 · 4."
+        ],
+        "loesungsweg": "60 cm"
+      },
+      {
+        "id": "h-plan",
+        "typ": "zahl",
+        "frage": "Eine Wohnung ist in Wirklichkeit **12 m** lang. Auf dem Plan ist sie **24 cm** lang. Bestimme den Maßstab 1 : ?",
+        "antwort": "50",
+        "textaufgabe": true,
+        "kompetenz": "MS3-FK-03",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "12 m = 1 200 cm.",
+          "1 200 : 24."
+        ],
+        "loesungsweg": "1 200 : 24 = 50, also 1 : 50"
+      }
+    ]
+  },
+  "wiederholung": {
+    "abstaendeTage": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "aufgaben": [
+      {
+        "vorlage": "massstab-wirklich",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "massstab-karte",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "massstab-bestimmen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "aehnlich",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "schatten",
+        "anzahl": 1
+      }
+    ]
+  },
+  "lernzielkontrolle": {
+    "einleitung": "Jetzt kannst du zeigen, was du gelernt hast – wie bei einer kleinen Schularbeit. Es gibt keine Tipps und du hast pro Aufgabe einen Versuch. Am Ende siehst du, was du schon sicher kannst und was du noch üben solltest.",
+    "aufgaben": [
+      {
+        "vorlage": "massstab-wirklich",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "aehnlich",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "massstab-wirklich",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "massstab-karte",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "massstab-bestimmen",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "schatten",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "aehnlich",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "flaeche-faktor",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "massstab-flaeche",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "flaeche-faktor",
+        "niveau": "standardAHS"
+      }
+    ]
+  }
+}
