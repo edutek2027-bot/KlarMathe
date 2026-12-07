@@ -409,6 +409,18 @@ Dosya: `inhalte/lernpakete/4-klasse/zinsen-und-zinseszins.json` (yetkinlik `MS4-
 - **Yeni yer tutucu:** `{eur: …}` para tutarını iki ondalıkla ve binlik boşlukla yazar (ör. "2 652,25")
 - **Lernzielkontrolle:** 10 soru, üç seviyeden
 
+### 7.4c 4. Klasse – Formeln umformen
+Dosya: `inhalte/lernpakete/4-klasse/formeln-umformen.json` (yetkinlik `MS4-VF-01`)
+
+- **Erklärung:** 5 bölüm: formül = denklem, ters işlemler (· → :, : 2 → · 2, + → −), tek adımlı dönüşüm,
+  çok adımlı dönüşüm (ters sırayla), sağlama
+- **Üben:** 7 şablon (A = a · b, s = v · t, üçgen alanı, y = kx + d, prizma hacmi;
+  AHS'de yamuk formülü ve Fahrenheit–Celsius)
+- **Fehlerkatalog:** 9 tipik hata, ör. bölmek yerine çarpmak, ": 2"yi unutmak, işlemleri yanlış sırada geri almak
+- **Kod:** `[[…]]` artık harfli formül kesirlerini de üst üste gösterir, ör. `[[g · h/2]]`, `[[(a + c) · h/2]]`
+  (ekran okuyucu "g · h durch 2" diye okur)
+- **Lernzielkontrolle:** 10 soru, üç seviyeden
+
 ### 7.0 İlk ünite: Bruchzahlen darstellen und vergleichen
 Dosya: `inhalte/lernpakete/1-klasse/bruchzahlen-darstellen-vergleichen.json`
 

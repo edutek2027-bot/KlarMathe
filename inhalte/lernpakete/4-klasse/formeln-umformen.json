@@ -1,0 +1,794 @@
+{
+  "$schema": "../../../schema/lernpaket.schema.json",
+  "status": "fertig",
+  "id": "formeln-umformen",
+  "titel": "Formeln umformen",
+  "version": 1,
+  "kurzbeschreibung": "Du formst Formeln aus Geometrie und Alltag nach der gesuchten Größe um und berechnest sie.",
+  "lehrplanBezug": {
+    "klasse": 4,
+    "kompetenzbereich": "Variablen und Funktionen",
+    "kompetenzen": [
+      "MS4-VF-01"
+    ],
+    "handlungsbereiche": [
+      "Darstellen und Interpretieren",
+      "Operieren",
+      "Vermuten und Begründen",
+      "Modellieren und Problemlösen"
+    ]
+  },
+  "vorwissenCheck": {
+    "einleitung": "Bevor wir starten: Gleichungen lösen und Formeln.",
+    "aufgaben": [
+      {
+        "id": "vw-gl1",
+        "typ": "zahl",
+        "frage": "Löse die Gleichung:\n**4x = 36**",
+        "antwort": "9",
+        "kompetenz": "MS3-VF-02",
+        "hilfen": [
+          "Durch 4.",
+          "36 : 4."
+        ],
+        "loesungsweg": "x = 9"
+      },
+      {
+        "id": "vw-gl2",
+        "typ": "zahl",
+        "frage": "Löse die Gleichung:\n**3x + 5 = 26**",
+        "antwort": "7",
+        "kompetenz": "MS3-VF-02",
+        "hilfen": [
+          "− 5.",
+          "3x = 21."
+        ],
+        "loesungsweg": "x = 7"
+      },
+      {
+        "id": "vw-gl3",
+        "typ": "zahl",
+        "frage": "Löse die Gleichung:\n**[[x/5]] = 8**",
+        "antwort": "40",
+        "kompetenz": "MS3-VF-02",
+        "hilfen": [
+          "Mal 5.",
+          "8 · 5."
+        ],
+        "loesungsweg": "x = 40"
+      },
+      {
+        "id": "vw-einsetzen",
+        "typ": "zahl",
+        "frage": "Berechne **u = 2 · (a + b)** für a = 7 und b = 4.",
+        "antwort": "22",
+        "kompetenz": "MS2-VF-01",
+        "hilfen": [
+          "a + b = 11.",
+          "2 · 11."
+        ],
+        "loesungsweg": "u = 22"
+      },
+      {
+        "id": "vw-flaeche",
+        "typ": "zahl",
+        "frage": "Ein Rechteck ist 6 cm lang und 4 cm breit. Wie groß ist A?",
+        "antwort": "24",
+        "einheit": "cm²",
+        "kompetenz": "MS1-FK-03",
+        "hilfen": [
+          "A = a · b.",
+          "6 · 4."
+        ],
+        "loesungsweg": "24 cm²"
+      }
+    ],
+    "bestehensgrenze": 0.6,
+    "beiNichtBestehen": {
+      "text": "Einige Grundlagen sitzen noch nicht ganz. Wiederhole zuerst **lineare Gleichungen**. Du kannst aber auch gleich weitermachen.",
+      "empfehlung": [
+        "MS3-VF-02"
+      ]
+    }
+  },
+  "erklaerung": {
+    "einleitung": "Eine Formel ist eine Gleichung mit Buchstaben. Ist eine andere Größe gesucht, formst du die Formel um – genau wie eine Gleichung.",
+    "abschnitte": [
+      {
+        "titel": "Formel = Gleichung",
+        "text": "**A = a · b** verbindet drei Größen.\nKennst du zwei davon, kannst du die dritte berechnen.\nGesucht b? Dann muss b **allein** auf einer Seite stehen."
+      },
+      {
+        "titel": "Umkehroperationen",
+        "text": "Was mit der gesuchten Größe passiert, machst du **rückgängig**:\n· a → : a\n: 2 → · 2\n+ d → − d\nImmer auf **beiden** Seiten!"
+      },
+      {
+        "titel": "Ein Schritt",
+        "text": "A = a · b  | : a\n**b = A : a**\ns = v · t  | : v\n**t = s : v**"
+      },
+      {
+        "titel": "Mehrere Schritte",
+        "text": "Dreieck: **A = [[g · h/2]]**\n| · 2 → 2A = g · h\n| : g → **h = [[2A/g]]**\nRückgängig in **umgekehrter** Reihenfolge: zuletzt gerechnet, zuerst aufheben."
+      },
+      {
+        "titel": "Probe",
+        "text": "Setze dein Ergebnis in die **ursprüngliche** Formel ein.\nBeispiel: A = 24 cm², a = 6 cm → b = 4 cm.\nProbe: 6 · 4 = 24 ✓"
+      }
+    ]
+  },
+  "musterbeispiele": [
+    {
+      "titel": "Nach x umformen",
+      "aufgabe": "Forme y = 3x + 6 nach x um.",
+      "schritte": [
+        {
+          "schritt": "y − 6 = 3x",
+          "begruendung": "Zuerst + 6 rückgängig machen."
+        },
+        {
+          "schritt": "x = (y − 6) : 3",
+          "begruendung": "Dann · 3 rückgängig machen."
+        }
+      ],
+      "ergebnis": "x = (y − 6) : 3"
+    },
+    {
+      "titel": "Trapez",
+      "aufgabe": "A = (a + c) · h : 2 nach h umformen.",
+      "schritte": [
+        {
+          "schritt": "2A = (a + c) · h",
+          "begruendung": "Mal 2."
+        },
+        {
+          "schritt": "h = 2A : (a + c)",
+          "begruendung": "Durch (a + c)."
+        }
+      ],
+      "ergebnis": "h = 2A : (a + c)"
+    }
+  ],
+  "ueben": {
+    "grundlagen": [
+      {
+        "vorlage": "rechteck",
+        "anzahl": 3
+      },
+      {
+        "vorlage": "geschwindigkeit",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "prisma",
+        "anzahl": 2
+      },
+      {
+        "id": "g-umkehr",
+        "typ": "auswahl",
+        "frage": "Forme **u = 4 · a** nach a um.",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "a = u : 4"
+          },
+          {
+            "id": "b",
+            "text": "a = u · 4"
+          },
+          {
+            "id": "c",
+            "text": "a = u − 4"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS4-VF-01",
+        "handlungsbereich": "Operieren",
+        "hilfen": [
+          "Was passiert mit a?",
+          "· 4 wird zu : 4."
+        ],
+        "loesungsweg": "u = 4 · a | : 4 → a = u : 4"
+      }
+    ],
+    "standard": [
+      {
+        "vorlage": "dreieck",
+        "anzahl": 3
+      },
+      {
+        "vorlage": "linear",
+        "anzahl": 3
+      },
+      {
+        "id": "s-preis",
+        "typ": "auswahl",
+        "frage": "Der Preis ist **P = 3 · n + 2** (n = Anzahl). Welche Formel gibt n?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "n = (P − 2) : 3"
+          },
+          {
+            "id": "b",
+            "text": "n = P : 3 − 2"
+          },
+          {
+            "id": "c",
+            "text": "n = (P + 2) : 3"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS4-VF-01",
+        "handlungsbereich": "Operieren",
+        "hilfen": [
+          "Zuerst − 2.",
+          "Dann : 3."
+        ],
+        "loesungsweg": "P − 2 = 3n → n = (P − 2) : 3"
+      },
+      {
+        "id": "s-kreis",
+        "typ": "zahl",
+        "frage": "Der Umfang eines Kreises ist **u = 2 · r · π**. Wie groß ist r bei u = 31,4 cm? (π ≈ 3,14)",
+        "antwort": "5",
+        "einheit": "cm",
+        "kompetenz": "MS4-VF-01",
+        "handlungsbereich": "Operieren",
+        "hilfen": [
+          "r = u : (2 · π).",
+          "31,4 : 6,28."
+        ],
+        "loesungsweg": "r = 31,4 : 6,28 = 5 cm"
+      }
+    ],
+    "standardAHS": [
+      {
+        "vorlage": "trapez",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "fahrenheit",
+        "anzahl": 2
+      },
+      {
+        "id": "a-quadrat",
+        "typ": "auswahl",
+        "frage": "Forme **A = a²** nach a um (a > 0).",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "a = √A"
+          },
+          {
+            "id": "b",
+            "text": "a = A : 2"
+          },
+          {
+            "id": "c",
+            "text": "a = A²"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS4-VF-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Was macht ² rückgängig?",
+          "Die Wurzel."
+        ],
+        "loesungsweg": "A = a² → a = √A"
+      },
+      {
+        "id": "a-kegel",
+        "typ": "zahl",
+        "frage": "Die Formel **V = G · h : 3** gilt für Pyramiden. Wie hoch ist eine Pyramide mit V = 120 cm³ und G = 36 cm²?",
+        "antwort": "10",
+        "einheit": "cm",
+        "kompetenz": "MS4-VF-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "h = 3V : G.",
+          "360 : 36."
+        ],
+        "loesungsweg": "h = 3 · 120 : 36 = 10 cm"
+      }
+    ]
+  },
+  "vorlagen": [
+    {
+      "id": "rechteck",
+      "beschreibung": "A = a · b nach b umformen.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 3,
+          "max": 25
+        },
+        "b": {
+          "art": "ganz",
+          "min": 2,
+          "max": 30
+        }
+      },
+      "aufgabe": {
+        "id": "rechteck-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein Rechteck hat den Flächeninhalt **A = {a*b} cm²** und die Länge **a = {a} cm**. Forme **A = a · b** nach b um und berechne b.",
+        "antwort": "{b}",
+        "einheit": "cm",
+        "kompetenz": "MS4-VF-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "multipliziert"
+        ],
+        "hilfen": [
+          "Dividiere beide Seiten durch a.",
+          "b = A : a"
+        ],
+        "loesungsweg": "b = A : a = {a*b} : {a} = {b} cm"
+      }
+    },
+    {
+      "id": "geschwindigkeit",
+      "beschreibung": "s = v · t nach t umformen.",
+      "parameter": {
+        "v": {
+          "art": "ganz",
+          "werte": [
+            4,
+            5,
+            15,
+            20,
+            25,
+            30,
+            40,
+            45,
+            50,
+            60,
+            70,
+            80,
+            90,
+            100,
+            110,
+            120
+          ]
+        },
+        "t": {
+          "art": "ganz",
+          "min": 2,
+          "max": 6
+        }
+      },
+      "aufgabe": {
+        "id": "geschwindigkeit-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein Fahrzeug fährt **{v} km/h** und legt **{v*t} km** zurück. Forme **s = v · t** nach t um. Wie viele Stunden ist es unterwegs?",
+        "antwort": "{t}",
+        "einheit": "h",
+        "textaufgabe": true,
+        "kompetenz": "MS4-VF-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "multipliziert-sv"
+        ],
+        "hilfen": [
+          "Dividiere durch v.",
+          "t = s : v"
+        ],
+        "loesungsweg": "t = s : v = {v*t} : {v} = {t} h"
+      }
+    },
+    {
+      "id": "dreieck",
+      "beschreibung": "A = g · h : 2 nach h umformen.",
+      "parameter": {
+        "g": {
+          "art": "ganz",
+          "min": 3,
+          "max": 20
+        },
+        "h": {
+          "art": "ganz",
+          "min": 2,
+          "max": 20
+        }
+      },
+      "aufgabe": {
+        "id": "dreieck-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein Dreieck hat **A = {dez: g*h/2} cm²** und die Grundlinie **g = {g} cm**. Forme **A = [[g · h/2]]** nach h um und berechne h.",
+        "antwort": "{h}",
+        "einheit": "cm",
+        "kompetenz": "MS4-VF-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "halbe-vergessen"
+        ],
+        "hilfen": [
+          "Multipliziere zuerst mit 2: 2 · A = g · h.",
+          "Dann durch g dividieren: h = 2 · A : g."
+        ],
+        "loesungsweg": "h = 2 · A : g = {g*h} : {g} = {h} cm"
+      }
+    },
+    {
+      "id": "linear",
+      "beschreibung": "y = k · x + d nach x umformen.",
+      "parameter": {
+        "k": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        },
+        "x": {
+          "art": "ganz",
+          "min": 1,
+          "max": 12
+        },
+        "d": {
+          "art": "ganz",
+          "min": 1,
+          "max": 20
+        }
+      },
+      "aufgabe": {
+        "id": "linear-aufgabe",
+        "typ": "zahl",
+        "frage": "Forme **y = {k}x + {d}** nach x um. Berechne x für **y = {k*x+d}**.",
+        "antwort": "{x}",
+        "kompetenz": "MS4-VF-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "nicht-dividiert",
+          "reihenfolge"
+        ],
+        "hilfen": [
+          "Zuerst − {d} auf beiden Seiten.",
+          "Dann durch {k} dividieren: x = (y − {d}) : {k}."
+        ],
+        "loesungsweg": "x = ({k*x+d} − {d}) : {k} = {k*x} : {k} = {x}"
+      }
+    },
+    {
+      "id": "prisma",
+      "beschreibung": "V = G · h nach G umformen.",
+      "parameter": {
+        "g": {
+          "art": "ganz",
+          "min": 4,
+          "max": 60
+        },
+        "h": {
+          "art": "ganz",
+          "min": 2,
+          "max": 15
+        }
+      },
+      "aufgabe": {
+        "id": "prisma-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein Prisma hat das Volumen **V = {tsd: g*h} cm³** und die Höhe **h = {h} cm**. Wie groß ist die Grundfläche G? (V = G · h)",
+        "antwort": "{g}",
+        "einheit": "cm²",
+        "kompetenz": "MS4-VF-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "multipliziert-vh"
+        ],
+        "hilfen": [
+          "G = V : h",
+          "{tsd: g*h} : {h}"
+        ],
+        "loesungsweg": "G = V : h = {tsd: g*h} : {h} = {g} cm²"
+      }
+    },
+    {
+      "id": "trapez",
+      "beschreibung": "Trapezformel nach c umformen. (Standard AHS)",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 6,
+          "max": 20
+        },
+        "c": {
+          "art": "ganz",
+          "min": 2,
+          "max": 12
+        },
+        "h": {
+          "art": "ganz",
+          "werte": [
+            2,
+            4,
+            6,
+            8,
+            10
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "trapez-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein Trapez hat **A = {(a+c)*h/2} cm²**, **a = {a} cm** und **h = {h} cm**. Forme **A = [[(a + c) · h/2]]** nach c um und berechne c.",
+        "antwort": "{c}",
+        "einheit": "cm",
+        "kompetenz": "MS4-VF-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "fehler": [
+          "a-vergessen",
+          "nicht-verdoppelt"
+        ],
+        "hilfen": [
+          "Mal 2, dann durch h: a + c = 2 · A : h.",
+          "Zuletzt − a."
+        ],
+        "loesungsweg": "a + c = 2 · {(a+c)*h/2} : {h} = {a+c}\nc = {a+c} − {a} = {c} cm"
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "a",
+            "c"
+          ]
+        },
+        {
+          "art": "absteigend",
+          "parameter": [
+            "a",
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fahrenheit",
+      "beschreibung": "Temperaturformel umformen. (Standard AHS)",
+      "parameter": {
+        "c": {
+          "art": "ganz",
+          "werte": [
+            5,
+            10,
+            15,
+            20,
+            25,
+            30,
+            35,
+            40,
+            45,
+            50,
+            55,
+            60,
+            65,
+            70,
+            75,
+            80,
+            85,
+            90,
+            95,
+            100
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "fahrenheit-aufgabe",
+        "typ": "zahl",
+        "frage": "In den USA misst man Temperaturen in °F (Fahrenheit):\n**F = 1,8 · C + 32**\nForme nach C um. Wie viel °C sind **{9*c/5+32} °F**?",
+        "antwort": "{c}",
+        "einheit": "°C",
+        "textaufgabe": true,
+        "kompetenz": "MS4-VF-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "nicht-durch-faktor"
+        ],
+        "hilfen": [
+          "Zuerst − 32.",
+          "Dann durch 1,8 dividieren."
+        ],
+        "loesungsweg": "C = (F − 32) : 1,8 = {9*c/5} : 1,8 = {c} °C"
+      }
+    }
+  ],
+  "fehlerkatalog": [
+    {
+      "id": "multipliziert",
+      "beschreibung": "Multipliziert statt dividiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a*a*b}"
+      },
+      "rueckmeldung": "Du hast **multipliziert**. Um b allein zu bekommen, **dividierst** du durch a."
+    },
+    {
+      "id": "multipliziert-sv",
+      "beschreibung": "s · v gerechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{v*v*t}"
+      },
+      "rueckmeldung": "Du hast **multipliziert**. t = s **:** v."
+    },
+    {
+      "id": "halbe-vergessen",
+      "beschreibung": "Mal 2 vergessen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{dez: h/2}"
+      },
+      "rueckmeldung": "Die Formel hat **: 2**. Multipliziere zuerst mit 2, dann dividiere durch g."
+    },
+    {
+      "id": "nicht-dividiert",
+      "beschreibung": "Nicht durch k dividiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{k*x}"
+      },
+      "rueckmeldung": "Das ist k · x. Dividiere noch durch {k}."
+    },
+    {
+      "id": "reihenfolge",
+      "beschreibung": "Erst dividiert, d nicht abgezogen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{x+d/k}"
+      },
+      "rueckmeldung": "Zieh zuerst {d} ab, dann dividiere – sonst stimmt die Reihenfolge nicht."
+    },
+    {
+      "id": "multipliziert-vh",
+      "beschreibung": "V · h gerechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{g*h*h}"
+      },
+      "rueckmeldung": "Du hast **multipliziert**. G = V **:** h."
+    },
+    {
+      "id": "a-vergessen",
+      "beschreibung": "a nicht abgezogen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a+c}"
+      },
+      "rueckmeldung": "Das ist **a + c**. Zieh noch a = {a} cm ab."
+    },
+    {
+      "id": "nicht-verdoppelt",
+      "beschreibung": "Mal 2 vergessen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{(a+c)/2-a}"
+      },
+      "rueckmeldung": "Die Formel hat **: 2**. Multipliziere A zuerst mit 2."
+    },
+    {
+      "id": "nicht-durch-faktor",
+      "beschreibung": "Nicht durch 1,8 dividiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{9*c/5}"
+      },
+      "rueckmeldung": "Das ist F − 32. Dividiere noch durch 1,8."
+    }
+  ],
+  "hausuebung": {
+    "einleitung": "Deine Hausübung: Mach rückgängig, was mit der gesuchten Größe passiert.",
+    "aufgaben": [
+      {
+        "vorlage": "rechteck",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "dreieck",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "linear",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "geschwindigkeit",
+        "anzahl": 1
+      },
+      {
+        "id": "h-handy",
+        "typ": "zahl",
+        "frage": "Ein Handytarif kostet **K = 9 + 0,5 · g** Euro (g = Gigabyte über dem Paket). Lea zahlt 14 €. Wie viele GB hat sie zusätzlich verbraucht?",
+        "antwort": "10",
+        "einheit": "GB",
+        "textaufgabe": true,
+        "kompetenz": "MS4-VF-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "14 − 9 = 5.",
+          "5 : 0,5."
+        ],
+        "loesungsweg": "g = (14 − 9) : 0,5 = 10 GB"
+      }
+    ]
+  },
+  "wiederholung": {
+    "abstaendeTage": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "aufgaben": [
+      {
+        "vorlage": "rechteck",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "geschwindigkeit",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "dreieck",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "linear",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "prisma",
+        "anzahl": 1
+      }
+    ]
+  },
+  "lernzielkontrolle": {
+    "einleitung": "Jetzt kannst du zeigen, was du gelernt hast – wie bei einer kleinen Schularbeit. Es gibt keine Tipps und du hast pro Aufgabe einen Versuch. Am Ende siehst du, was du schon sicher kannst und was du noch üben solltest.",
+    "aufgaben": [
+      {
+        "vorlage": "rechteck",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "geschwindigkeit",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "prisma",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "dreieck",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "linear",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "dreieck",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "linear",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "trapez",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "fahrenheit",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "trapez",
+        "niveau": "standardAHS"
+      }
+    ]
+  }
+}

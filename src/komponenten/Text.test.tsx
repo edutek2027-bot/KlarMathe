@@ -14,6 +14,12 @@ describe("Text", () => {
     expect(html).toContain("<strong>fett</strong>");
     expect(html).toContain("bruch-z");
   });
+  it("stapelt auch Formelbrüche mit Buchstaben", () => {
+    const html = renderToStaticMarkup(<Text>{"**A = [[(a + c) · h/2]]** und [[x/5]]"}</Text>);
+    expect(html.match(/bruch-z/g)?.length).toBe(2);
+    expect(html).toContain('aria-label="(a + c) · h durch 2"');
+    expect(html).toContain("<span class=\"bruch-n\">5</span>");
+  });
 });
 
 describe("Einheiten bleiben bei der Zahl", () => {

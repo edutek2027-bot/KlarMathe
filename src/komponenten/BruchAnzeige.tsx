@@ -45,6 +45,19 @@ export function BruchAnzeige({ text, gross = false }: { text: string; gross?: bo
       </span>
     );
   }
+  // formula fractions with letters, e.g. [[g · h/2]] or [[(a + c) · h/2]]: stacked, read as "… durch …"
+  const formel = t.match(/^([^/]*[A-Za-zÄÖÜäöüß(][^/]*)\/([^/]+)$/) ?? t.match(/^([^/]+)\/([^/]*[A-Za-zÄÖÜäöüß(][^/]*)$/);
+  if (formel) {
+    const [, z, n] = formel;
+    return (
+      <span className="bruch-gruppe" role="img" aria-label={`${z.trim()} durch ${n.trim()}`}>
+        <span className={klasse} aria-hidden="true">
+          <span className="bruch-z">{z.trim()}</span>
+          <span className="bruch-n">{n.trim()}</span>
+        </span>
+      </span>
+    );
+  }
   // plain numbers: show with Austrian decimal comma
   const e = leseEingabe(t);
   const anzeige = (e.ok && e.form === "dezimal" ? t.replace(".", ",") : t).replace(/^-/, "−");
