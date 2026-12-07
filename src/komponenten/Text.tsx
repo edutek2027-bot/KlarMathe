@@ -6,13 +6,21 @@ import { BruchAnzeige } from "./BruchAnzeige";
 //   [[3/4]]    -> stacked fraction
 // Line breaks ("\n") become separate lines.
 
-function zeile(text: string, schluessel: string): ReactNode[] {
-  const teile = text.split(/(\*\*[^*]+\*\*|\[\[[^\]]+\]\])/g);
-  return teile.map((t, i) => {
+function brueche(text: string, schluessel: string): ReactNode[] {
+  return text.split(/(\[\[[^\]]+\]\])/g).map((t, i) => {
     const k = `${schluessel}-${i}`;
-    if (t.startsWith("**") && t.endsWith("**") && t.length > 4) return <strong key={k}>{t.slice(2, -2)}</strong>;
     if (t.startsWith("[[") && t.endsWith("]]")) return <BruchAnzeige key={k} text={t.slice(2, -2)} />;
     return <Fragment key={k}>{t}</Fragment>;
+  });
+}
+
+function zeile(text: string, schluessel: string): ReactNode[] {
+  // bold parts may contain fractions: **[[1/2]] + [[1/4]]**
+  const teile = text.split(/(\*\*[^*]+\*\*)/g);
+  return teile.map((t, i) => {
+    const k = `${schluessel}-${i}`;
+    if (t.startsWith("**") && t.endsWith("**") && t.length > 4) return <strong key={k}>{brueche(t.slice(2, -2), k)}</strong>;
+    return <Fragment key={k}>{brueche(t, k)}</Fragment>;
   });
 }
 

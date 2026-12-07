@@ -1,0 +1,832 @@
+{
+  "$schema": "../../../schema/lernpaket.schema.json",
+  "status": "fertig",
+  "id": "rationale-zahlen-multiplizieren",
+  "titel": "Rationale Zahlen multiplizieren und dividieren",
+  "version": 1,
+  "kurzbeschreibung": "Du multiplizierst und dividierst Zahlen mit Vorzeichen, kennst die Vorzeichenregeln und rechnest mit Vorrangregeln.",
+  "lehrplanBezug": {
+    "klasse": 3,
+    "kompetenzbereich": "Zahlen und Maße",
+    "kompetenzen": [
+      "MS3-ZM-02"
+    ],
+    "handlungsbereiche": [
+      "Darstellen und Interpretieren",
+      "Operieren",
+      "Vermuten und Begründen",
+      "Modellieren und Problemlösen"
+    ]
+  },
+  "vorwissenCheck": {
+    "einleitung": "Bevor wir starten: Einmaleins, negative Zahlen und Brüche multiplizieren.",
+    "aufgaben": [
+      {
+        "id": "vw-mal",
+        "typ": "zahl",
+        "frage": "Berechne: 7 · 8",
+        "antwort": "56",
+        "kompetenz": "MS1-ZM-02",
+        "hilfen": [
+          "Einmaleins.",
+          "7 · 8."
+        ],
+        "loesungsweg": "56"
+      },
+      {
+        "id": "vw-geteilt",
+        "typ": "zahl",
+        "frage": "Berechne: 72 : 9",
+        "antwort": "8",
+        "kompetenz": "MS1-ZM-02",
+        "hilfen": [
+          "Welche Zahl mal 9 ergibt 72?",
+          "8 · 9 = 72."
+        ],
+        "loesungsweg": "8"
+      },
+      {
+        "id": "vw-plus",
+        "typ": "zahl",
+        "frage": "Berechne: −6 + 2",
+        "antwort": "-4",
+        "kompetenz": "MS3-ZM-01",
+        "hilfen": [
+          "Von −6 zwei Schritte nach rechts.",
+          "Verschiedene Vorzeichen."
+        ],
+        "loesungsweg": "−6 + 2 = −4"
+      },
+      {
+        "id": "vw-minus",
+        "typ": "zahl",
+        "frage": "Berechne: 3 − (−5)",
+        "antwort": "8",
+        "kompetenz": "MS3-ZM-01",
+        "hilfen": [
+          "Gegenzahl addieren.",
+          "3 + 5."
+        ],
+        "loesungsweg": "3 + 5 = 8"
+      },
+      {
+        "id": "vw-bruch",
+        "typ": "zahl",
+        "frage": "Berechne und kürze: [[2/3]] · [[3/4]]",
+        "antwort": "1/2",
+        "format": "gekuerzt",
+        "kompetenz": "MS2-ZM-02",
+        "hilfen": [
+          "Zähler mal Zähler, Nenner mal Nenner.",
+          "[[6/12]]."
+        ],
+        "loesungsweg": "[[6/12]] = [[1/2]]"
+      }
+    ],
+    "bestehensgrenze": 0.6,
+    "beiNichtBestehen": {
+      "text": "Einige Grundlagen sitzen noch nicht ganz. Wiederhole zuerst **Negative Zahlen** und **Brüche multiplizieren und dividieren**. Du kannst aber auch gleich weitermachen.",
+      "empfehlung": [
+        "MS3-ZM-01",
+        "MS2-ZM-02"
+      ]
+    }
+  },
+  "erklaerung": {
+    "einleitung": "Ganze Zahlen, Brüche und Dezimalzahlen mit Vorzeichen heißen **rationale Zahlen**. Multiplizieren und Dividieren geht mit zwei einfachen Vorzeichenregeln.",
+    "abschnitte": [
+      {
+        "titel": "Plus mal Minus",
+        "text": "3 · (−4) bedeutet: dreimal −4 → −4 − 4 − 4 = **−12**.\n**Verschiedene Vorzeichen → Ergebnis negativ.**"
+      },
+      {
+        "titel": "Minus mal Minus",
+        "text": "Schau dir die Reihe an:\n3 · (−4) = −12\n2 · (−4) = −8\n1 · (−4) = −4\n0 · (−4) = 0\n(−1) · (−4) = **4**\nDas Ergebnis wird immer um 4 größer – also ist (−1) · (−4) = 4.\n**Gleiche Vorzeichen → Ergebnis positiv.**"
+      },
+      {
+        "titel": "Die Vorzeichenregeln",
+        "text": "Rechne zuerst **ohne Vorzeichen**, dann bestimme das Vorzeichen:\n(+) · (+) = (+)    (−) · (−) = (+)\n(+) · (−) = (−)    (−) · (+) = (−)\n**Beim Dividieren gilt dasselbe:** (−20) : (−5) = 4, (−20) : 5 = −4."
+      },
+      {
+        "titel": "Mehrere Faktoren",
+        "text": "Zähle die negativen Faktoren:\n**gerade Anzahl** (2, 4, …) → positiv\n**ungerade Anzahl** (1, 3, …) → negativ\n(−2) · 3 · (−5) = 30 (zwei Minus)\n(−1) · (−2) · (−3) = −6 (drei Minus)"
+      },
+      {
+        "titel": "Vorrangregeln",
+        "text": "Es gelten dieselben Regeln wie immer:\n1. Klammern zuerst\n2. **Punkt- vor Strichrechnung**\n3. Sonst von links nach rechts\n−3 + 2 · (−4) = −3 + (−8) = −11"
+      }
+    ]
+  },
+  "musterbeispiele": [
+    {
+      "titel": "Vorzeichenregeln",
+      "aufgabe": "Berechne (−6) · (−7) und (−48) : 8.",
+      "schritte": [
+        {
+          "schritt": "6 · 7 = 42, gleiche Vorzeichen → +42",
+          "begruendung": "Minus mal Minus ergibt Plus."
+        },
+        {
+          "schritt": "48 : 8 = 6, verschiedene Vorzeichen → −6",
+          "begruendung": "Dividieren wie Multiplizieren."
+        }
+      ],
+      "ergebnis": "42 und −6."
+    },
+    {
+      "titel": "Vorrang",
+      "aufgabe": "Berechne 5 − 3 · (−2).",
+      "schritte": [
+        {
+          "schritt": "3 · (−2) = −6",
+          "begruendung": "Punkt vor Strich."
+        },
+        {
+          "schritt": "5 − (−6) = 5 + 6 = 11",
+          "begruendung": "Gegenzahl addieren."
+        }
+      ],
+      "ergebnis": "11"
+    }
+  ],
+  "ueben": {
+    "grundlagen": [
+      {
+        "vorlage": "mal-verschieden",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "mal-gleich",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "geteilt-verschieden",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "geteilt-gleich",
+        "anzahl": 1
+      },
+      {
+        "id": "g-regel",
+        "typ": "auswahl",
+        "frage": "Welches Vorzeichen hat das Ergebnis von (−7) · (−9)?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "positiv"
+          },
+          {
+            "id": "b",
+            "text": "negativ"
+          },
+          {
+            "id": "c",
+            "text": "Das kann man nicht sagen."
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS3-ZM-02",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Zwei Minus.",
+          "Minus mal Minus …"
+        ],
+        "loesungsweg": "Minus mal Minus ergibt Plus: (−7) · (−9) = 63."
+      }
+    ],
+    "standard": [
+      {
+        "vorlage": "drei-faktoren",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "punkt-vor-strich",
+        "anzahl": 3
+      },
+      {
+        "vorlage": "bruch-mal",
+        "anzahl": 2
+      },
+      {
+        "id": "s-dezimal",
+        "typ": "zahl",
+        "frage": "Berechne: (−0,5) · 12",
+        "antwort": "-6",
+        "kompetenz": "MS3-ZM-02",
+        "handlungsbereich": "Operieren",
+        "hilfen": [
+          "0,5 · 12 = 6.",
+          "Vorzeichen: verschieden."
+        ],
+        "loesungsweg": "(−0,5) · 12 = −6"
+      },
+      {
+        "id": "s-vier",
+        "typ": "auswahl",
+        "frage": "Welches Vorzeichen hat (−1) · (−1) · (−1) · (−1)?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "positiv"
+          },
+          {
+            "id": "b",
+            "text": "negativ"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS3-ZM-02",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Zähle die Minus.",
+          "Vier ist gerade."
+        ],
+        "loesungsweg": "Vier negative Faktoren (gerade Anzahl): positiv, das Ergebnis ist 1."
+      }
+    ],
+    "standardAHS": [
+      {
+        "vorlage": "temperatur-sinkt",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "mittel-negativ",
+        "anzahl": 2
+      },
+      {
+        "id": "a-klammer",
+        "typ": "zahl",
+        "frage": "Berechne: (−2 − 4) · (3 − 8)",
+        "antwort": "30",
+        "kompetenz": "MS3-ZM-02",
+        "handlungsbereich": "Operieren",
+        "hilfen": [
+          "Zuerst die Klammern: −6 und −5.",
+          "(−6) · (−5)."
+        ],
+        "loesungsweg": "(−6) · (−5) = 30"
+      }
+    ]
+  },
+  "vorlagen": [
+    {
+      "id": "mal-verschieden",
+      "beschreibung": "Produkt zweier Zahlen mit verschiedenen Vorzeichen.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 12
+        },
+        "b": {
+          "art": "ganz",
+          "min": 2,
+          "max": 12
+        }
+      },
+      "aufgabe": {
+        "id": "mal-verschieden-aufgabe",
+        "typ": "zahl",
+        "frage": "Berechne: **{neg: 0-a} · {b}**",
+        "antwort": "{0-a*b}",
+        "kompetenz": "MS3-ZM-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "mal-vorzeichen-vergessen"
+        ],
+        "hilfen": [
+          "Rechne zuerst ohne Vorzeichen: {a} · {b}.",
+          "Verschiedene Vorzeichen → Ergebnis **negativ**."
+        ],
+        "loesungsweg": "{a} · {b} = {a*b}. Verschiedene Vorzeichen: {neg: 0-a} · {b} = {neg: 0-a*b}"
+      }
+    },
+    {
+      "id": "mal-gleich",
+      "beschreibung": "Produkt zweier negativer Zahlen.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 12
+        },
+        "b": {
+          "art": "ganz",
+          "min": 2,
+          "max": 12
+        }
+      },
+      "aufgabe": {
+        "id": "mal-gleich-aufgabe",
+        "typ": "zahl",
+        "frage": "Berechne: **{neg: 0-a} · {kl: 0-b}**",
+        "antwort": "{a*b}",
+        "kompetenz": "MS3-ZM-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "minus-mal-minus"
+        ],
+        "hilfen": [
+          "Rechne zuerst ohne Vorzeichen: {a} · {b}.",
+          "Gleiche Vorzeichen → Ergebnis **positiv**."
+        ],
+        "loesungsweg": "{a} · {b} = {a*b}. Minus mal Minus ergibt Plus: {neg: 0-a} · {kl: 0-b} = {a*b}"
+      }
+    },
+    {
+      "id": "geteilt-verschieden",
+      "beschreibung": "Division mit verschiedenen Vorzeichen.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 12
+        },
+        "b": {
+          "art": "ganz",
+          "min": 2,
+          "max": 10
+        }
+      },
+      "aufgabe": {
+        "id": "geteilt-verschieden-aufgabe",
+        "typ": "zahl",
+        "frage": "Berechne: **{neg: 0-a*b} : {b}**",
+        "antwort": "{0-a}",
+        "kompetenz": "MS3-ZM-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "geteilt-vorzeichen-vergessen"
+        ],
+        "hilfen": [
+          "Rechne zuerst ohne Vorzeichen: {a*b} : {b}.",
+          "Beim Dividieren gelten dieselben Vorzeichenregeln wie beim Multiplizieren."
+        ],
+        "loesungsweg": "{a*b} : {b} = {a}. Verschiedene Vorzeichen: {neg: 0-a}"
+      }
+    },
+    {
+      "id": "geteilt-gleich",
+      "beschreibung": "Division zweier negativer Zahlen.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 12
+        },
+        "b": {
+          "art": "ganz",
+          "min": 2,
+          "max": 10
+        }
+      },
+      "aufgabe": {
+        "id": "geteilt-gleich-aufgabe",
+        "typ": "zahl",
+        "frage": "Berechne: **{neg: 0-a*b} : {kl: 0-b}**",
+        "antwort": "{a}",
+        "kompetenz": "MS3-ZM-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "geteilt-minus-minus"
+        ],
+        "hilfen": [
+          "Rechne zuerst ohne Vorzeichen: {a*b} : {b}.",
+          "Gleiche Vorzeichen → positiv."
+        ],
+        "loesungsweg": "{a*b} : {b} = {a}. Gleiche Vorzeichen: Ergebnis {a}"
+      }
+    },
+    {
+      "id": "drei-faktoren",
+      "beschreibung": "Drei Faktoren mit Vorzeichen.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 6
+        },
+        "b": {
+          "art": "ganz",
+          "min": 2,
+          "max": 6
+        },
+        "c": {
+          "art": "ganz",
+          "min": 2,
+          "max": 6
+        }
+      },
+      "aufgabe": {
+        "id": "drei-faktoren-aufgabe",
+        "typ": "zahl",
+        "frage": "Berechne: **{neg: 0-a} · {b} · {kl: 0-c}**",
+        "antwort": "{a*b*c}",
+        "kompetenz": "MS3-ZM-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "drei-negativ"
+        ],
+        "hilfen": [
+          "Zähle die negativen Faktoren: Bei einer **geraden** Anzahl ist das Ergebnis positiv.",
+          "{a} · {b} · {c}"
+        ],
+        "loesungsweg": "Zwei negative Faktoren (gerade Anzahl) → positiv. {a} · {b} · {c} = {a*b*c}"
+      }
+    },
+    {
+      "id": "punkt-vor-strich",
+      "beschreibung": "Vorrangregeln mit negativen Zahlen.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 1,
+          "max": 15
+        },
+        "b": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        },
+        "c": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        }
+      },
+      "aufgabe": {
+        "id": "punkt-vor-strich-aufgabe",
+        "typ": "zahl",
+        "frage": "Berechne: **{neg: 0-a} + {b} · {kl: 0-c}**",
+        "antwort": "{0-a-b*c}",
+        "kompetenz": "MS3-ZM-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "strich-zuerst"
+        ],
+        "hilfen": [
+          "**Punkt- vor Strichrechnung:** zuerst {b} · {kl: 0-c}.",
+          "{b} · {kl: 0-c} = {neg: 0-b*c}"
+        ],
+        "loesungsweg": "{b} · {kl: 0-c} = {neg: 0-b*c}. {neg: 0-a} + {kl: 0-b*c} = {neg: 0-a-b*c}"
+      }
+    },
+    {
+      "id": "bruch-mal",
+      "beschreibung": "Negative Brüche multiplizieren.",
+      "parameter": {
+        "x": {
+          "art": "bruch",
+          "nenner": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            8
+          ],
+          "kuerzbar": false
+        },
+        "y": {
+          "art": "bruch",
+          "nenner": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            9
+          ],
+          "kuerzbar": false
+        }
+      },
+      "aufgabe": {
+        "id": "bruch-mal-aufgabe",
+        "typ": "zahl",
+        "frage": "Berechne und kürze: −[[{x}]] · [[{y}]]",
+        "antwort": "{0-x*y}",
+        "format": "gekuerzt",
+        "kompetenz": "MS3-ZM-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "bruch-vorzeichen"
+        ],
+        "hilfen": [
+          "Zähler mal Zähler, Nenner mal Nenner.",
+          "Verschiedene Vorzeichen → negativ."
+        ],
+        "loesungsweg": "−[[{x}]] · [[{y}]] = −[[{x.z*y.z}/{x.n*y.n}]], gekürzt: {neg: 0-x*y}"
+      },
+      "bedingungen": [
+        {
+          "art": "nichtGleichwertig",
+          "parameter": [
+            "x",
+            "y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "temperatur-sinkt",
+      "beschreibung": "Temperatur sinkt gleichmäßig. (Standard AHS)",
+      "parameter": {
+        "t": {
+          "art": "ganz",
+          "min": -5,
+          "max": 12
+        },
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 4
+        },
+        "b": {
+          "art": "ganz",
+          "min": 2,
+          "max": 6
+        }
+      },
+      "aufgabe": {
+        "id": "temperatur-sinkt-aufgabe",
+        "typ": "zahl",
+        "frage": "Am Abend hat es **{neg: t} °C**. Die Temperatur sinkt **jede Stunde um {a} Grad**. Wie viel Grad hat es nach **{b} Stunden**?",
+        "antwort": "{t-a*b}",
+        "einheit": "°C",
+        "textaufgabe": true,
+        "kompetenz": "MS3-ZM-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "temp-gestiegen"
+        ],
+        "hilfen": [
+          "Die Änderung pro Stunde ist {neg: 0-a}. In {b} Stunden: {b} · {kl: 0-a}.",
+          "{neg: t} + {b} · {kl: 0-a}"
+        ],
+        "loesungsweg": "Änderung: {b} · {kl: 0-a} = {neg: 0-a*b} Grad. {neg: t} + {kl: 0-a*b} = {neg: t-a*b} °C"
+      }
+    },
+    {
+      "id": "mittel-negativ",
+      "beschreibung": "Mittelwert negativer Temperaturen. (Standard AHS)",
+      "parameter": {
+        "m": {
+          "art": "ganz",
+          "min": -10,
+          "max": -6
+        },
+        "p": {
+          "art": "ganz",
+          "min": 1,
+          "max": 5
+        },
+        "q": {
+          "art": "ganz",
+          "min": 1,
+          "max": 5
+        }
+      },
+      "aufgabe": {
+        "id": "mittel-negativ-aufgabe",
+        "typ": "zahl",
+        "frage": "Die Tiefsttemperaturen an vier Wintertagen waren: **{neg: m+p} °C, {neg: m-p} °C, {neg: m+q} °C, {neg: m-q} °C**. Berechne den Mittelwert.",
+        "antwort": "{m}",
+        "einheit": "°C",
+        "textaufgabe": true,
+        "kompetenz": "MS3-ZM-02",
+        "handlungsbereich": "Vermuten und Begründen",
+        "fehler": [
+          "mittel-vorzeichen"
+        ],
+        "hilfen": [
+          "Addiere alle vier Temperaturen (mit Vorzeichen!).",
+          "Summe : 4"
+        ],
+        "loesungsweg": "Summe: {neg: 4*m}. {neg: 4*m} : 4 = {neg: m} °C"
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "p",
+            "q"
+          ]
+        }
+      ]
+    }
+  ],
+  "fehlerkatalog": [
+    {
+      "id": "mal-vorzeichen-vergessen",
+      "beschreibung": "Vorzeichen vergessen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a*b}"
+      },
+      "rueckmeldung": "Der Betrag stimmt. Aber: **verschiedene Vorzeichen** ergeben ein **negatives** Produkt."
+    },
+    {
+      "id": "minus-mal-minus",
+      "beschreibung": "Minus mal Minus negativ.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{0-a*b}"
+      },
+      "rueckmeldung": "**Minus mal Minus ergibt Plus.** Zwei negative Faktoren ergeben ein positives Produkt."
+    },
+    {
+      "id": "geteilt-vorzeichen-vergessen",
+      "beschreibung": "Vorzeichen vergessen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a}"
+      },
+      "rueckmeldung": "Beim Dividieren gilt dieselbe Regel: verschiedene Vorzeichen → **negativ**."
+    },
+    {
+      "id": "geteilt-minus-minus",
+      "beschreibung": "Minus durch Minus negativ.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{0-a}"
+      },
+      "rueckmeldung": "Minus durch Minus ergibt **Plus**."
+    },
+    {
+      "id": "drei-negativ",
+      "beschreibung": "Falsches Vorzeichen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{0-a*b*c}"
+      },
+      "rueckmeldung": "Zähle die Minuszeichen: Es sind **zwei** negative Faktoren – eine gerade Anzahl ergibt ein **positives** Ergebnis."
+    },
+    {
+      "id": "strich-zuerst",
+      "beschreibung": "Von links nach rechts gerechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{(b-a)*(0-c)}"
+      },
+      "rueckmeldung": "Du hast zuerst addiert. Es gilt **Punkt- vor Strichrechnung**: zuerst multiplizieren."
+    },
+    {
+      "id": "bruch-vorzeichen",
+      "beschreibung": "Vorzeichen vergessen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{x*y}"
+      },
+      "rueckmeldung": "Der Bruch stimmt, aber das Ergebnis ist **negativ** (verschiedene Vorzeichen)."
+    },
+    {
+      "id": "temp-gestiegen",
+      "beschreibung": "Temperatur steigen lassen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{t+a*b}"
+      },
+      "rueckmeldung": "Die Temperatur **sinkt** – die Änderung ist negativ: {b} · {kl: 0-a}."
+    },
+    {
+      "id": "mittel-vorzeichen",
+      "beschreibung": "Vorzeichen des Mittelwerts falsch.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{0-m}"
+      },
+      "rueckmeldung": "Alle Temperaturen sind unter 0 – also ist auch der **Mittelwert negativ**."
+    }
+  ],
+  "hausuebung": {
+    "einleitung": "Deine Hausübung: Erst ohne Vorzeichen rechnen, dann das Vorzeichen bestimmen.",
+    "aufgaben": [
+      {
+        "vorlage": "mal-verschieden",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "mal-gleich",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "geteilt-gleich",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "punkt-vor-strich",
+        "anzahl": 1
+      },
+      {
+        "id": "h-taucher",
+        "typ": "zahl",
+        "frage": "Ein Taucher sinkt jede Minute **3 m** tiefer. Wo ist er nach **6 Minuten**, wenn er an der Wasseroberfläche (0 m) startet?",
+        "antwort": "-18",
+        "einheit": "m",
+        "textaufgabe": true,
+        "kompetenz": "MS3-ZM-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Änderung pro Minute: −3 m.",
+          "6 · (−3)."
+        ],
+        "loesungsweg": "6 · (−3) = −18. Er ist bei −18 m."
+      },
+      {
+        "id": "h-schulden",
+        "typ": "zahl",
+        "frage": "Vier Freunde haben zusammen **60 €** Schulden (−60 €) und teilen sie gerecht auf. Wie viel Euro hat jeder?",
+        "antwort": "-15",
+        "einheit": "€",
+        "textaufgabe": true,
+        "kompetenz": "MS3-ZM-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "(−60) : 4.",
+          "Verschiedene Vorzeichen."
+        ],
+        "loesungsweg": "(−60) : 4 = −15 €"
+      }
+    ]
+  },
+  "wiederholung": {
+    "abstaendeTage": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "aufgaben": [
+      {
+        "vorlage": "mal-verschieden",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "mal-gleich",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "geteilt-verschieden",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "drei-faktoren",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "punkt-vor-strich",
+        "anzahl": 1
+      }
+    ]
+  },
+  "lernzielkontrolle": {
+    "einleitung": "Jetzt kannst du zeigen, was du gelernt hast – wie bei einer kleinen Schularbeit. Es gibt keine Tipps und du hast pro Aufgabe einen Versuch. Am Ende siehst du, was du schon sicher kannst und was du noch üben solltest.",
+    "aufgaben": [
+      {
+        "vorlage": "mal-verschieden",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "mal-gleich",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "geteilt-gleich",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "drei-faktoren",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "punkt-vor-strich",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "bruch-mal",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "geteilt-verschieden",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "temperatur-sinkt",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "mittel-negativ",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "punkt-vor-strich",
+        "niveau": "standardAHS"
+      }
+    ]
+  }
+}

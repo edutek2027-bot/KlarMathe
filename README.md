@@ -281,6 +281,17 @@ Dosya: `inhalte/lernpakete/3-klasse/negative-zahlen.json` (yetkinlik `MS3-ZM-01`
 - **Lernzielkontrolle:** 10 soru, üç seviyeden
 - Kod: yeni yer tutucular `{neg: …}` ve `{kl: …}`; düz sayılarda eksi işareti artık tipografik "−" olarak gösteriliyor.
 
+### 7.3b 3. Klasse – Rationale Zahlen multiplizieren und dividieren
+Dosya: `inhalte/lernpakete/3-klasse/rationale-zahlen-multiplizieren.json` (yetkinlik `MS3-ZM-02`)
+
+- **Erklärung:** 5 bölüm: artı çarpı eksi, "eksi çarpı eksi artıdır" (sayı dizisiyle gerekçe), işaret kuralları
+  (bölmede de aynı), çok çarpanlı işlemlerde eksi sayısını saymak, işlem önceliği
+- **Üben:** 9 şablon (farklı/aynı işaretle çarpma ve bölme, üç çarpan, işlem önceliği, negatif kesirlerle çarpma;
+  AHS'de düzenli düşen sıcaklık ve negatif sıcaklıkların ortalaması)
+- **Fehlerkatalog:** 9 tipik hata, ör. işareti unutmak, "eksi çarpı eksi"yi negatif almak, işlem önceliğini atlamak
+- **Lernzielkontrolle:** 10 soru, üç seviyeden
+- Kod: kalın yazının (`**…**`) içindeki kesirler (`[[1/2]]`) artık da üst üste gösteriliyor (önceden düz metin olarak kalıyordu).
+
 ### 7.0 İlk ünite: Bruchzahlen darstellen und vergleichen
 Dosya: `inhalte/lernpakete/1-klasse/bruchzahlen-darstellen-vergleichen.json`
 
