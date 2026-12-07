@@ -459,6 +459,17 @@ Dosya: `inhalte/lernpakete/4-klasse/zylinder.json` (yetkinlik `MS4-FK-01`)
 - **Kod:** yeni geometri öğesi `koerper` (silindir, koni, küre; eğik görünüm, gizli kenarlar kesik çizgi)
 - **Lernzielkontrolle:** 10 soru, üç seviyeden
 
+### 7.4g 4. Klasse – Pyramide und Kegel
+Dosya: `inhalte/lernpakete/4-klasse/pyramide-und-kegel.json` (yetkinlik `MS4-FK-02`)
+
+- **Erklärung:** 5 bölüm (piramit ve koni çizimli): piramit, hacim prizmanın üçte biri (V = G · h : 3),
+  koni (V = r² · π · h : 3, ana doğru s, M = r · π · s), yüzey alanı, cisim içinde Pisagor (hₐ² = h² + (a/2)², s² = h² + r²)
+- **Üben:** 7 şablon (kare ve dikdörtgen tabanlı piramit hacmi, koni hacmi, piramit yüzey alanı, koni yanal alanı;
+  AHS'de Pisagor ile yan yüz yüksekliği ve koni yanal alanı)
+- **Fehlerkatalog:** 9 tipik hata, ör. 3'e bölmeyi unutmak (prizma/silindir hacmi), tabanı unutmak,
+  üçgenleri yarıya bölmemek, koni yanal alanında "2 ·", s yerine h kullanmak
+- **Lernzielkontrolle:** 10 soru, üç seviyeden
+
 ### 7.0 İlk ünite: Bruchzahlen darstellen und vergleichen
 Dosya: `inhalte/lernpakete/1-klasse/bruchzahlen-darstellen-vergleichen.json`
 

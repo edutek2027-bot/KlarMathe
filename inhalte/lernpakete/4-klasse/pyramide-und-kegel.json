@@ -1,0 +1,1394 @@
+{
+  "$schema": "../../../schema/lernpaket.schema.json",
+  "status": "fertig",
+  "id": "pyramide-und-kegel",
+  "titel": "Pyramide und Kegel",
+  "version": 1,
+  "kurzbeschreibung": "Du berechnest Volumen und Oberfläche von Pyramiden und Kegeln und verwendest dabei den Satz des Pythagoras.",
+  "lehrplanBezug": {
+    "klasse": 4,
+    "kompetenzbereich": "Figuren und Körper",
+    "kompetenzen": [
+      "MS4-FK-02"
+    ],
+    "handlungsbereiche": [
+      "Darstellen und Interpretieren",
+      "Operieren",
+      "Vermuten und Begründen",
+      "Modellieren und Problemlösen"
+    ]
+  },
+  "vorwissenCheck": {
+    "einleitung": "Bevor wir starten: Prisma, Zylinder und Pythagoras.",
+    "aufgaben": [
+      {
+        "id": "vw-quader",
+        "typ": "zahl",
+        "frage": "Ein Quader ist 4 cm lang, 3 cm breit und 5 cm hoch. Wie groß ist V?",
+        "antwort": "60",
+        "einheit": "cm³",
+        "kompetenz": "MS1-FK-04",
+        "hilfen": [
+          "V = a · b · c.",
+          "4 · 3 · 5."
+        ],
+        "loesungsweg": "60 cm³"
+      },
+      {
+        "id": "vw-zylinder",
+        "typ": "zahl",
+        "frage": "Ein Zylinder hat G = 20 cm² und h = 6 cm. Wie groß ist V?",
+        "antwort": "120",
+        "einheit": "cm³",
+        "kompetenz": "MS4-FK-01",
+        "hilfen": [
+          "V = G · h.",
+          "20 · 6."
+        ],
+        "loesungsweg": "120 cm³"
+      },
+      {
+        "id": "vw-pyth",
+        "typ": "zahl",
+        "frage": "Die Katheten sind 6 cm und 8 cm. Wie lang ist die Hypotenuse?",
+        "antwort": "10",
+        "einheit": "cm",
+        "kompetenz": "MS3-FK-01",
+        "hilfen": [
+          "c² = 36 + 64.",
+          "√100."
+        ],
+        "loesungsweg": "10 cm"
+      },
+      {
+        "id": "vw-dreieck",
+        "typ": "zahl",
+        "frage": "Ein Dreieck hat g = 10 cm und h = 7 cm. Wie groß ist A?",
+        "antwort": "35",
+        "einheit": "cm²",
+        "kompetenz": "MS2-FK-03",
+        "hilfen": [
+          "A = g · h : 2.",
+          "70 : 2."
+        ],
+        "loesungsweg": "35 cm²"
+      },
+      {
+        "id": "vw-drittel",
+        "typ": "zahl",
+        "frage": "Berechne: 150 : 3",
+        "antwort": "50",
+        "kompetenz": "MS1-ZM-02",
+        "hilfen": [
+          "15 : 3 = 5.",
+          "· 10."
+        ],
+        "loesungsweg": "50"
+      }
+    ],
+    "bestehensgrenze": 0.6,
+    "beiNichtBestehen": {
+      "text": "Einige Grundlagen sitzen noch nicht ganz. Wiederhole zuerst den **Zylinder** und den **Satz des Pythagoras**. Du kannst aber auch gleich weitermachen.",
+      "empfehlung": [
+        "MS4-FK-01",
+        "MS3-FK-01"
+      ]
+    }
+  },
+  "erklaerung": {
+    "einleitung": "Pyramiden und Kegel laufen nach oben zu einer Spitze zusammen. Deshalb passt in sie viel weniger hinein als in ein Prisma oder einen Zylinder.",
+    "abschnitte": [
+      {
+        "titel": "Pyramide",
+        "text": "Grundfläche: ein Vieleck (oft ein Quadrat)\nSeitenflächen: Dreiecke, die sich in der **Spitze** treffen\n**h**: Höhe von der Grundfläche bis zur Spitze",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 9,
+            "hoehe": 9,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "strecke",
+                "von": [
+                  6,
+                  1
+                ],
+                "bis": [
+                  1,
+                  1
+                ],
+                "endpunkte": false,
+                "gestrichelt": false,
+                "name": "a"
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  6,
+                  1
+                ],
+                "bis": [
+                  8,
+                  3
+                ],
+                "endpunkte": false,
+                "gestrichelt": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  1,
+                  1
+                ],
+                "bis": [
+                  4.5,
+                  8
+                ],
+                "endpunkte": false,
+                "gestrichelt": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  6,
+                  1
+                ],
+                "bis": [
+                  4.5,
+                  8
+                ],
+                "endpunkte": false,
+                "gestrichelt": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  8,
+                  3
+                ],
+                "bis": [
+                  4.5,
+                  8
+                ],
+                "endpunkte": false,
+                "gestrichelt": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  1,
+                  1
+                ],
+                "bis": [
+                  3,
+                  3
+                ],
+                "endpunkte": false,
+                "gestrichelt": true
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  3,
+                  3
+                ],
+                "bis": [
+                  8,
+                  3
+                ],
+                "endpunkte": false,
+                "gestrichelt": true
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  3,
+                  3
+                ],
+                "bis": [
+                  4.5,
+                  8
+                ],
+                "endpunkte": false,
+                "gestrichelt": true
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  4.5,
+                  2
+                ],
+                "bis": [
+                  4.5,
+                  8
+                ],
+                "endpunkte": false,
+                "gestrichelt": true,
+                "name": "h"
+              }
+            ],
+            "beschreibung": "Quadratische Pyramide mit Grundkante a und gestrichelter Höhe h."
+          }
+        ]
+      },
+      {
+        "titel": "Volumen: ein Drittel",
+        "text": "Eine Pyramide hat **ein Drittel** des Volumens eines Prismas mit gleicher Grundfläche und Höhe.\n**V = [[G · h/3]]**\nQuadratische Pyramide: G = a²"
+      },
+      {
+        "titel": "Kegel",
+        "text": "Ein Kegel ist wie eine Pyramide mit **Kreis** als Grundfläche.\n**V = [[r² · π · h/3]]**\nDie **Mantellinie s** geht von der Spitze zum Rand.\n**M = r · π · s**",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 8,
+            "hoehe": 8,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "koerper",
+                "form": "kegel",
+                "mitte": [
+                  4,
+                  1
+                ],
+                "radius": 3,
+                "hoehe": 6,
+                "rText": "r",
+                "hText": "h"
+              }
+            ],
+            "beschreibung": "Kegel mit Radius r und gestrichelter Höhe h."
+          }
+        ]
+      },
+      {
+        "titel": "Oberfläche",
+        "text": "Pyramide: O = Grundfläche + alle Dreiecke\nQuadratische Pyramide: **O = a² + 4 · [[a · hₐ/2]]**\nKegel: **O = r² · π + r · π · s**"
+      },
+      {
+        "titel": "Pythagoras im Körper",
+        "text": "Höhe h, halbe Grundkante und Seitenhöhe hₐ bilden ein **rechtwinkliges Dreieck**:\n**hₐ² = h² + ([[a/2]])²**\nBeim Kegel: **s² = h² + r²**"
+      }
+    ]
+  },
+  "musterbeispiele": [
+    {
+      "titel": "Pyramide",
+      "aufgabe": "Quadratische Pyramide: a = 6 cm, h = 10 cm. Volumen?",
+      "schritte": [
+        {
+          "schritt": "G = 6² = 36 cm²",
+          "begruendung": "Quadratische Grundfläche."
+        },
+        {
+          "schritt": "V = 36 · 10 : 3 = 120 cm³",
+          "begruendung": "Ein Drittel von G · h."
+        }
+      ],
+      "ergebnis": "V = 120 cm³"
+    },
+    {
+      "titel": "Kegel",
+      "aufgabe": "Kegel: r = 3 cm, h = 4 cm. Mantelfläche?",
+      "schritte": [
+        {
+          "schritt": "s = √(9 + 16) = 5 cm",
+          "begruendung": "Pythagoras."
+        },
+        {
+          "schritt": "M = 3 · 3,14 · 5 = 47,1 cm²",
+          "begruendung": "M = r · π · s"
+        }
+      ],
+      "ergebnis": "M = 47,1 cm²"
+    }
+  ],
+  "ueben": {
+    "grundlagen": [
+      {
+        "vorlage": "pyr-volumen",
+        "anzahl": 3
+      },
+      {
+        "id": "g-gh",
+        "typ": "zahl",
+        "frage": "Eine Pyramide hat die Grundfläche **G = 45 cm²** und die Höhe **h = 8 cm**. Berechne ihr Volumen.",
+        "antwort": "120",
+        "einheit": "cm³",
+        "kompetenz": "MS4-FK-02",
+        "handlungsbereich": "Operieren",
+        "hilfen": [
+          "V = G · h : 3.",
+          "360 : 3."
+        ],
+        "loesungsweg": "V = 45 · 8 : 3 = 120 cm³"
+      },
+      {
+        "vorlage": "pyr-rechteck",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "kegel-volumen",
+        "anzahl": 2
+      },
+      {
+        "id": "g-drittel",
+        "typ": "auswahl",
+        "frage": "Ein Prisma und eine Pyramide haben gleiche Grundfläche und Höhe. Das Prisma hat 90 cm³. Wie viel hat die Pyramide?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "30 cm³"
+          },
+          {
+            "id": "b",
+            "text": "45 cm³"
+          },
+          {
+            "id": "c",
+            "text": "90 cm³"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS4-FK-02",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Pyramide = ein Drittel.",
+          "90 : 3."
+        ],
+        "loesungsweg": "V = 90 : 3 = 30 cm³"
+      }
+    ],
+    "standard": [
+      {
+        "vorlage": "pyr-oberflaeche",
+        "anzahl": 3
+      },
+      {
+        "vorlage": "kegel-mantel",
+        "anzahl": 3
+      },
+      {
+        "id": "s-cheops",
+        "typ": "zahl",
+        "frage": "Die Cheops-Pyramide war etwa **230 m** breit (quadratisch) und **147 m** hoch. Wie viele **Millionen m³** hat sie ungefähr? Runde auf ganze Millionen.",
+        "antwort": "3",
+        "textaufgabe": true,
+        "kompetenz": "MS4-FK-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "V = 230² · 147 : 3.",
+          "52 900 · 49 = 2 592 100."
+        ],
+        "loesungsweg": "V ≈ 2 592 100 m³ ≈ 3 Millionen m³"
+      }
+    ],
+    "standardAHS": [
+      {
+        "vorlage": "seitenhoehe",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "kegel-pythagoras",
+        "anzahl": 2
+      },
+      {
+        "id": "a-tuete",
+        "typ": "zahl",
+        "frage": "Eine kegelförmige Eistüte hat innen **r = 3 cm** und **h = 10 cm**. Wie viel cm³ Eis passen hinein (ohne Haube)? Rechne mit **π ≈ 3,14**.",
+        "antwort": "94,2",
+        "format": "dezimal",
+        "einheit": "cm³",
+        "textaufgabe": true,
+        "kompetenz": "MS4-FK-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "V = r² · π · h : 3.",
+          "9 · 3,14 · 10 : 3."
+        ],
+        "loesungsweg": "V = 282,6 : 3 = 94,2 cm³"
+      },
+      {
+        "id": "a-gleich",
+        "typ": "auswahl",
+        "frage": "Ein Kegel und ein Zylinder haben gleichen Radius. Der Kegel ist **3-mal so hoch** wie der Zylinder. Was gilt für die Volumen?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Sie sind gleich groß."
+          },
+          {
+            "id": "b",
+            "text": "Der Kegel hat 3-mal so viel."
+          },
+          {
+            "id": "c",
+            "text": "Der Zylinder hat 3-mal so viel."
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS4-FK-02",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Kegel: r² · π · h : 3.",
+          "Mit 3h: r² · π · 3h : 3 = r² · π · h."
+        ],
+        "loesungsweg": "Der Faktor 3 bei der Höhe hebt das Drittel auf: beide Volumen sind gleich."
+      }
+    ]
+  },
+  "vorlagen": [
+    {
+      "id": "pyr-volumen",
+      "beschreibung": "Volumen einer quadratischen Pyramide.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 15
+        },
+        "t": {
+          "art": "ganz",
+          "min": 1,
+          "max": 8
+        }
+      },
+      "aufgabe": {
+        "id": "pyr-volumen-aufgabe",
+        "typ": "zahl",
+        "frage": "Eine quadratische Pyramide hat die Grundkante **a = {a} cm** und die Höhe **h = {3*t} cm**. Berechne das **Volumen**.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 9,
+            "hoehe": 9,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "strecke",
+                "von": [
+                  6,
+                  1
+                ],
+                "bis": [
+                  1,
+                  1
+                ],
+                "endpunkte": false,
+                "gestrichelt": false,
+                "name": "a = {a} cm"
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  6,
+                  1
+                ],
+                "bis": [
+                  8,
+                  3
+                ],
+                "endpunkte": false,
+                "gestrichelt": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  1,
+                  1
+                ],
+                "bis": [
+                  4.5,
+                  8
+                ],
+                "endpunkte": false,
+                "gestrichelt": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  6,
+                  1
+                ],
+                "bis": [
+                  4.5,
+                  8
+                ],
+                "endpunkte": false,
+                "gestrichelt": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  8,
+                  3
+                ],
+                "bis": [
+                  4.5,
+                  8
+                ],
+                "endpunkte": false,
+                "gestrichelt": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  1,
+                  1
+                ],
+                "bis": [
+                  3,
+                  3
+                ],
+                "endpunkte": false,
+                "gestrichelt": true
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  3,
+                  3
+                ],
+                "bis": [
+                  8,
+                  3
+                ],
+                "endpunkte": false,
+                "gestrichelt": true
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  3,
+                  3
+                ],
+                "bis": [
+                  4.5,
+                  8
+                ],
+                "endpunkte": false,
+                "gestrichelt": true
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  4.5,
+                  2
+                ],
+                "bis": [
+                  4.5,
+                  8
+                ],
+                "endpunkte": false,
+                "gestrichelt": true,
+                "name": "h = {3*t} cm"
+              }
+            ],
+            "beschreibung": "Quadratische Pyramide mit Grundkante {a} cm und Höhe {3*t} cm."
+          }
+        ],
+        "antwort": "{a*a*t}",
+        "einheit": "cm³",
+        "kompetenz": "MS4-FK-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "drittel-vergessen"
+        ],
+        "hilfen": [
+          "V = [[G · h/3]] mit G = a²",
+          "G = {a}² = {a*a} cm²"
+        ],
+        "loesungsweg": "V = {a*a} · {3*t} : 3 = {tsd: a*a*t} cm³"
+      }
+    },
+    {
+      "id": "pyr-rechteck",
+      "beschreibung": "Pyramide mit rechteckiger Grundfläche.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 12
+        },
+        "b": {
+          "art": "ganz",
+          "min": 2,
+          "max": 12
+        },
+        "t": {
+          "art": "ganz",
+          "min": 1,
+          "max": 7
+        }
+      },
+      "aufgabe": {
+        "id": "pyr-rechteck-aufgabe",
+        "typ": "zahl",
+        "frage": "Eine Pyramide hat eine **rechteckige** Grundfläche mit **{a} cm** und **{b} cm**. Sie ist **{3*t} cm** hoch. Berechne das **Volumen**.",
+        "antwort": "{a*b*t}",
+        "einheit": "cm³",
+        "textaufgabe": false,
+        "kompetenz": "MS4-FK-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "drittel-vergessen-r"
+        ],
+        "hilfen": [
+          "G = {a} · {b} = {a*b} cm²",
+          "V = G · h : 3"
+        ],
+        "loesungsweg": "V = {a*b} · {3*t} : 3 = {tsd: a*b*t} cm³"
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kegel-volumen",
+      "beschreibung": "Volumen eines Kegels.",
+      "parameter": {
+        "r": {
+          "art": "ganz",
+          "min": 1,
+          "max": 10
+        },
+        "t": {
+          "art": "ganz",
+          "min": 1,
+          "max": 6
+        }
+      },
+      "aufgabe": {
+        "id": "kegel-volumen-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein Kegel hat den Radius **r = {r} cm** und die Höhe **h = {3*t} cm**. Berechne das **Volumen**. Rechne mit **π ≈ 3,14**.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 8,
+            "hoehe": 8,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "koerper",
+                "form": "kegel",
+                "mitte": [
+                  4,
+                  1
+                ],
+                "radius": 3,
+                "hoehe": 6,
+                "rText": "r = {r} cm",
+                "hText": "h = {3*t} cm"
+              }
+            ],
+            "beschreibung": "Kegel mit Radius {r} cm und Höhe {3*t} cm."
+          }
+        ],
+        "antwort": "{dez: r*r*t*314/100}",
+        "format": "dezimal",
+        "einheit": "cm³",
+        "kompetenz": "MS4-FK-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "kegel-drittel-vergessen",
+          "kegel-nicht-quadriert"
+        ],
+        "hilfen": [
+          "V = [[r² · π · h/3]]",
+          "G = {r}² · 3,14 = {dez: r*r*314/100} cm²"
+        ],
+        "loesungsweg": "V = {dez: r*r*314/100} · {3*t} : 3 = {dez: r*r*t*314/100} cm³"
+      }
+    },
+    {
+      "id": "pyr-oberflaeche",
+      "beschreibung": "Oberfläche einer quadratischen Pyramide.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 12
+        },
+        "k": {
+          "art": "ganz",
+          "min": 3,
+          "max": 15
+        }
+      },
+      "aufgabe": {
+        "id": "pyr-oberflaeche-aufgabe",
+        "typ": "zahl",
+        "frage": "Eine quadratische Pyramide hat die Grundkante **a = {a} cm**. Jede Seitenfläche ist ein Dreieck mit der Höhe **{k} cm**. Berechne die **Oberfläche**.",
+        "antwort": "{a*a+2*a*k}",
+        "einheit": "cm²",
+        "kompetenz": "MS4-FK-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "ohne-boden",
+          "dreieck-nicht-halbiert"
+        ],
+        "hilfen": [
+          "O = Quadrat + 4 Dreiecke",
+          "Ein Dreieck: {a} · {k} : 2 = {dez: a*k/2} cm²"
+        ],
+        "loesungsweg": "O = {a*a} + 4 · {dez: a*k/2} = {a*a} + {2*a*k} = {tsd: a*a+2*a*k} cm²"
+      }
+    },
+    {
+      "id": "kegel-mantel",
+      "beschreibung": "Mantelfläche eines Kegels.",
+      "parameter": {
+        "r": {
+          "art": "ganz",
+          "min": 2,
+          "max": 10
+        },
+        "s": {
+          "art": "ganz",
+          "min": 5,
+          "max": 20
+        }
+      },
+      "aufgabe": {
+        "id": "kegel-mantel-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein Kegel hat den Radius **r = {r} cm** und die Mantellinie **s = {s} cm**. Berechne die **Mantelfläche M = r · π · s**. Rechne mit **π ≈ 3,14**.",
+        "antwort": "{dez: r*s*314/100}",
+        "format": "dezimal",
+        "einheit": "cm²",
+        "kompetenz": "MS4-FK-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "mantel-mal-zwei"
+        ],
+        "hilfen": [
+          "Setze ein: {r} · 3,14 · {s}",
+          "{r} · {s} = {r*s}"
+        ],
+        "loesungsweg": "M = {r} · 3,14 · {s} = {dez: r*s*314/100} cm²"
+      },
+      "bedingungen": [
+        {
+          "art": "absteigend",
+          "parameter": [
+            "s",
+            "r"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seitenhoehe",
+      "beschreibung": "Höhe der Seitenfläche mit Pythagoras. (Standard AHS)",
+      "parameter": {
+        "e": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "x": 3,
+              "y": 4,
+              "z": 5
+            },
+            {
+              "x": 4,
+              "y": 3,
+              "z": 5
+            },
+            {
+              "x": 6,
+              "y": 8,
+              "z": 10
+            },
+            {
+              "x": 8,
+              "y": 6,
+              "z": 10
+            },
+            {
+              "x": 5,
+              "y": 12,
+              "z": 13
+            },
+            {
+              "x": 12,
+              "y": 5,
+              "z": 13
+            },
+            {
+              "x": 9,
+              "y": 12,
+              "z": 15
+            },
+            {
+              "x": 12,
+              "y": 9,
+              "z": 15
+            },
+            {
+              "x": 8,
+              "y": 15,
+              "z": 17
+            },
+            {
+              "x": 15,
+              "y": 8,
+              "z": 17
+            },
+            {
+              "x": 12,
+              "y": 16,
+              "z": 20
+            },
+            {
+              "x": 16,
+              "y": 12,
+              "z": 20
+            },
+            {
+              "x": 7,
+              "y": 24,
+              "z": 25
+            },
+            {
+              "x": 24,
+              "y": 7,
+              "z": 25
+            },
+            {
+              "x": 15,
+              "y": 20,
+              "z": 25
+            },
+            {
+              "x": 20,
+              "y": 15,
+              "z": 25
+            },
+            {
+              "x": 10,
+              "y": 24,
+              "z": 26
+            },
+            {
+              "x": 9,
+              "y": 40,
+              "z": 41
+            },
+            {
+              "x": 20,
+              "y": 21,
+              "z": 29
+            },
+            {
+              "x": 21,
+              "y": 20,
+              "z": 29
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "seitenhoehe-aufgabe",
+        "typ": "zahl",
+        "frage": "Eine quadratische Pyramide hat **a = {2*e.x} cm** und **h = {e.y} cm**. Wie hoch ist eine **Seitenfläche** (Dreieckshöhe hₐ)?",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 9,
+            "hoehe": 9,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "strecke",
+                "von": [
+                  6,
+                  1
+                ],
+                "bis": [
+                  1,
+                  1
+                ],
+                "endpunkte": false,
+                "gestrichelt": false,
+                "name": "{2*e.x} cm"
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  6,
+                  1
+                ],
+                "bis": [
+                  8,
+                  3
+                ],
+                "endpunkte": false,
+                "gestrichelt": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  1,
+                  1
+                ],
+                "bis": [
+                  4.5,
+                  8
+                ],
+                "endpunkte": false,
+                "gestrichelt": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  6,
+                  1
+                ],
+                "bis": [
+                  4.5,
+                  8
+                ],
+                "endpunkte": false,
+                "gestrichelt": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  8,
+                  3
+                ],
+                "bis": [
+                  4.5,
+                  8
+                ],
+                "endpunkte": false,
+                "gestrichelt": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  1,
+                  1
+                ],
+                "bis": [
+                  3,
+                  3
+                ],
+                "endpunkte": false,
+                "gestrichelt": true
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  3,
+                  3
+                ],
+                "bis": [
+                  8,
+                  3
+                ],
+                "endpunkte": false,
+                "gestrichelt": true
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  3,
+                  3
+                ],
+                "bis": [
+                  4.5,
+                  8
+                ],
+                "endpunkte": false,
+                "gestrichelt": true
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  4.5,
+                  2
+                ],
+                "bis": [
+                  4.5,
+                  8
+                ],
+                "endpunkte": false,
+                "gestrichelt": true,
+                "name": "h = {e.y} cm"
+              }
+            ],
+            "beschreibung": "Quadratische Pyramide mit Grundkante {2*e.x} cm und Höhe {e.y} cm."
+          }
+        ],
+        "antwort": "{e.z}",
+        "einheit": "cm",
+        "kompetenz": "MS4-FK-02",
+        "handlungsbereich": "Vermuten und Begründen",
+        "fehler": [
+          "addiert-statt-pythagoras"
+        ],
+        "hilfen": [
+          "Rechtwinkliges Dreieck aus h, [[a/2]] und hₐ.",
+          "hₐ² = {e.y}² + {e.x}²"
+        ],
+        "loesungsweg": "hₐ = √({e.y*e.y} + {e.x*e.x}) = √{e.z*e.z} = {e.z} cm"
+      }
+    },
+    {
+      "id": "kegel-pythagoras",
+      "beschreibung": "Kegelmantel aus r und h. (Standard AHS)",
+      "parameter": {
+        "e": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "x": 3,
+              "y": 4,
+              "z": 5
+            },
+            {
+              "x": 4,
+              "y": 3,
+              "z": 5
+            },
+            {
+              "x": 6,
+              "y": 8,
+              "z": 10
+            },
+            {
+              "x": 8,
+              "y": 6,
+              "z": 10
+            },
+            {
+              "x": 5,
+              "y": 12,
+              "z": 13
+            },
+            {
+              "x": 12,
+              "y": 5,
+              "z": 13
+            },
+            {
+              "x": 9,
+              "y": 12,
+              "z": 15
+            },
+            {
+              "x": 12,
+              "y": 9,
+              "z": 15
+            },
+            {
+              "x": 8,
+              "y": 15,
+              "z": 17
+            },
+            {
+              "x": 15,
+              "y": 8,
+              "z": 17
+            },
+            {
+              "x": 12,
+              "y": 16,
+              "z": 20
+            },
+            {
+              "x": 16,
+              "y": 12,
+              "z": 20
+            },
+            {
+              "x": 7,
+              "y": 24,
+              "z": 25
+            },
+            {
+              "x": 24,
+              "y": 7,
+              "z": 25
+            },
+            {
+              "x": 15,
+              "y": 20,
+              "z": 25
+            },
+            {
+              "x": 20,
+              "y": 15,
+              "z": 25
+            },
+            {
+              "x": 10,
+              "y": 24,
+              "z": 26
+            },
+            {
+              "x": 9,
+              "y": 40,
+              "z": 41
+            },
+            {
+              "x": 20,
+              "y": 21,
+              "z": 29
+            },
+            {
+              "x": 21,
+              "y": 20,
+              "z": 29
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "kegel-pythagoras-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein Kegel hat **r = {e.x} cm** und **h = {e.y} cm**. Berechne zuerst die Mantellinie s, dann die **Mantelfläche**. Rechne mit **π ≈ 3,14**.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 8,
+            "hoehe": 8,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "koerper",
+                "form": "kegel",
+                "mitte": [
+                  4,
+                  1
+                ],
+                "radius": 3,
+                "hoehe": 6,
+                "rText": "r = {e.x} cm",
+                "hText": "h = {e.y} cm"
+              }
+            ],
+            "beschreibung": "Kegel mit Radius {e.x} cm und Höhe {e.y} cm."
+          }
+        ],
+        "antwort": "{dez: e.x*e.z*314/100}",
+        "format": "dezimal",
+        "einheit": "cm²",
+        "kompetenz": "MS4-FK-02",
+        "handlungsbereich": "Vermuten und Begründen",
+        "fehler": [
+          "h-statt-s"
+        ],
+        "hilfen": [
+          "s² = r² + h²",
+          "s = √({e.x*e.x} + {e.y*e.y}) = {e.z} cm"
+        ],
+        "loesungsweg": "s = {e.z} cm\nM = {e.x} · 3,14 · {e.z} = {dez: e.x*e.z*314/100} cm²"
+      }
+    }
+  ],
+  "fehlerkatalog": [
+    {
+      "id": "drittel-vergessen",
+      "beschreibung": "Nicht durch 3 dividiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{3*a*a*t}"
+      },
+      "rueckmeldung": "Das ist das Volumen eines **Prismas**. Eine Pyramide hat nur **ein Drittel** davon."
+    },
+    {
+      "id": "drittel-vergessen-r",
+      "beschreibung": "Nicht durch 3 dividiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{3*a*b*t}"
+      },
+      "rueckmeldung": "Das ist das Volumen eines **Quaders**. Die Pyramide hat nur **ein Drittel** davon."
+    },
+    {
+      "id": "kegel-drittel-vergessen",
+      "beschreibung": "Nicht durch 3 dividiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{dez: 3*r*r*t*314/100}"
+      },
+      "rueckmeldung": "Das ist das Volumen eines **Zylinders**. Ein Kegel hat nur **ein Drittel** davon."
+    },
+    {
+      "id": "kegel-nicht-quadriert",
+      "beschreibung": "r nicht quadriert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{dez: r*t*314/100}"
+      },
+      "rueckmeldung": "Die Grundfläche ist **r² · π** – r muss quadriert werden."
+    },
+    {
+      "id": "ohne-boden",
+      "beschreibung": "Grundfläche vergessen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{2*a*k}"
+      },
+      "rueckmeldung": "Das ist nur der **Mantel** (4 Dreiecke). Addiere noch die quadratische Grundfläche."
+    },
+    {
+      "id": "dreieck-nicht-halbiert",
+      "beschreibung": "Dreiecke nicht halbiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a*a+4*a*k}"
+      },
+      "rueckmeldung": "Ein Dreieck hat **g · h : 2**. Du hast die Hälfte vergessen."
+    },
+    {
+      "id": "mantel-mal-zwei",
+      "beschreibung": "Mit 2 multipliziert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{dez: 2*r*s*314/100}"
+      },
+      "rueckmeldung": "Beim Kegel ist **M = r · π · s** – ohne „2 ·“ (anders als beim Zylinder)."
+    },
+    {
+      "id": "addiert-statt-pythagoras",
+      "beschreibung": "h und a/2 addiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{e.x+e.y}"
+      },
+      "rueckmeldung": "Seiten im rechtwinkligen Dreieck addiert man nicht. Verwende **Pythagoras**: hₐ² = h² + ([[a/2]])²."
+    },
+    {
+      "id": "h-statt-s",
+      "beschreibung": "Mit h statt s gerechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{dez: e.x*e.y*314/100}"
+      },
+      "rueckmeldung": "In die Formel gehört die **Mantellinie s**, nicht die Höhe h. Berechne s mit Pythagoras."
+    }
+  ],
+  "hausuebung": {
+    "einleitung": "Deine Hausübung: Spitze Körper – ein Drittel nicht vergessen.",
+    "aufgaben": [
+      {
+        "vorlage": "pyr-volumen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "kegel-volumen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "pyr-oberflaeche",
+        "anzahl": 1
+      },
+      {
+        "id": "h-zelt",
+        "typ": "zahl",
+        "frage": "Ein Zelt hat die Form einer quadratischen Pyramide: Boden **3 m × 3 m**, Höhe **2 m**. Wie viel m³ Luft sind darin?",
+        "antwort": "6",
+        "einheit": "m³",
+        "textaufgabe": true,
+        "kompetenz": "MS4-FK-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "G = 9 m².",
+          "9 · 2 : 3."
+        ],
+        "loesungsweg": "V = 9 · 2 : 3 = 6 m³"
+      }
+    ]
+  },
+  "wiederholung": {
+    "abstaendeTage": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "aufgaben": [
+      {
+        "vorlage": "pyr-volumen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "pyr-rechteck",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "kegel-volumen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "pyr-oberflaeche",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "kegel-mantel",
+        "anzahl": 1
+      }
+    ]
+  },
+  "lernzielkontrolle": {
+    "einleitung": "Jetzt kannst du zeigen, was du gelernt hast – wie bei einer kleinen Schularbeit. Es gibt keine Tipps und du hast pro Aufgabe einen Versuch. Am Ende siehst du, was du schon sicher kannst und was du noch üben solltest.",
+    "aufgaben": [
+      {
+        "vorlage": "pyr-volumen",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "kegel-volumen",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "pyr-rechteck",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "pyr-oberflaeche",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "kegel-mantel",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "pyr-oberflaeche",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "kegel-mantel",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "seitenhoehe",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "kegel-pythagoras",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "seitenhoehe",
+        "niveau": "standardAHS"
+      }
+    ]
+  }
+}
