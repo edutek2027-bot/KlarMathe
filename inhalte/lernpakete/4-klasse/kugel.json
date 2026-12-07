@@ -1,0 +1,803 @@
+{
+  "$schema": "../../../schema/lernpaket.schema.json",
+  "status": "fertig",
+  "id": "kugel",
+  "titel": "Kugel",
+  "version": 1,
+  "kurzbeschreibung": "Du berechnest Oberfläche und Volumen von Kugeln und Halbkugeln und löst Sachaufgaben.",
+  "lehrplanBezug": {
+    "klasse": 4,
+    "kompetenzbereich": "Figuren und Körper",
+    "kompetenzen": [
+      "MS4-FK-03"
+    ],
+    "handlungsbereiche": [
+      "Darstellen und Interpretieren",
+      "Operieren",
+      "Vermuten und Begründen",
+      "Modellieren und Problemlösen"
+    ]
+  },
+  "vorwissenCheck": {
+    "einleitung": "Bevor wir starten: Potenzen und Kreis.",
+    "aufgaben": [
+      {
+        "id": "vw-hoch3",
+        "typ": "zahl",
+        "frage": "Berechne: 6³",
+        "antwort": "216",
+        "kompetenz": "MS3-ZM-03",
+        "hilfen": [
+          "6 · 6 · 6.",
+          "36 · 6."
+        ],
+        "loesungsweg": "216"
+      },
+      {
+        "id": "vw-kreis",
+        "typ": "zahl",
+        "frage": "Ein Kreis hat r = 4 cm. Berechne seine Fläche. Rechne mit **π ≈ 3,14**.",
+        "antwort": "50,24",
+        "format": "dezimal",
+        "einheit": "cm²",
+        "kompetenz": "MS3-FK-02",
+        "hilfen": [
+          "16 · 3,14.",
+          "50,24."
+        ],
+        "loesungsweg": "50,24 cm²"
+      },
+      {
+        "id": "vw-wurzel",
+        "typ": "zahl",
+        "frage": "Berechne: √144",
+        "antwort": "12",
+        "kompetenz": "MS3-ZM-03",
+        "hilfen": [
+          "12 · 12 = 144.",
+          "12."
+        ],
+        "loesungsweg": "12"
+      },
+      {
+        "id": "vw-bruch",
+        "typ": "zahl",
+        "frage": "Berechne: [[4/3]] · 27",
+        "antwort": "36",
+        "kompetenz": "MS2-ZM-02",
+        "hilfen": [
+          "27 : 3 = 9.",
+          "9 · 4."
+        ],
+        "loesungsweg": "36"
+      },
+      {
+        "id": "vw-zyl",
+        "typ": "zahl",
+        "frage": "Ein Zylinder hat r = 1 cm und h = 10 cm. Berechne V. Rechne mit **π ≈ 3,14**.",
+        "antwort": "31,4",
+        "format": "dezimal",
+        "einheit": "cm³",
+        "kompetenz": "MS4-FK-01",
+        "hilfen": [
+          "r² · π · h.",
+          "1 · 3,14 · 10."
+        ],
+        "loesungsweg": "31,4 cm³"
+      }
+    ],
+    "bestehensgrenze": 0.6,
+    "beiNichtBestehen": {
+      "text": "Einige Grundlagen sitzen noch nicht ganz. Wiederhole zuerst **Potenzen** und den **Zylinder**. Du kannst aber auch gleich weitermachen.",
+      "empfehlung": [
+        "MS3-ZM-03",
+        "MS4-FK-01"
+      ]
+    }
+  },
+  "erklaerung": {
+    "einleitung": "Bälle, Murmeln, Planeten: Eine Kugel ist der Körper, bei dem jeder Punkt der Oberfläche gleich weit vom Mittelpunkt entfernt ist.",
+    "abschnitte": [
+      {
+        "titel": "Die Kugel",
+        "text": "**M**: Mittelpunkt\n**r**: Radius, **d = 2 · r**: Durchmesser\nEine Kugel hat keine Ecken und keine Kanten.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 8,
+            "hoehe": 8,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "koerper",
+                "form": "kugel",
+                "mitte": [
+                  4,
+                  4
+                ],
+                "radius": 3,
+                "rText": "r"
+              }
+            ],
+            "beschreibung": "Kugel mit Mittelpunkt und Radius r. Der Äquator ist als Ellipse eingezeichnet, hinten gestrichelt."
+          }
+        ]
+      },
+      {
+        "titel": "Oberfläche",
+        "text": "**O = 4 · r² · π**\nDie Oberfläche ist genau **4-mal** so groß wie ein Kreis mit demselben Radius.\nr = 5 cm: O = 4 · 25 · 3,14 = 314 cm²"
+      },
+      {
+        "titel": "Volumen",
+        "text": "**V = [[4/3]] · r³ · π**\nr = 3 cm: r³ = 27\nV = [[4/3]] · 27 · 3,14 = 36 · 3,14 = 113,04 cm³"
+      },
+      {
+        "titel": "Halbkugel",
+        "text": "Eine Halbkugel hat die **Hälfte** des Kugelvolumens: [[2/3]] · r³ · π.\nIhre Oberfläche: halbe Kugeloberfläche **plus** der Kreis als Deckfläche."
+      },
+      {
+        "titel": "Achtung bei r",
+        "text": "Ist der **Durchmesser** gegeben, zuerst r = d : 2.\nDoppelter Radius → **4-fache** Oberfläche, **8-faches** Volumen (2² = 4, 2³ = 8)."
+      }
+    ]
+  },
+  "musterbeispiele": [
+    {
+      "titel": "Fußball",
+      "aufgabe": "Ein Fußball hat d = 22 cm. Wie groß ist seine Oberfläche?",
+      "schritte": [
+        {
+          "schritt": "r = 11 cm",
+          "begruendung": "Durchmesser halbieren."
+        },
+        {
+          "schritt": "O = 4 · 121 · 3,14",
+          "begruendung": "r² = 121."
+        },
+        {
+          "schritt": "O = 1 519,76 cm²",
+          "begruendung": "484 · 3,14"
+        }
+      ],
+      "ergebnis": "≈ 1 520 cm²"
+    },
+    {
+      "titel": "Kugelvolumen",
+      "aufgabe": "Eine Kugel hat r = 6 cm. Volumen?",
+      "schritte": [
+        {
+          "schritt": "r³ = 216",
+          "begruendung": "6 · 6 · 6"
+        },
+        {
+          "schritt": "[[4/3]] · 216 = 288",
+          "begruendung": "216 : 3 · 4"
+        },
+        {
+          "schritt": "V = 288 · 3,14 = 904,32 cm³",
+          "begruendung": "Mal π."
+        }
+      ],
+      "ergebnis": "V = 904,32 cm³"
+    }
+  ],
+  "ueben": {
+    "grundlagen": [
+      {
+        "vorlage": "oberflaeche",
+        "anzahl": 3
+      },
+      {
+        "vorlage": "volumen",
+        "anzahl": 3
+      },
+      {
+        "id": "g-d",
+        "typ": "zahl",
+        "frage": "Eine Kugel hat den Durchmesser **18 cm**. Wie groß ist ihr Radius?",
+        "antwort": "9",
+        "einheit": "cm",
+        "kompetenz": "MS4-FK-03",
+        "handlungsbereich": "Operieren",
+        "hilfen": [
+          "r = d : 2.",
+          "18 : 2."
+        ],
+        "loesungsweg": "r = 9 cm"
+      },
+      {
+        "id": "g-formel",
+        "typ": "auswahl",
+        "frage": "Welche Formel gibt das **Volumen** einer Kugel?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "V = [[4/3]] · r³ · π"
+          },
+          {
+            "id": "b",
+            "text": "V = 4 · r² · π"
+          },
+          {
+            "id": "c",
+            "text": "V = r² · π · h"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS4-FK-03",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Volumen: hoch 3.",
+          "4 · r² · π ist die Oberfläche."
+        ],
+        "loesungsweg": "V = [[4/3]] · r³ · π"
+      }
+    ],
+    "standard": [
+      {
+        "vorlage": "durchmesser",
+        "anzahl": 3
+      },
+      {
+        "vorlage": "halbkugel",
+        "anzahl": 3
+      },
+      {
+        "id": "s-erde",
+        "typ": "zahl",
+        "frage": "Die Erde hat etwa den Radius **6 400 km**. Wie viele **Millionen km²** Oberfläche hat sie ungefähr? Runde auf ganze Millionen. Rechne mit **π ≈ 3,14**.",
+        "antwort": "514",
+        "textaufgabe": true,
+        "kompetenz": "MS4-FK-03",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "O = 4 · 6 400² · 3,14.",
+          "6 400² = 40 960 000."
+        ],
+        "loesungsweg": "O = 4 · 40 960 000 · 3,14 ≈ 514 457 600 km² ≈ 514 Millionen km²"
+      }
+    ],
+    "standardAHS": [
+      {
+        "vorlage": "radius",
+        "anzahl": 2
+      },
+      {
+        "id": "a-zylinder",
+        "typ": "zahl",
+        "frage": "Eine Kugel mit **r = 3 cm** passt genau in einen Zylinder (r = 3 cm, h = 6 cm). Wie viel cm³ hat der **Zylinder**? Rechne mit **π ≈ 3,14**.",
+        "antwort": "169,56",
+        "format": "dezimal",
+        "einheit": "cm³",
+        "kompetenz": "MS4-FK-03",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "V = r² · π · h.",
+          "9 · 3,14 · 6."
+        ],
+        "loesungsweg": "V = 169,56 cm³ – die Kugel (113,04 cm³) füllt genau [[2/3]] davon."
+      },
+      {
+        "vorlage": "luft",
+        "anzahl": 2
+      },
+      {
+        "id": "a-doppelt",
+        "typ": "auswahl",
+        "frage": "Der Radius einer Kugel wird **verdoppelt**. Wie ändert sich das Volumen?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "8-mal so groß"
+          },
+          {
+            "id": "b",
+            "text": "4-mal so groß"
+          },
+          {
+            "id": "c",
+            "text": "doppelt so groß"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS4-FK-03",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "r³.",
+          "2³ = 8."
+        ],
+        "loesungsweg": "(2r)³ = 8 · r³ → 8-faches Volumen."
+      }
+    ]
+  },
+  "vorlagen": [
+    {
+      "id": "oberflaeche",
+      "beschreibung": "Oberfläche einer Kugel.",
+      "parameter": {
+        "r": {
+          "art": "ganz",
+          "min": 1,
+          "max": 20
+        }
+      },
+      "aufgabe": {
+        "id": "oberflaeche-aufgabe",
+        "typ": "zahl",
+        "frage": "Eine Kugel hat den Radius **r = {r} cm**. Berechne ihre **Oberfläche O = 4 · r² · π**. Rechne mit **π ≈ 3,14**.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 8,
+            "hoehe": 8,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "koerper",
+                "form": "kugel",
+                "mitte": [
+                  4,
+                  4
+                ],
+                "radius": 3,
+                "rText": "r = {r} cm"
+              }
+            ],
+            "beschreibung": "Kugel mit Radius {r} cm."
+          }
+        ],
+        "antwort": "{dez: r*r*1256/100}",
+        "format": "dezimal",
+        "einheit": "cm²",
+        "kompetenz": "MS4-FK-03",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "kreisflaeche",
+          "nicht-quadriert-o"
+        ],
+        "hilfen": [
+          "r² = {r*r}",
+          "4 · {r*r} · 3,14"
+        ],
+        "loesungsweg": "O = 4 · {r*r} · 3,14 = {dez: r*r*1256/100} cm²"
+      }
+    },
+    {
+      "id": "volumen",
+      "beschreibung": "Volumen einer Kugel.",
+      "parameter": {
+        "k": {
+          "art": "ganz",
+          "min": 1,
+          "max": 5
+        },
+        "t": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "w": "Eine Holzkugel"
+            },
+            {
+              "w": "Eine Glaskugel"
+            },
+            {
+              "w": "Eine Kugel aus Ton"
+            },
+            {
+              "w": "Eine Kugel aus Wachs"
+            },
+            {
+              "w": "Eine Christbaumkugel (voll gedacht)"
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "volumen-aufgabe",
+        "typ": "zahl",
+        "frage": "{t.w} hat den Radius **r = {3*k} cm**. Berechne ihr **Volumen V = [[4/3]] · r³ · π**. Rechne mit **π ≈ 3,14**.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 8,
+            "hoehe": 8,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "koerper",
+                "form": "kugel",
+                "mitte": [
+                  4,
+                  4
+                ],
+                "radius": 3,
+                "rText": "r = {3*k} cm"
+              }
+            ],
+            "beschreibung": "Kugel mit Radius {3*k} cm."
+          }
+        ],
+        "antwort": "{dez: 36*k*k*k*314/100}",
+        "format": "dezimal",
+        "einheit": "cm³",
+        "textaufgabe": true,
+        "kompetenz": "MS4-FK-03",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "vier-drittel-vergessen",
+          "r-quadriert"
+        ],
+        "hilfen": [
+          "r³ = {3*k} · {3*k} · {3*k} = {27*k*k*k}",
+          "[[4/3]] · {27*k*k*k} = {36*k*k*k}"
+        ],
+        "loesungsweg": "V = [[4/3]] · {27*k*k*k} · 3,14 = {36*k*k*k} · 3,14 = {dez: 36*k*k*k*314/100} cm³"
+      }
+    },
+    {
+      "id": "durchmesser",
+      "beschreibung": "Oberfläche aus dem Durchmesser.",
+      "parameter": {
+        "r": {
+          "art": "ganz",
+          "min": 1,
+          "max": 15
+        },
+        "t": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "w": "Ein Ball"
+            },
+            {
+              "w": "Ein Wasserball"
+            },
+            {
+              "w": "Eine Bowlingkugel"
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "durchmesser-aufgabe",
+        "typ": "zahl",
+        "frage": "{t.w} hat den **Durchmesser {2*r} cm**. Wie viel cm² Leder braucht man für seine Oberfläche? Rechne mit **π ≈ 3,14**.",
+        "antwort": "{dez: r*r*1256/100}",
+        "format": "dezimal",
+        "einheit": "cm²",
+        "textaufgabe": true,
+        "kompetenz": "MS4-FK-03",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "mit-durchmesser"
+        ],
+        "hilfen": [
+          "Zuerst r = {2*r} : 2 = {r} cm.",
+          "O = 4 · r² · π"
+        ],
+        "loesungsweg": "r = {r} cm\nO = 4 · {r*r} · 3,14 = {dez: r*r*1256/100} cm²"
+      }
+    },
+    {
+      "id": "halbkugel",
+      "beschreibung": "Volumen einer Halbkugel.",
+      "parameter": {
+        "k": {
+          "art": "ganz",
+          "min": 1,
+          "max": 5
+        },
+        "t": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "w": "Eine Salatschüssel"
+            },
+            {
+              "w": "Eine Suppenschale"
+            },
+            {
+              "w": "Ein Brunnenbecken"
+            },
+            {
+              "w": "Eine Kuppel aus Glas"
+            },
+            {
+              "w": "Eine Obstschale"
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "halbkugel-aufgabe",
+        "typ": "zahl",
+        "frage": "{t.w} hat die Form einer **Halbkugel** mit **r = {3*k} cm**. Wie viel cm³ passen hinein? Rechne mit **π ≈ 3,14**.",
+        "antwort": "{dez: 18*k*k*k*314/100}",
+        "format": "dezimal",
+        "einheit": "cm³",
+        "textaufgabe": true,
+        "kompetenz": "MS4-FK-03",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "ganze-kugel"
+        ],
+        "hilfen": [
+          "Ganze Kugel: [[4/3]] · r³ · π",
+          "Davon die Hälfte."
+        ],
+        "loesungsweg": "Kugel: {36*k*k*k} · 3,14 = {dez: 36*k*k*k*314/100} cm³\nHalbkugel: {dez: 18*k*k*k*314/100} cm³"
+      }
+    },
+    {
+      "id": "radius",
+      "beschreibung": "Radius aus der Oberfläche. (Standard AHS)",
+      "parameter": {
+        "r": {
+          "art": "ganz",
+          "min": 2,
+          "max": 21
+        }
+      },
+      "aufgabe": {
+        "id": "radius-aufgabe",
+        "typ": "zahl",
+        "frage": "Eine Kugel hat die Oberfläche **O = {dez: r*r*1256/100} cm²**. Wie groß ist ihr Radius? Rechne mit **π ≈ 3,14**.",
+        "antwort": "{r}",
+        "einheit": "cm",
+        "kompetenz": "MS4-FK-03",
+        "handlungsbereich": "Vermuten und Begründen",
+        "fehler": [
+          "nicht-gewurzelt"
+        ],
+        "hilfen": [
+          "O = 4 · r² · π, also r² = O : 12,56",
+          "r² = {r*r}"
+        ],
+        "loesungsweg": "r² = {dez: r*r*1256/100} : 12,56 = {r*r}\nr = √{r*r} = {r} cm"
+      }
+    },
+    {
+      "id": "luft",
+      "beschreibung": "Kugel im Würfel. (Standard AHS)",
+      "parameter": {
+        "k": {
+          "art": "ganz",
+          "min": 1,
+          "max": 5
+        },
+        "t": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "w": "Schachtel"
+            },
+            {
+              "w": "Box"
+            },
+            {
+              "w": "Geschenkbox"
+            },
+            {
+              "w": "Kiste"
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "luft-aufgabe",
+        "typ": "zahl",
+        "frage": "Eine Kugel mit **r = {3*k} cm** liegt genau in einer würfelförmigen {t.w} mit **Kante {6*k} cm**. Wie viel cm³ bleiben leer? Rechne mit **π ≈ 3,14**.",
+        "antwort": "{dez: k*k*k*(21600-11304)/100}",
+        "format": "dezimal",
+        "einheit": "cm³",
+        "textaufgabe": true,
+        "kompetenz": "MS4-FK-03",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "nur-kugel",
+          "nur-wuerfel"
+        ],
+        "hilfen": [
+          "Würfel: {6*k}³ = {216*k*k*k} cm³",
+          "Kugel: [[4/3]] · {27*k*k*k} · 3,14 = {dez: 36*k*k*k*314/100} cm³"
+        ],
+        "loesungsweg": "{216*k*k*k} − {dez: 36*k*k*k*314/100} = {dez: k*k*k*(21600-11304)/100} cm³"
+      }
+    }
+  ],
+  "fehlerkatalog": [
+    {
+      "id": "kreisflaeche",
+      "beschreibung": "Nur ein Kreis gerechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{dez: r*r*314/100}"
+      },
+      "rueckmeldung": "Das ist die Fläche **eines** Kreises. Die Kugeloberfläche ist **4-mal** so groß."
+    },
+    {
+      "id": "nicht-quadriert-o",
+      "beschreibung": "r nicht quadriert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{dez: r*1256/100}"
+      },
+      "rueckmeldung": "In der Formel steht **r²**. Quadriere den Radius."
+    },
+    {
+      "id": "vier-drittel-vergessen",
+      "beschreibung": "[[4/3]] vergessen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{dez: 27*k*k*k*314/100}"
+      },
+      "rueckmeldung": "Vergiss den Faktor **[[4/3]]** nicht."
+    },
+    {
+      "id": "r-quadriert",
+      "beschreibung": "r² statt r³.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{dez: 12*k*k*314/100}"
+      },
+      "rueckmeldung": "Beim Volumen steht **r³** (hoch 3), nicht r²."
+    },
+    {
+      "id": "mit-durchmesser",
+      "beschreibung": "Mit dem Durchmesser gerechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{dez: 4*r*r*1256/100}"
+      },
+      "rueckmeldung": "Du hast mit dem **Durchmesser** gerechnet. Nimm r = d : 2."
+    },
+    {
+      "id": "ganze-kugel",
+      "beschreibung": "Ganze Kugel gerechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{dez: 36*k*k*k*314/100}"
+      },
+      "rueckmeldung": "Das ist die **ganze** Kugel. Eine Halbkugel hat die Hälfte."
+    },
+    {
+      "id": "nicht-gewurzelt",
+      "beschreibung": "r² angegeben.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{r*r}"
+      },
+      "rueckmeldung": "Das ist **r²**. Zieh noch die Wurzel."
+    },
+    {
+      "id": "nur-kugel",
+      "beschreibung": "Kugelvolumen angegeben.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{dez: 36*k*k*k*314/100}"
+      },
+      "rueckmeldung": "Das ist das Volumen der **Kugel**. Gesucht ist, was im Würfel **leer** bleibt."
+    },
+    {
+      "id": "nur-wuerfel",
+      "beschreibung": "Würfelvolumen angegeben.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{216*k*k*k}"
+      },
+      "rueckmeldung": "Das ist der ganze **Würfel**. Zieh die Kugel noch ab."
+    }
+  ],
+  "hausuebung": {
+    "einleitung": "Deine Hausübung: Rund und rund – r², r³ und den Durchmesser im Blick.",
+    "aufgaben": [
+      {
+        "vorlage": "oberflaeche",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "volumen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "durchmesser",
+        "anzahl": 1
+      },
+      {
+        "id": "h-kugeln",
+        "typ": "zahl",
+        "frage": "Eine Eiskugel hat **r = 3 cm**. Wie viel cm³ Eis sind in **2 Kugeln**? Rechne mit **π ≈ 3,14**.",
+        "antwort": "226,08",
+        "format": "dezimal",
+        "einheit": "cm³",
+        "textaufgabe": true,
+        "kompetenz": "MS4-FK-03",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Eine Kugel: 36 · 3,14 = 113,04 cm³.",
+          "Mal 2."
+        ],
+        "loesungsweg": "2 · 113,04 = 226,08 cm³"
+      }
+    ]
+  },
+  "wiederholung": {
+    "abstaendeTage": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "aufgaben": [
+      {
+        "vorlage": "oberflaeche",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "volumen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "durchmesser",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "halbkugel",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "oberflaeche",
+        "anzahl": 1
+      }
+    ]
+  },
+  "lernzielkontrolle": {
+    "einleitung": "Jetzt kannst du zeigen, was du gelernt hast – wie bei einer kleinen Schularbeit. Es gibt keine Tipps und du hast pro Aufgabe einen Versuch. Am Ende siehst du, was du schon sicher kannst und was du noch üben solltest.",
+    "aufgaben": [
+      {
+        "vorlage": "oberflaeche",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "volumen",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "oberflaeche",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "durchmesser",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "halbkugel",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "durchmesser",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "halbkugel",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "radius",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "luft",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "radius",
+        "niveau": "standardAHS"
+      }
+    ]
+  }
+}

@@ -470,6 +470,17 @@ Dosya: `inhalte/lernpakete/4-klasse/pyramide-und-kegel.json` (yetkinlik `MS4-FK-
   üçgenleri yarıya bölmemek, koni yanal alanında "2 ·", s yerine h kullanmak
 - **Lernzielkontrolle:** 10 soru, üç seviyeden
 
+### 7.4h 4. Klasse – Kugel
+Dosya: `inhalte/lernpakete/4-klasse/kugel.json` (yetkinlik `MS4-FK-03`)
+
+- **Erklärung:** 5 bölüm (küre çizimli): merkez, yarıçap, çap; yüzey alanı (O = 4 · r² · π, bir dairenin 4 katı),
+  hacim (V = 4/3 · r³ · π), yarım küre, dikkat: çap verilirse r = d : 2; iki kat yarıçap → 4 kat yüzey, 8 kat hacim
+- **Üben:** 6 şablon (yüzey alanı, hacim, çaptan yüzey alanı, yarım küre kâse; AHS'de yüzey alanından yarıçap,
+  küpün içindeki kürenin dışında kalan boşluk); π ≈ 3,14
+- **Fehlerkatalog:** 9 tipik hata, ör. tek daire hesaplamak, 4/3'ü unutmak, r³ yerine r², çapla hesaplamak,
+  r² bulup kök almamak
+- **Lernzielkontrolle:** 10 soru, üç seviyeden
+
 ### 7.0 İlk ünite: Bruchzahlen darstellen und vergleichen
 Dosya: `inhalte/lernpakete/1-klasse/bruchzahlen-darstellen-vergleichen.json`
 

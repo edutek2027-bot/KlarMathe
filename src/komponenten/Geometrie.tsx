@@ -120,9 +120,10 @@ export function Geometrie({ breite, hoehe, hintergrund, ursprung, elemente, besc
                     <circle cx={cx} cy={cy} r={r} className="geo-flaeche" />
                     <path d={`M${cx - r} ${cy} A${r} ${ry} 0 0 1 ${cx + r} ${cy}`} className="geo-hilfslinie" fill="none" />
                     <path d={`M${cx - r} ${cy} A${r} ${ry} 0 0 0 ${cx + r} ${cy}`} className="geo-kante" />
-                    <line x1={cx} y1={cy} x2={cx + r} y2={cy} className="geo-linie" />
+                    {/* radius drawn diagonally up to the right, so its label stays clear of the equator */}
+                    <line x1={cx} y1={cy} x2={cx + r * 0.707} y2={cy - r * 0.707} className="geo-linie" />
                     <circle cx={cx} cy={cy} r={3.5} className="geo-linie-ende" />
-                    {e.rText && <text x={cx + r / 2} y={cy - 10} textAnchor="middle" className="geo-mass">{e.rText}</text>}
+                    {e.rText && <text x={cx + r * 0.33} y={cy - r * 0.38 - 6} textAnchor="end" className="geo-mass">{e.rText}</text>}
                   </g>
                 );
               }
