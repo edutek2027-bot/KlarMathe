@@ -1,0 +1,1354 @@
+{
+  "$schema": "../../../schema/lernpaket.schema.json",
+  "status": "fertig",
+  "id": "flaechen-dreieck-parallelogramm-trapez",
+  "titel": "Flächeninhalt von Dreieck, Parallelogramm und Trapez",
+  "version": 1,
+  "kurzbeschreibung": "Du erkennst Grundlinie und Höhe, berechnest die Flächeninhalte von Parallelogramm, Dreieck, Trapez und Raute und zerlegst zusammengesetzte Flächen.",
+  "lehrplanBezug": {
+    "klasse": 2,
+    "kompetenzbereich": "Figuren und Körper",
+    "kompetenzen": [
+      "MS2-FK-03"
+    ],
+    "handlungsbereiche": [
+      "Darstellen und Interpretieren",
+      "Operieren",
+      "Vermuten und Begründen",
+      "Modellieren und Problemlösen"
+    ]
+  },
+  "vorwissenCheck": {
+    "einleitung": "Bevor wir starten: Flächeninhalt des Rechtecks und die Vierecke.",
+    "aufgaben": [
+      {
+        "id": "vw-rechteck",
+        "typ": "zahl",
+        "frage": "Wie groß ist der Flächeninhalt eines Rechtecks mit 7 cm und 4 cm?",
+        "antwort": "28",
+        "einheit": "cm²",
+        "kompetenz": "MS1-FK-03",
+        "hilfen": [
+          "A = a · b.",
+          "7 · 4."
+        ],
+        "loesungsweg": "28 cm²."
+      },
+      {
+        "id": "vw-halb",
+        "typ": "zahl",
+        "frage": "Wie viel ist die Hälfte von 36?",
+        "antwort": "18",
+        "kompetenz": "MS1-ZM-02",
+        "hilfen": [
+          "36 : 2.",
+          "18."
+        ],
+        "loesungsweg": "18."
+      },
+      {
+        "id": "vw-hoehe",
+        "typ": "auswahl",
+        "frage": "Wie steht die **Höhe** auf der Grundlinie?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "schräg"
+          },
+          {
+            "id": "b",
+            "text": "normal (im rechten Winkel)"
+          },
+          {
+            "id": "c",
+            "text": "parallel"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS1-FK-01",
+        "hilfen": [
+          "Höhe misst man immer senkrecht.",
+          "90°."
+        ],
+        "loesungsweg": "Die Höhe steht normal (90°) auf der Grundlinie."
+      },
+      {
+        "id": "vw-umrechnen",
+        "typ": "zahl",
+        "frage": "Rechne um: 3 m² = ☐ dm²",
+        "antwort": "300",
+        "kompetenz": "MS1-FK-03",
+        "hilfen": [
+          "Umrechnungszahl 100.",
+          "3 · 100."
+        ],
+        "loesungsweg": "300 dm²."
+      },
+      {
+        "id": "vw-par",
+        "typ": "auswahl",
+        "frage": "Welches Viereck hat zwei Paare paralleler Seiten?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Trapez (allgemein)"
+          },
+          {
+            "id": "b",
+            "text": "Parallelogramm"
+          },
+          {
+            "id": "c",
+            "text": "Drachenviereck"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS2-FK-02",
+        "hilfen": [
+          "Der Name verrät es.",
+          "Parallel…"
+        ],
+        "loesungsweg": "Das Parallelogramm."
+      }
+    ],
+    "bestehensgrenze": 0.6,
+    "beiNichtBestehen": {
+      "text": "Einige Grundlagen sitzen noch nicht ganz. Wiederhole zuerst **Rechteck und Quadrat** und **Vierecke und Symmetrie**. Du kannst aber auch gleich weitermachen.",
+      "empfehlung": [
+        "MS1-FK-03",
+        "MS2-FK-02"
+      ]
+    }
+  },
+  "erklaerung": {
+    "einleitung": "Vom Rechteck zum Parallelogramm, zum Dreieck und zum Trapez: Mit einem Trick führen wir alle Flächen auf das Rechteck zurück.",
+    "abschnitte": [
+      {
+        "titel": "Die Höhe",
+        "text": "Die **Höhe h** ist der **normale (senkrechte) Abstand** zwischen einer Seite (der **Grundlinie**) und der gegenüberliegenden Ecke bzw. Seite.\nAchtung: Die Höhe ist **nicht** die schräge Seite!"
+      },
+      {
+        "titel": "Parallelogramm",
+        "text": "Schneide links ein Dreieck ab und setze es rechts an – es entsteht ein **Rechteck**.\n**A = a · h** (Grundlinie mal Höhe)",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 14,
+            "hoehe": 6,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    8,
+                    1
+                  ],
+                  [
+                    11,
+                    5
+                  ],
+                  [
+                    4,
+                    5
+                  ]
+                ]
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  4,
+                  1
+                ],
+                "bis": [
+                  4,
+                  5
+                ],
+                "endpunkte": false,
+                "gestrichelt": true,
+                "name": "h"
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  8,
+                  1
+                ],
+                "bis": [
+                  1,
+                  1
+                ],
+                "name": "a",
+                "endpunkte": false
+              },
+              {
+                "typ": "rechterWinkel",
+                "bei": [
+                  4,
+                  1
+                ],
+                "a": [
+                  5,
+                  1
+                ],
+                "b": [
+                  4,
+                  2
+                ]
+              },
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    4,
+                    1
+                  ],
+                  [
+                    4,
+                    5
+                  ]
+                ]
+              }
+            ],
+            "beschreibung": "Ein Parallelogramm mit Grundlinie a und strichlierter Höhe h. Das Dreieck links (zwischen Kante und Höhe) kann man rechts ansetzen – so entsteht ein Rechteck a mal h."
+          }
+        ]
+      },
+      {
+        "titel": "Dreieck",
+        "text": "Zwei gleiche Dreiecke ergeben ein Parallelogramm. Ein Dreieck ist also die **Hälfte**:\n**A = g · h : 2**\nBeim **rechtwinkligen** Dreieck sind die Seiten am rechten Winkel Grundlinie und Höhe.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 12,
+            "hoehe": 6,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    9,
+                    1
+                  ],
+                  [
+                    11,
+                    5
+                  ],
+                  [
+                    3,
+                    5
+                  ]
+                ]
+              },
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    9,
+                    1
+                  ],
+                  [
+                    11,
+                    5
+                  ]
+                ]
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  11,
+                  1
+                ],
+                "bis": [
+                  11,
+                  5
+                ],
+                "endpunkte": false,
+                "gestrichelt": true,
+                "name": "h"
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  9,
+                  1
+                ],
+                "bis": [
+                  1,
+                  1
+                ],
+                "name": "g",
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  9,
+                  1
+                ],
+                "bis": [
+                  11,
+                  1
+                ],
+                "endpunkte": false,
+                "gestrichelt": true
+              }
+            ],
+            "beschreibung": "Ein Dreieck mit Grundlinie g ist die Hälfte eines Parallelogramms mit derselben Grundlinie und Höhe h."
+          }
+        ]
+      },
+      {
+        "titel": "Trapez",
+        "text": "Nimm den **Mittelwert** der beiden parallelen Seiten und multipliziere mit der Höhe:\n**A = (a + c) : 2 · h**\nBeispiel: a = 9 cm, c = 5 cm, h = 4 cm → (9 + 5) : 2 · 4 = 7 · 4 = 28 cm²",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 12,
+            "hoehe": 6,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    10,
+                    1
+                  ],
+                  [
+                    8,
+                    5
+                  ],
+                  [
+                    3,
+                    5
+                  ]
+                ]
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  10,
+                  1
+                ],
+                "bis": [
+                  1,
+                  1
+                ],
+                "name": "a",
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  3,
+                  5
+                ],
+                "bis": [
+                  8,
+                  5
+                ],
+                "name": "c",
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  3,
+                  1
+                ],
+                "bis": [
+                  3,
+                  5
+                ],
+                "endpunkte": false,
+                "gestrichelt": true,
+                "name": "h"
+              },
+              {
+                "typ": "rechterWinkel",
+                "bei": [
+                  3,
+                  1
+                ],
+                "a": [
+                  4,
+                  1
+                ],
+                "b": [
+                  3,
+                  2
+                ]
+              }
+            ],
+            "beschreibung": "Ein Trapez mit den parallelen Seiten a (unten) und c (oben) und der strichlierten Höhe h."
+          }
+        ]
+      },
+      {
+        "titel": "Raute und Drachen",
+        "text": "Raute und Drachenviereck kann man mit den **Diagonalen** e und f berechnen:\n**A = e · f : 2**\n(Sie füllen genau die Hälfte des Rechtecks e mal f.)"
+      },
+      {
+        "titel": "Zusammengesetzte Flächen",
+        "text": "Kompliziertere Flächen **zerlegst** du in Rechtecke, Dreiecke und Trapeze, berechnest jede Teilfläche und **addierst**.\nEine Hauswand mit Giebel = Rechteck + Dreieck."
+      }
+    ]
+  },
+  "musterbeispiele": [
+    {
+      "titel": "Dreieck",
+      "aufgabe": "Ein Dreieck hat die Grundlinie 8 cm und die Höhe 5 cm. Berechne den Flächeninhalt.",
+      "schritte": [
+        {
+          "schritt": "g · h = 8 · 5 = 40",
+          "begruendung": "So groß wäre das Parallelogramm."
+        },
+        {
+          "schritt": "40 : 2 = 20",
+          "begruendung": "Das Dreieck ist die Hälfte."
+        }
+      ],
+      "ergebnis": "A = 20 cm²."
+    },
+    {
+      "titel": "Trapez",
+      "aufgabe": "Ein Trapez hat die parallelen Seiten 12 m und 8 m und die Höhe 5 m. Berechne den Flächeninhalt.",
+      "schritte": [
+        {
+          "schritt": "(12 + 8) : 2 = 10",
+          "begruendung": "Mittelwert der parallelen Seiten."
+        },
+        {
+          "schritt": "10 · 5 = 50",
+          "begruendung": "Mal Höhe."
+        }
+      ],
+      "ergebnis": "A = 50 m²."
+    }
+  ],
+  "ueben": {
+    "grundlagen": [
+      {
+        "vorlage": "parallelogramm",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "rechtwinklig",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "dreieck",
+        "anzahl": 2
+      },
+      {
+        "id": "g-formel",
+        "typ": "auswahl",
+        "frage": "Welche Formel gilt für den Flächeninhalt eines **Dreiecks**?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "A = g · h"
+          },
+          {
+            "id": "b",
+            "text": "A = g · h : 2"
+          },
+          {
+            "id": "c",
+            "text": "A = g + h"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS2-FK-03",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Ein Dreieck ist die Hälfte eines Parallelogramms.",
+          ": 2"
+        ],
+        "loesungsweg": "A = g · h : 2."
+      }
+    ],
+    "standard": [
+      {
+        "vorlage": "dreieck",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "trapez",
+        "anzahl": 3
+      },
+      {
+        "vorlage": "parallelogramm",
+        "anzahl": 1
+      },
+      {
+        "id": "s-trapez-text",
+        "typ": "zahl",
+        "frage": "Ein Trapez hat die parallelen Seiten **10 cm** und **6 cm** und die Höhe **3 cm**. Wie groß ist der Flächeninhalt?",
+        "antwort": "24",
+        "einheit": "cm²",
+        "kompetenz": "MS2-FK-03",
+        "handlungsbereich": "Operieren",
+        "hilfen": [
+          "(10 + 6) : 2 = 8.",
+          "8 · 3."
+        ],
+        "loesungsweg": "A = 8 · 3 = 24 cm²."
+      },
+      {
+        "id": "s-gleich",
+        "typ": "auswahl",
+        "frage": "Ein Parallelogramm und ein Rechteck haben dieselbe Grundlinie und dieselbe Höhe. Was stimmt?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Das Rechteck ist größer."
+          },
+          {
+            "id": "b",
+            "text": "Beide sind gleich groß."
+          },
+          {
+            "id": "c",
+            "text": "Das Parallelogramm ist größer."
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS2-FK-03",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Denk an das Abschneiden und Ansetzen.",
+          "A = a · h bei beiden."
+        ],
+        "loesungsweg": "Beide haben A = a · h – sie sind gleich groß."
+      }
+    ],
+    "standardAHS": [
+      {
+        "vorlage": "raute",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "hoehe-aus-flaeche",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "giebel",
+        "anzahl": 2
+      },
+      {
+        "id": "a-drachen",
+        "typ": "zahl",
+        "frage": "Ein Drachen aus Papier hat die Diagonalen **60 cm** und **40 cm**. Wie viel cm² Papier braucht man (ohne Rand)?",
+        "antwort": "1200",
+        "einheit": "cm²",
+        "textaufgabe": true,
+        "kompetenz": "MS2-FK-03",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "A = e · f : 2.",
+          "60 · 40 = 2400."
+        ],
+        "loesungsweg": "A = 60 · 40 : 2 = 1200 cm²."
+      }
+    ]
+  },
+  "vorlagen": [
+    {
+      "id": "parallelogramm",
+      "beschreibung": "Flächeninhalt eines Parallelogramms.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 3,
+          "max": 8
+        },
+        "h": {
+          "art": "ganz",
+          "min": 2,
+          "max": 5
+        },
+        "s": {
+          "art": "ganz",
+          "min": 1,
+          "max": 3
+        }
+      },
+      "aufgabe": {
+        "id": "parallelogramm-aufgabe",
+        "typ": "zahl",
+        "frage": "Berechne den **Flächeninhalt** des Parallelogramms.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 14,
+            "hoehe": 7,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    "{1+a}",
+                    1
+                  ],
+                  [
+                    "{1+a+s}",
+                    "{1+h}"
+                  ],
+                  [
+                    "{1+s}",
+                    "{1+h}"
+                  ]
+                ]
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  "{1+a}",
+                  1
+                ],
+                "bis": [
+                  1,
+                  1
+                ],
+                "name": "{a} cm",
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  "{1+a}",
+                  1
+                ],
+                "bis": [
+                  "{1+a}",
+                  "{1+h}"
+                ],
+                "endpunkte": false,
+                "gestrichelt": true,
+                "name": "{h} cm"
+              },
+              {
+                "typ": "rechterWinkel",
+                "bei": [
+                  "{1+a}",
+                  1
+                ],
+                "a": [
+                  "{a}",
+                  1
+                ],
+                "b": [
+                  "{1+a}",
+                  2
+                ]
+              }
+            ],
+            "beschreibung": "Ein Parallelogramm mit der Grundlinie {a} cm und der strichlierten Höhe {h} cm."
+          }
+        ],
+        "antwort": "{a*h}",
+        "einheit": "cm²",
+        "kompetenz": "MS2-FK-03",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "par-halbiert",
+          "par-umfang"
+        ],
+        "hilfen": [
+          "Ein Parallelogramm kann man zu einem **Rechteck** umlegen: Schneide links ein Dreieck ab und setze es rechts an.",
+          "A = Grundlinie · Höhe = {a} · {h}"
+        ],
+        "loesungsweg": "A = a · h = {a} cm · {h} cm = {a*h} cm²"
+      }
+    },
+    {
+      "id": "dreieck",
+      "beschreibung": "Flächeninhalt eines Dreiecks.",
+      "parameter": {
+        "m": {
+          "art": "ganz",
+          "min": 2,
+          "max": 5
+        },
+        "h": {
+          "art": "ganz",
+          "min": 2,
+          "max": 6
+        },
+        "u": {
+          "art": "ganz",
+          "min": 1,
+          "max": 4
+        }
+      },
+      "aufgabe": {
+        "id": "dreieck-aufgabe",
+        "typ": "zahl",
+        "frage": "Berechne den **Flächeninhalt** des Dreiecks.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 13,
+            "hoehe": 8,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    "{1+2*m}",
+                    1
+                  ],
+                  [
+                    "{1+m+u}",
+                    "{1+h}"
+                  ]
+                ]
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  "{1+2*m}",
+                  1
+                ],
+                "bis": [
+                  1,
+                  1
+                ],
+                "name": "{2*m} cm",
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  "{1+m+u}",
+                  1
+                ],
+                "bis": [
+                  "{1+m+u}",
+                  "{1+h}"
+                ],
+                "endpunkte": false,
+                "gestrichelt": true,
+                "name": "{h} cm"
+              },
+              {
+                "typ": "rechterWinkel",
+                "bei": [
+                  "{1+m+u}",
+                  1
+                ],
+                "a": [
+                  "{m+u}",
+                  1
+                ],
+                "b": [
+                  "{1+m+u}",
+                  2
+                ]
+              }
+            ],
+            "beschreibung": "Ein Dreieck mit der Grundlinie {2*m} cm und der strichlierten Höhe {h} cm."
+          }
+        ],
+        "antwort": "{m*h}",
+        "einheit": "cm²",
+        "kompetenz": "MS2-FK-03",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "dreieck-nicht-halbiert"
+        ],
+        "hilfen": [
+          "Ein Dreieck ist genau die **Hälfte** eines Parallelogramms mit gleicher Grundlinie und Höhe.",
+          "A = g · h : 2 = {2*m} · {h} : 2"
+        ],
+        "loesungsweg": "A = g · h : 2 = {2*m} cm · {h} cm : 2 = {m*h} cm²"
+      },
+      "bedingungen": [
+        {
+          "art": "aufsteigend",
+          "parameter": [
+            "u",
+            "m"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rechtwinklig",
+      "beschreibung": "Flächeninhalt eines rechtwinkligen Dreiecks aus den Katheten.",
+      "parameter": {
+        "m": {
+          "art": "ganz",
+          "min": 2,
+          "max": 8
+        },
+        "b": {
+          "art": "ganz",
+          "min": 3,
+          "max": 11
+        }
+      },
+      "aufgabe": {
+        "id": "rechtwinklig-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein **rechtwinkliges** Dreieck hat die beiden Seiten am rechten Winkel **{2*m} cm** und **{b} cm**. Wie groß ist sein Flächeninhalt?",
+        "antwort": "{m*b}",
+        "einheit": "cm²",
+        "kompetenz": "MS2-FK-03",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "rw-nicht-halbiert"
+        ],
+        "hilfen": [
+          "Die eine Seite am rechten Winkel ist die Grundlinie, die andere die **Höhe**.",
+          "Das Dreieck ist ein halbes Rechteck: {2*m} · {b} : 2."
+        ],
+        "loesungsweg": "A = {2*m} cm · {b} cm : 2 = {m*b} cm²"
+      }
+    },
+    {
+      "id": "trapez",
+      "beschreibung": "Flächeninhalt eines Trapezes.",
+      "parameter": {
+        "c": {
+          "art": "ganz",
+          "min": 2,
+          "max": 6
+        },
+        "d": {
+          "art": "ganz",
+          "min": 1,
+          "max": 2
+        },
+        "h": {
+          "art": "ganz",
+          "min": 2,
+          "max": 5
+        }
+      },
+      "aufgabe": {
+        "id": "trapez-aufgabe",
+        "typ": "zahl",
+        "frage": "Berechne den **Flächeninhalt** des Trapezes.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 14,
+            "hoehe": 7,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    "{1+c+2*d}",
+                    1
+                  ],
+                  [
+                    "{1+d+c}",
+                    "{1+h}"
+                  ],
+                  [
+                    "{1+d}",
+                    "{1+h}"
+                  ]
+                ]
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  "{1+c+2*d}",
+                  1
+                ],
+                "bis": [
+                  1,
+                  1
+                ],
+                "name": "{c+2*d} cm",
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  "{1+d}",
+                  "{1+h}"
+                ],
+                "bis": [
+                  "{1+d+c}",
+                  "{1+h}"
+                ],
+                "name": "{c} cm",
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  "{1+d+c}",
+                  1
+                ],
+                "bis": [
+                  "{1+d+c}",
+                  "{1+h}"
+                ],
+                "endpunkte": false,
+                "gestrichelt": true,
+                "name": "{h} cm"
+              },
+              {
+                "typ": "rechterWinkel",
+                "bei": [
+                  "{1+d+c}",
+                  1
+                ],
+                "a": [
+                  "{d+c}",
+                  1
+                ],
+                "b": [
+                  "{1+d+c}",
+                  2
+                ]
+              }
+            ],
+            "beschreibung": "Ein gleichschenkliges Trapez: untere Seite {c+2*d} cm, obere Seite {c} cm, strichlierte Höhe {h} cm."
+          }
+        ],
+        "antwort": "{(c+d)*h}",
+        "einheit": "cm²",
+        "kompetenz": "MS2-FK-03",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "trapez-nicht-halbiert",
+          "trapez-nur-a"
+        ],
+        "hilfen": [
+          "Bilde den **Mittelwert** der beiden parallelen Seiten: ({c+2*d} + {c}) : 2.",
+          "A = (a + c) : 2 · h"
+        ],
+        "loesungsweg": "A = ({c+2*d} + {c}) : 2 · {h} = {c+d} · {h} = {(c+d)*h} cm²"
+      }
+    },
+    {
+      "id": "raute",
+      "beschreibung": "Flächeninhalt einer Raute aus den Diagonalen. (Standard AHS)",
+      "parameter": {
+        "m": {
+          "art": "ganz",
+          "min": 2,
+          "max": 7
+        },
+        "f": {
+          "art": "ganz",
+          "min": 3,
+          "max": 12
+        }
+      },
+      "aufgabe": {
+        "id": "raute-aufgabe",
+        "typ": "zahl",
+        "frage": "Eine **Raute** hat die Diagonalen **e = {2*m} cm** und **f = {f} cm**. Wie groß ist ihr Flächeninhalt?",
+        "antwort": "{m*f}",
+        "einheit": "cm²",
+        "kompetenz": "MS2-FK-03",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "raute-nicht-halbiert"
+        ],
+        "hilfen": [
+          "Die Raute passt genau in ein Rechteck mit den Seiten e und f – und füllt die **Hälfte** davon.",
+          "A = e · f : 2"
+        ],
+        "loesungsweg": "A = {2*m} cm · {f} cm : 2 = {m*f} cm²"
+      }
+    },
+    {
+      "id": "hoehe-aus-flaeche",
+      "beschreibung": "Höhe eines Dreiecks aus Flächeninhalt und Grundlinie. (Standard AHS)",
+      "parameter": {
+        "g": {
+          "art": "ganz",
+          "min": 3,
+          "max": 12
+        },
+        "h": {
+          "art": "ganz",
+          "min": 2,
+          "max": 10
+        }
+      },
+      "aufgabe": {
+        "id": "hoehe-aus-flaeche-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein Dreieck hat den Flächeninhalt **{g*h/2} cm²** und die Grundlinie **{g} cm**. Wie lang ist die Höhe?",
+        "antwort": "{h}",
+        "einheit": "cm",
+        "kompetenz": "MS2-FK-03",
+        "handlungsbereich": "Vermuten und Begründen",
+        "fehler": [
+          "hoehe-nicht-verdoppelt"
+        ],
+        "hilfen": [
+          "A = g · h : 2. Verdopple zuerst den Flächeninhalt.",
+          "{g*h} = {g} · h → h = {g*h} : {g}"
+        ],
+        "loesungsweg": "2 · {g*h/2} = {g*h} cm². h = {g*h} : {g} = {h} cm."
+      },
+      "bedingungen": [
+        {
+          "art": "verschieden",
+          "parameter": [
+            "g",
+            "h"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "giebel",
+      "beschreibung": "Zusammengesetzte Fläche: Hauswand mit Giebel. (Standard AHS)",
+      "parameter": {
+        "m": {
+          "art": "ganz",
+          "min": 3,
+          "max": 6
+        },
+        "b": {
+          "art": "ganz",
+          "min": 3,
+          "max": 6
+        },
+        "h": {
+          "art": "ganz",
+          "min": 2,
+          "max": 4
+        }
+      },
+      "aufgabe": {
+        "id": "giebel-aufgabe",
+        "typ": "zahl",
+        "frage": "Eine Hauswand ist unten ein Rechteck (**{2*m} m** breit, **{b} m** hoch). Oben sitzt ein dreieckiger Giebel mit **{h} m** Höhe. Wie viel m² Fläche hat die Wand?",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 14,
+            "hoehe": 11,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    "{1+2*m}",
+                    1
+                  ],
+                  [
+                    "{1+2*m}",
+                    "{1+b}"
+                  ],
+                  [
+                    "{1+m}",
+                    "{1+b+h}"
+                  ],
+                  [
+                    1,
+                    "{1+b}"
+                  ]
+                ]
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  1,
+                  "{1+b}"
+                ],
+                "bis": [
+                  "{1+2*m}",
+                  "{1+b}"
+                ],
+                "endpunkte": false,
+                "gestrichelt": true
+              }
+            ],
+            "beschreibung": "Ein Haus von vorne: unten ein Rechteck {2*m} m breit und {b} m hoch, oben ein dreieckiger Giebel mit {h} m Höhe."
+          }
+        ],
+        "antwort": "{2*m*b+m*h}",
+        "einheit": "m²",
+        "textaufgabe": true,
+        "kompetenz": "MS2-FK-03",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "giebel-nicht-halbiert",
+          "nur-rechteck"
+        ],
+        "hilfen": [
+          "Teile die Wand in ein Rechteck und ein Dreieck.",
+          "Rechteck: {2*m} · {b}. Dreieck: {2*m} · {h} : 2."
+        ],
+        "loesungsweg": "Rechteck: {2*m} · {b} = {2*m*b} m². Dreieck: {2*m} · {h} : 2 = {m*h} m². Zusammen: {2*m*b+m*h} m²."
+      }
+    }
+  ],
+  "fehlerkatalog": [
+    {
+      "id": "par-halbiert",
+      "beschreibung": "Wie beim Dreieck halbiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a*h/2}"
+      },
+      "rueckmeldung": "Beim **Parallelogramm** wird **nicht** halbiert – es ist so groß wie ein Rechteck mit derselben Grundlinie und Höhe."
+    },
+    {
+      "id": "par-umfang",
+      "beschreibung": "Umfang-ähnlich addiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{2*a+2*h}"
+      },
+      "rueckmeldung": "Du hast addiert. Der Flächeninhalt ist Grundlinie **mal** Höhe."
+    },
+    {
+      "id": "dreieck-nicht-halbiert",
+      "beschreibung": "Nicht durch 2 geteilt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{2*m*h}"
+      },
+      "rueckmeldung": "Das ist die Fläche eines **Parallelogramms**. Ein Dreieck ist genau die **Hälfte** davon: durch 2."
+    },
+    {
+      "id": "rw-nicht-halbiert",
+      "beschreibung": "Nicht durch 2 geteilt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{2*m*b}"
+      },
+      "rueckmeldung": "Das ist ein ganzes **Rechteck**. Das rechtwinklige Dreieck ist nur die **Hälfte** davon."
+    },
+    {
+      "id": "trapez-nicht-halbiert",
+      "beschreibung": "(a + c) · h ohne Halbieren.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{(2*c+2*d)*h}"
+      },
+      "rueckmeldung": "Du hast (a + c) · h gerechnet. Vergiss nicht: **durch 2** (Mittelwert der parallelen Seiten)."
+    },
+    {
+      "id": "trapez-nur-a",
+      "beschreibung": "Nur die lange Seite verwendet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{(c+2*d)*h}"
+      },
+      "rueckmeldung": "Das wäre ein Parallelogramm mit der langen Seite. Beim Trapez nimmst du den **Mittelwert** beider parallelen Seiten."
+    },
+    {
+      "id": "raute-nicht-halbiert",
+      "beschreibung": "Nicht durch 2 geteilt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{2*m*f}"
+      },
+      "rueckmeldung": "Das ist das Rechteck um die Raute. Die Raute füllt nur die **Hälfte**: durch 2."
+    },
+    {
+      "id": "hoehe-nicht-verdoppelt",
+      "beschreibung": "Nur A : g gerechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{h/2}"
+      },
+      "rueckmeldung": "Wegen „: 2“ in der Formel musst du den Flächeninhalt zuerst **verdoppeln**: h = 2 · A : g."
+    },
+    {
+      "id": "giebel-nicht-halbiert",
+      "beschreibung": "Dreieck nicht halbiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{2*m*b+2*m*h}"
+      },
+      "rueckmeldung": "Der Giebel ist ein **Dreieck**: Grundlinie · Höhe **: 2**."
+    },
+    {
+      "id": "nur-rechteck",
+      "beschreibung": "Giebel vergessen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{2*m*b}"
+      },
+      "rueckmeldung": "Das ist nur das Rechteck. Der dreieckige **Giebel** gehört auch zur Wand."
+    }
+  ],
+  "hausuebung": {
+    "einleitung": "Deine Hausübung: Achte darauf, welche Strecke die **Höhe** ist – und wann du durch 2 teilen musst.",
+    "aufgaben": [
+      {
+        "vorlage": "parallelogramm",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "dreieck",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "trapez",
+        "anzahl": 1
+      },
+      {
+        "id": "h-segel",
+        "typ": "zahl",
+        "frage": "Ein dreieckiges Segel ist unten **3 m** breit und **6 m** hoch. Wie viel m² Stoff braucht man?",
+        "antwort": "9",
+        "einheit": "m²",
+        "textaufgabe": true,
+        "kompetenz": "MS2-FK-03",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Dreieck: g · h : 2.",
+          "3 · 6 : 2."
+        ],
+        "loesungsweg": "A = 9 m²."
+      },
+      {
+        "id": "h-beet",
+        "typ": "zahl",
+        "frage": "Ein Beet hat die Form eines Trapezes: Die parallelen Seiten sind **7 m** und **5 m** lang, der Abstand dazwischen **4 m**. Ein Sack Erde reicht für 6 m². Wie viele Säcke braucht man?",
+        "antwort": "4",
+        "textaufgabe": true,
+        "kompetenz": "MS2-FK-03",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "A = (7 + 5) : 2 · 4 = 24 m².",
+          "24 : 6."
+        ],
+        "loesungsweg": "A = 24 m², 24 : 6 = 4 Säcke."
+      }
+    ]
+  },
+  "wiederholung": {
+    "abstaendeTage": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "aufgaben": [
+      {
+        "vorlage": "parallelogramm",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "dreieck",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "rechtwinklig",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "trapez",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "hoehe-aus-flaeche",
+        "anzahl": 1
+      }
+    ]
+  },
+  "lernzielkontrolle": {
+    "einleitung": "Jetzt kannst du zeigen, was du gelernt hast – wie bei einer kleinen Schularbeit. Es gibt keine Tipps und du hast pro Aufgabe einen Versuch. Am Ende siehst du, was du schon sicher kannst und was du noch üben solltest.",
+    "aufgaben": [
+      {
+        "vorlage": "parallelogramm",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "rechtwinklig",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "dreieck",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "dreieck",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "trapez",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "trapez",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "parallelogramm",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "raute",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "hoehe-aus-flaeche",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "giebel",
+        "niveau": "standardAHS"
+      }
+    ]
+  }
+}

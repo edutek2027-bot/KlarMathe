@@ -232,6 +232,18 @@ Dosya: `inhalte/lernpakete/2-klasse/vierecke-und-symmetrie.json` (yetkinlik `MS2
   yansıtmada noktayı eksenin üstüne koymak
 - **Lernzielkontrolle:** 10 soru, üç seviyeden
 
+### 7.2h 2. Klasse – Flächeninhalt von Dreieck, Parallelogramm und Trapez
+Dosya: `inhalte/lernpakete/2-klasse/flaechen-dreieck-parallelogramm-trapez.json` (yetkinlik `MS2-FK-03`)
+
+- **Erklärung:** 6 bölüm (çizimli): yükseklik nedir, paralelkenar = dikdörtgene dönüştürme (A = a · h),
+  üçgen = paralelkenarın yarısı (A = g · h : 2), yamuk (A = (a + c) : 2 · h), eşkenar dörtgen/deltoid (A = e · f : 2),
+  bileşik şekiller
+- **Üben:** 7 şablon (paralelkenar, üçgen, dik üçgen, yamuk; AHS'de eşkenar dörtgen, alandan yükseklik bulma,
+  çatılı ev duvarı) – çizimlerde yükseklik kesikli çizgi ve dik açı işaretiyle gösteriliyor
+- **Fehlerkatalog:** 10 tipik hata, ör. üçgende 2'ye bölmeyi unutmak, paralelkenarda gereksiz yere bölmek,
+  yamukta sadece uzun kenarı almak, alandan yükseklikte alanı ikiyle çarpmamak
+- **Lernzielkontrolle:** 10 soru, üç seviyeden
+
 ### 7.0 İlk ünite: Bruchzahlen darstellen und vergleichen
 Dosya: `inhalte/lernpakete/1-klasse/bruchzahlen-darstellen-vergleichen.json`
 
