@@ -170,10 +170,11 @@ const diagrammWert = z.union([
   z.string().regex(/^\{[^{}]+\}$/, "Hier gehört eine ganze Zahl hin (in Vorlagen auch ein Platzhalter wie „{a}“)."),
 ]);
 
-/** data as a tally chart (Strichliste), a column chart (Säulendiagramm) or a bar chart (Balkendiagramm) */
+/** data as a tally chart (Strichliste), a column chart (Säulendiagramm), a bar chart (Balkendiagramm)
+ *  or a pie chart (Kreisdiagramm: slices in proportion to the values, werteZeigen writes the percentages) */
 const diagrammBild = z.strictObject({
   art: z.literal("diagramm"),
-  form: z.enum(["strichliste", "saeulen", "balken"]),
+  form: z.enum(["strichliste", "saeulen", "balken", "kreis"]),
   kategorien: z
     .array(z.strictObject({ name: z.string().trim().min(1).max(14, "Höchstens 14 Zeichen pro Name."), wert: diagrammWert }))
     .min(2, "Ein Diagramm braucht mindestens 2 Kategorien.")
@@ -187,7 +188,29 @@ const diagrammBild = z.strictObject({
   beschriftung: z.string().optional(),
 });
 
-export const bild = z.discriminatedUnion("art", [bruchmodell, zahlenstrahlBild, rechnungBild, tabelleBild, geometrieBild, diagrammBild]);
+/** a value of a boxplot: a number (decimals allowed) or, in templates, a placeholder like "{a}" */
+const boxplotWert = z.union([
+  z.number().min(0).max(100000),
+  z.string().regex(/^\{[^{}]+\}$/, "Hier gehört eine Zahl hin (in Vorlagen auch ein Platzhalter wie „{a}“)."),
+]);
+
+/** one or more boxplots above a number axis: werte = minimum, lower quartile, median, upper quartile, maximum */
+const boxplotBild = z.strictObject({
+  art: z.literal("boxplot"),
+  von: z.number().min(0),
+  bis: z.number(),
+  /** distance between two labelled ticks of the axis */
+  schritt: z.number().positive(),
+  reihen: z
+    .array(z.strictObject({ name: z.string().trim().min(1).max(10).optional(), werte: z.tuple([boxplotWert, boxplotWert, boxplotWert, boxplotWert, boxplotWert]) }))
+    .min(1)
+    .max(3),
+  /** name of the axis, e.g. "Zeit in Sekunden" */
+  achse: z.string().trim().max(30).optional(),
+  beschriftung: z.string().optional(),
+});
+
+export const bild = z.discriminatedUnion("art", [bruchmodell, zahlenstrahlBild, rechnungBild, tabelleBild, geometrieBild, diagrammBild, boxplotBild]);
 
 // ---------------------------------------------------------------------------
 // Aufgaben (konkrete Aufgaben mit festen Zahlen)

@@ -16,10 +16,19 @@ export function skalaFuer(max: number, skala?: number): number {
   return SCHRITTE.find((s) => max / s <= 10) ?? 500;
 }
 
-const FORM_NAME = { strichliste: "Strichliste", saeulen: "Säulendiagramm", balken: "Balkendiagramm" } as const;
+const FORM_NAME = { strichliste: "Strichliste", saeulen: "Säulendiagramm", balken: "Balkendiagramm", kreis: "Kreisdiagramm" } as const;
+
+/** colours for pie slices: clearly different hues, all dark enough for white borders between slices */
+const KREIS_FARBEN = ["#2a7f6f", "#e8833a", "#3f6fb5", "#d9b23a", "#8b5fb3", "#c4453c", "#7d8a85"];
+
+/** share in percent, written like "25 %" or "12,5 %" */
+export function anteilText(wert: number, summe: number): string {
+  return `${String(Number(((wert / summe) * 100).toFixed(1))).replace(".", ",")} %`;
+}
 
 export function diagrammBeschreibung(b: Props): string {
-  const werte = b.kategorien.map((k) => `${k.name} ${k.wert}`).join(", ");
+  const summe = b.kategorien.reduce((s, k) => s + Number(k.wert), 0) || 1;
+  const werte = b.kategorien.map((k) => `${k.name} ${b.form === "kreis" ? anteilText(Number(k.wert), summe) : k.wert}`).join(", ");
   return `${FORM_NAME[b.form]}${b.achse ? ` (${b.achse})` : ""}: ${werte}`;
 }
 
@@ -126,6 +135,45 @@ function Balken({ kategorien, skala, achse, werteZeigen }: { kategorien: Kategor
   );
 }
 
+function Kreis({ kategorien, werteZeigen }: { kategorien: Kategorie[]; werteZeigen: boolean }) {
+  const summe = kategorien.reduce((s, k) => s + k.wert, 0) || 1;
+  const R = 92, CX = 100, CY = 104, LX = 222, ZEILE = 26;
+  const H = Math.max(2 * CY, 20 + kategorien.length * ZEILE);
+  const W = LX + 18 + Math.max(...kategorien.map((k) => k.name.length + (werteZeigen ? 8 : 0))) * 8.2;
+  let start = 0;
+  const punkt = (a: number, r = R) => [CX + r * Math.sin(a * 2 * Math.PI), CY - r * Math.cos(a * 2 * Math.PI)] as const;
+  return (
+    <svg viewBox={`0 0 ${W} ${H}`} style={{ maxWidth: `${W * 1.15}px` }} aria-hidden="true">
+      {kategorien.map((k, i) => {
+        const anteil = k.wert / summe;
+        const a0 = start;
+        start += anteil;
+        if (anteil <= 0) return null;
+        const farbe = KREIS_FARBEN[i % KREIS_FARBEN.length];
+        const [x0, y0] = punkt(a0), [x1, y1] = punkt(a0 + anteil);
+        const [tx, ty] = punkt(a0 + anteil / 2, R * 0.62);
+        return (
+          <g key={i}>
+            {anteil >= 0.9999
+              ? <circle cx={CX} cy={CY} r={R} fill={farbe} className="diag-sektor" />
+              : <path d={`M${CX} ${CY} L${x0} ${y0} A${R} ${R} 0 ${anteil > 0.5 ? 1 : 0} 1 ${x1} ${y1} Z`} fill={farbe} className="diag-sektor" />}
+            {werteZeigen && anteil >= 0.08 && <text x={tx} y={ty + 5} textAnchor="middle" className="diag-sektor-text">{anteilText(k.wert, summe)}</text>}
+          </g>
+        );
+      })}
+      {kategorien.map((k, i) => {
+        const y = (H - kategorien.length * ZEILE) / 2 + i * ZEILE;
+        return (
+          <g key={`l${i}`}>
+            <rect x={LX} y={y + 4} width={16} height={16} rx={3} fill={KREIS_FARBEN[i % KREIS_FARBEN.length]} />
+            <text x={LX + 24} y={y + 17} className="diag-name">{k.name}{werteZeigen ? ` (${anteilText(k.wert, summe)})` : ""}</text>
+          </g>
+        );
+      })}
+    </svg>
+  );
+}
+
 export function Diagramm(b: Props) {
   const kategorien = b.kategorien.map((k) => ({ name: k.name, wert: Number(k.wert) }));
   const skala = skalaFuer(Math.max(...kategorien.map((k) => k.wert), 1), b.skala);
@@ -133,6 +181,8 @@ export function Diagramm(b: Props) {
     <figure className="diagramm" role={b.form === "strichliste" ? undefined : "img"} aria-label={b.form === "strichliste" ? undefined : diagrammBeschreibung(b)}>
       {b.form === "strichliste" ? (
         <Strichliste kategorien={kategorien} werteZeigen={b.werteZeigen} achse={b.achse} />
+      ) : b.form === "kreis" ? (
+        <Kreis kategorien={kategorien} werteZeigen={b.werteZeigen} />
       ) : b.form === "saeulen" ? (
         <Saeulen kategorien={kategorien} skala={skala} achse={b.achse} werteZeigen={b.werteZeigen} />
       ) : (

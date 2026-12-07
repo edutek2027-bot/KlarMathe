@@ -187,6 +187,8 @@ export function erzeugeAusVorlage(vorlage: Vorlage, seed: number): KonkreteAufga
       }
     } else if (b.art === "diagramm") {
       for (const k of b.kategorien) k.wert = alsGanzzahl(k.wert, "wert", vorlage.id, 0);
+    } else if (b.art === "boxplot") {
+      for (const r of b.reihen) r.werte = r.werte.map((w) => alsKoordinate(w, "werte", vorlage.id, 100000)) as typeof r.werte;
     } else if (b.art !== "rechnung" && b.art !== "tabelle") {
       b.teile = alsGanzzahl(b.teile, "teile", vorlage.id);
       b.gefaerbt = alsGanzzahl(b.gefaerbt, "gefaerbt", vorlage.id, 0);

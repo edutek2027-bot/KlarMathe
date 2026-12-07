@@ -481,6 +481,19 @@ Dosya: `inhalte/lernpakete/4-klasse/kugel.json` (yetkinlik `MS4-FK-03`)
   r² bulup kök almamak
 - **Lernzielkontrolle:** 10 soru, üç seviyeden
 
+### 7.4i 4. Klasse – Median, Quartile und Boxplot
+Dosya: `inhalte/lernpakete/4-klasse/median-quartile-boxplot.json` (yetkinlik `MS4-DZ-01`)
+
+- **Erklärung:** 5 bölüm (kutu grafikli): medyan (tek ve çift sayıda değer), medyan mı ortalama mı (aykırı değer),
+  çeyrekler, açıklık ve çeyrekler açıklığı, kutu grafiği (her bölüm ≈ %25), iki kutu grafiğini karşılaştırma
+- **Üben:** 7 şablon (7 ve 6 değerde medyan, açıklık, alt çeyrek, kutu grafiğinden medyan ve çeyrekler açıklığı okuma;
+  AHS'de kutu grafiğinden yüzde tahmini)
+- **Fehlerkatalog:** 11 tipik hata, ör. sıralamadan ortadaki değeri almak, çift sayıda tek bir orta değer vermek,
+  kutunun kenarını medyan sanmak, açıklık ile çeyrekler açıklığını karıştırmak
+- **Kod:** yeni görsel türü `boxplot` (kutu grafiği, en fazla 3 tanesi karşılaştırmalı) ve diyagramda yeni biçim
+  `kreis` (daire grafiği, yüzdeli)
+- **Lernzielkontrolle:** 10 soru, üç seviyeden
+
 ### 7.0 İlk ünite: Bruchzahlen darstellen und vergleichen
 Dosya: `inhalte/lernpakete/1-klasse/bruchzahlen-darstellen-vergleichen.json`
 
@@ -791,6 +804,12 @@ Diyagram görseli (Strichliste, sütun veya çubuk grafik):
 - `kategorien`: 2–7 adet, her birinin `name` (en fazla 14 harf) ve `wert` (0–1000 tam sayı; şablonlarda `"{a}"`)
 - isteğe bağlı: `skala` (çizgiler arası adım; yazılmazsa otomatik), `achse` (eksen adı), `werteZeigen` (sayıları da yaz)
 - Ekran okuyucu açıklaması otomatik oluşturulur (tüm değerlerle). Cevap seçeneklerinde de (`optionen[].bild`) kullanılabilir.
+- `form: "kreis"` daire grafiği çizer: dilimler değerlerle orantılı, renk açıklaması yanda; `werteZeigen` yüzdeleri yazar.
+
+Kutu grafiği (Boxplot):
+`{"art": "boxplot", "von": 0, "bis": 40, "schritt": 2, "reihen": [{"werte": [4, 10, 16, 20, 30]}], "achse": "Punkte"}`
+- `werte`: minimum, alt çeyrek (q₁), medyan, üst çeyrek (q₃), maksimum – küçükten büyüğe
+- en fazla 3 kutu üst üste karşılaştırılabilir (`name` ile, ör. "4a", "4b")
 
 Değer tablosu görseli:
 `{"art": "tabelle", "zeilen": [{"titel": "Anzahl Hefte", "werte": ["1", "2", "3"]}, {"titel": "Preis in €", "werte": ["2", "4", "☐"]}]}`

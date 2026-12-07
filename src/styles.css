@@ -545,6 +545,16 @@ a.knopf { display: inline-flex; align-items: center; justify-content: center; te
 .geo-kursiv { font-style: italic; }
 .geo-mass { font-size: 16px; font-weight: 600; fill: #1f2a26; paint-order: stroke; stroke: #fff; stroke-width: 4px; }
 .geo-flaeche { fill: rgba(240, 138, 60, 0.18); stroke: var(--farbe-primaer); stroke-width: 3; stroke-linejoin: round; }
+.boxplot { margin: 0; }
+.boxplot svg { width: 100%; height: auto; display: block; }
+.box-gitter line { stroke: #dfe7e2; stroke-width: 1; }
+.box-linie { stroke: var(--farbe-text, #1f2a26); stroke-width: 2.5; }
+.box-kasten { fill: rgba(240, 138, 60, 0.25); stroke: var(--farbe-primaer); stroke-width: 3; }
+.box-median { stroke: #c2561a; stroke-width: 4; }
+.box-name { font-size: 15px; font-weight: 700; fill: var(--farbe-text, #1f2a26); }
+.box-achse line { stroke: var(--farbe-text, #1f2a26); stroke-width: 2; }
+.box-achse text { font-size: 14px; fill: var(--farbe-text, #1f2a26); }
+.box-achsname { font-weight: 600; }
 .geo-kante { fill: none; stroke: var(--farbe-primaer); stroke-width: 3; }
 .geo-loch { fill: #fff; stroke: var(--farbe-primaer); stroke-width: 3; }
 .geo-winkel polyline { stroke: #c2561a; stroke-width: 2; }
@@ -563,6 +573,8 @@ a.knopf { display: inline-flex; align-items: center; justify-content: center; te
 .diag-name { font-size: 13px; font-weight: 600; fill: var(--farbe-text); }
 .diag-wert { font-size: 13px; font-weight: 700; fill: var(--farbe-primaer-dunkel); }
 .diag-achse { font-size: 13px; font-style: italic; fill: var(--farbe-gedaempft); }
+.diag-sektor { stroke: #fff; stroke-width: 2.5; stroke-linejoin: round; }
+.diag-sektor-text { font-size: 14px; font-weight: 700; fill: #fff; paint-order: stroke; stroke: rgba(0, 0, 0, 0.35); stroke-width: 3px; }
 .diag-saeule { fill: var(--farbe-akzent); stroke: #c2561a; stroke-width: 1.5; }
 .diag-striche line { stroke: var(--farbe-text); stroke-width: 2.2; stroke-linecap: round; }
 .diag-strichliste td.diag-strich-zelle { text-align: left; }

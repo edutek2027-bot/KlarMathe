@@ -1,0 +1,1219 @@
+{
+  "$schema": "../../../schema/lernpaket.schema.json",
+  "status": "fertig",
+  "id": "median-quartile-boxplot",
+  "titel": "Median, Quartile und Boxplot",
+  "version": 1,
+  "kurzbeschreibung": "Du bestimmst Median, Quartile und Spannweite, liest Boxplots ab und vergleichst Datenreihen.",
+  "lehrplanBezug": {
+    "klasse": 4,
+    "kompetenzbereich": "Daten und Zufall",
+    "kompetenzen": [
+      "MS4-DZ-01"
+    ],
+    "handlungsbereiche": [
+      "Darstellen und Interpretieren",
+      "Operieren",
+      "Vermuten und Begründen",
+      "Modellieren und Problemlösen"
+    ]
+  },
+  "vorwissenCheck": {
+    "einleitung": "Bevor wir starten: Daten ordnen und Mittelwert.",
+    "aufgaben": [
+      {
+        "id": "vw-mittel",
+        "typ": "zahl",
+        "frage": "Berechne den Mittelwert von 4, 7, 10.",
+        "antwort": "7",
+        "kompetenz": "MS2-DZ-01",
+        "hilfen": [
+          "4 + 7 + 10 = 21.",
+          "21 : 3."
+        ],
+        "loesungsweg": "7"
+      },
+      {
+        "id": "vw-max",
+        "typ": "zahl",
+        "frage": "Welcher Wert ist der größte? 12, 31, 8, 27, 19",
+        "antwort": "31",
+        "kompetenz": "MS1-DZ-01",
+        "hilfen": [
+          "Vergleiche.",
+          "31."
+        ],
+        "loesungsweg": "31"
+      },
+      {
+        "id": "vw-mitte",
+        "typ": "zahl",
+        "frage": "Welche Zahl liegt genau in der Mitte zwischen 14 und 20?",
+        "antwort": "17",
+        "kompetenz": "MS1-ZM-01",
+        "hilfen": [
+          "(14 + 20) : 2.",
+          "34 : 2."
+        ],
+        "loesungsweg": "17"
+      },
+      {
+        "id": "vw-mitte2",
+        "typ": "zahl",
+        "frage": "Welche Zahl liegt genau in der Mitte zwischen 7 und 8?",
+        "antwort": "7,5",
+        "format": "dezimal",
+        "kompetenz": "MS1-ZM-06",
+        "hilfen": [
+          "(7 + 8) : 2.",
+          "15 : 2."
+        ],
+        "loesungsweg": "7,5"
+      },
+      {
+        "id": "vw-prozent",
+        "typ": "zahl",
+        "frage": "Wie viel Prozent sind ein Viertel?",
+        "antwort": "25",
+        "einheit": "%",
+        "kompetenz": "MS3-ZM-04",
+        "hilfen": [
+          "[[1/4]] = [[25/100]].",
+          "25 %."
+        ],
+        "loesungsweg": "25 %"
+      }
+    ],
+    "bestehensgrenze": 0.6,
+    "beiNichtBestehen": {
+      "text": "Einige Grundlagen sitzen noch nicht ganz. Wiederhole zuerst **Mittelwert und relative Häufigkeit**. Du kannst aber auch gleich weitermachen.",
+      "empfehlung": [
+        "MS2-DZ-01"
+      ]
+    }
+  },
+  "erklaerung": {
+    "einleitung": "Der Mittelwert wird von einzelnen extremen Werten stark verschoben. Median und Quartile sind robuster – und der Boxplot zeigt alles auf einen Blick.",
+    "abschnitte": [
+      {
+        "titel": "Median",
+        "text": "Ordne die Werte der Größe nach. Der **Median** steht genau in der Mitte.\n3, 5, **8**, 9, 40 → Median 8\nBei gerader Anzahl: Mitte der beiden mittleren Werte.\n3, 5, **8**, **10**, 12, 40 → (8 + 10) : 2 = 9"
+      },
+      {
+        "titel": "Median oder Mittelwert?",
+        "text": "3, 5, 8, 9, 40: Mittelwert = 65 : 5 = **13**, Median = **8**\nDer Ausreißer 40 zieht den Mittelwert nach oben. Der Median bleibt gleich."
+      },
+      {
+        "titel": "Quartile und Spannweite",
+        "text": "Der Median teilt die Daten in zwei Hälften.\n**q₁** (unteres Quartil): Median der unteren Hälfte\n**q₃** (oberes Quartil): Median der oberen Hälfte\n**Spannweite** = Maximum − Minimum\n**Quartilsabstand** = q₃ − q₁"
+      },
+      {
+        "titel": "Der Boxplot",
+        "text": "Antenne vom **Minimum** bis q₁, Kasten von **q₁** bis **q₃**, Strich beim **Median**, Antenne bis zum **Maximum**.\nJeder der vier Abschnitte enthält etwa **25 %** der Werte.\nHier: Min 5, q₁ = 12, Median 18, q₃ = 24, Max 37",
+        "bilder": [
+          {
+            "art": "boxplot",
+            "von": 0,
+            "bis": 40,
+            "schritt": 5,
+            "reihen": [
+              {
+                "werte": [
+                  5,
+                  12,
+                  18,
+                  24,
+                  37
+                ]
+              }
+            ],
+            "achse": "Punkte"
+          }
+        ]
+      },
+      {
+        "titel": "Boxplots vergleichen",
+        "text": "4a hat den höheren Median (20 statt 14).\n4b streut stärker: größere Spannweite und längerer Kasten.",
+        "bilder": [
+          {
+            "art": "boxplot",
+            "von": 0,
+            "bis": 40,
+            "schritt": 5,
+            "reihen": [
+              {
+                "name": "4a",
+                "werte": [
+                  8,
+                  15,
+                  20,
+                  26,
+                  35
+                ]
+              },
+              {
+                "name": "4b",
+                "werte": [
+                  5,
+                  10,
+                  14,
+                  22,
+                  38
+                ]
+              }
+            ],
+            "achse": "Punkte"
+          }
+        ]
+      }
+    ]
+  },
+  "musterbeispiele": [
+    {
+      "titel": "Fünf Kennzahlen",
+      "aufgabe": "Bestimme Minimum, q₁, Median, q₃ und Maximum: 9, 2, 7, 4, 12, 5, 10",
+      "schritte": [
+        {
+          "schritt": "2, 4, 5, 7, 9, 10, 12",
+          "begruendung": "Ordnen."
+        },
+        {
+          "schritt": "Median = 7",
+          "begruendung": "4. von 7 Werten."
+        },
+        {
+          "schritt": "q₁ = 4, q₃ = 10",
+          "begruendung": "Mitte von 2, 4, 5 und von 9, 10, 12."
+        }
+      ],
+      "ergebnis": "Min 2, q₁ = 4, Median 7, q₃ = 10, Max 12"
+    },
+    {
+      "titel": "Gerade Anzahl",
+      "aufgabe": "Median von 6, 1, 8, 3?",
+      "schritte": [
+        {
+          "schritt": "1, 3, 6, 8",
+          "begruendung": "Ordnen."
+        },
+        {
+          "schritt": "(3 + 6) : 2 = 4,5",
+          "begruendung": "Mitte der beiden mittleren Werte."
+        }
+      ],
+      "ergebnis": "Median = 4,5"
+    }
+  ],
+  "ueben": {
+    "grundlagen": [
+      {
+        "vorlage": "median7",
+        "anzahl": 3
+      },
+      {
+        "vorlage": "spannweite",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "box-median",
+        "anzahl": 2
+      },
+      {
+        "id": "g-teile",
+        "typ": "auswahl",
+        "frage": "Wie viel Prozent der Werte liegen ungefähr im **Kasten** eines Boxplots?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "50 %"
+          },
+          {
+            "id": "b",
+            "text": "25 %"
+          },
+          {
+            "id": "c",
+            "text": "100 %"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS4-DZ-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Der Kasten geht von q₁ bis q₃.",
+          "Zwei Viertel."
+        ],
+        "loesungsweg": "Von q₁ bis q₃ sind zwei Viertel, also etwa 50 % der Werte."
+      }
+    ],
+    "standard": [
+      {
+        "vorlage": "median6",
+        "anzahl": 3
+      },
+      {
+        "id": "s-q3",
+        "typ": "zahl",
+        "frage": "Bestimme das **obere Quartil q₃** von: 2, 4, 5, 7, 9, 10, 12",
+        "antwort": "10",
+        "kompetenz": "MS4-DZ-01",
+        "handlungsbereich": "Operieren",
+        "hilfen": [
+          "Median = 7 (4. Wert).",
+          "Obere Hälfte: 9, 10, 12."
+        ],
+        "loesungsweg": "q₃ = 10"
+      },
+      {
+        "vorlage": "quartil",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "box-iqr",
+        "anzahl": 2
+      },
+      {
+        "id": "s-ausreisser",
+        "typ": "auswahl",
+        "frage": "Daten: 4, 5, 5, 6, 50. Welche Kennzahl beschreibt die „typischen“ Werte besser?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "der Median (5)"
+          },
+          {
+            "id": "b",
+            "text": "der Mittelwert (14)"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS4-DZ-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Wie wirkt sich der Wert 50 aus?",
+          "Er zieht den Mittelwert nach oben."
+        ],
+        "loesungsweg": "Der Ausreißer 50 verzerrt den Mittelwert. Der Median 5 passt zu den meisten Werten."
+      }
+    ],
+    "standardAHS": [
+      {
+        "vorlage": "box-prozent",
+        "anzahl": 3
+      },
+      {
+        "id": "a-vergleich",
+        "typ": "auswahl",
+        "frage": "Zwei Klassen: 4a hat Median 20 und Quartilsabstand 6, 4b hat Median 20 und Quartilsabstand 14. Was stimmt?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Die Werte der 4b streuen stärker."
+          },
+          {
+            "id": "b",
+            "text": "Die 4b ist besser."
+          },
+          {
+            "id": "c",
+            "text": "Beide Klassen sind gleich."
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS4-DZ-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Gleicher Median: gleich „gut“ in der Mitte.",
+          "Längerer Kasten = mehr Streuung."
+        ],
+        "loesungsweg": "Gleicher Median, aber der längere Kasten zeigt: Die Werte der 4b streuen stärker."
+      },
+      {
+        "id": "a-median-neu",
+        "typ": "zahl",
+        "frage": "Daten: 3, 6, 8, 11, 14. Ein neuer Wert **100** kommt dazu. Wie groß ist der Median jetzt?",
+        "antwort": "9,5",
+        "format": "dezimal",
+        "kompetenz": "MS4-DZ-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Jetzt 6 Werte: 3, 6, 8, 11, 14, 100.",
+          "(8 + 11) : 2."
+        ],
+        "loesungsweg": "Median = 9,5 – er ändert sich nur wenig, obwohl 100 sehr groß ist."
+      }
+    ]
+  },
+  "vorlagen": [
+    {
+      "id": "median7",
+      "beschreibung": "Median einer ungeraden Anzahl von Werten.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 1,
+          "max": 10
+        },
+        "p": {
+          "art": "ganz",
+          "min": 1,
+          "max": 6
+        },
+        "q": {
+          "art": "ganz",
+          "min": 1,
+          "max": 6
+        },
+        "r": {
+          "art": "ganz",
+          "min": 1,
+          "max": 6
+        },
+        "s": {
+          "art": "ganz",
+          "min": 1,
+          "max": 6
+        },
+        "t": {
+          "art": "ganz",
+          "min": 1,
+          "max": 6
+        },
+        "u": {
+          "art": "ganz",
+          "min": 1,
+          "max": 6
+        },
+        "k": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "w": "Punkte bei einem Test",
+              "e": "Punkte"
+            },
+            {
+              "w": "Weiten beim Ballwurf (in m)",
+              "e": "m"
+            },
+            {
+              "w": "Minuten für den Schulweg",
+              "e": "min"
+            },
+            {
+              "w": "Liegestütze in einer Minute",
+              "e": "Liegestütze"
+            },
+            {
+              "w": "Tore in einer Saison",
+              "e": "Tore"
+            },
+            {
+              "w": "gelesene Bücher im letzten Jahr",
+              "e": "Bücher"
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "median7-aufgabe",
+        "typ": "zahl",
+        "frage": "Daten von sieben Kindern – {k.w}:\n**{a+p+q+r}, {a}, {a+p+q+r+s+t}, {a+p}, {a+p+q+r+s+t+u}, {a+p+q}, {a+p+q+r+s}**\nBestimme den **Median**.",
+        "antwort": "{a+p+q+r}",
+        "kompetenz": "MS4-DZ-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "nicht-geordnet"
+        ],
+        "hilfen": [
+          "Ordne die Werte zuerst der Größe nach.",
+          "Bei 7 Werten ist der 4. Wert in der Mitte."
+        ],
+        "loesungsweg": "Geordnet: {a}, {a+p}, {a+p+q}, {a+p+q+r}, {a+p+q+r+s}, {a+p+q+r+s+t}, {a+p+q+r+s+t+u}\nDer 4. Wert ist der Median: {a+p+q+r}"
+      }
+    },
+    {
+      "id": "median6",
+      "beschreibung": "Median einer geraden Anzahl von Werten.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 1,
+          "max": 10
+        },
+        "p": {
+          "art": "ganz",
+          "min": 1,
+          "max": 6
+        },
+        "q": {
+          "art": "ganz",
+          "min": 1,
+          "max": 6
+        },
+        "r": {
+          "art": "ganz",
+          "min": 1,
+          "max": 6
+        },
+        "s": {
+          "art": "ganz",
+          "min": 1,
+          "max": 6
+        },
+        "t": {
+          "art": "ganz",
+          "min": 1,
+          "max": 6
+        },
+        "k": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "w": "Punkte bei einem Test",
+              "e": "Punkte"
+            },
+            {
+              "w": "Weiten beim Ballwurf (in m)",
+              "e": "m"
+            },
+            {
+              "w": "Minuten für den Schulweg",
+              "e": "min"
+            },
+            {
+              "w": "Liegestütze in einer Minute",
+              "e": "Liegestütze"
+            },
+            {
+              "w": "Tore in einer Saison",
+              "e": "Tore"
+            },
+            {
+              "w": "gelesene Bücher im letzten Jahr",
+              "e": "Bücher"
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "median6-aufgabe",
+        "typ": "zahl",
+        "frage": "Daten von sechs Kindern – {k.w}:\n**{a+p+q+r+s}, {a+p}, {a+p+q+r+s+t}, {a}, {a+p+q+r}, {a+p+q}**\nBestimme den **Median**.",
+        "antwort": "{dez: (2*a+2*p+2*q+r)/2}",
+        "format": "dezimal",
+        "kompetenz": "MS4-DZ-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "dritter-wert",
+          "vierter-wert"
+        ],
+        "hilfen": [
+          "Ordne die Werte. Bei 6 Werten gibt es **zwei** Werte in der Mitte.",
+          "Der Median liegt genau zwischen dem 3. und dem 4. Wert."
+        ],
+        "loesungsweg": "Geordnet: {a}, {a+p}, {a+p+q}, {a+p+q+r}, {a+p+q+r+s}, {a+p+q+r+s+t}\nMedian = ({a+p+q} + {a+p+q+r}) : 2 = {dez: (2*a+2*p+2*q+r)/2}"
+      }
+    },
+    {
+      "id": "spannweite",
+      "beschreibung": "Spannweite.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 1,
+          "max": 10
+        },
+        "p": {
+          "art": "ganz",
+          "min": 1,
+          "max": 6
+        },
+        "q": {
+          "art": "ganz",
+          "min": 1,
+          "max": 6
+        },
+        "r": {
+          "art": "ganz",
+          "min": 1,
+          "max": 6
+        },
+        "s": {
+          "art": "ganz",
+          "min": 1,
+          "max": 6
+        },
+        "t": {
+          "art": "ganz",
+          "min": 1,
+          "max": 6
+        },
+        "u": {
+          "art": "ganz",
+          "min": 1,
+          "max": 6
+        },
+        "k": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "w": "Punkte bei einem Test",
+              "e": "Punkte"
+            },
+            {
+              "w": "Weiten beim Ballwurf (in m)",
+              "e": "m"
+            },
+            {
+              "w": "Minuten für den Schulweg",
+              "e": "min"
+            },
+            {
+              "w": "Liegestütze in einer Minute",
+              "e": "Liegestütze"
+            },
+            {
+              "w": "Tore in einer Saison",
+              "e": "Tore"
+            },
+            {
+              "w": "gelesene Bücher im letzten Jahr",
+              "e": "Bücher"
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "spannweite-aufgabe",
+        "typ": "zahl",
+        "frage": "Daten von sieben Kindern – {k.w}:\n**{a+p+q+r}, {a}, {a+p+q+r+s+t}, {a+p}, {a+p+q+r+s+t+u}, {a+p+q}, {a+p+q+r+s}**\nBerechne die **Spannweite**.",
+        "antwort": "{p+q+r+s+t+u}",
+        "kompetenz": "MS4-DZ-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "nur-maximum"
+        ],
+        "hilfen": [
+          "Spannweite = größter Wert − kleinster Wert",
+          "Größter Wert: {a+p+q+r+s+t+u}, kleinster: {a}"
+        ],
+        "loesungsweg": "Spannweite = {a+p+q+r+s+t+u} − {a} = {p+q+r+s+t+u}"
+      }
+    },
+    {
+      "id": "quartil",
+      "beschreibung": "Unteres Quartil bestimmen.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 1,
+          "max": 10
+        },
+        "p": {
+          "art": "ganz",
+          "min": 1,
+          "max": 6
+        },
+        "q": {
+          "art": "ganz",
+          "min": 1,
+          "max": 6
+        },
+        "r": {
+          "art": "ganz",
+          "min": 1,
+          "max": 6
+        },
+        "s": {
+          "art": "ganz",
+          "min": 1,
+          "max": 6
+        },
+        "t": {
+          "art": "ganz",
+          "min": 1,
+          "max": 6
+        },
+        "u": {
+          "art": "ganz",
+          "min": 1,
+          "max": 6
+        },
+        "k": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "w": "Punkte bei einem Test",
+              "e": "Punkte"
+            },
+            {
+              "w": "Weiten beim Ballwurf (in m)",
+              "e": "m"
+            },
+            {
+              "w": "Minuten für den Schulweg",
+              "e": "min"
+            },
+            {
+              "w": "Liegestütze in einer Minute",
+              "e": "Liegestütze"
+            },
+            {
+              "w": "Tore in einer Saison",
+              "e": "Tore"
+            },
+            {
+              "w": "gelesene Bücher im letzten Jahr",
+              "e": "Bücher"
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "quartil-aufgabe",
+        "typ": "zahl",
+        "frage": "Daten von sieben Kindern – {k.w}:\n**{a+p+q+r}, {a}, {a+p+q+r+s+t}, {a+p}, {a+p+q+r+s+t+u}, {a+p+q}, {a+p+q+r+s}**\nBestimme das **untere Quartil q₁**.",
+        "antwort": "{a+p}",
+        "kompetenz": "MS4-DZ-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "median-statt-q1",
+          "oberes-quartil"
+        ],
+        "hilfen": [
+          "Ordne die Werte. Der Median (4. Wert) teilt sie in zwei Hälften.",
+          "q₁ ist der Median der **unteren** Hälfte (1. bis 3. Wert)."
+        ],
+        "loesungsweg": "Geordnet: {a}, {a+p}, {a+p+q}, {a+p+q+r}, {a+p+q+r+s}, {a+p+q+r+s+t}, {a+p+q+r+s+t+u}\nUntere Hälfte: {a}, {a+p}, {a+p+q} → q₁ = {a+p}"
+      }
+    },
+    {
+      "id": "box-median",
+      "beschreibung": "Median am Boxplot ablesen.",
+      "parameter": {
+        "m": {
+          "art": "ganz",
+          "min": 1,
+          "max": 4
+        },
+        "p": {
+          "art": "ganz",
+          "min": 1,
+          "max": 4
+        },
+        "q": {
+          "art": "ganz",
+          "min": 1,
+          "max": 4
+        },
+        "r": {
+          "art": "ganz",
+          "min": 1,
+          "max": 4
+        },
+        "s": {
+          "art": "ganz",
+          "min": 1,
+          "max": 4
+        },
+        "t": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "a": "Sprungweite in dm",
+              "w": "Sprungweiten (in dm) einer Klasse"
+            },
+            {
+              "a": "Punkte",
+              "w": "Testpunkte einer Klasse"
+            },
+            {
+              "a": "Zeit in Minuten",
+              "w": "Schulwege (in Minuten) einer Klasse"
+            },
+            {
+              "a": "Alter in Jahren",
+              "w": "das Alter der Mitglieder eines Vereins"
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "box-median-aufgabe",
+        "typ": "zahl",
+        "frage": "Der Boxplot zeigt {t.w}. Lies den **Median** ab.",
+        "bilder": [
+          {
+            "art": "boxplot",
+            "von": 0,
+            "bis": 40,
+            "schritt": 2,
+            "reihen": [
+              {
+                "werte": [
+                  "{2*m}",
+                  "{2*(m+p)}",
+                  "{2*(m+p+q)}",
+                  "{2*(m+p+q+r)}",
+                  "{2*(m+p+q+r+s)}"
+                ]
+              }
+            ],
+            "achse": "{t.a}"
+          }
+        ],
+        "antwort": "{2*(m+p+q)}",
+        "kompetenz": "MS4-DZ-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "fehler": [
+          "box-q1",
+          "box-q3"
+        ],
+        "hilfen": [
+          "Der Median ist der Strich **im** Kasten.",
+          "Lies den Wert auf der Achse darunter ab."
+        ],
+        "loesungsweg": "Der Strich im Kasten liegt bei {2*(m+p+q)}."
+      }
+    },
+    {
+      "id": "box-iqr",
+      "beschreibung": "Quartilsabstand am Boxplot.",
+      "parameter": {
+        "m": {
+          "art": "ganz",
+          "min": 1,
+          "max": 4
+        },
+        "p": {
+          "art": "ganz",
+          "min": 1,
+          "max": 4
+        },
+        "q": {
+          "art": "ganz",
+          "min": 1,
+          "max": 4
+        },
+        "r": {
+          "art": "ganz",
+          "min": 1,
+          "max": 4
+        },
+        "s": {
+          "art": "ganz",
+          "min": 1,
+          "max": 4
+        },
+        "t": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "a": "Sprungweite in dm",
+              "w": "Sprungweiten (in dm) einer Klasse"
+            },
+            {
+              "a": "Punkte",
+              "w": "Testpunkte einer Klasse"
+            },
+            {
+              "a": "Zeit in Minuten",
+              "w": "Schulwege (in Minuten) einer Klasse"
+            },
+            {
+              "a": "Alter in Jahren",
+              "w": "das Alter der Mitglieder eines Vereins"
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "box-iqr-aufgabe",
+        "typ": "zahl",
+        "frage": "Der Boxplot zeigt {t.w}. Berechne den **Quartilsabstand** (Länge des Kastens).",
+        "bilder": [
+          {
+            "art": "boxplot",
+            "von": 0,
+            "bis": 40,
+            "schritt": 2,
+            "reihen": [
+              {
+                "werte": [
+                  "{2*m}",
+                  "{2*(m+p)}",
+                  "{2*(m+p+q)}",
+                  "{2*(m+p+q+r)}",
+                  "{2*(m+p+q+r+s)}"
+                ]
+              }
+            ],
+            "achse": "{t.a}"
+          }
+        ],
+        "antwort": "{2*(q+r)}",
+        "kompetenz": "MS4-DZ-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "box-spannweite"
+        ],
+        "hilfen": [
+          "Der Kasten geht von q₁ bis q₃.",
+          "q₁ = {2*(m+p)}, q₃ = {2*(m+p+q+r)}"
+        ],
+        "loesungsweg": "Quartilsabstand = {2*(m+p+q+r)} − {2*(m+p)} = {2*(q+r)}"
+      }
+    },
+    {
+      "id": "box-prozent",
+      "beschreibung": "Anteile am Boxplot. (Standard AHS)",
+      "parameter": {
+        "m": {
+          "art": "ganz",
+          "min": 1,
+          "max": 4
+        },
+        "p": {
+          "art": "ganz",
+          "min": 1,
+          "max": 4
+        },
+        "q": {
+          "art": "ganz",
+          "min": 1,
+          "max": 4
+        },
+        "r": {
+          "art": "ganz",
+          "min": 1,
+          "max": 4
+        },
+        "s": {
+          "art": "ganz",
+          "min": 1,
+          "max": 4
+        },
+        "t": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "a": "Sprungweite in dm",
+              "w": "Sprungweiten (in dm) einer Klasse"
+            },
+            {
+              "a": "Punkte",
+              "w": "Testpunkte einer Klasse"
+            },
+            {
+              "a": "Zeit in Minuten",
+              "w": "Schulwege (in Minuten) einer Klasse"
+            },
+            {
+              "a": "Alter in Jahren",
+              "w": "das Alter der Mitglieder eines Vereins"
+            }
+          ]
+        },
+        "z": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "f": "mindestens",
+              "a": 1,
+              "b": 1,
+              "c": 1,
+              "x": 25
+            },
+            {
+              "f": "höchstens",
+              "a": 1,
+              "b": 0,
+              "c": 0,
+              "x": 25
+            },
+            {
+              "f": "mindestens",
+              "a": 1,
+              "b": 1,
+              "c": 0,
+              "x": 50
+            },
+            {
+              "f": "höchstens",
+              "a": 1,
+              "b": 1,
+              "c": 0,
+              "x": 50
+            },
+            {
+              "f": "mindestens",
+              "a": 1,
+              "b": 0,
+              "c": 0,
+              "x": 75
+            },
+            {
+              "f": "höchstens",
+              "a": 1,
+              "b": 1,
+              "c": 1,
+              "x": 75
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "box-prozent-aufgabe",
+        "typ": "zahl",
+        "frage": "Der Boxplot zeigt {t.w}. Etwa wie viel Prozent der Werte sind **{z.f} {2*(m+p*z.a+q*z.b+r*z.c)}**?",
+        "bilder": [
+          {
+            "art": "boxplot",
+            "von": 0,
+            "bis": 40,
+            "schritt": 2,
+            "reihen": [
+              {
+                "werte": [
+                  "{2*m}",
+                  "{2*(m+p)}",
+                  "{2*(m+p+q)}",
+                  "{2*(m+p+q+r)}",
+                  "{2*(m+p+q+r+s)}"
+                ]
+              }
+            ],
+            "achse": "{t.a}"
+          }
+        ],
+        "antwort": "{z.x}",
+        "einheit": "%",
+        "kompetenz": "MS4-DZ-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "fehler": [
+          "prozent-25",
+          "prozent-50"
+        ],
+        "hilfen": [
+          "Die vier Abschnitte (Antenne, halber Kasten, halber Kasten, Antenne) enthalten je **etwa 25 %** der Werte.",
+          "Zähle die Abschnitte ab."
+        ],
+        "loesungsweg": "Bis zum Wert {2*(m+p*z.a+q*z.b+r*z.c)} bzw. ab ihm liegen {z.x} : 25 Viertel der Werte, also etwa {z.x} %."
+      }
+    }
+  ],
+  "fehlerkatalog": [
+    {
+      "id": "nicht-geordnet",
+      "beschreibung": "Nicht geordnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a+p}"
+      },
+      "rueckmeldung": "Das ist der mittlere Wert der **ungeordneten** Liste. Ordne die Werte zuerst der Größe nach."
+    },
+    {
+      "id": "dritter-wert",
+      "beschreibung": "Nur ein mittlerer Wert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a+p+q}"
+      },
+      "rueckmeldung": "Bei einer geraden Anzahl gibt es **zwei** mittlere Werte. Der Median liegt genau dazwischen."
+    },
+    {
+      "id": "vierter-wert",
+      "beschreibung": "Nur ein mittlerer Wert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a+p+q+r}"
+      },
+      "rueckmeldung": "Bei einer geraden Anzahl gibt es **zwei** mittlere Werte. Der Median liegt genau dazwischen."
+    },
+    {
+      "id": "nur-maximum",
+      "beschreibung": "Größten Wert angegeben.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a+p+q+r+s+t+u}"
+      },
+      "rueckmeldung": "Das ist der **größte** Wert. Spannweite = größter − kleinster Wert."
+    },
+    {
+      "id": "median-statt-q1",
+      "beschreibung": "Median angegeben.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a+p+q+r}"
+      },
+      "rueckmeldung": "Das ist der **Median**. q₁ ist die Mitte der **unteren** Hälfte."
+    },
+    {
+      "id": "oberes-quartil",
+      "beschreibung": "Oberes Quartil angegeben.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a+p+q+r+s+t}"
+      },
+      "rueckmeldung": "Das ist das **obere** Quartil q₃. Gesucht ist q₁ in der unteren Hälfte."
+    },
+    {
+      "id": "box-q1",
+      "beschreibung": "Linken Kastenrand abgelesen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{2*(m+p)}"
+      },
+      "rueckmeldung": "Das ist der **linke Rand** des Kastens (q₁). Der Median ist der Strich **im** Kasten."
+    },
+    {
+      "id": "box-q3",
+      "beschreibung": "Rechten Kastenrand abgelesen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{2*(m+p+q+r)}"
+      },
+      "rueckmeldung": "Das ist der **rechte Rand** des Kastens (q₃). Der Median ist der Strich **im** Kasten."
+    },
+    {
+      "id": "box-spannweite",
+      "beschreibung": "Spannweite berechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{2*(p+q+r+s)}"
+      },
+      "rueckmeldung": "Das ist die **Spannweite** (ganze Länge). Der Quartilsabstand ist nur die Länge des **Kastens**."
+    },
+    {
+      "id": "prozent-25",
+      "beschreibung": "Nur ein Viertel.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "25"
+      },
+      "rueckmeldung": "Zähle nach: Wie viele der vier Abschnitte (je etwa 25 %) liegen im gefragten Bereich?"
+    },
+    {
+      "id": "prozent-50",
+      "beschreibung": "Die Hälfte.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "50"
+      },
+      "rueckmeldung": "Zähle nach: Wie viele der vier Abschnitte (je etwa 25 %) liegen im gefragten Bereich?"
+    }
+  ],
+  "hausuebung": {
+    "einleitung": "Deine Hausübung: Erst ordnen – dann die Mitte suchen.",
+    "aufgaben": [
+      {
+        "vorlage": "median7",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "median6",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "box-median",
+        "anzahl": 1
+      },
+      {
+        "id": "h-handy",
+        "typ": "zahl",
+        "frage": "Fünf Freundinnen schauen pro Tag so viele Minuten aufs Handy: **120, 45, 90, 200, 60**. Wie groß ist der Median?",
+        "antwort": "90",
+        "einheit": "min",
+        "textaufgabe": true,
+        "kompetenz": "MS4-DZ-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Ordnen: 45, 60, 90, 120, 200.",
+          "Der 3. Wert."
+        ],
+        "loesungsweg": "Median = 90 min"
+      }
+    ]
+  },
+  "wiederholung": {
+    "abstaendeTage": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "aufgaben": [
+      {
+        "vorlage": "median7",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "median6",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "spannweite",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "quartil",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "box-median",
+        "anzahl": 1
+      }
+    ]
+  },
+  "lernzielkontrolle": {
+    "einleitung": "Jetzt kannst du zeigen, was du gelernt hast – wie bei einer kleinen Schularbeit. Es gibt keine Tipps und du hast pro Aufgabe einen Versuch. Am Ende siehst du, was du schon sicher kannst und was du noch üben solltest.",
+    "aufgaben": [
+      {
+        "vorlage": "median7",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "spannweite",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "box-median",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "median6",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "quartil",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "box-iqr",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "median6",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "box-prozent",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "box-prozent",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "box-prozent",
+        "niveau": "standardAHS"
+      }
+    ]
+  }
+}

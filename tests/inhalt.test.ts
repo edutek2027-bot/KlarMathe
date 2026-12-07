@@ -137,6 +137,17 @@ describe("inhaltliche Prüfungen", () => {
     expect(texte(mitAenderung((lp) => (lp.ueben.grundlagen[0].bilder = [bild([9, 3])])))).toMatch(/Ursprung liegt außerhalb/);
     expect(texte(mitAenderung((lp) => (lp.ueben.grundlagen[0].bilder = [bild([4, 3], "raster")])))).toMatch(/nur beim Hintergrund/);
   });
+  it("Boxplot: Werte ungeordnet, außerhalb der Achse, zu viele Teilstriche", () => {
+    const box = (werte: number[], extra = {}) => ({ art: "boxplot", von: 0, bis: 20, schritt: 2, reihen: [{ werte }], ...extra });
+    expect(texte(mitAenderung((lp) => (lp.ueben.grundlagen[0].bilder = [box([1, 3, 5, 7, 9])])))).toBe("");
+    expect(texte(mitAenderung((lp) => (lp.ueben.grundlagen[0].bilder = [box([1, 6, 5, 7, 9])])))).toMatch(/geordnet/);
+    expect(texte(mitAenderung((lp) => (lp.ueben.grundlagen[0].bilder = [box([1, 3, 5, 7, 25])])))).toMatch(/zwischen 0 und 20/);
+    expect(texte(mitAenderung((lp) => (lp.ueben.grundlagen[0].bilder = [box([1, 3, 5, 7, 9], { schritt: 0.5 })])))).toMatch(/Mehr als 20/);
+  });
+  it("Kreisdiagramm: nur Nullen", () => {
+    const kreis = { art: "diagramm", form: "kreis", kategorien: [{ name: "A", wert: 0 }, { name: "B", wert: 0 }] };
+    expect(texte(mitAenderung((lp) => (lp.ueben.grundlagen[0].bilder = [kreis])))).toMatch(/größer als 0/);
+  });
   it("Vorlage: unbekannter Platzhalter", () => {
     expect(texte(mitAenderung((lp) => (lp.vorlagen[0].aufgabe.frage = "Vergleiche {a} und {c}.")))).toMatch(/Parameter „c“ ist nicht definiert/);
   });

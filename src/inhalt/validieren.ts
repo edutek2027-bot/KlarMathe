@@ -304,7 +304,22 @@ export function pruefeLernpaket(daten: unknown, lehrplan?: Lehrplan): Pruefergeb
     if (b.skala && werte.length && Math.max(...werte) / b.skala > 20) {
       fehler(`${pfad}.skala`, `Bei der Skala ${b.skala} hätte das Diagramm mehr als 20 Linien. Wähle eine größere Skala.`);
     }
+    if (b.form === "kreis" && werte.length === b.kategorien.length && werte.every((w) => w === 0)) fehler(pfad, "Ein Kreisdiagramm braucht mindestens einen Wert größer als 0.");
     if (b.form === "strichliste" && werte.some((w) => w > 60)) fehler(pfad, "Eine Strichliste mit mehr als 60 Strichen ist nicht mehr zählbar.");
+  };
+
+  /** boxplot: five values in order, all on the axis; a readable number of ticks */
+  const pruefeBoxplot = (b: Extract<Bild, { art: "boxplot" }>, pfad: string) => {
+    if (b.bis <= b.von) fehler(`${pfad}.bis`, "„bis“ muss größer als „von“ sein.");
+    else if ((b.bis - b.von) / b.schritt > 20) fehler(`${pfad}.schritt`, "Mehr als 20 Teilstriche – wähle einen größeren „schritt“.");
+    else if (Math.abs(Math.round((b.bis - b.von) / b.schritt) - (b.bis - b.von) / b.schritt) > 1e-9) fehler(`${pfad}.schritt`, "„bis − von“ muss ein Vielfaches von „schritt“ sein.");
+    b.reihen.forEach((r, i) => {
+      const w = r.werte.filter((x): x is number => typeof x === "number");
+      if (w.length < 5) return;
+      if (w.some((x, j) => j > 0 && x < w[j - 1])) fehler(`${pfad}.reihen[${i}].werte`, "Die Werte müssen geordnet sein: Minimum ≤ unteres Quartil ≤ Median ≤ oberes Quartil ≤ Maximum.");
+      if (w[0] < b.von || w[4] > b.bis) fehler(`${pfad}.reihen[${i}].werte`, `Die Werte liegen nicht alle zwischen ${b.von} und ${b.bis}.`);
+    });
+    if (b.reihen.length > 1 && b.reihen.some((r) => !r.name)) fehler(`${pfad}.reihen`, "Bei mehreren Boxplots braucht jeder einen Namen.");
   };
 
   /** geometry: everything inside the drawing area, no zero-length segments or lines */
@@ -472,6 +487,7 @@ export function pruefeLernpaket(daten: unknown, lehrplan?: Lehrplan): Pruefergeb
           : b.art === "geometrie"
             ? b.elemente.flatMap((e) => [...Object.values(e).filter(Array.isArray).flat(3), ...(e.typ === "winkelGrad" ? [e.grad, e.start] : [])])
           : b.art === "diagramm" ? b.kategorien.map((k) => k.wert)
+          : b.art === "boxplot" ? b.reihen.flatMap((r) => r.werte)
           : b.art === "rechnung" || b.art === "tabelle" ? [] : [b.teile, b.gefaerbt];
         if (werte.some((w) => typeof w === "string")) fehler(`${ort}.${feld}`, "Platzhalter wie „{a.n}“ sind nur in Vorlagen erlaubt. Hier gehört eine Zahl hin.");
       }
@@ -491,6 +507,10 @@ export function pruefeLernpaket(daten: unknown, lehrplan?: Lehrplan): Pruefergeb
       }
       if (b.art === "diagramm") {
         pruefeDiagramm(b, `${ort}.${feld}`);
+        continue;
+      }
+      if (b.art === "boxplot") {
+        pruefeBoxplot(b, `${ort}.${feld}`);
         continue;
       }
       if (b.art === "zahlenstrahl") continue;
@@ -646,6 +666,7 @@ export function pruefeLernpaket(daten: unknown, lehrplan?: Lehrplan): Pruefergeb
       if (b.art === "tabelle") pruefeTabelle(b, `erklaerung.abschnitte[${i}].bilder[${j}]`);
       if (b.art === "geometrie") pruefeGeometrie(b, `erklaerung.abschnitte[${i}].bilder[${j}]`);
       if (b.art === "diagramm") pruefeDiagramm(b, `erklaerung.abschnitte[${i}].bilder[${j}]`);
+      if (b.art === "boxplot") pruefeBoxplot(b, `erklaerung.abschnitte[${i}].bilder[${j}]`);
     }),
   );
   lp.musterbeispiele.forEach((m, i) =>
@@ -654,6 +675,7 @@ export function pruefeLernpaket(daten: unknown, lehrplan?: Lehrplan): Pruefergeb
       if (b.art === "tabelle") pruefeTabelle(b, `musterbeispiele[${i}].bilder[${j}]`);
       if (b.art === "geometrie") pruefeGeometrie(b, `musterbeispiele[${i}].bilder[${j}]`);
       if (b.art === "diagramm") pruefeDiagramm(b, `musterbeispiele[${i}].bilder[${j}]`);
+      if (b.art === "boxplot") pruefeBoxplot(b, `musterbeispiele[${i}].bilder[${j}]`);
     }),
   );
 
