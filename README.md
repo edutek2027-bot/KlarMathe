@@ -304,6 +304,18 @@ Dosya: `inhalte/lernpakete/3-klasse/potenzen-und-wurzeln.json` (yetkinlik `MS3-Z
 - **Lernzielkontrolle:** 10 soru, üç seviyeden
 - Kod: formüllerde `^` (üs) ve üst simge için `{hoch: …}` eklendi.
 
+### 7.3d 3. Klasse – Prozentrechnung: Grundwert, Prozentwert, Prozentsatz
+Dosya: `inhalte/lernpakete/3-klasse/prozentrechnung.json` (yetkinlik `MS3-ZM-04`)
+
+- **Erklärung:** 5 bölüm: üç kavram (ana değer, yüzde oranı, yüzde değeri), %1 üzerinden hesap (tablolu),
+  formüller, artırılmış/azaltılmış ana değer (indirim, KDV, geriye doğru hesap tuzağı), faiz
+- **Üben:** 8 şablon (yüzde değeri, yüzde oranı, ana değer, indirimli fiyat, %20 KDV; AHS'de yüzde değişim,
+  indirimden önceki fiyat, faizli birikim)
+- **Fehlerkatalog:** 9 tipik hata, ör. 100'e bölmeyi unutmak, sadece indirimi vermek, indirimi eklemek,
+  geriye hesapta yüzdeyi yeni fiyata eklemek
+- **Lernzielkontrolle:** 10 soru, üç seviyeden
+- Kod: sayı ile birimi (`80 €`, `20 %`, `5 cm²`) artık satır sonunda ayrılmıyor.
+
 ### 7.0 İlk ünite: Bruchzahlen darstellen und vergleichen
 Dosya: `inhalte/lernpakete/1-klasse/bruchzahlen-darstellen-vergleichen.json`
 

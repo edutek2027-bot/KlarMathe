@@ -14,7 +14,14 @@ function brueche(text: string, schluessel: string): ReactNode[] {
   });
 }
 
-function zeile(text: string, schluessel: string): ReactNode[] {
+// a number and its unit stay on one line: "80 €", "20 %", "5 cm²" (no-break space)
+const EINHEIT = /(\d) (?=(?:%|‰|€|°C?|mm|cm|dm|m|km|g|dag|kg|t|ml|ℓ|Liter|min|h|s)(?:[²³])?(?![\p{L}\d]))/gu;
+export function einheitenSchuetzen(text: string): string {
+  return text.replace(EINHEIT, "$1\u00a0");
+}
+
+function zeile(roh: string, schluessel: string): ReactNode[] {
+  const text = einheitenSchuetzen(roh);
   // bold parts may contain fractions: **[[1/2]] + [[1/4]]**
   const teile = text.split(/(\*\*[^*]+\*\*)/g);
   return teile.map((t, i) => {

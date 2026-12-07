@@ -1,0 +1,924 @@
+{
+  "$schema": "../../../schema/lernpaket.schema.json",
+  "status": "fertig",
+  "id": "prozentrechnung",
+  "titel": "Prozentrechnung: Grundwert, Prozentwert, Prozentsatz",
+  "version": 1,
+  "kurzbeschreibung": "Du berechnest Prozentwert, Prozentsatz und Grundwert, rechnest mit Rabatt, Umsatzsteuer und Zinsen und auch rückwärts.",
+  "lehrplanBezug": {
+    "klasse": 3,
+    "kompetenzbereich": "Zahlen und Maße",
+    "kompetenzen": [
+      "MS3-ZM-04"
+    ],
+    "handlungsbereiche": [
+      "Darstellen und Interpretieren",
+      "Operieren",
+      "Vermuten und Begründen",
+      "Modellieren und Problemlösen"
+    ]
+  },
+  "vorwissenCheck": {
+    "einleitung": "Bevor wir starten: Prozent als Bruch und Dezimalzahl, Rechnen mit 100.",
+    "aufgaben": [
+      {
+        "id": "vw-bruch",
+        "typ": "zahl",
+        "frage": "Wie viel Prozent sind [[1/4]]?",
+        "antwort": "25",
+        "einheit": "%",
+        "kompetenz": "MS2-ZM-03",
+        "hilfen": [
+          "[[1/4]] = [[25/100]].",
+          "25 %."
+        ],
+        "loesungsweg": "25 %"
+      },
+      {
+        "id": "vw-dez",
+        "typ": "zahl",
+        "frage": "Schreib 35 % als Dezimalzahl.",
+        "antwort": "0,35",
+        "format": "dezimal",
+        "kompetenz": "MS2-ZM-03",
+        "hilfen": [
+          "35 Hundertstel.",
+          "0,35."
+        ],
+        "loesungsweg": "0,35"
+      },
+      {
+        "id": "vw-zehn",
+        "typ": "zahl",
+        "frage": "Wie viel sind 10 % von 80 €?",
+        "antwort": "8",
+        "einheit": "€",
+        "kompetenz": "MS2-ZM-03",
+        "hilfen": [
+          "10 % = ein Zehntel.",
+          "80 : 10."
+        ],
+        "loesungsweg": "8 €"
+      },
+      {
+        "id": "vw-hundert",
+        "typ": "zahl",
+        "frage": "Berechne: 450 : 100",
+        "antwort": "4,5",
+        "format": "dezimal",
+        "kompetenz": "MS1-ZM-05",
+        "hilfen": [
+          "Komma zwei Stellen nach links.",
+          "4,50."
+        ],
+        "loesungsweg": "4,5"
+      },
+      {
+        "id": "vw-halb",
+        "typ": "zahl",
+        "frage": "Wie viel sind 50 % von 64?",
+        "antwort": "32",
+        "kompetenz": "MS2-ZM-03",
+        "hilfen": [
+          "50 % = die Hälfte.",
+          "64 : 2."
+        ],
+        "loesungsweg": "32"
+      }
+    ],
+    "bestehensgrenze": 0.6,
+    "beiNichtBestehen": {
+      "text": "Einige Grundlagen sitzen noch nicht ganz. Wiederhole zuerst **Prozent: Grundbegriffe**. Du kannst aber auch gleich weitermachen.",
+      "empfehlung": [
+        "MS2-ZM-03"
+      ]
+    }
+  },
+  "erklaerung": {
+    "einleitung": "Rabatte, Umsatzsteuer, Zinsen, Umfragen: Mit drei Begriffen und einer Methode löst du alle Prozentaufgaben.",
+    "abschnitte": [
+      {
+        "titel": "Die drei Begriffe",
+        "text": "**Grundwert G:** das Ganze (100 %), z. B. der alte Preis\n**Prozentsatz p %:** der Anteil in Prozent, z. B. 20 %\n**Prozentwert W:** der Teil, der zu p % gehört, z. B. 50 €\nBeispiel: **20 %** von **250 €** sind **50 €**."
+      },
+      {
+        "titel": "Über 1 % rechnen",
+        "text": "Diese Methode klappt immer: Rechne zuerst aus, wie viel **1 %** ist.\n100 % = 250 € → 1 % = 2,50 € → 20 % = 50 €",
+        "bilder": [
+          {
+            "art": "tabelle",
+            "zeilen": [
+              {
+                "titel": "%",
+                "werte": [
+                  "100",
+                  "1",
+                  "20"
+                ]
+              },
+              {
+                "titel": "€",
+                "werte": [
+                  "250",
+                  "2,50",
+                  "50"
+                ]
+              }
+            ],
+            "beschriftung": "Schlussrechnung über 1 %: 20 % von 250 €."
+          }
+        ]
+      },
+      {
+        "titel": "Die Formeln",
+        "text": "**Prozentwert:** W = G · p : 100\n**Prozentsatz:** p = W : G · 100\n**Grundwert:** G = W : p · 100\nTipp: Überlege immer zuerst, welcher Wert **100 %** ist."
+      },
+      {
+        "titel": "Vermehrter und verminderter Grundwert",
+        "text": "**Rabatt 20 %:** Der neue Preis ist **80 %** des alten (100 % − 20 %).\n**20 % Umsatzsteuer:** Der Endpreis ist **120 %** des Nettopreises.\nAchtung beim Rückwärtsrechnen: Ein reduzierter Preis von 80 € nach 20 % Rabatt war vorher **100 €** – nicht 96 €! Denn die 20 % beziehen sich auf den **alten** Preis."
+      },
+      {
+        "titel": "Zinsen",
+        "text": "Die Bank zahlt für Erspartes **Zinsen**. Bei 2 % Zinsen pro Jahr bekommt man für 500 € nach einem Jahr 10 € Zinsen.\n**Kapital** = Grundwert, **Zinssatz** = Prozentsatz, **Zinsen** = Prozentwert."
+      }
+    ]
+  },
+  "musterbeispiele": [
+    {
+      "titel": "Rabatt",
+      "aufgabe": "Ein Fahrrad kostet 480 €. Es gibt 15 % Rabatt. Wie viel kostet es jetzt?",
+      "schritte": [
+        {
+          "schritt": "1 % = 480 : 100 = 4,80 €",
+          "begruendung": "Über 1 % rechnen."
+        },
+        {
+          "schritt": "15 % = 4,80 · 15 = 72 €",
+          "begruendung": "Rabatt."
+        },
+        {
+          "schritt": "480 − 72 = 408 €",
+          "begruendung": "Neuer Preis."
+        }
+      ],
+      "ergebnis": "408 €"
+    },
+    {
+      "titel": "Grundwert",
+      "aufgabe": "30 % der Kinder einer Schule, das sind 84 Kinder, fahren mit dem Rad. Wie viele Kinder hat die Schule?",
+      "schritte": [
+        {
+          "schritt": "1 % = 84 : 30 = 2,8",
+          "begruendung": "84 Kinder sind 30 %."
+        },
+        {
+          "schritt": "100 % = 2,8 · 100 = 280",
+          "begruendung": "Alle Kinder."
+        }
+      ],
+      "ergebnis": "280 Kinder"
+    }
+  ],
+  "ueben": {
+    "grundlagen": [
+      {
+        "vorlage": "prozentwert",
+        "anzahl": 3
+      },
+      {
+        "vorlage": "prozentsatz",
+        "anzahl": 2
+      },
+      {
+        "id": "g-begriff",
+        "typ": "auswahl",
+        "frage": "„**15 %** der **400** Kinder, also **60** Kinder, spielen Fußball.“ Welche Zahl ist der **Grundwert**?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "15"
+          },
+          {
+            "id": "b",
+            "text": "400"
+          },
+          {
+            "id": "c",
+            "text": "60"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS3-ZM-04",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Der Grundwert ist das Ganze (100 %).",
+          "Alle Kinder."
+        ],
+        "loesungsweg": "Der Grundwert ist 400 (alle Kinder)."
+      },
+      {
+        "id": "g-eins",
+        "typ": "zahl",
+        "frage": "Wie viel ist **1 %** von 3 500 €?",
+        "antwort": "35",
+        "einheit": "€",
+        "kompetenz": "MS3-ZM-04",
+        "handlungsbereich": "Operieren",
+        "hilfen": [
+          "Durch 100.",
+          "3 500 : 100."
+        ],
+        "loesungsweg": "35 €"
+      }
+    ],
+    "standard": [
+      {
+        "vorlage": "grundwert",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "rabatt",
+        "anzahl": 3
+      },
+      {
+        "vorlage": "mwst",
+        "anzahl": 2
+      },
+      {
+        "id": "s-steuer",
+        "typ": "zahl",
+        "frage": "Ein Buch kostet mit 10 % USt. **22 €**. Wie viel kostet es **ohne** Steuer?",
+        "antwort": "20",
+        "einheit": "€",
+        "textaufgabe": true,
+        "kompetenz": "MS3-ZM-04",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "22 € sind 110 %.",
+          "1 % = 0,20 €."
+        ],
+        "loesungsweg": "22 € = 110 %, 1 % = 0,20 €, 100 % = 20 €"
+      }
+    ],
+    "standardAHS": [
+      {
+        "vorlage": "aenderung",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "rueckwaerts",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "zinsen",
+        "anzahl": 2
+      },
+      {
+        "id": "a-zweimal",
+        "typ": "auswahl",
+        "frage": "Ein Preis wird zuerst um 10 % erhöht und dann um 10 % gesenkt. Was stimmt?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Der Preis ist wieder gleich."
+          },
+          {
+            "id": "b",
+            "text": "Der Preis ist jetzt niedriger."
+          },
+          {
+            "id": "c",
+            "text": "Der Preis ist jetzt höher."
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS3-ZM-04",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Probiere es mit 100 € aus.",
+          "100 → 110 → 110 − 11."
+        ],
+        "loesungsweg": "100 € → 110 € → 99 €: Die 10 % Senkung beziehen sich auf den höheren Preis."
+      }
+    ]
+  },
+  "vorlagen": [
+    {
+      "id": "prozentwert",
+      "beschreibung": "Prozentwert berechnen.",
+      "parameter": {
+        "p": {
+          "art": "ganz",
+          "werte": [
+            5,
+            10,
+            15,
+            20,
+            25,
+            30,
+            40,
+            45,
+            60,
+            75,
+            80
+          ]
+        },
+        "k": {
+          "art": "ganz",
+          "min": 1,
+          "max": 30
+        },
+        "w": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "e": "€"
+            },
+            {
+              "e": "kg"
+            },
+            {
+              "e": "km"
+            },
+            {
+              "e": "Liter"
+            },
+            {
+              "e": "m²"
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "prozentwert-aufgabe",
+        "typ": "zahl",
+        "frage": "Wie viel sind **{p} %** von **{tsd: 20*k} {w.e}**?",
+        "antwort": "{p*k/5}",
+        "einheit": "{w.e}",
+        "kompetenz": "MS3-ZM-04",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "nicht-durch-hundert"
+        ],
+        "hilfen": [
+          "1 % ist der hundertste Teil: {tsd: 20*k} : 100 = {dez: k/5}.",
+          "Dann mal {p}."
+        ],
+        "loesungsweg": "1 % = {tsd: 20*k} : 100 = {dez: k/5}. {p} % = {dez: k/5} · {p} = {dez: p*k/5} {w.e}"
+      }
+    },
+    {
+      "id": "prozentsatz",
+      "beschreibung": "Prozentsatz berechnen.",
+      "parameter": {
+        "p": {
+          "art": "ganz",
+          "werte": [
+            5,
+            10,
+            15,
+            20,
+            25,
+            30,
+            40,
+            45,
+            60,
+            75,
+            80
+          ]
+        },
+        "k": {
+          "art": "ganz",
+          "min": 1,
+          "max": 30
+        },
+        "w": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "wer": "Kindern einer Schule",
+              "was": "kommen mit dem Bus"
+            },
+            {
+              "wer": "Mitgliedern eines Vereins",
+              "was": "sind Kinder"
+            },
+            {
+              "wer": "Bäumen in einem Wald",
+              "was": "sind Laubbäume"
+            },
+            {
+              "wer": "Besuchern eines Konzerts",
+              "was": "kamen mit der Bahn"
+            },
+            {
+              "wer": "Losen",
+              "was": "sind Gewinne"
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "prozentsatz-aufgabe",
+        "typ": "zahl",
+        "frage": "Von **{tsd: 20*k}** {w.wer} {w.was}: **{p*k/5}**. Wie viel **Prozent** sind das?",
+        "antwort": "{p}",
+        "einheit": "%",
+        "kompetenz": "MS3-ZM-04",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "anzahl-statt-prozent"
+        ],
+        "hilfen": [
+          "Prozentsatz = Prozentwert : Grundwert · 100.",
+          "{p*k/5} : {tsd: 20*k} = {dez: p/100}"
+        ],
+        "loesungsweg": "{p*k/5} : {tsd: 20*k} = {dez: p/100} = {p} %"
+      }
+    },
+    {
+      "id": "grundwert",
+      "beschreibung": "Grundwert berechnen.",
+      "parameter": {
+        "p": {
+          "art": "ganz",
+          "werte": [
+            5,
+            10,
+            15,
+            20,
+            25,
+            30,
+            40,
+            45,
+            60,
+            75,
+            80
+          ]
+        },
+        "k": {
+          "art": "ganz",
+          "min": 1,
+          "max": 30
+        }
+      },
+      "aufgabe": {
+        "id": "grundwert-aufgabe",
+        "typ": "zahl",
+        "frage": "**{p} %** einer Strecke sind **{dez: p*k/5} km**. Wie lang ist die ganze Strecke?",
+        "antwort": "{20*k}",
+        "einheit": "km",
+        "kompetenz": "MS3-ZM-04",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "grundwert-prozent-davon"
+        ],
+        "hilfen": [
+          "Berechne zuerst **1 %**: {dez: p*k/5} : {p}.",
+          "Die ganze Strecke sind 100 %."
+        ],
+        "loesungsweg": "1 % = {dez: p*k/5} : {p} = {dez: k/5} km. 100 % = {dez: k/5} · 100 = {20*k} km"
+      }
+    },
+    {
+      "id": "rabatt",
+      "beschreibung": "Preis nach Rabatt (verminderter Grundwert).",
+      "parameter": {
+        "p": {
+          "art": "ganz",
+          "werte": [
+            10,
+            15,
+            20,
+            25,
+            30,
+            40,
+            50
+          ]
+        },
+        "k": {
+          "art": "ganz",
+          "min": 2,
+          "max": 30
+        },
+        "w": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "ding": "Ein Fahrrad"
+            },
+            {
+              "ding": "Eine Jacke"
+            },
+            {
+              "ding": "Ein Handy"
+            },
+            {
+              "ding": "Ein Paar Schuhe"
+            },
+            {
+              "ding": "Eine Spielkonsole"
+            },
+            {
+              "ding": "Ein Rucksack"
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "rabatt-aufgabe",
+        "typ": "zahl",
+        "frage": "{w.ding} kostet **{tsd: 20*k} €**. Im Abverkauf gibt es **{p} % Rabatt**. Wie viel kostet es jetzt?",
+        "antwort": "{k*(100-p)/5}",
+        "einheit": "€",
+        "textaufgabe": true,
+        "kompetenz": "MS3-ZM-04",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "nur-rabatt",
+          "rabatt-addiert"
+        ],
+        "hilfen": [
+          "Rabatt: {p} % von {tsd: 20*k} €.",
+          "Neuer Preis = alter Preis − Rabatt (oder gleich {100-p} % rechnen)."
+        ],
+        "loesungsweg": "Rabatt: {p} % von {tsd: 20*k} = {p*k/5} €. Neuer Preis: {tsd: 20*k} − {p*k/5} = {tsd: k*(100-p)/5} €"
+      }
+    },
+    {
+      "id": "mwst",
+      "beschreibung": "Preis mit 20 % Umsatzsteuer (vermehrter Grundwert).",
+      "parameter": {
+        "k": {
+          "art": "ganz",
+          "min": 2,
+          "max": 60
+        }
+      },
+      "aufgabe": {
+        "id": "mwst-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein Handwerker verlangt **{tsd: 5*k} €** ohne Umsatzsteuer. Dazu kommen **20 % USt.** Wie viel muss man insgesamt zahlen?",
+        "antwort": "{6*k}",
+        "einheit": "€",
+        "textaufgabe": true,
+        "kompetenz": "MS3-ZM-04",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "nur-steuer"
+        ],
+        "hilfen": [
+          "20 % von {tsd: 5*k} € = ?",
+          "Oder gleich 120 % rechnen: · 1,2"
+        ],
+        "loesungsweg": "20 % von {tsd: 5*k} = {k} €. {tsd: 5*k} + {k} = {tsd: 6*k} €"
+      }
+    },
+    {
+      "id": "aenderung",
+      "beschreibung": "Prozentuelle Änderung berechnen. (Standard AHS)",
+      "parameter": {
+        "p": {
+          "art": "ganz",
+          "werte": [
+            5,
+            10,
+            15,
+            20,
+            25,
+            30,
+            40,
+            50
+          ]
+        },
+        "k": {
+          "art": "ganz",
+          "min": 2,
+          "max": 25
+        }
+      },
+      "aufgabe": {
+        "id": "aenderung-aufgabe",
+        "typ": "zahl",
+        "frage": "Eine Monatskarte kostete **{20*k} €**, jetzt kostet sie **{k*(100+p)/5} €**. Um wie viel **Prozent** ist der Preis gestiegen?",
+        "antwort": "{p}",
+        "einheit": "%",
+        "textaufgabe": true,
+        "kompetenz": "MS3-ZM-04",
+        "handlungsbereich": "Vermuten und Begründen",
+        "fehler": [
+          "euro-statt-prozent"
+        ],
+        "hilfen": [
+          "Erhöhung in €: {k*(100+p)/5} − {20*k}.",
+          "Erhöhung : alter Preis · 100"
+        ],
+        "loesungsweg": "Erhöhung: {p*k/5} €. {p*k/5} : {20*k} = {dez: p/100} = {p} %"
+      }
+    },
+    {
+      "id": "rueckwaerts",
+      "beschreibung": "Ursprünglichen Preis aus reduziertem Preis berechnen. (Standard AHS)",
+      "parameter": {
+        "p": {
+          "art": "ganz",
+          "werte": [
+            10,
+            20,
+            25,
+            40,
+            50
+          ]
+        },
+        "k": {
+          "art": "ganz",
+          "min": 2,
+          "max": 30
+        },
+        "w": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "ding": "Ein Fahrrad"
+            },
+            {
+              "ding": "Eine Jacke"
+            },
+            {
+              "ding": "Ein Handy"
+            },
+            {
+              "ding": "Ein Paar Schuhe"
+            },
+            {
+              "ding": "Eine Spielkonsole"
+            },
+            {
+              "ding": "Ein Rucksack"
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "rueckwaerts-aufgabe",
+        "typ": "zahl",
+        "frage": "{w.ding} kostet nach **{p} % Rabatt** nur noch **{tsd: k*(100-p)/5} €**. Wie viel hat es vorher gekostet?",
+        "antwort": "{20*k}",
+        "einheit": "€",
+        "textaufgabe": true,
+        "kompetenz": "MS3-ZM-04",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "prozent-draufgerechnet"
+        ],
+        "hilfen": [
+          "Der neue Preis entspricht **{100-p} %** des alten Preises.",
+          "1 % = {tsd: k*(100-p)/5} : {100-p}"
+        ],
+        "loesungsweg": "{tsd: k*(100-p)/5} € sind {100-p} %. 1 % = {dez: k/5} €. 100 % = {tsd: 20*k} €"
+      }
+    },
+    {
+      "id": "zinsen",
+      "beschreibung": "Guthaben nach einem Jahr mit Zinsen. (Standard AHS)",
+      "parameter": {
+        "z": {
+          "art": "ganz",
+          "min": 1,
+          "max": 5
+        },
+        "k": {
+          "art": "ganz",
+          "min": 2,
+          "max": 50
+        }
+      },
+      "aufgabe": {
+        "id": "zinsen-aufgabe",
+        "typ": "zahl",
+        "frage": "Lisa legt **{tsd: 100*k} €** auf ein Sparbuch. Die Bank zahlt **{z} % Zinsen** pro Jahr. Wie viel Geld hat sie nach einem Jahr?",
+        "antwort": "{k*(100+z)}",
+        "einheit": "€",
+        "textaufgabe": true,
+        "kompetenz": "MS3-ZM-04",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "nur-zinsen"
+        ],
+        "hilfen": [
+          "Zinsen: {z} % von {tsd: 100*k} €.",
+          "Guthaben = Kapital + Zinsen."
+        ],
+        "loesungsweg": "Zinsen: {z} % von {tsd: 100*k} = {z*k} €. Guthaben: {tsd: 100*k} + {z*k} = {tsd: k*(100+z)} €"
+      }
+    }
+  ],
+  "fehlerkatalog": [
+    {
+      "id": "nicht-durch-hundert",
+      "beschreibung": "Nicht durch 100 geteilt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{20*k*p}"
+      },
+      "rueckmeldung": "Du hast nur mal {p} gerechnet. {p} % heißt **{p} Hundertstel**: zuerst durch 100 teilen."
+    },
+    {
+      "id": "anzahl-statt-prozent",
+      "beschreibung": "Anzahl statt Prozent.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{p*k/5}"
+      },
+      "rueckmeldung": "Das ist die **Anzahl** (Prozentwert). Gesucht ist der **Anteil in Prozent**: Anzahl : Gesamtzahl · 100."
+    },
+    {
+      "id": "grundwert-prozent-davon",
+      "beschreibung": "Prozentwert davon berechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{p*p*k/500}"
+      },
+      "rueckmeldung": "Du hast {p} % von {dez: p*k/5} berechnet. Aber {dez: p*k/5} km **sind** schon {p} % – gesucht sind **100 %**."
+    },
+    {
+      "id": "nur-rabatt",
+      "beschreibung": "Nur den Rabatt berechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{p*k/5}"
+      },
+      "rueckmeldung": "Das ist der **Rabatt** (die Ersparnis). Gesucht ist der **neue Preis**: alter Preis − Rabatt."
+    },
+    {
+      "id": "rabatt-addiert",
+      "beschreibung": "Rabatt addiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{k*(100+p)/5}"
+      },
+      "rueckmeldung": "Rabatt heißt: Der Preis wird **billiger**. Ziehe den Rabatt ab."
+    },
+    {
+      "id": "nur-steuer",
+      "beschreibung": "Nur die Steuer berechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{k}"
+      },
+      "rueckmeldung": "Das ist nur die **Steuer**. Zahlen muss man Preis **plus** Steuer."
+    },
+    {
+      "id": "euro-statt-prozent",
+      "beschreibung": "Erhöhung in Euro angegeben.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{p*k/5}"
+      },
+      "rueckmeldung": "Das ist die Erhöhung in **Euro**. Gesucht ist, wie viel **Prozent** des alten Preises das sind."
+    },
+    {
+      "id": "prozent-draufgerechnet",
+      "beschreibung": "Rabatt einfach wieder aufgeschlagen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{k*(100-p)*(100+p)/500}"
+      },
+      "rueckmeldung": "Du hast {p} % vom **neuen** Preis aufgeschlagen. Der Rabatt wurde aber vom **alten** Preis berechnet: Der neue Preis sind {100-p} % des alten."
+    },
+    {
+      "id": "nur-zinsen",
+      "beschreibung": "Nur die Zinsen berechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{z*k}"
+      },
+      "rueckmeldung": "Das sind nur die **Zinsen**. Lisa hat nach einem Jahr Kapital **plus** Zinsen."
+    }
+  ],
+  "hausuebung": {
+    "einleitung": "Deine Hausübung: Überlege zuerst, was 100 % ist.",
+    "aufgaben": [
+      {
+        "vorlage": "prozentwert",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "prozentsatz",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "rabatt",
+        "anzahl": 1
+      },
+      {
+        "id": "h-test",
+        "typ": "zahl",
+        "frage": "Bei einem Test gab es **40 Punkte**. Ali hat **34 Punkte**. Wie viel Prozent sind das?",
+        "antwort": "85",
+        "einheit": "%",
+        "textaufgabe": true,
+        "kompetenz": "MS3-ZM-04",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "34 : 40.",
+          "0,85."
+        ],
+        "loesungsweg": "34 : 40 = 0,85 = 85 %"
+      },
+      {
+        "id": "h-klasse",
+        "typ": "zahl",
+        "frage": "In einer Klasse sind **12 Mädchen**, das sind **48 %**. Wie viele Kinder hat die Klasse?",
+        "antwort": "25",
+        "textaufgabe": true,
+        "kompetenz": "MS3-ZM-04",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "1 % = 12 : 48 = 0,25.",
+          "100 %."
+        ],
+        "loesungsweg": "1 % = 0,25, 100 % = 25 Kinder"
+      }
+    ]
+  },
+  "wiederholung": {
+    "abstaendeTage": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "aufgaben": [
+      {
+        "vorlage": "prozentwert",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "prozentsatz",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "grundwert",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "rabatt",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "mwst",
+        "anzahl": 1
+      }
+    ]
+  },
+  "lernzielkontrolle": {
+    "einleitung": "Jetzt kannst du zeigen, was du gelernt hast – wie bei einer kleinen Schularbeit. Es gibt keine Tipps und du hast pro Aufgabe einen Versuch. Am Ende siehst du, was du schon sicher kannst und was du noch üben solltest.",
+    "aufgaben": [
+      {
+        "vorlage": "prozentwert",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "prozentsatz",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "prozentwert",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "grundwert",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "rabatt",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "mwst",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "rabatt",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "aenderung",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "rueckwaerts",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "zinsen",
+        "niveau": "standardAHS"
+      }
+    ]
+  }
+}
