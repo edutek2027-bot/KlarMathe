@@ -1,0 +1,1269 @@
+{
+  "$schema": "../../../schema/lernpaket.schema.json",
+  "status": "fertig",
+  "id": "prismen",
+  "titel": "Prismen: Oberfläche und Volumen",
+  "version": 1,
+  "kurzbeschreibung": "Du erkennst Prismen, zeichnest ihr Netz und berechnest Volumen (V = G · h), Mantel (M = u · h) und Oberfläche (O = 2 · G + M).",
+  "lehrplanBezug": {
+    "klasse": 2,
+    "kompetenzbereich": "Figuren und Körper",
+    "kompetenzen": [
+      "MS2-FK-04"
+    ],
+    "handlungsbereiche": [
+      "Darstellen und Interpretieren",
+      "Operieren",
+      "Vermuten und Begründen",
+      "Modellieren und Problemlösen"
+    ]
+  },
+  "vorwissenCheck": {
+    "einleitung": "Bevor wir starten: Quader, Flächen von Dreieck und Trapez, Volumeneinheiten.",
+    "aufgaben": [
+      {
+        "id": "vw-quader",
+        "typ": "zahl",
+        "frage": "Wie groß ist das Volumen eines Quaders mit 5 cm, 3 cm und 2 cm?",
+        "antwort": "30",
+        "einheit": "cm³",
+        "kompetenz": "MS1-FK-04",
+        "hilfen": [
+          "V = a · b · c.",
+          "5 · 3 · 2."
+        ],
+        "loesungsweg": "30 cm³."
+      },
+      {
+        "id": "vw-dreieck",
+        "typ": "zahl",
+        "frage": "Ein Dreieck hat die Grundlinie 6 cm und die Höhe 4 cm. Wie groß ist sein Flächeninhalt?",
+        "antwort": "12",
+        "einheit": "cm²",
+        "kompetenz": "MS2-FK-03",
+        "hilfen": [
+          "g · h : 2.",
+          "6 · 4 : 2."
+        ],
+        "loesungsweg": "12 cm²."
+      },
+      {
+        "id": "vw-trapez",
+        "typ": "zahl",
+        "frage": "Ein Trapez hat die parallelen Seiten 8 cm und 4 cm und die Höhe 3 cm. Wie groß ist sein Flächeninhalt?",
+        "antwort": "18",
+        "einheit": "cm²",
+        "kompetenz": "MS2-FK-03",
+        "hilfen": [
+          "(8 + 4) : 2 = 6.",
+          "6 · 3."
+        ],
+        "loesungsweg": "18 cm²."
+      },
+      {
+        "id": "vw-liter",
+        "typ": "zahl",
+        "frage": "Wie viele Liter sind 5 dm³?",
+        "antwort": "5",
+        "einheit": "Liter",
+        "kompetenz": "MS1-FK-04",
+        "hilfen": [
+          "1 dm³ = 1 ℓ.",
+          "5."
+        ],
+        "loesungsweg": "5 Liter."
+      },
+      {
+        "id": "vw-umfang",
+        "typ": "zahl",
+        "frage": "Ein Dreieck hat die Seiten 3 cm, 4 cm und 5 cm. Wie groß ist sein Umfang?",
+        "antwort": "12",
+        "einheit": "cm",
+        "kompetenz": "MS2-FK-01",
+        "hilfen": [
+          "Alle Seiten addieren.",
+          "3 + 4 + 5."
+        ],
+        "loesungsweg": "12 cm."
+      }
+    ],
+    "bestehensgrenze": 0.6,
+    "beiNichtBestehen": {
+      "text": "Einige Grundlagen sitzen noch nicht ganz. Wiederhole zuerst **Quader und Würfel** und **Flächeninhalt von Dreieck, Parallelogramm und Trapez**. Du kannst aber auch gleich weitermachen.",
+      "empfehlung": [
+        "MS1-FK-04",
+        "MS2-FK-03"
+      ]
+    }
+  },
+  "erklaerung": {
+    "einleitung": "Ein Prisma ist wie ein „Stapel“ gleicher Flächen. Mit der Grundfläche berechnest du alles Weitere.",
+    "abschnitte": [
+      {
+        "titel": "Was ist ein Prisma?",
+        "text": "Ein **Prisma** hat zwei gleiche, parallele **Grundflächen** (z. B. Dreiecke, Vierecke, Sechsecke). Die Seitenflächen sind **Rechtecke** – zusammen heißen sie **Mantel**.\nDer Quader ist ein Prisma mit Rechteck als Grundfläche.\nDie **Höhe h** des Prismas ist der Abstand der beiden Grundflächen. Liegt das Prisma, ist das seine **Länge**.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 10,
+            "hoehe": 9,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    5,
+                    1
+                  ],
+                  [
+                    1,
+                    4
+                  ]
+                ]
+              },
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    4
+                  ],
+                  [
+                    5,
+                    1
+                  ],
+                  [
+                    8,
+                    4
+                  ],
+                  [
+                    4,
+                    7
+                  ]
+                ]
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  1,
+                  1
+                ],
+                "bis": [
+                  4,
+                  4
+                ],
+                "endpunkte": false,
+                "gestrichelt": true
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  4,
+                  4
+                ],
+                "bis": [
+                  8,
+                  4
+                ],
+                "endpunkte": false,
+                "gestrichelt": true
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  4,
+                  4
+                ],
+                "bis": [
+                  4,
+                  7
+                ],
+                "endpunkte": false,
+                "gestrichelt": true
+              },
+              {
+                "typ": "rechterWinkel",
+                "bei": [
+                  1,
+                  1
+                ],
+                "a": [
+                  2,
+                  1
+                ],
+                "b": [
+                  1,
+                  2
+                ]
+              }
+            ],
+            "beschreibung": "Ein liegendes Dreiecksprisma im Schrägriss: vorne und hinten je ein gleiches Dreieck (die Grundflächen), dazwischen drei Rechtecke (der Mantel). Verdeckte Kanten sind strichliert."
+          }
+        ]
+      },
+      {
+        "titel": "Volumen",
+        "text": "Stell dir vor, du stapelst die Grundfläche h-mal übereinander:\n**V = G · h**\nZuerst berechnest du also die **Grundfläche G** (Dreieck, Trapez …), dann multiplizierst du mit der Höhe."
+      },
+      {
+        "titel": "Netz und Mantel",
+        "text": "Klappt man ein Prisma auf, erhält man sein **Netz**. Die Rechtecke des Mantels liegen nebeneinander. Zusammen sind sie so breit wie der **Umfang u** der Grundfläche:\n**M = u · h**",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 14,
+            "hoehe": 9,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    3
+                  ],
+                  [
+                    4,
+                    3
+                  ],
+                  [
+                    4,
+                    6
+                  ],
+                  [
+                    1,
+                    6
+                  ]
+                ]
+              },
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    4,
+                    3
+                  ],
+                  [
+                    8,
+                    3
+                  ],
+                  [
+                    8,
+                    6
+                  ],
+                  [
+                    4,
+                    6
+                  ]
+                ]
+              },
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    8,
+                    3
+                  ],
+                  [
+                    13,
+                    3
+                  ],
+                  [
+                    13,
+                    6
+                  ],
+                  [
+                    8,
+                    6
+                  ]
+                ]
+              },
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    4,
+                    6
+                  ],
+                  [
+                    8,
+                    6
+                  ],
+                  [
+                    4,
+                    9
+                  ]
+                ]
+              },
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    4,
+                    3
+                  ],
+                  [
+                    8,
+                    3
+                  ],
+                  [
+                    4,
+                    0
+                  ]
+                ]
+              },
+              {
+                "typ": "rechterWinkel",
+                "bei": [
+                  4,
+                  6
+                ],
+                "a": [
+                  5,
+                  6
+                ],
+                "b": [
+                  4,
+                  7
+                ]
+              },
+              {
+                "typ": "rechterWinkel",
+                "bei": [
+                  4,
+                  3
+                ],
+                "a": [
+                  5,
+                  3
+                ],
+                "b": [
+                  4,
+                  2
+                ]
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  4,
+                  3
+                ],
+                "bis": [
+                  1,
+                  3
+                ],
+                "name": "3",
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  8,
+                  3
+                ],
+                "bis": [
+                  4,
+                  3
+                ],
+                "name": "4",
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  13,
+                  3
+                ],
+                "bis": [
+                  8,
+                  3
+                ],
+                "name": "5",
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  13,
+                  3
+                ],
+                "bis": [
+                  13,
+                  6
+                ],
+                "name": "h",
+                "endpunkte": false
+              }
+            ],
+            "beschreibung": "Das Netz eines Dreiecksprismas: drei Rechtecke nebeneinander (Breiten 3, 4 und 5, alle mit der Höhe h) bilden den Mantel; oben und unten hängt je ein rechtwinkliges Dreieck mit den Seiten 3, 4 und 5."
+          }
+        ]
+      },
+      {
+        "titel": "Oberfläche",
+        "text": "Die Oberfläche besteht aus **zwei** Grundflächen und dem Mantel:\n**O = 2 · G + M**\nBeispiel: Dreieck 3 cm, 4 cm, 5 cm (rechter Winkel zwischen 3 und 4), h = 10 cm\nG = 3 · 4 : 2 = 6 cm², M = 12 · 10 = 120 cm², O = 2 · 6 + 120 = 132 cm²"
+      },
+      {
+        "titel": "Einheiten",
+        "text": "Volumen: cm³, dm³, m³ (Umrechnungszahl **1000**). **1 dm³ = 1 Liter**.\nFlächen (G, M, O): cm², dm², m² (Umrechnungszahl **100**)."
+      }
+    ]
+  },
+  "musterbeispiele": [
+    {
+      "titel": "Volumen eines Dreiecksprismas",
+      "aufgabe": "Ein Prisma hat als Grundfläche ein rechtwinkliges Dreieck mit 6 cm und 4 cm am rechten Winkel. Es ist 10 cm hoch. Berechne V.",
+      "schritte": [
+        {
+          "schritt": "G = 6 · 4 : 2 = 12 cm²",
+          "begruendung": "Dreieck = halbes Rechteck."
+        },
+        {
+          "schritt": "V = 12 · 10 = 120 cm³",
+          "begruendung": "V = G · h."
+        }
+      ],
+      "ergebnis": "V = 120 cm³."
+    },
+    {
+      "titel": "Oberfläche",
+      "aufgabe": "Dasselbe Prisma, die dritte Seite des Dreiecks ist ungefähr 7 cm lang (gerundet). Berechne O.",
+      "schritte": [
+        {
+          "schritt": "u = 6 + 4 + 7 = 17 cm",
+          "begruendung": "Umfang der Grundfläche."
+        },
+        {
+          "schritt": "M = 17 · 10 = 170 cm²",
+          "begruendung": "M = u · h."
+        },
+        {
+          "schritt": "O = 2 · 12 + 170 = 194 cm²",
+          "begruendung": "Zwei Grundflächen plus Mantel."
+        }
+      ],
+      "ergebnis": "O ≈ 194 cm²."
+    }
+  ],
+  "ueben": {
+    "grundlagen": [
+      {
+        "vorlage": "volumen-g",
+        "anzahl": 3
+      },
+      {
+        "vorlage": "dreiecksprisma-volumen",
+        "anzahl": 2
+      },
+      {
+        "id": "g-prisma",
+        "typ": "auswahl",
+        "frage": "Welcher Körper ist **kein** Prisma?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Würfel"
+          },
+          {
+            "id": "b",
+            "text": "Pyramide"
+          },
+          {
+            "id": "c",
+            "text": "Quader"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS2-FK-04",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Ein Prisma hat zwei gleiche, parallele Grundflächen.",
+          "Die Pyramide hat eine Spitze."
+        ],
+        "loesungsweg": "Die Pyramide ist kein Prisma – sie läuft oben spitz zu."
+      },
+      {
+        "id": "g-flaechen",
+        "typ": "auswahl",
+        "frage": "Wie viele Flächen hat ein Dreiecksprisma?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "3"
+          },
+          {
+            "id": "b",
+            "text": "5"
+          },
+          {
+            "id": "c",
+            "text": "6"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS2-FK-04",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "2 Grundflächen + Mantel.",
+          "Der Mantel hat 3 Rechtecke."
+        ],
+        "loesungsweg": "2 Dreiecke + 3 Rechtecke = 5 Flächen."
+      }
+    ],
+    "standard": [
+      {
+        "vorlage": "dreiecksprisma-volumen",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "mantel",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "oberflaeche",
+        "anzahl": 3
+      },
+      {
+        "id": "s-sechseck",
+        "typ": "zahl",
+        "frage": "Ein Prisma hat als Grundfläche ein regelmäßiges Sechseck mit **24 cm²** Fläche und **3 cm** Seitenlänge. Es ist **10 cm** hoch. Berechne die Oberfläche.",
+        "antwort": "228",
+        "einheit": "cm²",
+        "kompetenz": "MS2-FK-04",
+        "handlungsbereich": "Operieren",
+        "hilfen": [
+          "M = u · h = 6 · 3 · 10.",
+          "O = 2 · 24 + 180."
+        ],
+        "loesungsweg": "M = 18 · 10 = 180 cm². O = 2 · 24 + 180 = 228 cm²."
+      }
+    ],
+    "standardAHS": [
+      {
+        "vorlage": "trapezprisma",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "hoehe",
+        "anzahl": 2
+      },
+      {
+        "id": "a-zelt",
+        "typ": "zahl",
+        "frage": "Ein Zelt hat die Form eines liegenden Dreiecksprismas. Die dreieckige Vorderseite ist **2 m** breit und **1,5 m** hoch, das Zelt **3 m** lang. Wie viel m³ Luft sind im Zelt? (Dezimalzahl)",
+        "antwort": "4,5",
+        "einheit": "m³",
+        "textaufgabe": true,
+        "kompetenz": "MS2-FK-04",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "G = 2 · 1,5 : 2.",
+          "V = G · 3."
+        ],
+        "loesungsweg": "G = 1,5 m². V = 1,5 · 3 = 4,5 m³."
+      }
+    ]
+  },
+  "vorlagen": [
+    {
+      "id": "volumen-g",
+      "beschreibung": "Volumen aus Grundfläche und Höhe.",
+      "parameter": {
+        "g": {
+          "art": "ganz",
+          "min": 4,
+          "max": 30
+        },
+        "h": {
+          "art": "ganz",
+          "min": 2,
+          "max": 12
+        }
+      },
+      "aufgabe": {
+        "id": "volumen-g-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein Prisma hat die Grundfläche **G = {g} cm²** und die Höhe **h = {h} cm**. Berechne das Volumen.",
+        "antwort": "{g*h}",
+        "einheit": "cm³",
+        "kompetenz": "MS2-FK-04",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "v-addiert"
+        ],
+        "hilfen": [
+          "Bei jedem Prisma gilt: Volumen = Grundfläche · Höhe.",
+          "V = {g} · {h}"
+        ],
+        "loesungsweg": "V = G · h = {g} cm² · {h} cm = {g*h} cm³"
+      }
+    },
+    {
+      "id": "dreiecksprisma-volumen",
+      "beschreibung": "Volumen eines Prismas mit rechtwinkligem Dreieck als Grundfläche.",
+      "parameter": {
+        "m": {
+          "art": "ganz",
+          "min": 2,
+          "max": 5
+        },
+        "b": {
+          "art": "ganz",
+          "min": 2,
+          "max": 7
+        },
+        "l": {
+          "art": "ganz",
+          "min": 3,
+          "max": 12
+        }
+      },
+      "aufgabe": {
+        "id": "dreiecksprisma-volumen-aufgabe",
+        "typ": "zahl",
+        "frage": "Berechne das **Volumen** des Prismas.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 14,
+            "hoehe": 11,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    "{2*m+1}",
+                    1
+                  ],
+                  [
+                    1,
+                    "{b+1}"
+                  ]
+                ]
+              },
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    "{b+1}"
+                  ],
+                  [
+                    "{2*m+1}",
+                    1
+                  ],
+                  [
+                    "{2*m+3}",
+                    3
+                  ],
+                  [
+                    3,
+                    "{b+3}"
+                  ]
+                ]
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  1,
+                  1
+                ],
+                "bis": [
+                  3,
+                  3
+                ],
+                "endpunkte": false,
+                "gestrichelt": true
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  3,
+                  3
+                ],
+                "bis": [
+                  "{2*m+3}",
+                  3
+                ],
+                "endpunkte": false,
+                "gestrichelt": true
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  3,
+                  3
+                ],
+                "bis": [
+                  3,
+                  "{b+3}"
+                ],
+                "endpunkte": false,
+                "gestrichelt": true
+              },
+              {
+                "typ": "rechterWinkel",
+                "bei": [
+                  1,
+                  1
+                ],
+                "a": [
+                  2,
+                  1
+                ],
+                "b": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  "{2*m+1}",
+                  1
+                ],
+                "bis": [
+                  1,
+                  1
+                ],
+                "name": "{2*m} cm",
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  1,
+                  1
+                ],
+                "bis": [
+                  1,
+                  "{b+1}"
+                ],
+                "name": "{b} cm",
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  "{2*m+3}",
+                  3
+                ],
+                "bis": [
+                  "{2*m+1}",
+                  1
+                ],
+                "name": "{l} cm",
+                "endpunkte": false
+              }
+            ],
+            "beschreibung": "Ein liegendes Prisma mit einem rechtwinkligen Dreieck als Grundfläche: Seiten am rechten Winkel {2*m} cm und {b} cm, Länge des Prismas {l} cm."
+          }
+        ],
+        "antwort": "{m*b*l}",
+        "einheit": "cm³",
+        "kompetenz": "MS2-FK-04",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "g-nicht-halbiert"
+        ],
+        "hilfen": [
+          "Zuerst die Grundfläche: Das Dreieck ist ein halbes Rechteck: {2*m} · {b} : 2.",
+          "Dann: V = G · Länge."
+        ],
+        "loesungsweg": "G = {2*m} · {b} : 2 = {m*b} cm². V = {m*b} · {l} = {m*b*l} cm³."
+      }
+    },
+    {
+      "id": "mantel",
+      "beschreibung": "Mantelfläche eines Dreiecksprismas.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 2,
+          "max": 9
+        },
+        "h": {
+          "art": "ganz",
+          "min": 3,
+          "max": 12
+        }
+      },
+      "aufgabe": {
+        "id": "mantel-aufgabe",
+        "typ": "zahl",
+        "frage": "Die Grundfläche eines Prismas ist ein Dreieck mit den Seiten **{a} cm**, **{a+1} cm** und **{a+2} cm**. Das Prisma ist **{h} cm** hoch. Wie groß ist die **Mantelfläche**?",
+        "antwort": "{(3*a+3)*h}",
+        "einheit": "cm²",
+        "kompetenz": "MS2-FK-04",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "mantel-eine-seite"
+        ],
+        "hilfen": [
+          "Der Mantel besteht aus drei Rechtecken. Zusammen sind sie so breit wie der **Umfang** des Dreiecks.",
+          "M = u · h = ({a} + {a+1} + {a+2}) · {h}"
+        ],
+        "loesungsweg": "u = {a} + {a+1} + {a+2} = {3*a+3} cm. M = u · h = {3*a+3} · {h} = {(3*a+3)*h} cm²"
+      }
+    },
+    {
+      "id": "oberflaeche",
+      "beschreibung": "Oberfläche eines Prismas mit rechtwinkligem Dreieck (Seiten 3k, 4k, 5k).",
+      "parameter": {
+        "k": {
+          "art": "ganz",
+          "min": 1,
+          "max": 2
+        },
+        "h": {
+          "art": "ganz",
+          "min": 2,
+          "max": 12
+        }
+      },
+      "aufgabe": {
+        "id": "oberflaeche-aufgabe",
+        "typ": "zahl",
+        "frage": "Berechne die **Oberfläche** des Prismas. Die Grundfläche ist ein rechtwinkliges Dreieck mit den Seiten {3*k} cm, {4*k} cm und {5*k} cm.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 14,
+            "hoehe": 11,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    "{3*k+1}",
+                    1
+                  ],
+                  [
+                    1,
+                    "{4*k+1}"
+                  ]
+                ]
+              },
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    "{4*k+1}"
+                  ],
+                  [
+                    "{3*k+1}",
+                    1
+                  ],
+                  [
+                    "{3*k+3}",
+                    3
+                  ],
+                  [
+                    3,
+                    "{4*k+3}"
+                  ]
+                ]
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  1,
+                  1
+                ],
+                "bis": [
+                  3,
+                  3
+                ],
+                "endpunkte": false,
+                "gestrichelt": true
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  3,
+                  3
+                ],
+                "bis": [
+                  "{3*k+3}",
+                  3
+                ],
+                "endpunkte": false,
+                "gestrichelt": true
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  3,
+                  3
+                ],
+                "bis": [
+                  3,
+                  "{4*k+3}"
+                ],
+                "endpunkte": false,
+                "gestrichelt": true
+              },
+              {
+                "typ": "rechterWinkel",
+                "bei": [
+                  1,
+                  1
+                ],
+                "a": [
+                  2,
+                  1
+                ],
+                "b": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  "{3*k+1}",
+                  1
+                ],
+                "bis": [
+                  1,
+                  1
+                ],
+                "name": "{3*k} cm",
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  1,
+                  1
+                ],
+                "bis": [
+                  1,
+                  "{4*k+1}"
+                ],
+                "name": "{4*k} cm",
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  "{3*k+3}",
+                  3
+                ],
+                "bis": [
+                  "{3*k+1}",
+                  1
+                ],
+                "name": "{h} cm",
+                "endpunkte": false
+              }
+            ],
+            "beschreibung": "Ein liegendes Prisma mit einem rechtwinkligen Dreieck als Grundfläche: Seiten {3*k} cm, {4*k} cm und {5*k} cm, Länge {h} cm."
+          }
+        ],
+        "antwort": "{12*k*k+12*k*h}",
+        "einheit": "cm²",
+        "kompetenz": "MS2-FK-04",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "g-einmal",
+          "nur-mantel"
+        ],
+        "hilfen": [
+          "O = 2 · G + M. Die Grundfläche kommt **zweimal** vor (vorne und hinten).",
+          "G = {3*k} · {4*k} : 2 = {6*k*k}. M = ({3*k} + {4*k} + {5*k}) · {h}."
+        ],
+        "loesungsweg": "G = {3*k} · {4*k} : 2 = {6*k*k} cm². M = {12*k} · {h} = {12*k*h} cm². O = 2 · {6*k*k} + {12*k*h} = {12*k*k+12*k*h} cm²"
+      }
+    },
+    {
+      "id": "trapezprisma",
+      "beschreibung": "Volumen eines Prismas mit Trapez als Grundfläche. (Standard AHS)",
+      "parameter": {
+        "c": {
+          "art": "ganz",
+          "min": 2,
+          "max": 8
+        },
+        "w": {
+          "art": "ganz",
+          "min": 1,
+          "max": 3
+        },
+        "t": {
+          "art": "ganz",
+          "min": 2,
+          "max": 6
+        },
+        "l": {
+          "art": "ganz",
+          "min": 3,
+          "max": 20
+        }
+      },
+      "aufgabe": {
+        "id": "trapezprisma-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein Wassergraben hat als Querschnitt ein **Trapez**: oben **{c+2*w} dm**, unten **{c} dm** breit und **{t} dm** tief. Er ist **{l} dm** lang. Wie viele **Liter** Wasser passen hinein?",
+        "antwort": "{(c+w)*t*l}",
+        "einheit": "Liter",
+        "textaufgabe": true,
+        "kompetenz": "MS2-FK-04",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "trapez-nicht-halbiert"
+        ],
+        "hilfen": [
+          "Grundfläche = Trapez: (a + c) : 2 · Tiefe. Dann · Länge.",
+          "1 dm³ = 1 Liter."
+        ],
+        "loesungsweg": "G = ({c+2*w} + {c}) : 2 · {t} = {c+w} · {t} = {(c+w)*t} dm². V = {(c+w)*t} · {l} = {(c+w)*t*l} dm³ = {(c+w)*t*l} Liter."
+      }
+    },
+    {
+      "id": "hoehe",
+      "beschreibung": "Länge eines Dreiecksprismas aus dem Volumen. (Standard AHS)",
+      "parameter": {
+        "m": {
+          "art": "ganz",
+          "min": 2,
+          "max": 5
+        },
+        "b": {
+          "art": "ganz",
+          "min": 2,
+          "max": 8
+        },
+        "l": {
+          "art": "ganz",
+          "min": 2,
+          "max": 15
+        }
+      },
+      "aufgabe": {
+        "id": "hoehe-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein Prisma hat als Grundfläche ein rechtwinkliges Dreieck mit den Seiten am rechten Winkel **{2*m} cm** und **{b} cm**. Sein Volumen ist **{m*b*l} cm³**. Wie hoch ist das Prisma?",
+        "antwort": "{l}",
+        "einheit": "cm",
+        "kompetenz": "MS2-FK-04",
+        "handlungsbereich": "Vermuten und Begründen",
+        "fehler": [
+          "hoehe-g-nicht-halbiert"
+        ],
+        "hilfen": [
+          "Berechne zuerst G = {2*m} · {b} : 2.",
+          "h = V : G"
+        ],
+        "loesungsweg": "G = {2*m} · {b} : 2 = {m*b} cm². h = {m*b*l} : {m*b} = {l} cm."
+      }
+    }
+  ],
+  "fehlerkatalog": [
+    {
+      "id": "v-addiert",
+      "beschreibung": "G + h statt G · h.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{g+h}"
+      },
+      "rueckmeldung": "Du hast addiert. Volumen = Grundfläche **mal** Höhe."
+    },
+    {
+      "id": "g-nicht-halbiert",
+      "beschreibung": "Dreieck nicht halbiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{2*m*b*l}"
+      },
+      "rueckmeldung": "Das wäre ein Quader. Die Grundfläche ist ein **Dreieck** – also durch 2."
+    },
+    {
+      "id": "mantel-eine-seite",
+      "beschreibung": "Nur ein Rechteck des Mantels.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a*h}"
+      },
+      "rueckmeldung": "Das ist nur **ein** Rechteck. Der Mantel besteht aus **drei** Rechtecken: Umfang · Höhe."
+    },
+    {
+      "id": "g-einmal",
+      "beschreibung": "Grundfläche nur einmal gezählt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{6*k*k+12*k*h}"
+      },
+      "rueckmeldung": "Ein Prisma hat **zwei** Grundflächen (Boden und Deckel bzw. vorne und hinten): O = **2** · G + M."
+    },
+    {
+      "id": "nur-mantel",
+      "beschreibung": "Grundflächen vergessen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{12*k*h}"
+      },
+      "rueckmeldung": "Das ist nur der Mantel. Zur Oberfläche gehören auch die **zwei Dreiecke**."
+    },
+    {
+      "id": "trapez-nicht-halbiert",
+      "beschreibung": "Trapez nicht halbiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{2*(c+w)*t*l}"
+      },
+      "rueckmeldung": "Beim Trapez nimmst du den **Mittelwert** der parallelen Seiten: (a + c) **: 2**."
+    },
+    {
+      "id": "hoehe-g-nicht-halbiert",
+      "beschreibung": "G nicht halbiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{l/2}"
+      },
+      "rueckmeldung": "Die Grundfläche ist ein Dreieck: {2*m} · {b} **: 2**. Mit der richtigen Grundfläche wird die Höhe doppelt so groß."
+    }
+  ],
+  "hausuebung": {
+    "einleitung": "Deine Hausübung: Berechne immer **zuerst die Grundfläche**.",
+    "aufgaben": [
+      {
+        "vorlage": "dreiecksprisma-volumen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "mantel",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "oberflaeche",
+        "anzahl": 1
+      },
+      {
+        "id": "h-schokolade",
+        "typ": "zahl",
+        "frage": "Eine Schokoladenpackung ist ein Dreiecksprisma. Die Grundfläche hat **6 cm²**, die Packung ist **20 cm** lang. Wie groß ist ihr Volumen?",
+        "antwort": "120",
+        "einheit": "cm³",
+        "textaufgabe": true,
+        "kompetenz": "MS2-FK-04",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "V = G · h.",
+          "6 · 20."
+        ],
+        "loesungsweg": "V = 120 cm³."
+      },
+      {
+        "id": "h-rinne",
+        "typ": "zahl",
+        "frage": "Eine Rinne hat als Querschnitt ein Trapez mit **4 dm** und **2 dm** Breite und **1 dm** Tiefe. Sie ist **10 dm** lang. Wie viele Liter fasst sie?",
+        "antwort": "30",
+        "einheit": "Liter",
+        "textaufgabe": true,
+        "kompetenz": "MS2-FK-04",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "G = (4 + 2) : 2 · 1 = 3 dm².",
+          "V = 3 · 10 dm³."
+        ],
+        "loesungsweg": "V = 30 dm³ = 30 Liter."
+      }
+    ]
+  },
+  "wiederholung": {
+    "abstaendeTage": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "aufgaben": [
+      {
+        "vorlage": "volumen-g",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "dreiecksprisma-volumen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "mantel",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "oberflaeche",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "hoehe",
+        "anzahl": 1
+      }
+    ]
+  },
+  "lernzielkontrolle": {
+    "einleitung": "Jetzt kannst du zeigen, was du gelernt hast – wie bei einer kleinen Schularbeit. Es gibt keine Tipps und du hast pro Aufgabe einen Versuch. Am Ende siehst du, was du schon sicher kannst und was du noch üben solltest.",
+    "aufgaben": [
+      {
+        "vorlage": "volumen-g",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "dreiecksprisma-volumen",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "volumen-g",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "dreiecksprisma-volumen",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "mantel",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "oberflaeche",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "oberflaeche",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "trapezprisma",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "hoehe",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "trapezprisma",
+        "niveau": "standardAHS"
+      }
+    ]
+  }
+}

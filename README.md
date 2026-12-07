@@ -244,6 +244,16 @@ Dosya: `inhalte/lernpakete/2-klasse/flaechen-dreieck-parallelogramm-trapez.json`
   yamukta sadece uzun kenarı almak, alandan yükseklikte alanı ikiyle çarpmamak
 - **Lernzielkontrolle:** 10 soru, üç seviyeden
 
+### 7.2i 2. Klasse – Prismen: Oberfläche und Volumen
+Dosya: `inhalte/lernpakete/2-klasse/prismen.json` (yetkinlik `MS2-FK-04`)
+
+- **Erklärung:** 5 bölüm (çizimli): prizma nedir (taban, yanal yüz = Mantel), hacim V = G · h,
+  açınım ve yanal alan M = u · h, yüzey alanı O = 2 · G + M, birimler (1 dm³ = 1 litre)
+- **Üben:** 6 şablon (G ve h'den hacim, üçgen prizma hacmi – eğik izdüşüm çizimli, yanal alan, yüzey alanı;
+  AHS'de yamuk kesitli su kanalı (litre) ve hacimden yükseklik) + sabit sorular (altıgen prizma, çadır)
+- **Fehlerkatalog:** 7 tipik hata, ör. üçgen tabanı 2'ye bölmemek, tabanı bir kez saymak, sadece yanal alanı almak
+- **Lernzielkontrolle:** 10 soru, üç seviyeden
+
 ### 7.0 İlk ünite: Bruchzahlen darstellen und vergleichen
 Dosya: `inhalte/lernpakete/1-klasse/bruchzahlen-darstellen-vergleichen.json`
 
