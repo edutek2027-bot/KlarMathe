@@ -109,6 +109,41 @@ export function Geometrie({ breite, hoehe, hintergrund, ursprung, elemente, besc
                 </g>
               );
             }
+            case "koerper": {
+              // oblique view: circles become ellipses with ry = 0.3 · r
+              const [mx, my] = pt(e.mitte);
+              const r = e.radius * U, ry = r * 0.3;
+              const cx = X(mx), cy = Y(my);
+              if (e.form === "kugel") {
+                return (
+                  <g key={k}>
+                    <circle cx={cx} cy={cy} r={r} className="geo-flaeche" />
+                    <path d={`M${cx - r} ${cy} A${r} ${ry} 0 0 1 ${cx + r} ${cy}`} className="geo-hilfslinie" fill="none" />
+                    <path d={`M${cx - r} ${cy} A${r} ${ry} 0 0 0 ${cx + r} ${cy}`} className="geo-kante" />
+                    <line x1={cx} y1={cy} x2={cx + r} y2={cy} className="geo-linie" />
+                    <circle cx={cx} cy={cy} r={3.5} className="geo-linie-ende" />
+                    {e.rText && <text x={cx + r / 2} y={cy - 10} textAnchor="middle" className="geo-mass">{e.rText}</text>}
+                  </g>
+                );
+              }
+              const h = (e.hoehe ?? 0) * U, top = cy - h;
+              const zyl = e.form === "zylinder";
+              const umriss = zyl
+                ? `M${cx - r} ${cy} L${cx - r} ${top} A${r} ${ry} 0 0 1 ${cx + r} ${top} L${cx + r} ${cy} A${r} ${ry} 0 0 1 ${cx - r} ${cy} Z`
+                : `M${cx - r} ${cy} L${cx} ${top} L${cx + r} ${cy} A${r} ${ry} 0 0 1 ${cx - r} ${cy} Z`;
+              return (
+                <g key={k}>
+                  <path d={umriss} className="geo-flaeche" />
+                  {zyl && <ellipse cx={cx} cy={top} rx={r} ry={ry} className="geo-kante" />}
+                  <path d={`M${cx - r} ${cy} A${r} ${ry} 0 0 1 ${cx + r} ${cy}`} className="geo-hilfslinie" fill="none" />
+                  <line x1={cx} y1={cy} x2={cx} y2={top} className="geo-hilfslinie" />
+                  <line x1={cx} y1={cy} x2={cx + r} y2={cy} className="geo-linie" />
+                  <circle cx={cx} cy={cy} r={3.5} className="geo-linie-ende" />
+                  {e.rText && <text x={cx + r / 2} y={cy + 21} textAnchor="middle" className="geo-mass">{e.rText}</text>}
+                  {e.hText && <text x={cx - 8} y={(cy + top) / 2 + 6} textAnchor="end" className="geo-mass">{e.hText}</text>}
+                </g>
+              );
+            }
             case "strecke": {
               const [a, b] = [pt(e.von), pt(e.bis)];
               const d: [number, number] = [b[0] - a[0], b[1] - a[1]];

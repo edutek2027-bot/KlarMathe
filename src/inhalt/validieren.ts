@@ -353,6 +353,17 @@ export function pruefeLernpaket(daten: unknown, lehrplan?: Lehrplan): Pruefergeb
         }
       }
       if (e.typ === "vieleck") e.punkte.forEach((q, j) => drin(q, `${ort}.punkte[${j}]`));
+      if (e.typ === "koerper") {
+        const [x, y] = e.mitte.map(zahl);
+        const kugel = e.form === "kugel";
+        if (!kugel && e.hoehe === undefined) fehler(`${pfad}.${ort}`, `Ein ${e.form === "kegel" ? "Kegel" : "Zylinder"} braucht eine „hoehe“.`);
+        if (kugel && e.hoehe !== undefined) fehler(`${pfad}.${ort}`, "Eine Kugel hat keine „hoehe“.");
+        const unten = kugel ? e.radius : e.radius * 0.3;
+        const oben = kugel ? e.radius : (e.hoehe ?? 0) + (e.form === "zylinder" ? e.radius * 0.3 : 0);
+        if (x !== null && y !== null && (x - e.radius < -0.01 || y - unten < -0.01 || x + e.radius > b.breite + 0.01 || y + oben > b.hoehe + 0.01)) {
+          fehler(`${pfad}.${ort}`, `Der Körper ragt aus der Zeichenfläche hinaus. Mach ihn kleiner oder die Zeichenfläche größer.`);
+        }
+      }
       if (e.typ === "kreis") {
         drin(e.mitte, `${ort}.mitte`);
         const [x, y] = e.mitte.map(zahl);

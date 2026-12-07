@@ -545,6 +545,7 @@ a.knopf { display: inline-flex; align-items: center; justify-content: center; te
 .geo-kursiv { font-style: italic; }
 .geo-mass { font-size: 16px; font-weight: 600; fill: #1f2a26; paint-order: stroke; stroke: #fff; stroke-width: 4px; }
 .geo-flaeche { fill: rgba(240, 138, 60, 0.18); stroke: var(--farbe-primaer); stroke-width: 3; stroke-linejoin: round; }
+.geo-kante { fill: none; stroke: var(--farbe-primaer); stroke-width: 3; }
 .geo-loch { fill: #fff; stroke: var(--farbe-primaer); stroke-width: 3; }
 .geo-winkel polyline { stroke: #c2561a; stroke-width: 2; }
 .geo-winkel circle { fill: #c2561a; }

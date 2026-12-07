@@ -447,6 +447,18 @@ Dosya: `inhalte/lernpakete/4-klasse/lineare-gleichungssysteme.json` (yetkinlik `
   `{"art": "nichtNull", "parameter": ["q-a*x"]}`
 - **Lernzielkontrolle:** 10 soru, üç seviyeden
 
+### 7.4f 4. Klasse – Zylinder: Oberfläche und Volumen
+Dosya: `inhalte/lernpakete/4-klasse/zylinder.json` (yetkinlik `MS4-FK-01`)
+
+- **Erklärung:** 5 bölüm (silindir çizimli): r ve h, açılmış yüzey bir dikdörtgen (M = 2 · r · π · h),
+  yüzey alanı (O = 2 · r² · π + M), hacim (V = r² · π · h), dikkat: çap verilirse önce r = d : 2; 1 dm³ = 1 litre
+- **Üben:** 7 şablon (taban alanı, yanal alan, yüzey alanı, çaptan hacim, litre cinsinden hacim;
+  AHS'de hacimden yükseklik ve boru (içi boş silindir)); π ≈ 3,14 ile hesaplanır
+- **Fehlerkatalog:** 8 tipik hata, ör. alan yerine çevre, tek daire saymak, çapla hesaplamak, r'nin karesini almamak,
+  a² − b² yerine (a − b)²
+- **Kod:** yeni geometri öğesi `koerper` (silindir, koni, küre; eğik görünüm, gizli kenarlar kesik çizgi)
+- **Lernzielkontrolle:** 10 soru, üç seviyeden
+
 ### 7.0 İlk ünite: Bruchzahlen darstellen und vergleichen
 Dosya: `inhalte/lernpakete/1-klasse/bruchzahlen-darstellen-vergleichen.json`
 
@@ -741,11 +753,14 @@ soluk sıfırlarla gösterilir). `npm run pruefen` gösterilen sonucun doğru ol
 
 Geometri görseli (kareli kâğıt veya koordinat sistemi):
 `{"art": "geometrie", "breite": 8, "hoehe": 6, "hintergrund": "koordinaten", "elemente": [{"typ": "punkt", "bei": [3, 2], "name": "P"}], "beschreibung": "Koordinatensystem mit Punkt P bei (3|2)."}`
-- `hintergrund`: `raster` (kareli), `koordinaten` (eksenli ve sayılı) veya `leer` (boş)
+- `hintergrund`: `raster` (kareli), `koordinaten` (eksenli ve sayılı) veya `leer` (boş).
+  `koordinaten` ile `ursprung: [6, 5]` eksenlerin kesiştiği kareyi seçer (negatif değerler için).
 - `elemente`: `punkt` (`bei`), `strecke` (`von`, `bis`, isteğe bağlı `gestrichelt`), `strahl` (`von`, `durch`),
   `gerade` (`durch`: iki nokta), `rechterWinkel` (`bei`, `a`, `b`), `winkel` (yay, `bei`, `a`, `b`),
   `vieleck` (`punkte`), `winkelGrad` (derece ile açı: `bei`, `grad`, `start`, `laenge`),
-  `winkelmesser` (açıölçer: `bei`, `radius`). Noktaların adı için `namenSeite` (ör. `unten-links`). Koordinatlar kare cinsindendir; şablonlarda `"{a}"` gibi yer tutucular olabilir.
+  `winkelmesser` (açıölçer: `bei`, `radius`), `kreis` (`mitte`, `radius`, isteğe bağlı `ausschnitt`, `leer`),
+  `koerper` (cisim: `form` = `zylinder`/`kegel`/`kugel`, `mitte` = taban merkezi, `radius`, `hoehe`,
+  etiketler `rText`, `hText`; arkada kalan kenarlar kesik çizgi). Noktaların adı için `namenSeite` (ör. `unten-links`). Koordinatlar kare cinsindendir; şablonlarda `"{a}"` gibi yer tutucular olabilir.
 - `beschreibung` **zorunludur**: ekran okuyucular için resimde ne olduğunu anlatır.
 
 Diyagram görseli (Strichliste, sütun veya çubuk grafik):

@@ -1,0 +1,875 @@
+{
+  "$schema": "../../../schema/lernpaket.schema.json",
+  "status": "fertig",
+  "id": "zylinder",
+  "titel": "Zylinder: Oberfläche und Volumen",
+  "version": 1,
+  "kurzbeschreibung": "Du berechnest Grundfläche, Mantel, Oberfläche und Volumen von Zylindern und löst Sachaufgaben mit Litern und Rohren.",
+  "lehrplanBezug": {
+    "klasse": 4,
+    "kompetenzbereich": "Figuren und Körper",
+    "kompetenzen": [
+      "MS4-FK-01"
+    ],
+    "handlungsbereiche": [
+      "Darstellen und Interpretieren",
+      "Operieren",
+      "Vermuten und Begründen",
+      "Modellieren und Problemlösen"
+    ]
+  },
+  "vorwissenCheck": {
+    "einleitung": "Bevor wir starten: Kreis und Prisma.",
+    "aufgaben": [
+      {
+        "id": "vw-kreisfl",
+        "typ": "zahl",
+        "frage": "Ein Kreis hat r = 5 cm. Berechne seinen Flächeninhalt. Rechne mit **π ≈ 3,14**.",
+        "antwort": "78,5",
+        "format": "dezimal",
+        "einheit": "cm²",
+        "kompetenz": "MS3-FK-02",
+        "hilfen": [
+          "A = r² · π.",
+          "25 · 3,14."
+        ],
+        "loesungsweg": "78,5 cm²"
+      },
+      {
+        "id": "vw-umfang",
+        "typ": "zahl",
+        "frage": "Ein Kreis hat r = 10 cm. Berechne seinen Umfang. Rechne mit **π ≈ 3,14**.",
+        "antwort": "62,8",
+        "format": "dezimal",
+        "einheit": "cm",
+        "kompetenz": "MS3-FK-02",
+        "hilfen": [
+          "u = 2 · r · π.",
+          "20 · 3,14."
+        ],
+        "loesungsweg": "62,8 cm"
+      },
+      {
+        "id": "vw-prisma",
+        "typ": "zahl",
+        "frage": "Ein Prisma hat G = 12 cm² und h = 5 cm. Wie groß ist V?",
+        "antwort": "60",
+        "einheit": "cm³",
+        "kompetenz": "MS2-FK-04",
+        "hilfen": [
+          "V = G · h.",
+          "12 · 5."
+        ],
+        "loesungsweg": "60 cm³"
+      },
+      {
+        "id": "vw-liter",
+        "typ": "zahl",
+        "frage": "Wie viele Liter sind 3 dm³?",
+        "antwort": "3",
+        "einheit": "ℓ",
+        "kompetenz": "MS1-FK-04",
+        "hilfen": [
+          "1 dm³ = 1 ℓ.",
+          "3."
+        ],
+        "loesungsweg": "3 ℓ"
+      },
+      {
+        "id": "vw-radius",
+        "typ": "zahl",
+        "frage": "Ein Kreis hat den Durchmesser 14 cm. Wie groß ist der Radius?",
+        "antwort": "7",
+        "einheit": "cm",
+        "kompetenz": "MS3-FK-02",
+        "hilfen": [
+          "r = d : 2.",
+          "14 : 2."
+        ],
+        "loesungsweg": "7 cm"
+      }
+    ],
+    "bestehensgrenze": 0.6,
+    "beiNichtBestehen": {
+      "text": "Einige Grundlagen sitzen noch nicht ganz. Wiederhole zuerst den **Kreis** und **Prismen**. Du kannst aber auch gleich weitermachen.",
+      "empfehlung": [
+        "MS3-FK-02",
+        "MS2-FK-04"
+      ]
+    }
+  },
+  "erklaerung": {
+    "einleitung": "Dosen, Rohre, Kerzen: Ein Zylinder hat zwei gleiche Kreise als Boden und Deckel und einen gebogenen Mantel.",
+    "abschnitte": [
+      {
+        "titel": "Der Zylinder",
+        "text": "**r**: Radius des Bodenkreises\n**h**: Höhe (Abstand von Boden und Deckel)\nBoden und Deckel sind gleich große Kreise.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 8,
+            "hoehe": 8,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "koerper",
+                "form": "zylinder",
+                "mitte": [
+                  4,
+                  1
+                ],
+                "radius": 3,
+                "hoehe": 5,
+                "rText": "r",
+                "hText": "h"
+              }
+            ],
+            "beschreibung": "Zylinder: unten der Radius r, in der Mitte gestrichelt die Höhe h."
+          }
+        ]
+      },
+      {
+        "titel": "Mantelfläche",
+        "text": "Schneidest du den Mantel auf und rollst ihn ab, entsteht ein **Rechteck**:\nLänge = Umfang des Kreises = 2 · r · π\nBreite = Höhe h\n**M = 2 · r · π · h**"
+      },
+      {
+        "titel": "Oberfläche",
+        "text": "Oberfläche = Boden + Deckel + Mantel\n**O = 2 · r² · π + 2 · r · π · h**\nBeispiel r = 2 cm, h = 5 cm:\nO = 2 · 12,56 + 62,8 = 87,92 cm²"
+      },
+      {
+        "titel": "Volumen",
+        "text": "Wie beim Prisma: Grundfläche mal Höhe.\n**V = r² · π · h**\nBeispiel r = 3 cm, h = 10 cm:\nV = 9 · 3,14 · 10 = 282,6 cm³"
+      },
+      {
+        "titel": "Achtung",
+        "text": "Steht der **Durchmesser** d in der Angabe, zuerst **r = d : 2** rechnen!\n1 dm³ = 1 Liter: Rechnest du in dm, bekommst du direkt Liter."
+      }
+    ]
+  },
+  "musterbeispiele": [
+    {
+      "titel": "Getränkedose",
+      "aufgabe": "Eine Dose hat d = 6 cm und h = 10 cm. Wie viel passt hinein?",
+      "schritte": [
+        {
+          "schritt": "r = 3 cm",
+          "begruendung": "Durchmesser halbieren."
+        },
+        {
+          "schritt": "G = 9 · 3,14 = 28,26 cm²",
+          "begruendung": "Kreisfläche."
+        },
+        {
+          "schritt": "V = 28,26 · 10 = 282,6 cm³",
+          "begruendung": "Grundfläche mal Höhe."
+        }
+      ],
+      "ergebnis": "282,6 cm³ ≈ 0,28 ℓ"
+    },
+    {
+      "titel": "Etikett",
+      "aufgabe": "Wie groß ist das Etikett rund um diese Dose (ohne Überlappung)?",
+      "schritte": [
+        {
+          "schritt": "u = 6 · 3,14 = 18,84 cm",
+          "begruendung": "Umfang: d · π."
+        },
+        {
+          "schritt": "M = 18,84 · 10 = 188,4 cm²",
+          "begruendung": "Umfang mal Höhe."
+        }
+      ],
+      "ergebnis": "188,4 cm²"
+    }
+  ],
+  "ueben": {
+    "grundlagen": [
+      {
+        "vorlage": "grundflaeche",
+        "anzahl": 3
+      },
+      {
+        "id": "g-gh",
+        "typ": "zahl",
+        "frage": "Ein Zylinder hat die Grundfläche **G = 50 cm²** und die Höhe **h = 8 cm**. Wie groß ist sein Volumen?",
+        "antwort": "400",
+        "einheit": "cm³",
+        "kompetenz": "MS4-FK-01",
+        "handlungsbereich": "Operieren",
+        "hilfen": [
+          "V = G · h.",
+          "50 · 8."
+        ],
+        "loesungsweg": "V = 50 · 8 = 400 cm³"
+      },
+      {
+        "vorlage": "mantel",
+        "anzahl": 3
+      },
+      {
+        "id": "g-netz",
+        "typ": "auswahl",
+        "frage": "Aus welchen Flächen besteht das **Netz** eines Zylinders?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "2 Kreise und 1 Rechteck"
+          },
+          {
+            "id": "b",
+            "text": "1 Kreis und 1 Dreieck"
+          },
+          {
+            "id": "c",
+            "text": "2 Rechtecke und 1 Kreis"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS4-FK-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Boden, Deckel, Mantel.",
+          "Der Mantel wird abgerollt zum Rechteck."
+        ],
+        "loesungsweg": "Boden und Deckel sind Kreise, der Mantel ein Rechteck."
+      }
+    ],
+    "standard": [
+      {
+        "vorlage": "oberflaeche",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "volumen",
+        "anzahl": 3
+      },
+      {
+        "vorlage": "liter",
+        "anzahl": 2
+      },
+      {
+        "id": "s-kerze",
+        "typ": "zahl",
+        "frage": "Eine zylindrische Kerze hat r = 2 cm und h = 10 cm. Wie viel cm³ Wachs braucht man? Rechne mit **π ≈ 3,14**.",
+        "antwort": "125,6",
+        "format": "dezimal",
+        "einheit": "cm³",
+        "textaufgabe": true,
+        "kompetenz": "MS4-FK-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "V = r² · π · h.",
+          "4 · 3,14 · 10."
+        ],
+        "loesungsweg": "V = 125,6 cm³"
+      }
+    ],
+    "standardAHS": [
+      {
+        "vorlage": "hoehe",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "rohr",
+        "anzahl": 2
+      },
+      {
+        "id": "a-doppelt",
+        "typ": "auswahl",
+        "frage": "Der Radius eines Zylinders wird **verdoppelt**, die Höhe bleibt gleich. Was passiert mit dem Volumen?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Es wird 4-mal so groß."
+          },
+          {
+            "id": "b",
+            "text": "Es wird doppelt so groß."
+          },
+          {
+            "id": "c",
+            "text": "Es bleibt gleich."
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS4-FK-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "r kommt im Volumen **quadriert** vor.",
+          "(2r)² = 4r²"
+        ],
+        "loesungsweg": "V = r² · π · h: Doppelter Radius → (2r)² = 4 · r² → 4-faches Volumen."
+      },
+      {
+        "id": "a-liter",
+        "typ": "zahl",
+        "frage": "Ein Glas (Zylinder) hat innen r = 3 cm. Wie hoch steht **1 Liter** Wasser darin? Runde auf ganze cm. Rechne mit **π ≈ 3,14**.",
+        "antwort": "35",
+        "einheit": "cm",
+        "textaufgabe": true,
+        "kompetenz": "MS4-FK-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "1 ℓ = 1 000 cm³.",
+          "h = 1 000 : (9 · 3,14) = 1 000 : 28,26."
+        ],
+        "loesungsweg": "h = 1 000 : 28,26 ≈ 35,4 cm ≈ 35 cm"
+      }
+    ]
+  },
+  "vorlagen": [
+    {
+      "id": "grundflaeche",
+      "beschreibung": "Grundfläche (Kreis) eines Zylinders.",
+      "parameter": {
+        "r": {
+          "art": "ganz",
+          "min": 2,
+          "max": 15
+        },
+        "h": {
+          "art": "ganz",
+          "min": 3,
+          "max": 20
+        }
+      },
+      "aufgabe": {
+        "id": "grundflaeche-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein Zylinder hat den Radius **r = {r} cm**. Berechne die **Grundfläche G**. Rechne mit **π ≈ 3,14**.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 8,
+            "hoehe": 8,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "koerper",
+                "form": "zylinder",
+                "mitte": [
+                  4,
+                  1
+                ],
+                "radius": 3,
+                "hoehe": 5,
+                "rText": "r = {r} cm"
+              }
+            ],
+            "beschreibung": "Zylinder mit Radius {r} cm."
+          }
+        ],
+        "antwort": "{dez: r*r*314/100}",
+        "format": "dezimal",
+        "einheit": "cm²",
+        "kompetenz": "MS4-FK-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "umfang-statt-flaeche"
+        ],
+        "hilfen": [
+          "Die Grundfläche ist ein Kreis: G = r² · π.",
+          "{r}² = {r*r}"
+        ],
+        "loesungsweg": "G = {r}² · 3,14 = {r*r} · 3,14 = {dez: r*r*314/100} cm²"
+      }
+    },
+    {
+      "id": "mantel",
+      "beschreibung": "Mantelfläche eines Zylinders.",
+      "parameter": {
+        "r": {
+          "art": "ganz",
+          "min": 2,
+          "max": 12
+        },
+        "h": {
+          "art": "ganz",
+          "min": 3,
+          "max": 20
+        }
+      },
+      "aufgabe": {
+        "id": "mantel-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein Zylinder hat **r = {r} cm** und **h = {h} cm**. Berechne die **Mantelfläche M**. Rechne mit **π ≈ 3,14**.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 8,
+            "hoehe": 8,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "koerper",
+                "form": "zylinder",
+                "mitte": [
+                  4,
+                  1
+                ],
+                "radius": 3,
+                "hoehe": 5,
+                "rText": "r = {r} cm",
+                "hText": "h = {h} cm"
+              }
+            ],
+            "beschreibung": "Zylinder mit Radius {r} cm und Höhe {h} cm."
+          }
+        ],
+        "antwort": "{dez: r*h*628/100}",
+        "format": "dezimal",
+        "einheit": "cm²",
+        "kompetenz": "MS4-FK-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "nur-umfang"
+        ],
+        "hilfen": [
+          "Der Mantel ist aufgerollt ein Rechteck: Umfang mal Höhe.",
+          "u = 2 · {r} · 3,14 = {dez: r*628/100} cm"
+        ],
+        "loesungsweg": "M = 2 · r · π · h = {dez: r*628/100} · {h} = {dez: r*h*628/100} cm²"
+      }
+    },
+    {
+      "id": "oberflaeche",
+      "beschreibung": "Oberfläche eines Zylinders.",
+      "parameter": {
+        "r": {
+          "art": "ganz",
+          "min": 2,
+          "max": 10
+        },
+        "h": {
+          "art": "ganz",
+          "min": 3,
+          "max": 15
+        }
+      },
+      "aufgabe": {
+        "id": "oberflaeche-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein Zylinder hat **r = {r} cm** und **h = {h} cm**. Berechne die **Oberfläche O**. Rechne mit **π ≈ 3,14**.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 8,
+            "hoehe": 8,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "koerper",
+                "form": "zylinder",
+                "mitte": [
+                  4,
+                  1
+                ],
+                "radius": 3,
+                "hoehe": 5,
+                "rText": "r = {r} cm",
+                "hText": "h = {h} cm"
+              }
+            ],
+            "beschreibung": "Zylinder mit Radius {r} cm und Höhe {h} cm."
+          }
+        ],
+        "antwort": "{dez: r*(r+h)*628/100}",
+        "format": "dezimal",
+        "einheit": "cm²",
+        "kompetenz": "MS4-FK-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "ein-kreis",
+          "ohne-kreise"
+        ],
+        "hilfen": [
+          "O = 2 · G + M",
+          "G = {dez: r*r*314/100} cm², M = {dez: r*h*628/100} cm²"
+        ],
+        "loesungsweg": "O = 2 · {dez: r*r*314/100} + {dez: r*h*628/100} = {dez: r*(r+h)*628/100} cm²"
+      }
+    },
+    {
+      "id": "volumen",
+      "beschreibung": "Volumen eines Zylinders aus dem Durchmesser.",
+      "parameter": {
+        "r": {
+          "art": "ganz",
+          "min": 1,
+          "max": 10
+        },
+        "h": {
+          "art": "ganz",
+          "min": 2,
+          "max": 20
+        }
+      },
+      "aufgabe": {
+        "id": "volumen-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein Zylinder hat den Durchmesser **d = {2*r} cm** und die Höhe **h = {h} cm**. Berechne das **Volumen V**. Rechne mit **π ≈ 3,14**.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 8,
+            "hoehe": 8,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "koerper",
+                "form": "zylinder",
+                "mitte": [
+                  4,
+                  1
+                ],
+                "radius": 3,
+                "hoehe": 5,
+                "rText": "d = {2*r} cm",
+                "hText": "h = {h} cm"
+              }
+            ],
+            "beschreibung": "Zylinder mit Durchmesser {2*r} cm und Höhe {h} cm."
+          }
+        ],
+        "antwort": "{dez: r*r*h*314/100}",
+        "format": "dezimal",
+        "einheit": "cm³",
+        "kompetenz": "MS4-FK-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "durchmesser-statt-radius",
+          "nicht-quadriert"
+        ],
+        "hilfen": [
+          "V = G · h = r² · π · h",
+          "Achtung: r = d : 2 = {r} cm"
+        ],
+        "loesungsweg": "V = {r}² · 3,14 · {h} = {dez: r*r*314/100} · {h} = {dez: r*r*h*314/100} cm³"
+      }
+    },
+    {
+      "id": "liter",
+      "beschreibung": "Fassungsvermögen in Litern.",
+      "parameter": {
+        "r": {
+          "art": "ganz",
+          "min": 2,
+          "max": 6
+        },
+        "h": {
+          "art": "ganz",
+          "min": 4,
+          "max": 12
+        },
+        "t": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "w": "Eine Regentonne"
+            },
+            {
+              "w": "Ein Aquarium in Zylinderform"
+            },
+            {
+              "w": "Ein Kochtopf"
+            },
+            {
+              "w": "Ein Wassertank"
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "liter-aufgabe",
+        "typ": "zahl",
+        "frage": "{t.w} hat innen den Radius **{r} dm** und ist **{h} dm** hoch. Wie viele **Liter** passen hinein? Rechne mit **π ≈ 3,14**.",
+        "antwort": "{dez: r*r*h*314/100}",
+        "format": "dezimal",
+        "einheit": "ℓ",
+        "textaufgabe": true,
+        "kompetenz": "MS4-FK-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "nicht-quadriert"
+        ],
+        "hilfen": [
+          "V = r² · π · h in dm³.",
+          "1 dm³ = 1 ℓ"
+        ],
+        "loesungsweg": "V = {r}² · 3,14 · {h} = {dez: r*r*h*314/100} dm³ = {dez: r*r*h*314/100} ℓ"
+      }
+    },
+    {
+      "id": "hoehe",
+      "beschreibung": "Höhe aus dem Volumen. (Standard AHS)",
+      "parameter": {
+        "r": {
+          "art": "ganz",
+          "min": 2,
+          "max": 8
+        },
+        "h": {
+          "art": "ganz",
+          "min": 2,
+          "max": 20
+        }
+      },
+      "aufgabe": {
+        "id": "hoehe-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein Zylinder hat **r = {r} cm** und das Volumen **V = {dez: r*r*h*314/100} cm³**. Wie hoch ist er? Rechne mit **π ≈ 3,14**.",
+        "antwort": "{h}",
+        "einheit": "cm",
+        "kompetenz": "MS4-FK-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "fehler": [
+          "nicht-quadriert-h"
+        ],
+        "hilfen": [
+          "V = G · h, also h = V : G.",
+          "G = {r}² · 3,14 = {dez: r*r*314/100} cm²"
+        ],
+        "loesungsweg": "h = {dez: r*r*h*314/100} : {dez: r*r*314/100} = {h} cm"
+      }
+    },
+    {
+      "id": "rohr",
+      "beschreibung": "Hohlzylinder (Rohr). (Standard AHS)",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 3,
+          "max": 10
+        },
+        "b": {
+          "art": "ganz",
+          "min": 1,
+          "max": 8
+        },
+        "h": {
+          "art": "ganz",
+          "min": 5,
+          "max": 30
+        }
+      },
+      "aufgabe": {
+        "id": "rohr-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein Betonrohr ist **{h} dm** lang. Außen hat es den Radius **{a} dm**, innen **{b} dm**. Wie viel dm³ Beton stecken darin? Rechne mit **π ≈ 3,14**.",
+        "antwort": "{dez: (a*a-b*b)*h*314/100}",
+        "format": "dezimal",
+        "einheit": "dm³",
+        "textaufgabe": true,
+        "kompetenz": "MS4-FK-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "radien-subtrahiert"
+        ],
+        "hilfen": [
+          "V = großer Zylinder − kleiner Zylinder",
+          "({a}² − {b}²) · 3,14 · {h}"
+        ],
+        "loesungsweg": "V = ({a*a} − {b*b}) · 3,14 · {h} = {a*a-b*b} · 3,14 · {h} = {dez: (a*a-b*b)*h*314/100} dm³"
+      },
+      "bedingungen": [
+        {
+          "art": "absteigend",
+          "parameter": [
+            "a",
+            "b"
+          ]
+        }
+      ]
+    }
+  ],
+  "fehlerkatalog": [
+    {
+      "id": "umfang-statt-flaeche",
+      "beschreibung": "Umfang statt Fläche.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{dez: r*628/100}"
+      },
+      "rueckmeldung": "Das ist der **Umfang** des Kreises (2 · r · π). Die Fläche ist **r² · π**."
+    },
+    {
+      "id": "nur-umfang",
+      "beschreibung": "Nicht mit h multipliziert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{dez: r*628/100}"
+      },
+      "rueckmeldung": "Das ist erst der **Umfang**. Der Mantel ist ein Rechteck: Umfang **mal Höhe**."
+    },
+    {
+      "id": "ein-kreis",
+      "beschreibung": "Nur ein Kreis gerechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{dez: r*(r+2*h)*314/100}"
+      },
+      "rueckmeldung": "Ein Zylinder hat **zwei** Kreise: Boden und Deckel."
+    },
+    {
+      "id": "ohne-kreise",
+      "beschreibung": "Nur der Mantel.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{dez: r*h*628/100}"
+      },
+      "rueckmeldung": "Das ist nur der **Mantel**. Addiere noch Boden und Deckel."
+    },
+    {
+      "id": "durchmesser-statt-radius",
+      "beschreibung": "Mit dem Durchmesser gerechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{dez: 4*r*r*h*314/100}"
+      },
+      "rueckmeldung": "Du hast mit dem **Durchmesser** gerechnet. In die Formel kommt der **Radius** r = d : 2."
+    },
+    {
+      "id": "nicht-quadriert",
+      "beschreibung": "r nicht quadriert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{dez: r*h*314/100}"
+      },
+      "rueckmeldung": "Die Grundfläche ist **r² · π** – r muss quadriert werden."
+    },
+    {
+      "id": "nicht-quadriert-h",
+      "beschreibung": "Durch r · π statt r² · π dividiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{r*h}"
+      },
+      "rueckmeldung": "Dividiere durch die **Grundfläche** r² · π, nicht durch r · π."
+    },
+    {
+      "id": "radien-subtrahiert",
+      "beschreibung": "Radien subtrahiert, dann quadriert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{dez: (a-b)*(a-b)*h*314/100}"
+      },
+      "rueckmeldung": "Rechne **beide** Zylinder einzeln: a² − b² ist nicht dasselbe wie (a − b)²."
+    }
+  ],
+  "hausuebung": {
+    "einleitung": "Deine Hausübung: Kreis mal Höhe – und den Durchmesser nicht vergessen.",
+    "aufgaben": [
+      {
+        "vorlage": "grundflaeche",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "mantel",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "volumen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "liter",
+        "anzahl": 1
+      },
+      {
+        "id": "h-litfass",
+        "typ": "zahl",
+        "frage": "Eine Litfaßsäule hat **r = 0,5 m** und ist **3 m** hoch. Wie viel m² Plakatfläche hat der Mantel? Rechne mit **π ≈ 3,14**.",
+        "antwort": "9,42",
+        "format": "dezimal",
+        "einheit": "m²",
+        "textaufgabe": true,
+        "kompetenz": "MS4-FK-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "M = 2 · r · π · h.",
+          "1 · 3,14 · 3."
+        ],
+        "loesungsweg": "M = 2 · 0,5 · 3,14 · 3 = 9,42 m²"
+      }
+    ]
+  },
+  "wiederholung": {
+    "abstaendeTage": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "aufgaben": [
+      {
+        "vorlage": "grundflaeche",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "mantel",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "oberflaeche",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "volumen",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "liter",
+        "anzahl": 1
+      }
+    ]
+  },
+  "lernzielkontrolle": {
+    "einleitung": "Jetzt kannst du zeigen, was du gelernt hast – wie bei einer kleinen Schularbeit. Es gibt keine Tipps und du hast pro Aufgabe einen Versuch. Am Ende siehst du, was du schon sicher kannst und was du noch üben solltest.",
+    "aufgaben": [
+      {
+        "vorlage": "grundflaeche",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "mantel",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "grundflaeche",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "oberflaeche",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "volumen",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "liter",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "volumen",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "hoehe",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "rohr",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "hoehe",
+        "niveau": "standardAHS"
+      }
+    ]
+  }
+}

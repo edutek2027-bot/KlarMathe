@@ -146,6 +146,13 @@ const geometrieBild = z.strictObject({
           /** white inside, e.g. the hole of a ring (draw it after the outer circle) */
           leer: z.boolean().default(false),
         }),
+        /** a solid of revolution in oblique view: "mitte" is the centre of the base (sphere: of the sphere);
+         *  hidden edges are dashed; rText and hText label radius and height (e.g. "r = 3 cm") */
+        z.strictObject({
+          typ: z.literal("koerper"), form: z.enum(["zylinder", "kegel", "kugel"]), mitte: gitterpunkt,
+          radius: z.number().min(1).max(6), hoehe: z.number().min(1).max(10).optional(),
+          rText: elementName, hText: elementName,
+        }),
         /** a filled polygon, e.g. a rectangle */
         z.strictObject({ typ: z.literal("vieleck"), punkte: z.array(gitterpunkt).min(3).max(8), name: elementName }),
       ]),

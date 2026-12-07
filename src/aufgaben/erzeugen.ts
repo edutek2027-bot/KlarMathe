@@ -180,6 +180,7 @@ export function erzeugeAusVorlage(vorlage: Vorlage, seed: number): KonkreteAufga
           e.start = alsKoordinate(e.start, "start", vorlage.id, 360);
         }
         if (e.typ === "winkelmesser") e.bei = [k(e.bei[0], "bei"), k(e.bei[1], "bei")];
+        if (e.typ === "koerper") e.mitte = [k(e.mitte[0], "mitte"), k(e.mitte[1], "mitte")];
         if (e.typ === "kreis") e.mitte = [k(e.mitte[0], "mitte"), k(e.mitte[1], "mitte")];
         if (e.typ === "vieleck") e.punkte = e.punkte.map((q) => [k(q[0], "punkte"), k(q[1], "punkte")] as [number, number]);
         if (e.typ === "rechterWinkel" || e.typ === "winkel") { e.bei = [k(e.bei[0], "bei"), k(e.bei[1], "bei")]; e.a = [k(e.a[0], "a"), k(e.a[1], "a")]; e.b = [k(e.b[0], "b"), k(e.b[1], "b")]; }
