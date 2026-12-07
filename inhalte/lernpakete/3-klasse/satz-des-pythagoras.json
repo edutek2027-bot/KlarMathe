@@ -1,0 +1,1186 @@
+{
+  "$schema": "../../../schema/lernpaket.schema.json",
+  "status": "fertig",
+  "id": "satz-des-pythagoras",
+  "titel": "Der Satz des Pythagoras",
+  "version": 1,
+  "kurzbeschreibung": "Du kennst Katheten und Hypotenuse, berechnest fehlende Seiten im rechtwinkligen Dreieck und wendest den Satz des Pythagoras im Alltag und in Figuren und Körpern an.",
+  "lehrplanBezug": {
+    "klasse": 3,
+    "kompetenzbereich": "Figuren und Körper",
+    "kompetenzen": [
+      "MS3-FK-01"
+    ],
+    "handlungsbereiche": [
+      "Darstellen und Interpretieren",
+      "Operieren",
+      "Vermuten und Begründen",
+      "Modellieren und Problemlösen"
+    ]
+  },
+  "vorwissenCheck": {
+    "einleitung": "Bevor wir starten: Quadratzahlen, Wurzeln und rechtwinklige Dreiecke.",
+    "aufgaben": [
+      {
+        "id": "vw-quadrat",
+        "typ": "zahl",
+        "frage": "Berechne: 12²",
+        "antwort": "144",
+        "kompetenz": "MS3-ZM-03",
+        "hilfen": [
+          "12 · 12.",
+          "120 + 24."
+        ],
+        "loesungsweg": "144"
+      },
+      {
+        "id": "vw-wurzel",
+        "typ": "zahl",
+        "frage": "Berechne: √169",
+        "antwort": "13",
+        "kompetenz": "MS3-ZM-03",
+        "hilfen": [
+          "Welche Zahl mal sich selbst?",
+          "13 · 13."
+        ],
+        "loesungsweg": "13"
+      },
+      {
+        "id": "vw-summe",
+        "typ": "zahl",
+        "frage": "Berechne: 6² + 8²",
+        "antwort": "100",
+        "kompetenz": "MS3-ZM-03",
+        "hilfen": [
+          "36 + 64.",
+          "Erst quadrieren, dann addieren."
+        ],
+        "loesungsweg": "100"
+      },
+      {
+        "id": "vw-rechtwinklig",
+        "typ": "auswahl",
+        "frage": "Wie groß ist in einem rechtwinkligen Dreieck der größte Winkel?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "60°"
+          },
+          {
+            "id": "b",
+            "text": "90°"
+          },
+          {
+            "id": "c",
+            "text": "180°"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS2-FK-01",
+        "hilfen": [
+          "Rechter Winkel.",
+          "Ein Viertel einer Drehung."
+        ],
+        "loesungsweg": "90°"
+      },
+      {
+        "id": "vw-flaeche",
+        "typ": "zahl",
+        "frage": "Ein Dreieck hat g = 10 cm und h = 6 cm. Wie groß ist sein Flächeninhalt?",
+        "antwort": "30",
+        "einheit": "cm²",
+        "kompetenz": "MS2-FK-03",
+        "hilfen": [
+          "g · h : 2.",
+          "60 : 2."
+        ],
+        "loesungsweg": "30 cm²"
+      }
+    ],
+    "bestehensgrenze": 0.6,
+    "beiNichtBestehen": {
+      "text": "Einige Grundlagen sitzen noch nicht ganz. Wiederhole zuerst **Potenzen, Zehnerpotenzen und Quadratwurzeln** und **Dreiecke**. Du kannst aber auch gleich weitermachen.",
+      "empfehlung": [
+        "MS3-ZM-03",
+        "MS2-FK-01"
+      ]
+    }
+  },
+  "erklaerung": {
+    "einleitung": "Einer der berühmtesten Sätze der Mathematik: Er verbindet die drei Seiten jedes rechtwinkligen Dreiecks.",
+    "abschnitte": [
+      {
+        "titel": "Katheten und Hypotenuse",
+        "text": "Im rechtwinkligen Dreieck heißen die beiden Seiten am rechten Winkel **Katheten** (a, b). Die längste Seite, gegenüber dem rechten Winkel, heißt **Hypotenuse** (c).",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 14,
+            "hoehe": 9,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    9,
+                    1
+                  ],
+                  [
+                    9,
+                    7
+                  ]
+                ]
+              },
+              {
+                "typ": "rechterWinkel",
+                "bei": [
+                  9,
+                  1
+                ],
+                "a": [
+                  8,
+                  1
+                ],
+                "b": [
+                  9,
+                  2
+                ]
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  9,
+                  1
+                ],
+                "bis": [
+                  1,
+                  1
+                ],
+                "name": "b",
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  9,
+                  7
+                ],
+                "bis": [
+                  9,
+                  1
+                ],
+                "name": "a",
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  1,
+                  1
+                ],
+                "bis": [
+                  9,
+                  7
+                ],
+                "name": "c",
+                "endpunkte": false
+              }
+            ],
+            "beschreibung": "Ein rechtwinkliges Dreieck: Die beiden Seiten am rechten Winkel heißen Katheten a und b, die längste Seite gegenüber dem rechten Winkel heißt Hypotenuse c."
+          }
+        ]
+      },
+      {
+        "titel": "Der Satz des Pythagoras",
+        "text": "In jedem rechtwinkligen Dreieck gilt:\n**a² + b² = c²**\nDie Quadrate über den Katheten sind zusammen **so groß** wie das Quadrat über der Hypotenuse.\nBeispiel: 3² + 4² = 9 + 16 = 25 = 5²"
+      },
+      {
+        "titel": "Hypotenuse berechnen",
+        "text": "c = √(a² + b²)\na = 6 cm, b = 8 cm: c² = 36 + 64 = 100 → c = 10 cm\nAchtung: c ist **nicht** a + b!"
+      },
+      {
+        "titel": "Kathete berechnen",
+        "text": "Ist die Hypotenuse bekannt, wird **subtrahiert**:\nb² = c² − a² → b = √(c² − a²)\nc = 13 cm, a = 5 cm: b² = 169 − 25 = 144 → b = 12 cm"
+      },
+      {
+        "titel": "Pythagoras im Alltag",
+        "text": "Überall, wo ein **rechter Winkel** ist: Leiter an der Wand, Diagonale eines Rechtecks oder Bildschirms, Höhe eines gleichschenkligen Dreiecks, Raumdiagonale eines Quaders.\nTipp: Mach immer eine **Skizze** und markiere den rechten Winkel und die Hypotenuse."
+      },
+      {
+        "titel": "Ist es rechtwinklig?",
+        "text": "Umgekehrt gilt auch: Wenn a² + b² = c² ist, dann ist das Dreieck rechtwinklig.\n5, 12, 13: 25 + 144 = 169 = 13² ✓ rechtwinklig\nSolche Zahlentripel heißen **pythagoreische Tripel**."
+      }
+    ]
+  },
+  "musterbeispiele": [
+    {
+      "titel": "Hypotenuse",
+      "aufgabe": "Ein Fernseher ist 80 cm breit und 60 cm hoch. Wie lang ist die Bildschirmdiagonale?",
+      "schritte": [
+        {
+          "schritt": "d² = 80² + 60² = 6 400 + 3 600 = 10 000",
+          "begruendung": "Die Diagonale ist die Hypotenuse."
+        },
+        {
+          "schritt": "d = √10 000 = 100",
+          "begruendung": "Wurzel ziehen."
+        }
+      ],
+      "ergebnis": "Die Diagonale ist 100 cm lang."
+    },
+    {
+      "titel": "Kathete",
+      "aufgabe": "Eine 2,5 m lange Leiter steht 0,7 m von der Wand entfernt. Wie hoch reicht sie?",
+      "schritte": [
+        {
+          "schritt": "h² = 2,5² − 0,7² = 6,25 − 0,49 = 5,76",
+          "begruendung": "Die Leiter ist die Hypotenuse."
+        },
+        {
+          "schritt": "h = √5,76 = 2,4",
+          "begruendung": "Wurzel ziehen."
+        }
+      ],
+      "ergebnis": "Sie reicht 2,4 m hoch."
+    }
+  ],
+  "ueben": {
+    "grundlagen": [
+      {
+        "vorlage": "hypotenuse",
+        "anzahl": 3
+      },
+      {
+        "vorlage": "kathete",
+        "anzahl": 2
+      },
+      {
+        "id": "g-hypotenuse",
+        "typ": "auswahl",
+        "frage": "Welche Seite ist in einem rechtwinkligen Dreieck die **Hypotenuse**?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "die kürzeste Seite"
+          },
+          {
+            "id": "b",
+            "text": "die Seite gegenüber dem rechten Winkel"
+          },
+          {
+            "id": "c",
+            "text": "jede Seite am rechten Winkel"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS3-FK-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Sie ist die längste Seite.",
+          "Gegenüber vom 90°-Winkel."
+        ],
+        "loesungsweg": "Die Hypotenuse liegt gegenüber dem rechten Winkel und ist die längste Seite."
+      },
+      {
+        "id": "g-formel",
+        "typ": "auswahl",
+        "frage": "Die Katheten heißen x und y, die Hypotenuse z. Welche Formel stimmt?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "x² + y² = z²"
+          },
+          {
+            "id": "b",
+            "text": "x² + z² = y²"
+          },
+          {
+            "id": "c",
+            "text": "x + y = z"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS3-FK-01",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Katheten zum Quadrat addieren.",
+          "= Hypotenuse zum Quadrat."
+        ],
+        "loesungsweg": "x² + y² = z²"
+      }
+    ],
+    "standard": [
+      {
+        "vorlage": "kathete",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "diagonale",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "leiter",
+        "anzahl": 2
+      },
+      {
+        "id": "s-pruefen",
+        "typ": "auswahl",
+        "frage": "Welches Dreieck ist **rechtwinklig**?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Seiten 4, 5, 6"
+          },
+          {
+            "id": "b",
+            "text": "Seiten 9, 12, 15"
+          },
+          {
+            "id": "c",
+            "text": "Seiten 5, 6, 8"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS3-FK-01",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Prüfe: kleinere zwei Quadrate addieren.",
+          "81 + 144 = ?"
+        ],
+        "loesungsweg": "9² + 12² = 81 + 144 = 225 = 15² ✓"
+      },
+      {
+        "id": "s-runden",
+        "typ": "zahl",
+        "frage": "Ein rechtwinkliges Dreieck hat die Katheten 3 cm und 5 cm. Berechne die Hypotenuse auf **eine Dezimalstelle** genau.",
+        "antwort": "5,8",
+        "einheit": "cm",
+        "format": "dezimal",
+        "kompetenz": "MS3-FK-01",
+        "handlungsbereich": "Operieren",
+        "hilfen": [
+          "c² = 9 + 25 = 34.",
+          "√34 mit dem Taschenrechner: 5,83…"
+        ],
+        "loesungsweg": "c = √34 ≈ 5,8 cm"
+      }
+    ],
+    "standardAHS": [
+      {
+        "vorlage": "hoehe-gleichschenklig",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "raumdiagonale",
+        "anzahl": 2
+      },
+      {
+        "id": "a-weg",
+        "typ": "zahl",
+        "frage": "Ein rechteckiger Park ist **120 m** lang und **50 m** breit. Wie viele Meter spart man, wenn man **diagonal** durch den Park geht statt am Rand entlang?",
+        "antwort": "40",
+        "einheit": "m",
+        "textaufgabe": true,
+        "kompetenz": "MS3-FK-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Diagonale: √(120² + 50²).",
+          "Am Rand: 120 + 50."
+        ],
+        "loesungsweg": "Diagonale = √(14 400 + 2 500) = √16 900 = 130 m. Am Rand: 170 m. Ersparnis: 40 m."
+      }
+    ]
+  },
+  "vorlagen": [
+    {
+      "id": "hypotenuse",
+      "beschreibung": "Hypotenuse aus zwei Katheten berechnen.",
+      "parameter": {
+        "t": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "a": 3,
+              "b": 4,
+              "c": 5
+            },
+            {
+              "a": 5,
+              "b": 12,
+              "c": 13
+            },
+            {
+              "a": 8,
+              "b": 15,
+              "c": 17
+            },
+            {
+              "a": 7,
+              "b": 24,
+              "c": 25
+            },
+            {
+              "a": 20,
+              "b": 21,
+              "c": 29
+            },
+            {
+              "a": 9,
+              "b": 40,
+              "c": 41
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "c": 10
+            }
+          ]
+        },
+        "k": {
+          "art": "ganz",
+          "min": 1,
+          "max": 3
+        }
+      },
+      "aufgabe": {
+        "id": "hypotenuse-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein rechtwinkliges Dreieck hat die Katheten **a = {t.a*k} cm** und **b = {t.b*k} cm**. Berechne die Hypotenuse c. (Skizze nicht maßstabgetreu)",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 14,
+            "hoehe": 9,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    11,
+                    1
+                  ],
+                  [
+                    11,
+                    7
+                  ]
+                ]
+              },
+              {
+                "typ": "rechterWinkel",
+                "bei": [
+                  11,
+                  1
+                ],
+                "a": [
+                  10,
+                  1
+                ],
+                "b": [
+                  11,
+                  2
+                ]
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  11,
+                  1
+                ],
+                "bis": [
+                  1,
+                  1
+                ],
+                "name": "{t.b*k} cm",
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  11,
+                  7
+                ],
+                "bis": [
+                  11,
+                  1
+                ],
+                "name": "{t.a*k} cm",
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  1,
+                  1
+                ],
+                "bis": [
+                  11,
+                  7
+                ],
+                "name": "c = ?",
+                "endpunkte": false
+              }
+            ],
+            "beschreibung": "Skizze eines rechtwinkligen Dreiecks: Katheten a = {t.a*k} cm und b = {t.b*k} cm, die Hypotenuse c ist gesucht."
+          }
+        ],
+        "antwort": "{t.c*k}",
+        "einheit": "cm",
+        "kompetenz": "MS3-FK-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "katheten-addiert",
+          "ohne-wurzel"
+        ],
+        "hilfen": [
+          "c² = a² + b²",
+          "c² = {t.a*k}² + {t.b*k}² = {(t.a*k)^2} + {(t.b*k)^2} = {(t.c*k)^2}. Jetzt noch die Wurzel ziehen."
+        ],
+        "loesungsweg": "c² = {(t.a*k)^2} + {(t.b*k)^2} = {(t.c*k)^2}\nc = √{(t.c*k)^2} = {t.c*k} cm"
+      }
+    },
+    {
+      "id": "kathete",
+      "beschreibung": "Kathete aus Hypotenuse und Kathete berechnen.",
+      "parameter": {
+        "t": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "a": 3,
+              "b": 4,
+              "c": 5
+            },
+            {
+              "a": 5,
+              "b": 12,
+              "c": 13
+            },
+            {
+              "a": 8,
+              "b": 15,
+              "c": 17
+            },
+            {
+              "a": 7,
+              "b": 24,
+              "c": 25
+            },
+            {
+              "a": 20,
+              "b": 21,
+              "c": 29
+            },
+            {
+              "a": 9,
+              "b": 40,
+              "c": 41
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "c": 10
+            }
+          ]
+        },
+        "k": {
+          "art": "ganz",
+          "min": 1,
+          "max": 3
+        }
+      },
+      "aufgabe": {
+        "id": "kathete-aufgabe",
+        "typ": "zahl",
+        "frage": "In einem rechtwinkligen Dreieck ist die Hypotenuse **c = {t.c*k} cm** und eine Kathete **a = {t.a*k} cm**. Berechne die andere Kathete b. (Skizze nicht maßstabgetreu)",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 14,
+            "hoehe": 9,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    11,
+                    1
+                  ],
+                  [
+                    11,
+                    7
+                  ]
+                ]
+              },
+              {
+                "typ": "rechterWinkel",
+                "bei": [
+                  11,
+                  1
+                ],
+                "a": [
+                  10,
+                  1
+                ],
+                "b": [
+                  11,
+                  2
+                ]
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  11,
+                  1
+                ],
+                "bis": [
+                  1,
+                  1
+                ],
+                "name": "b = ?",
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  11,
+                  7
+                ],
+                "bis": [
+                  11,
+                  1
+                ],
+                "name": "{t.a*k} cm",
+                "endpunkte": false
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  1,
+                  1
+                ],
+                "bis": [
+                  11,
+                  7
+                ],
+                "name": "{t.c*k} cm",
+                "endpunkte": false
+              }
+            ],
+            "beschreibung": "Skizze eines rechtwinkligen Dreiecks: Kathete a = {t.a*k} cm, Hypotenuse c = {t.c*k} cm, die Kathete b ist gesucht."
+          }
+        ],
+        "antwort": "{t.b*k}",
+        "einheit": "cm",
+        "kompetenz": "MS3-FK-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "kathete-differenz",
+          "kathete-ohne-wurzel"
+        ],
+        "hilfen": [
+          "Die Hypotenuse ist die **längste** Seite: b² = c² − a²",
+          "b² = {(t.c*k)^2} − {(t.a*k)^2} = {(t.b*k)^2}"
+        ],
+        "loesungsweg": "b² = {(t.c*k)^2} − {(t.a*k)^2} = {(t.b*k)^2}\nb = √{(t.b*k)^2} = {t.b*k} cm"
+      }
+    },
+    {
+      "id": "diagonale",
+      "beschreibung": "Diagonale eines Rechtecks.",
+      "parameter": {
+        "t": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "a": 3,
+              "b": 4,
+              "c": 5
+            },
+            {
+              "a": 5,
+              "b": 12,
+              "c": 13
+            },
+            {
+              "a": 8,
+              "b": 15,
+              "c": 17
+            },
+            {
+              "a": 7,
+              "b": 24,
+              "c": 25
+            },
+            {
+              "a": 20,
+              "b": 21,
+              "c": 29
+            },
+            {
+              "a": 9,
+              "b": 40,
+              "c": 41
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "c": 10
+            }
+          ]
+        },
+        "k": {
+          "art": "ganz",
+          "min": 1,
+          "max": 3
+        },
+        "e": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "e": "cm"
+            },
+            {
+              "e": "m"
+            },
+            {
+              "e": "dm"
+            }
+          ]
+        }
+      },
+      "aufgabe": {
+        "id": "diagonale-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein Rechteck ist **{t.b*k} {e.e}** lang und **{t.a*k} {e.e}** breit. Wie lang ist seine Diagonale?",
+        "antwort": "{t.c*k}",
+        "einheit": "{e.e}",
+        "kompetenz": "MS3-FK-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "diag-addiert"
+        ],
+        "hilfen": [
+          "Die Diagonale teilt das Rechteck in zwei **rechtwinklige Dreiecke**. Sie ist die Hypotenuse.",
+          "d² = {t.b*k}² + {t.a*k}²"
+        ],
+        "loesungsweg": "d² = {(t.b*k)^2} + {(t.a*k)^2} = {(t.c*k)^2}, d = {t.c*k} {e.e}"
+      }
+    },
+    {
+      "id": "leiter",
+      "beschreibung": "Leiter an der Wand.",
+      "parameter": {
+        "t": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "a": 6,
+              "b": 8,
+              "c": 10
+            },
+            {
+              "a": 5,
+              "b": 12,
+              "c": 13
+            },
+            {
+              "a": 7,
+              "b": 24,
+              "c": 25
+            },
+            {
+              "a": 9,
+              "b": 12,
+              "c": 15
+            },
+            {
+              "a": 8,
+              "b": 15,
+              "c": 17
+            }
+          ]
+        },
+        "k": {
+          "art": "ganz",
+          "min": 1,
+          "max": 4
+        }
+      },
+      "aufgabe": {
+        "id": "leiter-aufgabe",
+        "typ": "zahl",
+        "frage": "Eine **{dez: t.c*k/10} m** lange Leiter lehnt an einer Wand. Ihr Fuß steht **{dez: t.a*k/10} m** von der Wand entfernt. In welcher Höhe berührt sie die Wand? (Dezimalzahl)",
+        "antwort": "{dez: t.b*k/10}",
+        "einheit": "m",
+        "format": "dezimal",
+        "textaufgabe": true,
+        "kompetenz": "MS3-FK-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "leiter-differenz"
+        ],
+        "hilfen": [
+          "Wand, Boden und Leiter bilden ein rechtwinkliges Dreieck. Die **Leiter** ist die Hypotenuse.",
+          "h² = {dez: t.c*k/10}² − {dez: t.a*k/10}²"
+        ],
+        "loesungsweg": "h² = {dez: (t.c*k)^2/100} − {dez: (t.a*k)^2/100} = {dez: (t.b*k)^2/100}\nh = {dez: t.b*k/10} m"
+      }
+    },
+    {
+      "id": "hoehe-gleichschenklig",
+      "beschreibung": "Höhe und Fläche eines gleichschenkligen Dreiecks. (Standard AHS)",
+      "parameter": {
+        "t": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "a": 3,
+              "b": 4,
+              "c": 5
+            },
+            {
+              "a": 5,
+              "b": 12,
+              "c": 13
+            },
+            {
+              "a": 8,
+              "b": 15,
+              "c": 17
+            },
+            {
+              "a": 7,
+              "b": 24,
+              "c": 25
+            },
+            {
+              "a": 20,
+              "b": 21,
+              "c": 29
+            },
+            {
+              "a": 9,
+              "b": 40,
+              "c": 41
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "c": 10
+            }
+          ]
+        },
+        "k": {
+          "art": "ganz",
+          "min": 1,
+          "max": 3
+        }
+      },
+      "aufgabe": {
+        "id": "hoehe-gleichschenklig-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein gleichschenkliges Dreieck hat die Basis **{2*t.a*k} cm** und die Schenkel **{t.c*k} cm**. Berechne seinen **Flächeninhalt**.",
+        "antwort": "{t.a*t.b*k*k}",
+        "einheit": "cm²",
+        "kompetenz": "MS3-FK-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "fehler": [
+          "schenkel-als-hoehe"
+        ],
+        "hilfen": [
+          "Die Höhe teilt das Dreieck in zwei rechtwinklige Dreiecke mit den Katheten {t.a*k} cm (halbe Basis) und h.",
+          "h² = {t.c*k}² − {t.a*k}². Dann A = g · h : 2."
+        ],
+        "loesungsweg": "h² = {(t.c*k)^2} − {(t.a*k)^2} = {(t.b*k)^2}, h = {t.b*k} cm\nA = {2*t.a*k} · {t.b*k} : 2 = {t.a*t.b*k*k} cm²"
+      }
+    },
+    {
+      "id": "raumdiagonale",
+      "beschreibung": "Raumdiagonale eines Quaders. (Standard AHS)",
+      "parameter": {
+        "q": {
+          "art": "wahl",
+          "optionen": [
+            {
+              "a": 1,
+              "b": 2,
+              "c": 2,
+              "d": 3
+            },
+            {
+              "a": 2,
+              "b": 3,
+              "c": 6,
+              "d": 7
+            },
+            {
+              "a": 1,
+              "b": 4,
+              "c": 8,
+              "d": 9
+            },
+            {
+              "a": 4,
+              "b": 4,
+              "c": 7,
+              "d": 9
+            },
+            {
+              "a": 2,
+              "b": 6,
+              "c": 9,
+              "d": 11
+            },
+            {
+              "a": 6,
+              "b": 6,
+              "c": 7,
+              "d": 11
+            }
+          ]
+        },
+        "k": {
+          "art": "ganz",
+          "min": 1,
+          "max": 4
+        }
+      },
+      "aufgabe": {
+        "id": "raumdiagonale-aufgabe",
+        "typ": "zahl",
+        "frage": "Ein Quader hat die Kanten **{q.a*k} cm**, **{q.b*k} cm** und **{q.c*k} cm**. Wie lang ist seine **Raumdiagonale**?",
+        "antwort": "{q.d*k}",
+        "einheit": "cm",
+        "kompetenz": "MS3-FK-01",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "kanten-addiert"
+        ],
+        "hilfen": [
+          "Zweimal Pythagoras: zuerst die Diagonale der Grundfläche, dann die Raumdiagonale.",
+          "d² = a² + b² + c²"
+        ],
+        "loesungsweg": "d² = {(q.a*k)^2} + {(q.b*k)^2} + {(q.c*k)^2} = {(q.d*k)^2}, d = {q.d*k} cm"
+      }
+    }
+  ],
+  "fehlerkatalog": [
+    {
+      "id": "katheten-addiert",
+      "beschreibung": "Katheten addiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{t.a*k+t.b*k}"
+      },
+      "rueckmeldung": "Man darf die Seiten **nicht** einfach addieren. Es gilt c² = a² + b² – rechne mit den **Quadraten**."
+    },
+    {
+      "id": "ohne-wurzel",
+      "beschreibung": "Wurzel vergessen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{(t.c*k)^2}"
+      },
+      "rueckmeldung": "Das ist **c²**. Zieh noch die **Wurzel**, um c zu bekommen."
+    },
+    {
+      "id": "kathete-differenz",
+      "beschreibung": "Seiten subtrahiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{t.c*k-t.a*k}"
+      },
+      "rueckmeldung": "Nicht die Seiten, sondern ihre **Quadrate** subtrahieren: b² = c² − a²."
+    },
+    {
+      "id": "kathete-ohne-wurzel",
+      "beschreibung": "Wurzel vergessen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{(t.b*k)^2}"
+      },
+      "rueckmeldung": "Das ist **b²**. Zieh noch die **Wurzel**."
+    },
+    {
+      "id": "diag-addiert",
+      "beschreibung": "Seiten addiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{t.a*k+t.b*k}"
+      },
+      "rueckmeldung": "Die Diagonale ist die **Hypotenuse**: d² = a² + b², dann Wurzel."
+    },
+    {
+      "id": "leiter-differenz",
+      "beschreibung": "Längen subtrahiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{dez: (t.c*k-t.a*k)/10}"
+      },
+      "rueckmeldung": "Nicht die Längen subtrahieren, sondern ihre **Quadrate** – dann Wurzel ziehen."
+    },
+    {
+      "id": "schenkel-als-hoehe",
+      "beschreibung": "Schenkel als Höhe verwendet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{t.a*t.c*k*k}"
+      },
+      "rueckmeldung": "Der Schenkel ist **schräg** – er ist nicht die Höhe. Berechne die Höhe zuerst mit Pythagoras."
+    },
+    {
+      "id": "kanten-addiert",
+      "beschreibung": "Kanten addiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{q.a*k+q.b*k+q.c*k}"
+      },
+      "rueckmeldung": "Rechne mit den **Quadraten**: d² = a² + b² + c²."
+    }
+  ],
+  "hausuebung": {
+    "einleitung": "Deine Hausübung: Finde zuerst die Hypotenuse – sie liegt gegenüber dem rechten Winkel.",
+    "aufgaben": [
+      {
+        "vorlage": "hypotenuse",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "kathete",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "diagonale",
+        "anzahl": 1
+      },
+      {
+        "id": "h-drachen",
+        "typ": "zahl",
+        "frage": "Ein Drachen hängt an einer **50 m** langen Schnur. Er ist waagrecht **30 m** von Lea entfernt. Wie hoch fliegt der Drachen (über Leas Hand)?",
+        "antwort": "40",
+        "einheit": "m",
+        "textaufgabe": true,
+        "kompetenz": "MS3-FK-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "Die Schnur ist die Hypotenuse.",
+          "h² = 2 500 − 900."
+        ],
+        "loesungsweg": "h² = 1 600, h = 40 m"
+      },
+      {
+        "id": "h-rampe",
+        "typ": "zahl",
+        "frage": "Eine Rampe ist **13 m** lang und überwindet eine Höhe von **5 m**. Wie lang ist sie waagrecht gemessen?",
+        "antwort": "12",
+        "einheit": "m",
+        "textaufgabe": true,
+        "kompetenz": "MS3-FK-01",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "13² − 5².",
+          "169 − 25 = 144."
+        ],
+        "loesungsweg": "√144 = 12 m"
+      }
+    ]
+  },
+  "wiederholung": {
+    "abstaendeTage": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "aufgaben": [
+      {
+        "vorlage": "hypotenuse",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "kathete",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "diagonale",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "leiter",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "hypotenuse",
+        "anzahl": 1
+      }
+    ]
+  },
+  "lernzielkontrolle": {
+    "einleitung": "Jetzt kannst du zeigen, was du gelernt hast – wie bei einer kleinen Schularbeit. Es gibt keine Tipps und du hast pro Aufgabe einen Versuch. Am Ende siehst du, was du schon sicher kannst und was du noch üben solltest.",
+    "aufgaben": [
+      {
+        "vorlage": "hypotenuse",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "kathete",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "hypotenuse",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "kathete",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "diagonale",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "leiter",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "diagonale",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "hoehe-gleichschenklig",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "raumdiagonale",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "hoehe-gleichschenklig",
+        "niveau": "standardAHS"
+      }
+    ]
+  }
+}

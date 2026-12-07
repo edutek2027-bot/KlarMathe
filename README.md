@@ -339,6 +339,16 @@ Dosya: `inhalte/lernpakete/3-klasse/lineare-gleichungen.json` (yetkinlik `MS3-VF
 - **Lernzielkontrolle:** 10 soru, üç seviyeden
 - Kod: yeni yer tutucu `{vz: …}` ("+ 3" / "− 3").
 
+### 7.3g 3. Klasse – Der Satz des Pythagoras
+Dosya: `inhalte/lernpakete/3-klasse/satz-des-pythagoras.json` (yetkinlik `MS3-FK-01`)
+
+- **Erklärung:** 6 bölüm (çizimli): dik kenarlar ve hipotenüs, a² + b² = c², hipotenüs ve dik kenar hesabı,
+  günlük hayatta Pisagor, üçgenin dik olup olmadığını kontrol (Pisagor üçlüleri)
+- **Üben:** 6 şablon (hipotenüs, dik kenar, dikdörtgen köşegeni, duvara dayalı merdiven; AHS'de ikizkenar üçgenin alanı
+  ve kutunun cisim köşegeni) – sayılar Pisagor üçlülerinden seçildiği için sonuçlar tam sayı
+- **Fehlerkatalog:** 8 tipik hata, ör. kenarları doğrudan toplamak, karekök almayı unutmak, eğik kenarı yükseklik sanmak
+- **Lernzielkontrolle:** 10 soru, üç seviyeden
+
 ### 7.0 İlk ünite: Bruchzahlen darstellen und vergleichen
 Dosya: `inhalte/lernpakete/1-klasse/bruchzahlen-darstellen-vergleichen.json`
 
