@@ -13,5 +13,5 @@ it("1. Klasse: alle Einheiten in Bereiche gruppiert, keine doppelt", () => {
 });
 
 it("Klassen ohne Einheiten ergeben eine leere Liste", () => {
-  expect(nachBereich(inhalte.lernpakete, 4)).toEqual([]);
+  expect(nachBereich(inhalte.lernpakete, 5)).toEqual([]);
 });
