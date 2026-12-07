@@ -1,0 +1,1296 @@
+{
+  "$schema": "../../../schema/lernpaket.schema.json",
+  "status": "fertig",
+  "id": "vierecke-und-symmetrie",
+  "titel": "Vierecke und Symmetrie",
+  "version": 1,
+  "kurzbeschreibung": "Du lernst Quadrat, Rechteck, Raute, Parallelogramm, Trapez und Drachenviereck kennen, nutzt die Winkelsumme 360°, findest Symmetrieachsen und spiegelst Punkte.",
+  "lehrplanBezug": {
+    "klasse": 2,
+    "kompetenzbereich": "Figuren und Körper",
+    "kompetenzen": [
+      "MS2-FK-02"
+    ],
+    "handlungsbereiche": [
+      "Darstellen und Interpretieren",
+      "Operieren",
+      "Vermuten und Begründen",
+      "Modellieren und Problemlösen"
+    ]
+  },
+  "vorwissenCheck": {
+    "einleitung": "Bevor wir starten: Rechteck, Quadrat, Parallelen und Winkelsummen.",
+    "aufgaben": [
+      {
+        "id": "vw-dreieck",
+        "typ": "zahl",
+        "frage": "In einem Dreieck sind zwei Winkel 70° und 50°. Wie groß ist der dritte?",
+        "antwort": "60",
+        "einheit": "°",
+        "kompetenz": "MS2-FK-01",
+        "hilfen": [
+          "Winkelsumme 180°.",
+          "180 − 120."
+        ],
+        "loesungsweg": "60°."
+      },
+      {
+        "id": "vw-parallel",
+        "typ": "auswahl",
+        "frage": "Was bedeutet **parallel**?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Die Geraden schneiden sich im rechten Winkel."
+          },
+          {
+            "id": "b",
+            "text": "Die Geraden haben überall den gleichen Abstand und schneiden sich nie."
+          },
+          {
+            "id": "c",
+            "text": "Die Geraden sind gleich lang."
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS1-FK-01",
+        "hilfen": [
+          "Denk an Eisenbahnschienen.",
+          "Sie treffen sich nie."
+        ],
+        "loesungsweg": "Parallele Geraden schneiden sich nie."
+      },
+      {
+        "id": "vw-rechteck",
+        "typ": "zahl",
+        "frage": "Wie viele rechte Winkel hat ein Rechteck?",
+        "antwort": "4",
+        "kompetenz": "MS1-FK-03",
+        "hilfen": [
+          "Jede Ecke.",
+          "4."
+        ],
+        "loesungsweg": "4."
+      },
+      {
+        "id": "vw-voll",
+        "typ": "zahl",
+        "frage": "Wie viel Grad hat ein voller Winkel (eine ganze Drehung)?",
+        "antwort": "360",
+        "einheit": "°",
+        "kompetenz": "MS1-FK-02",
+        "hilfen": [
+          "Zwei gestreckte Winkel.",
+          "2 · 180."
+        ],
+        "loesungsweg": "360°."
+      },
+      {
+        "id": "vw-koord",
+        "typ": "zahl",
+        "frage": "Welche x-Koordinate hat der Punkt P(4|7)?",
+        "antwort": "4",
+        "kompetenz": "MS1-FK-01",
+        "hilfen": [
+          "Die erste Zahl.",
+          "4."
+        ],
+        "loesungsweg": "x = 4."
+      }
+    ],
+    "bestehensgrenze": 0.6,
+    "beiNichtBestehen": {
+      "text": "Einige Grundlagen sitzen noch nicht ganz. Wiederhole zuerst **Dreiecke** und **Geometrische Grundbegriffe**. Du kannst aber auch gleich weitermachen.",
+      "empfehlung": [
+        "MS2-FK-01",
+        "MS1-FK-01"
+      ]
+    }
+  },
+  "erklaerung": {
+    "einleitung": "Fenster, Fliesen, Drachen, Verkehrsschilder: Vierecke sind überall. Hier lernst du die wichtigsten Vierecke, ihre Eigenschaften und die Symmetrie kennen.",
+    "abschnitte": [
+      {
+        "titel": "Die besonderen Vierecke",
+        "text": "**Quadrat:** 4 gleich lange Seiten, 4 rechte Winkel\n**Rechteck:** gegenüberliegende Seiten gleich lang, 4 rechte Winkel\n**Raute (Rhombus):** 4 gleich lange Seiten, gegenüberliegende Seiten parallel\n**Parallelogramm:** gegenüberliegende Seiten parallel und gleich lang\n**Trapez:** (mindestens) ein Paar paralleler Seiten\n**Drachenviereck (Deltoid):** zwei Paare gleich langer **benachbarter** Seiten",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 5,
+            "hoehe": 5,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    4,
+                    1
+                  ],
+                  [
+                    4,
+                    4
+                  ],
+                  [
+                    1,
+                    4
+                  ]
+                ]
+              },
+              {
+                "typ": "rechterWinkel",
+                "bei": [
+                  1,
+                  1
+                ],
+                "a": [
+                  2,
+                  1
+                ],
+                "b": [
+                  1,
+                  2
+                ]
+              }
+            ],
+            "beschreibung": "Quadrat: vier gleich lange Seiten, vier rechte Winkel.",
+            "beschriftung": "Quadrat"
+          },
+          {
+            "art": "geometrie",
+            "breite": 7,
+            "hoehe": 5,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    6,
+                    1
+                  ],
+                  [
+                    6,
+                    4
+                  ],
+                  [
+                    1,
+                    4
+                  ]
+                ]
+              },
+              {
+                "typ": "rechterWinkel",
+                "bei": [
+                  1,
+                  1
+                ],
+                "a": [
+                  2,
+                  1
+                ],
+                "b": [
+                  1,
+                  2
+                ]
+              }
+            ],
+            "beschreibung": "Rechteck: gegenüberliegende Seiten gleich lang, vier rechte Winkel.",
+            "beschriftung": "Rechteck"
+          },
+          {
+            "art": "geometrie",
+            "breite": 8,
+            "hoehe": 5,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    5,
+                    1
+                  ],
+                  [
+                    7,
+                    4
+                  ],
+                  [
+                    3,
+                    4
+                  ]
+                ]
+              }
+            ],
+            "beschreibung": "Parallelogramm: gegenüberliegende Seiten parallel und gleich lang, keine rechten Winkel.",
+            "beschriftung": "Parallelogramm"
+          },
+          {
+            "art": "geometrie",
+            "breite": 8,
+            "hoehe": 7,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    4,
+                    1
+                  ],
+                  [
+                    7,
+                    3.5
+                  ],
+                  [
+                    4,
+                    6
+                  ],
+                  [
+                    1,
+                    3.5
+                  ]
+                ]
+              }
+            ],
+            "beschreibung": "Raute: vier gleich lange Seiten, gegenüberliegende Seiten parallel.",
+            "beschriftung": "Raute"
+          }
+        ]
+      },
+      {
+        "titel": "Trapez und Drachenviereck",
+        "text": "Beim **Trapez** sind die zwei parallelen Seiten die **Grundlinien**, die anderen zwei heißen **Schenkel**. Sind die Schenkel gleich lang, ist es ein **gleichschenkliges Trapez**.\nBeim **Drachenviereck** stehen die **Diagonalen normal** aufeinander, und eine Diagonale ist die Symmetrieachse.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 8,
+            "hoehe": 5,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    7,
+                    1
+                  ],
+                  [
+                    5,
+                    4
+                  ],
+                  [
+                    3,
+                    4
+                  ]
+                ]
+              }
+            ],
+            "beschreibung": "Gleichschenkliges Trapez: die obere und die untere Seite sind parallel.",
+            "beschriftung": "Trapez"
+          },
+          {
+            "art": "geometrie",
+            "breite": 7,
+            "hoehe": 7,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    3.5,
+                    1
+                  ],
+                  [
+                    6,
+                    4
+                  ],
+                  [
+                    3.5,
+                    6
+                  ],
+                  [
+                    1,
+                    4
+                  ]
+                ]
+              }
+            ],
+            "beschreibung": "Drachenviereck: zwei Paare gleich langer benachbarter Seiten, oben kurz, unten lang.",
+            "beschriftung": "Drachen"
+          }
+        ]
+      },
+      {
+        "titel": "Das Haus der Vierecke",
+        "text": "Vierecke hängen zusammen wie eine Familie:\nJedes **Quadrat** ist ein Rechteck **und** eine Raute.\nJedes **Rechteck** und jede **Raute** ist ein Parallelogramm.\nJedes **Parallelogramm** ist ein Trapez.\nUmgekehrt gilt das **nicht**: Nicht jedes Rechteck ist ein Quadrat!"
+      },
+      {
+        "titel": "Winkelsumme im Viereck",
+        "text": "Eine Diagonale teilt jedes Viereck in **zwei Dreiecke**. Darum gilt:\n**α + β + γ + δ = 360°** (2 · 180°)"
+      },
+      {
+        "titel": "Winkel im Parallelogramm",
+        "text": "**Gegenüberliegende** Winkel sind **gleich groß**: α = γ, β = δ.\n**Benachbarte** Winkel ergeben zusammen **180°**: α + β = 180°.\nBeispiel: α = 70° → β = 110°, γ = 70°, δ = 110°."
+      },
+      {
+        "titel": "Achsensymmetrie",
+        "text": "Eine Figur ist **achsensymmetrisch**, wenn man sie entlang einer Geraden (der **Symmetrieachse**) so falten kann, dass beide Hälften genau aufeinanderliegen.\nAnzahl der Symmetrieachsen: Quadrat 4, Rechteck 2, Raute 2, Drachen 1, gleichschenkliges Trapez 1, Parallelogramm 0.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 10,
+            "hoehe": 6,
+            "hintergrund": "leer",
+            "elemente": [
+              {
+                "typ": "vieleck",
+                "punkte": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    9,
+                    1
+                  ],
+                  [
+                    9,
+                    5
+                  ],
+                  [
+                    1,
+                    5
+                  ]
+                ]
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  5,
+                  0
+                ],
+                "bis": [
+                  5,
+                  6
+                ],
+                "endpunkte": false,
+                "gestrichelt": true
+              },
+              {
+                "typ": "strecke",
+                "von": [
+                  0,
+                  3
+                ],
+                "bis": [
+                  10,
+                  3
+                ],
+                "endpunkte": false,
+                "gestrichelt": true
+              }
+            ],
+            "beschreibung": "Ein Rechteck mit seinen zwei Symmetrieachsen (strichliert): eine senkrecht, eine waagrecht durch die Mitte."
+          }
+        ]
+      },
+      {
+        "titel": "Spiegeln",
+        "text": "Beim Spiegeln an einer Achse liegt der Bildpunkt P' **gleich weit** von der Achse entfernt wie P – nur auf der **anderen Seite**. Die Verbindung PP' steht **normal** (senkrecht) auf der Achse.",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 12,
+            "hoehe": 6,
+            "hintergrund": "koordinaten",
+            "elemente": [
+              {
+                "typ": "strecke",
+                "von": [
+                  5,
+                  0
+                ],
+                "bis": [
+                  5,
+                  6
+                ],
+                "endpunkte": false,
+                "gestrichelt": true
+              },
+              {
+                "typ": "punkt",
+                "bei": [
+                  2,
+                  3
+                ],
+                "name": "P"
+              },
+              {
+                "typ": "punkt",
+                "bei": [
+                  8,
+                  3
+                ],
+                "name": "P'"
+              }
+            ],
+            "beschreibung": "Koordinatensystem: P(2|3) wird an der Achse x = 5 gespiegelt. P' liegt bei (8|3), beide sind 3 Kästchen von der Achse entfernt."
+          }
+        ]
+      }
+    ]
+  },
+  "musterbeispiele": [
+    {
+      "titel": "Winkel im Viereck",
+      "aufgabe": "In einem Viereck ist α = 85°, β = 95°, γ = 110°. Berechne δ.",
+      "schritte": [
+        {
+          "schritt": "85° + 95° + 110° = 290°",
+          "begruendung": "Bekannte Winkel addieren."
+        },
+        {
+          "schritt": "360° − 290° = 70°",
+          "begruendung": "Winkelsumme 360°."
+        }
+      ],
+      "ergebnis": "δ = 70°."
+    },
+    {
+      "titel": "Parallelogramm",
+      "aufgabe": "In einem Parallelogramm ist α = 64°. Berechne β, γ und δ.",
+      "schritte": [
+        {
+          "schritt": "β = 180° − 64° = 116°",
+          "begruendung": "Nachbarwinkel."
+        },
+        {
+          "schritt": "γ = α = 64°, δ = β = 116°",
+          "begruendung": "Gegenüberliegende Winkel."
+        }
+      ],
+      "ergebnis": "β = 116°, γ = 64°, δ = 116°."
+    }
+  ],
+  "ueben": {
+    "grundlagen": [
+      {
+        "vorlage": "vierter-winkel",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "raute-umfang",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "spiegeln",
+        "anzahl": 2
+      },
+      {
+        "id": "g-w1",
+        "typ": "auswahl",
+        "frage": "Welches Viereck ist gemeint? **Alle vier Seiten sind gleich lang, aber es gibt keine rechten Winkel.**",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Quadrat"
+          },
+          {
+            "id": "b",
+            "text": "Rechteck"
+          },
+          {
+            "id": "c",
+            "text": "Raute"
+          },
+          {
+            "id": "d",
+            "text": "Parallelogramm"
+          },
+          {
+            "id": "e",
+            "text": "Trapez"
+          },
+          {
+            "id": "f",
+            "text": "Drachenviereck"
+          }
+        ],
+        "richtig": [
+          "c"
+        ],
+        "kompetenz": "MS2-FK-02",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Geh die Eigenschaften der Reihe nach durch.",
+          "Schau auf Seitenlängen und Winkel."
+        ],
+        "loesungsweg": "Das passt genau zu: Raute."
+      },
+      {
+        "id": "g-achsen",
+        "typ": "zahl",
+        "frage": "Wie viele **Symmetrieachsen** hat ein **Quadrat**?",
+        "antwort": "4",
+        "kompetenz": "MS2-FK-02",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Falte in Gedanken: waagrecht, senkrecht …",
+          "… und entlang der beiden Diagonalen."
+        ],
+        "loesungsweg": "2 Mittellinien + 2 Diagonalen = 4."
+      }
+    ],
+    "standard": [
+      {
+        "vorlage": "parallelogramm-nachbar",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "parallelogramm-gegenueber",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "vierter-winkel",
+        "anzahl": 1
+      },
+      {
+        "id": "s-w2",
+        "typ": "auswahl",
+        "frage": "Welches Viereck ist gemeint? **Nur ein Paar gegenüberliegender Seiten ist parallel.**",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Quadrat"
+          },
+          {
+            "id": "b",
+            "text": "Rechteck"
+          },
+          {
+            "id": "c",
+            "text": "Raute"
+          },
+          {
+            "id": "d",
+            "text": "Parallelogramm"
+          },
+          {
+            "id": "e",
+            "text": "Trapez"
+          },
+          {
+            "id": "f",
+            "text": "Drachenviereck"
+          }
+        ],
+        "richtig": [
+          "e"
+        ],
+        "kompetenz": "MS2-FK-02",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Geh die Eigenschaften der Reihe nach durch.",
+          "Schau auf Seitenlängen und Winkel."
+        ],
+        "loesungsweg": "Das passt genau zu: Trapez."
+      },
+      {
+        "id": "s-w3",
+        "typ": "auswahl",
+        "frage": "Welches Viereck ist gemeint? **Zwei Paare gleich langer Nachbarseiten, die Diagonalen stehen normal aufeinander.**",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Quadrat"
+          },
+          {
+            "id": "b",
+            "text": "Rechteck"
+          },
+          {
+            "id": "c",
+            "text": "Raute"
+          },
+          {
+            "id": "d",
+            "text": "Parallelogramm"
+          },
+          {
+            "id": "e",
+            "text": "Trapez"
+          },
+          {
+            "id": "f",
+            "text": "Drachenviereck"
+          }
+        ],
+        "richtig": [
+          "f"
+        ],
+        "kompetenz": "MS2-FK-02",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Geh die Eigenschaften der Reihe nach durch.",
+          "Schau auf Seitenlängen und Winkel."
+        ],
+        "loesungsweg": "Das passt genau zu: Drachenviereck."
+      },
+      {
+        "id": "s-achsen",
+        "typ": "zahl",
+        "frage": "Wie viele Symmetrieachsen hat ein **Parallelogramm** (das kein Rechteck und keine Raute ist)?",
+        "antwort": "0",
+        "kompetenz": "MS2-FK-02",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Versuche, es zu falten.",
+          "Keine Faltung passt genau."
+        ],
+        "loesungsweg": "Ein allgemeines Parallelogramm hat keine Symmetrieachse."
+      }
+    ],
+    "standardAHS": [
+      {
+        "vorlage": "trapez-winkel",
+        "anzahl": 2
+      },
+      {
+        "vorlage": "drachen-winkel",
+        "anzahl": 2
+      },
+      {
+        "id": "a-haus",
+        "typ": "auswahl",
+        "frage": "Welche Aussage ist **richtig**?",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Jedes Quadrat ist eine Raute."
+          },
+          {
+            "id": "b",
+            "text": "Jede Raute ist ein Quadrat."
+          },
+          {
+            "id": "c",
+            "text": "Jedes Trapez ist ein Parallelogramm."
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS2-FK-02",
+        "handlungsbereich": "Vermuten und Begründen",
+        "hilfen": [
+          "Ein Quadrat hat 4 gleich lange Seiten.",
+          "Erfüllt es alles, was eine Raute braucht?"
+        ],
+        "loesungsweg": "Ein Quadrat hat vier gleich lange Seiten und parallele Gegenseiten – also ist es eine (besondere) Raute."
+      }
+    ]
+  },
+  "vorlagen": [
+    {
+      "id": "vierter-winkel",
+      "beschreibung": "Vierten Winkel mit der Winkelsumme 360° berechnen.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 60,
+          "max": 120
+        },
+        "b": {
+          "art": "ganz",
+          "min": 50,
+          "max": 130
+        },
+        "c": {
+          "art": "ganz",
+          "min": 55,
+          "max": 125
+        }
+      },
+      "aufgabe": {
+        "id": "vierter-winkel-aufgabe",
+        "typ": "zahl",
+        "frage": "In einem Viereck ist **α = {a}°**, **β = {b}°** und **γ = {c}°**. Wie groß ist **δ**?",
+        "antwort": "{360-a-b-c}",
+        "einheit": "°",
+        "kompetenz": "MS2-FK-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "von-180-viereck",
+          "summe-drei"
+        ],
+        "hilfen": [
+          "Die vier Winkel eines Vierecks ergeben zusammen **360°**.",
+          "δ = 360° − {a}° − {b}° − {c}°"
+        ],
+        "loesungsweg": "δ = 360° − {a}° − {b}° − {c}° = {360-a-b-c}°"
+      }
+    },
+    {
+      "id": "parallelogramm-nachbar",
+      "beschreibung": "Nachbarwinkel im Parallelogramm.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 35,
+          "max": 85
+        }
+      },
+      "aufgabe": {
+        "id": "parallelogramm-nachbar-aufgabe",
+        "typ": "zahl",
+        "frage": "In einem **Parallelogramm** ist **α = {a}°**. Wie groß ist **β** (der Nachbarwinkel)?",
+        "antwort": "{180-a}",
+        "einheit": "°",
+        "kompetenz": "MS2-FK-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "alle-gleich",
+          "nachbar-360"
+        ],
+        "hilfen": [
+          "Benachbarte Winkel im Parallelogramm ergeben zusammen **180°**.",
+          "β = 180° − {a}°"
+        ],
+        "loesungsweg": "β = 180° − {a}° = {180-a}°"
+      }
+    },
+    {
+      "id": "parallelogramm-gegenueber",
+      "beschreibung": "Gegenüberliegender Winkel im Parallelogramm.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 35,
+          "max": 85
+        }
+      },
+      "aufgabe": {
+        "id": "parallelogramm-gegenueber-aufgabe",
+        "typ": "zahl",
+        "frage": "In einem **Parallelogramm** ist **α = {a}°**. Wie groß ist **γ** (der gegenüberliegende Winkel)?",
+        "antwort": "{a}",
+        "einheit": "°",
+        "kompetenz": "MS2-FK-02",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "fehler": [
+          "gegenueber-180"
+        ],
+        "hilfen": [
+          "Gegenüberliegende Winkel im Parallelogramm sind **gleich groß**.",
+          "γ liegt α gegenüber."
+        ],
+        "loesungsweg": "γ = α = {a}°"
+      }
+    },
+    {
+      "id": "spiegeln",
+      "beschreibung": "Punkt an einer senkrechten Achse spiegeln.",
+      "parameter": {
+        "s": {
+          "art": "ganz",
+          "min": 3,
+          "max": 6
+        },
+        "x": {
+          "art": "ganz",
+          "min": 1,
+          "max": 5
+        },
+        "y": {
+          "art": "ganz",
+          "min": 1,
+          "max": 5
+        }
+      },
+      "aufgabe": {
+        "id": "spiegeln-aufgabe",
+        "typ": "zahl",
+        "frage": "Spiegle den Punkt **P({x}|{y})** an der strichlierten Achse. Welche **x-Koordinate** hat der Bildpunkt P'?",
+        "bilder": [
+          {
+            "art": "geometrie",
+            "breite": 12,
+            "hoehe": 6,
+            "hintergrund": "koordinaten",
+            "elemente": [
+              {
+                "typ": "strecke",
+                "von": [
+                  "{s}",
+                  0
+                ],
+                "bis": [
+                  "{s}",
+                  6
+                ],
+                "endpunkte": false,
+                "gestrichelt": true
+              },
+              {
+                "typ": "punkt",
+                "bei": [
+                  "{x}",
+                  "{y}"
+                ],
+                "name": "P"
+              }
+            ],
+            "beschreibung": "Koordinatensystem mit dem Punkt P bei ({x}|{y}) und einer strichlierten senkrechten Spiegelachse bei x = {s}."
+          }
+        ],
+        "antwort": "{2*s-x}",
+        "kompetenz": "MS2-FK-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "nicht-gespiegelt",
+          "auf-achse"
+        ],
+        "hilfen": [
+          "P ist {s-x} Kästchen von der Achse entfernt.",
+          "P' liegt **gleich weit** auf der anderen Seite: {s} + {s-x}."
+        ],
+        "loesungsweg": "Abstand zur Achse: {s} − {x} = {s-x}. P' liegt bei {s} + {s-x} = {2*s-x}. Also P'({2*s-x}|{y})."
+      },
+      "bedingungen": [
+        {
+          "art": "aufsteigend",
+          "parameter": [
+            "x",
+            "s"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "raute-umfang",
+      "beschreibung": "Umfang einer Raute.",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 3,
+          "max": 25
+        }
+      },
+      "aufgabe": {
+        "id": "raute-umfang-aufgabe",
+        "typ": "zahl",
+        "frage": "Eine **Raute** hat die Seitenlänge **{a} cm**. Wie groß ist ihr Umfang?",
+        "antwort": "{4*a}",
+        "einheit": "cm",
+        "kompetenz": "MS2-FK-02",
+        "handlungsbereich": "Operieren",
+        "fehler": [
+          "raute-zwei"
+        ],
+        "hilfen": [
+          "Bei der Raute sind **alle vier** Seiten gleich lang.",
+          "u = 4 · a"
+        ],
+        "loesungsweg": "u = 4 · {a} = {4*a} cm"
+      }
+    },
+    {
+      "id": "trapez-winkel",
+      "beschreibung": "Winkel im gleichschenkligen Trapez. (Standard AHS)",
+      "parameter": {
+        "a": {
+          "art": "ganz",
+          "min": 40,
+          "max": 85
+        }
+      },
+      "aufgabe": {
+        "id": "trapez-winkel-aufgabe",
+        "typ": "zahl",
+        "frage": "In einem **gleichschenkligen Trapez** ist der Winkel unten links **α = {a}°**. Wie groß ist der Winkel oben links **δ**?",
+        "antwort": "{180-a}",
+        "einheit": "°",
+        "kompetenz": "MS2-FK-02",
+        "handlungsbereich": "Vermuten und Begründen",
+        "fehler": [
+          "trapez-gleich"
+        ],
+        "hilfen": [
+          "Die Grundlinien eines Trapezes sind **parallel**. α und δ liegen am selben Schenkel.",
+          "Winkel am selben Schenkel ergeben zusammen 180°."
+        ],
+        "loesungsweg": "δ = 180° − {a}° = {180-a}° (und wegen der Symmetrie: β = {a}°, γ = {180-a}°)."
+      }
+    },
+    {
+      "id": "drachen-winkel",
+      "beschreibung": "Winkel im Drachenviereck. (Standard AHS)",
+      "parameter": {
+        "p": {
+          "art": "ganz",
+          "min": 25,
+          "max": 55
+        },
+        "q": {
+          "art": "ganz",
+          "min": 30,
+          "max": 60
+        }
+      },
+      "aufgabe": {
+        "id": "drachen-winkel-aufgabe",
+        "typ": "zahl",
+        "frage": "In einem **Drachenviereck** sind die Winkel an der Symmetrieachse **α = {2*p}°** und **γ = {2*q}°**. Die beiden anderen Winkel β und δ sind gleich groß. Wie groß ist **β**?",
+        "antwort": "{180-p-q}",
+        "einheit": "°",
+        "kompetenz": "MS2-FK-02",
+        "handlungsbereich": "Vermuten und Begründen",
+        "fehler": [
+          "drachen-nicht-halbiert"
+        ],
+        "hilfen": [
+          "β und δ zusammen: 360° − {2*p}° − {2*q}°.",
+          "Dann durch 2, weil β = δ."
+        ],
+        "loesungsweg": "β + δ = 360° − {2*p}° − {2*q}° = {360-2*p-2*q}°. β = {360-2*p-2*q}° : 2 = {180-p-q}°."
+      }
+    }
+  ],
+  "fehlerkatalog": [
+    {
+      "id": "von-180-viereck",
+      "beschreibung": "Mit 180° statt 360° gerechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{180-a-b-c}"
+      },
+      "rueckmeldung": "Die Winkelsumme im **Viereck** ist **360°** – 180° gilt nur für das Dreieck."
+    },
+    {
+      "id": "summe-drei",
+      "beschreibung": "Nur die drei Winkel addiert.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a+b+c}"
+      },
+      "rueckmeldung": "Das ist die Summe der drei bekannten Winkel. Zieh sie von 360° ab."
+    },
+    {
+      "id": "alle-gleich",
+      "beschreibung": "Alle Winkel gleich angenommen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a}"
+      },
+      "rueckmeldung": "Nur **gegenüberliegende** Winkel sind gleich. **Benachbarte** Winkel ergänzen sich zu 180°."
+    },
+    {
+      "id": "nachbar-360",
+      "beschreibung": "Von 360° abgezogen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{360-a}"
+      },
+      "rueckmeldung": "Benachbarte Winkel im Parallelogramm ergeben **180°**, nicht 360°."
+    },
+    {
+      "id": "gegenueber-180",
+      "beschreibung": "Wie einen Nachbarwinkel berechnet.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{180-a}"
+      },
+      "rueckmeldung": "γ liegt α **gegenüber** – gegenüberliegende Winkel sind im Parallelogramm **gleich groß**."
+    },
+    {
+      "id": "nicht-gespiegelt",
+      "beschreibung": "Die x-Koordinate unverändert gelassen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{x}"
+      },
+      "rueckmeldung": "Beim Spiegeln an einer **senkrechten** Achse ändert sich die x-Koordinate: P' liegt auf der **anderen** Seite."
+    },
+    {
+      "id": "auf-achse",
+      "beschreibung": "Den Punkt auf die Achse gelegt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{s}"
+      },
+      "rueckmeldung": "P' liegt nicht **auf** der Achse, sondern gleich weit **dahinter**: {s-x} Kästchen."
+    },
+    {
+      "id": "raute-zwei",
+      "beschreibung": "Nur zwei Seiten gezählt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{2*a}"
+      },
+      "rueckmeldung": "Eine Raute hat **vier** gleich lange Seiten."
+    },
+    {
+      "id": "trapez-gleich",
+      "beschreibung": "Alle Winkel gleich angenommen.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{a}"
+      },
+      "rueckmeldung": "δ ist nicht gleich α! Winkel am **selben Schenkel** ergänzen sich zu 180°."
+    },
+    {
+      "id": "drachen-nicht-halbiert",
+      "beschreibung": "Nicht durch 2 geteilt.",
+      "erkennung": {
+        "art": "antwortGleich",
+        "wert": "{360-2*p-2*q}"
+      },
+      "rueckmeldung": "Das sind β **und** δ zusammen. Weil beide gleich groß sind, teile durch 2."
+    }
+  ],
+  "hausuebung": {
+    "einleitung": "Deine Hausübung: Winkelsumme 360° und die Eigenschaften der Vierecke.",
+    "aufgaben": [
+      {
+        "vorlage": "vierter-winkel",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "parallelogramm-nachbar",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "spiegeln",
+        "anzahl": 1
+      },
+      {
+        "id": "h-drachen",
+        "typ": "zahl",
+        "frage": "Ein Papierdrachen hat oben den Winkel 80° und unten den Winkel 60°. Die beiden seitlichen Winkel sind gleich groß. Wie groß ist einer davon?",
+        "antwort": "110",
+        "einheit": "°",
+        "textaufgabe": true,
+        "kompetenz": "MS2-FK-02",
+        "handlungsbereich": "Modellieren und Problemlösen",
+        "hilfen": [
+          "360 − 80 − 60 = 220.",
+          "220 : 2."
+        ],
+        "loesungsweg": "220° : 2 = 110°."
+      },
+      {
+        "id": "h-w4",
+        "typ": "auswahl",
+        "frage": "Welches Viereck ist gemeint? **Ein Fenster mit vier rechten Winkeln, 120 cm breit und 80 cm hoch.**",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Quadrat"
+          },
+          {
+            "id": "b",
+            "text": "Rechteck"
+          },
+          {
+            "id": "c",
+            "text": "Raute"
+          },
+          {
+            "id": "d",
+            "text": "Parallelogramm"
+          },
+          {
+            "id": "e",
+            "text": "Trapez"
+          },
+          {
+            "id": "f",
+            "text": "Drachenviereck"
+          }
+        ],
+        "richtig": [
+          "b"
+        ],
+        "kompetenz": "MS2-FK-02",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "hilfen": [
+          "Geh die Eigenschaften der Reihe nach durch.",
+          "Schau auf Seitenlängen und Winkel."
+        ],
+        "loesungsweg": "Das passt genau zu: Rechteck.",
+        "textaufgabe": true
+      }
+    ]
+  },
+  "wiederholung": {
+    "abstaendeTage": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "aufgaben": [
+      {
+        "vorlage": "vierter-winkel",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "parallelogramm-nachbar",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "parallelogramm-gegenueber",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "spiegeln",
+        "anzahl": 1
+      },
+      {
+        "vorlage": "raute-umfang",
+        "anzahl": 1
+      }
+    ]
+  },
+  "lernzielkontrolle": {
+    "einleitung": "Jetzt kannst du zeigen, was du gelernt hast – wie bei einer kleinen Schularbeit. Es gibt keine Tipps und du hast pro Aufgabe einen Versuch. Am Ende siehst du, was du schon sicher kannst und was du noch üben solltest.",
+    "aufgaben": [
+      {
+        "vorlage": "vierter-winkel",
+        "niveau": "grundlagen"
+      },
+      {
+        "vorlage": "spiegeln",
+        "niveau": "grundlagen"
+      },
+      {
+        "id": "t-w1",
+        "typ": "auswahl",
+        "frage": "Welches Viereck ist gemeint? **Vier rechte Winkel und vier gleich lange Seiten.**",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Quadrat"
+          },
+          {
+            "id": "b",
+            "text": "Rechteck"
+          },
+          {
+            "id": "c",
+            "text": "Raute"
+          },
+          {
+            "id": "d",
+            "text": "Parallelogramm"
+          },
+          {
+            "id": "e",
+            "text": "Trapez"
+          },
+          {
+            "id": "f",
+            "text": "Drachenviereck"
+          }
+        ],
+        "richtig": [
+          "a"
+        ],
+        "kompetenz": "MS2-FK-02",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "niveau": "grundlagen",
+        "hilfen": [
+          "Geh die Eigenschaften der Reihe nach durch.",
+          "Schau auf Seitenlängen und Winkel."
+        ],
+        "loesungsweg": "Das passt genau zu: Quadrat."
+      },
+      {
+        "vorlage": "parallelogramm-nachbar",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "parallelogramm-gegenueber",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "vierter-winkel",
+        "niveau": "standard"
+      },
+      {
+        "vorlage": "raute-umfang",
+        "niveau": "standard"
+      },
+      {
+        "id": "t-w2",
+        "typ": "auswahl",
+        "frage": "Welches Viereck ist gemeint? **Gegenüberliegende Seiten parallel und gleich lang, keine rechten Winkel, nicht alle Seiten gleich lang.**",
+        "optionen": [
+          {
+            "id": "a",
+            "text": "Quadrat"
+          },
+          {
+            "id": "b",
+            "text": "Rechteck"
+          },
+          {
+            "id": "c",
+            "text": "Raute"
+          },
+          {
+            "id": "d",
+            "text": "Parallelogramm"
+          },
+          {
+            "id": "e",
+            "text": "Trapez"
+          },
+          {
+            "id": "f",
+            "text": "Drachenviereck"
+          }
+        ],
+        "richtig": [
+          "d"
+        ],
+        "kompetenz": "MS2-FK-02",
+        "handlungsbereich": "Darstellen und Interpretieren",
+        "niveau": "standard",
+        "hilfen": [
+          "Geh die Eigenschaften der Reihe nach durch.",
+          "Schau auf Seitenlängen und Winkel."
+        ],
+        "loesungsweg": "Das passt genau zu: Parallelogramm."
+      },
+      {
+        "vorlage": "trapez-winkel",
+        "niveau": "standardAHS"
+      },
+      {
+        "vorlage": "drachen-winkel",
+        "niveau": "standardAHS"
+      }
+    ]
+  }
+}

@@ -221,6 +221,17 @@ Dosya: `inhalte/lernpakete/2-klasse/dreiecke.json` (yetkinlik `MS2-FK-01`)
 - **Fehlerkatalog:** 7 tipik hata, ör. 180° yerine 360° kullanmak, ikiye bölmeyi unutmak, tek taban açısını çıkarmak
 - **Lernzielkontrolle:** 10 soru, üç seviyeden
 
+### 7.2g 2. Klasse – Vierecke und Symmetrie
+Dosya: `inhalte/lernpakete/2-klasse/vierecke-und-symmetrie.json` (yetkinlik `MS2-FK-02`)
+
+- **Erklärung:** 7 bölüm (çizimli): kare, dikdörtgen, eşkenar dörtgen, paralelkenar, yamuk, deltoid; "dörtgenler evi"
+  (hangi dörtgen hangisinin özel hâli), iç açılar toplamı 360°, paralelkenarda açılar, simetri eksenleri, eksene göre yansıtma
+- **Üben:** 7 şablon (dördüncü açı, paralelkenarda komşu/karşı açı, noktayı yansıtma, eşkenar dörtgen çevresi;
+  AHS'de ikizkenar yamuk ve deltoid açıları) + "Hangi dörtgen?" ve simetri ekseni soruları
+- **Fehlerkatalog:** 10 tipik hata, ör. 360° yerine 180° kullanmak, komşu açıları eşit sanmak,
+  yansıtmada noktayı eksenin üstüne koymak
+- **Lernzielkontrolle:** 10 soru, üç seviyeden
+
 ### 7.0 İlk ünite: Bruchzahlen darstellen und vergleichen
 Dosya: `inhalte/lernpakete/1-klasse/bruchzahlen-darstellen-vergleichen.json`
 
