@@ -63,7 +63,7 @@ function Startseite() {
     <main className="inhalt">
       <section className="held einblenden">
         <div className="held-text">
-          <h1>Servus! Willkommen bei KlarMathe.</h1>
+          <h1>Hallo! Willkommen bei KlarMathe.</h1>
           <p className="einleitung">
             Hier lernst du Mathematik Schritt für Schritt – so, als hättest du
             Nachhilfe. Du bekommst Erklärungen, Übungen, Tipps und am Ende einen
